@@ -379,13 +379,14 @@ function renderTeamWk(S,team){ssLocal();
   const past=!!(W.to&&Date.now()>Date.parse(W.to+'T23:59:59-06:00'));
   if(past)h=h.replace('This weekend <b>','Last weekend <b>');
   const ssPG=ssP?ssPoolGames(div,SSD):[];
+  let __bl='',__ss='';const __i0=h.length;
   if(ssP){
     const tl=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}" style="color:inherit;text-decoration:none">${pre(t)}<b>${esc(t)}</b>${tag(t)}</a>`;
     const pool=SSD.pools[ssP].slice().sort((a,b)=>(rt[b]||0)-(rt[a]||0)),gs=SSD.games.filter(g=>g.a===team||g.b===team).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.sort-b.sort);
     const pos=pool.indexOf(team)+1,ord=['','best','second-best','third-best','fourth-best','fifth-best'][pos]||'';
     const pl=(t,n)=>((SSD.ptw||{})[t]||[]).slice(0,n).map(v=>`<a href="${(typeof PDB!=='undefined'&&PDB[div]&&PDB[div][t])?'players/#team='+PDB[div][t]:'players/#year='+div}" style="color:inherit"><b>${esc(v[0])}</b></a> <span class="small">${v[1]} goal${v[1]==1?'':'s'}, ${v[2]} assist${v[2]==1?'':'s'} in ${v[3]} games</span>`);
     let __WT='';try{if(!(window.__SSN||{})[div]){const _s=WK_SEL;WK_SEL='';try{renderWeekend(S)}catch(e){}WK_SEL=_s}
-      const C=(window.__SSN||{})[div],me=C&&C.T[team];if(me){const pc=x=>x>=99.5?'99%+':x<0.5?'under 1%':Math.round(x)+'%',td2='padding:6px 8px 6px 0;border-bottom:1px solid rgba(128,128,128,.25);vertical-align:top;text-align:left;white-space:normal';
+      const C=(window.__SSN||{})[div],me=C&&C.T[team];if(me){__bl=me.say;const pc=x=>x>=99.5?'99%+':x<0.5?'under 1%':Math.round(x)+'%',td2='padding:6px 8px 6px 0;border-bottom:1px solid rgba(128,128,128,.25);vertical-align:top;text-align:left;white-space:normal';
         const rw=(a,b)=>`<tr><td style="${td2};width:1%;white-space:nowrap;font-size:13px"><b>${a}</b></td><td style="${td2}">${b}</td></tr>`;
         const mine=C.G.filter(g=>g.a===team||g.b===team),oth=C.G.filter(g=>g.a!==team&&g.b!==team&&g.o[team]);
         let r=rw('Bottom line',me.say)+rw('Now',`<b>${me.pts}</b> points · ${me.left} game${me.left===1?'':'s'} left · most it can reach: <b>${me.pts+2*me.left}</b>`)+rw('Chances',`Win Pool ${ssP}: <b>${pc(me.pw)}</b> · Get in: <b>${pc(me.adv)}</b> · likely finish: ${me.lik} points`);
@@ -404,10 +405,12 @@ function renderTeamWk(S,team){ssLocal();
       (__WT||(`<h3 style="margin:14px 0 4px">What it takes</h3><ul class="wk"><li>Win the pool and you are in the quarterfinals. Only the two best second-place teams of the six pools join the winners.</li><li>Second place is compared on points, then wins, then share of goals scored, so every goal counts. No overtime in pool play.</li>`+(ord?`<li>By rating, ${esc(team)} is the ${ord} team in Pool ${ssP}.</li>`:'')+'</ul>'))+
       (pl(team,3).length?`<h3 style="margin:14px 0 4px">Players to watch</h3>`+pl(team,3).map(x=>`<div style="padding:3px 0">${x}</div>`).join(''):'')+
       (()=>{const o=pool.filter(t=>t!==team&&pl(t,1).length).map(t=>`<div style="padding:3px 0">${pl(t,1)[0]} <span class="small">· ${esc(t)}</span></div>`).join('');return o?`<h3 style="margin:14px 0 4px">Their top scorers</h3>`+o:''})()+
-      `<p class="legend">Scores and the pool table will be here all weekend.</p></div>`;
+      `</div>`;
   }
+  __ss=h.slice(__i0);h=h.slice(0,__i0);
   const live=BX.filter(x=>!/^FINAL/.test(x.st));
   if(live.length)h+=`<div class="card" style="border-left:4px solid #c8102e"><h3 style="margin-top:0;color:#c8102e">Live now</h3>`+live.map(x=>`<div class="wkr wkclick" data-gm="b${x.bi}"><div>${pre(x.v)}${esc(x.v)} <span class="small" style="color:#c8102e">${esc(x.st||'')}</span></div><div class="sc num">${x.vs}</div><div>${pre(x.h)}${esc(x.h)}</div><div class="sc num">${x.hs}</div></div>`).join('')+'</div>';
+  const __i1=h.length;
   h+='<div class="card"><h3 style="margin-top:0">'+(past?'Last weekend'+(W.label?' · '+esc(String(W.label).replace(/^Weekend of /,'')):''):'Schedule this weekend')+' <span class="small">· all times Central</span></h3>';
   if(!WT.length&&!FIN.length)h+=ssP?'<p class="small">Its Silver Stick games are listed above. Scores show here as each game ends.</p>':'<p class="small">No games found for this team this weekend.</p>';
   const used=new Set();
@@ -420,12 +423,30 @@ function renderTeamWk(S,team){ssLocal();
     const q=encodeURIComponent(((g.rink||'')+' '+(g.city||'')).trim());
     return `<div style="padding:8px 0;border-bottom:1px solid #eee"><div class="small">${esc(g.day)}${f||lv?' · '+esc(g.time||''):''}</div><div class="wkclick" data-gm="${f?'r'+f.gi:lv?'b'+lv.bi:'w'+g._j}">${g.b===team?'vs':'at'} ${pre(opp)}<b>${esc(opp)}</b>${tag(opp)} · ${st} <span class="small" style="color:#c8102e">›</span></div>`+
       (g.rink?`<div class="small">📍 ${esc(g.rink)}${g.city?', '+esc(g.city):''}</div>`:'')+'</div>'}).join('');
-  FIN.filter(g=>!used.has(g.gi)).forEach(g=>{const me=g[2]===team?g[3]:g[5],op=g[2]===team?g[5]:g[3],opp=g[2]===team?g[4]:g[2];h+=`<div style="padding:8px 0;border-bottom:1px solid #eee"><div class="small">${nice(g[1])}</div><div class="wkclick" data-gm="r${g.gi}">vs ${pre(opp)}<b>${esc(opp)}</b>${tag(opp)} · <b style="color:${me>op?'#0a7d32':me<op?'#c8102e':'#555'}">${me>op?'W':me<op?'L':'T'} ${me}-${op}</b> <span class="small">Final</span> <span class="small" style="color:#c8102e">›</span></div></div>`});
+  const __ssgi=new Set(ssPG.map(x=>WEEKEND_GAMES.indexOf(x)));let __nsch=WT.length;
+  FIN.filter(g=>!used.has(g.gi)&&!__ssgi.has(g.gi)).forEach(g=>{__nsch++;const me=g[2]===team?g[3]:g[5],op=g[2]===team?g[5]:g[3],opp=g[2]===team?g[4]:g[2];h+=`<div style="padding:8px 0;border-bottom:1px solid #eee"><div class="small">${nice(g[1])}</div><div class="wkclick" data-gm="r${g.gi}">vs ${pre(opp)}<b>${esc(opp)}</b>${tag(opp)} · <b style="color:${me>op?'#0a7d32':me<op?'#c8102e':'#555'}">${me>op?'W':me<op?'L':'T'} ${me}-${op}</b> <span class="small">Final</span> <span class="small" style="color:#c8102e">›</span></div></div>`});
   h+='<p class="legend">Tap a game for the matchup page, the goals and the recap.</p></div>';
+  let __sch=h.slice(__i1);h=h.slice(0,__i1);const __i2=h.length;
   const RC=Object.entries(W.recaps||{}).filter(([k])=>{const a=k.split('|');return a[0]===div&&a.slice(2).includes(team)}).sort((x,y)=>x[0].split('|')[1]<y[0].split('|')[1]?1:-1);
   RC.forEach(([k,b])=>{h+=`<div class="card"><h3 style="margin-top:0">Game recap <span class="small">· ${nice(k.split('|')[1])}</span></h3><ul class="wk">`+b.map(x=>{const m=String(x).match(/^([^:]{2,40}): ([\s\S]+)$/);return m?`<li><b>${esc(m[1])}:</b> ${esc(m[2])}</li>`:`<li>${esc(x)}</li>`}).join('')+'</ul></div>'});
   (D.sections||[]).filter(sc=>String(sc.t).includes(team)||(sc.b||[]).some(x=>String(x).includes(team))).forEach(sc=>{h+=`<div class="card"><h3 style="margin-top:0">${esc(sc.t)}</h3><ul class="wk">`+(sc.b||[]).map(x=>{const m=String(x).match(/^([^:]{2,40}): ([\s\S]+)$/);return m?`<li><b>${esc(m[1])}:</b> ${esc(m[2])}</li>`:`<li>${esc(x)}</li>`}).join('')+'</ul></div>'});
-  return h+back;
+  /* owner Nov 28 2026 10:29 AM: "make the team pages have the drop-down menus... the same exact way that our Silver Stick coverage... for every team"; "a lot of redundant information".
+     Same content, filed under big triangles; a Silver Stick game is listed once (not again under the weekend schedule); the plain line of what the team needs sits on top. */
+  const __rest=h.slice(__i2);h=h.slice(0,__i2);
+  const fold=(t,b,open)=>b?`<details class="wkgrp"${open?' open':''}><summary>${t}</summary><div class="wkin">${b}</div></details>`:'';
+  const sub=(t,b)=>`<details class="wksub"><summary>${t}</summary>${b}</details>`;
+  let out='';
+  if(__bl){const k=h.indexOf('</div>');h=h.slice(0,k)+`<p style="margin:8px 0 0"><b>Silver Stick · Pool ${ssP}:</b> ${__bl}</p>`+h.slice(k)}
+  if(__ss){const inner=__ss.replace(/^<div class="card"[^>]*>/,'').replace(/<\/div>$/,'');const P=inner.split('<h3 style="margin:14px 0 4px">');
+    const S0=P[0].replace(/<h3 style="margin:4px 0 8px">[\s\S]*?<\/h3>/,'');const M={};P.slice(1).forEach(x=>{const i=x.indexOf('</h3>');M[x.slice(0,i).replace(/<[^>]+>/g,'').trim()]=x.slice(i+5)});
+    const K=Object.keys(M),pk=K.find(k=>/^Pool /.test(k));
+    out+=fold('Silver Stick games · Pool '+ssP,S0,true)+fold('What it takes',M['What it takes']||'')+fold('Pool '+ssP+' standings',pk?M[pk]:'')+
+      fold('Players',(M['Players to watch']?'<h3 style="margin:8px 0 4px">'+esc(team)+'</h3>'+M['Players to watch']:'')+(M['Their top scorers']?'<h3 style="margin:14px 0 4px">The rest of Pool '+ssP+'</h3>'+M['Their top scorers']:''))}
+  if(!(ssP&&!__nsch)){const m=__sch.match(/^<div class="card"><h3 style="margin-top:0">([\s\S]*?)<\/h3>([\s\S]*)<\/div>$/);if(m)out+=fold(ssP?'Other games this weekend':(m[1].replace(/<span[\s\S]*$/,'').trim()||'Schedule and scores'),m[2],!ssP)}
+  const cards=__rest.split('<div class="card"><h3 style="margin-top:0">').slice(1).map(x=>{const i=x.indexOf('</h3>');return [x.slice(0,i).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(),x.slice(i+5).replace(/<\/div>$/,'')]});
+  const rc=cards.filter(c=>/^Game recap/.test(c[0])),mo=cards.filter(c=>!/^Game recap/.test(c[0]));
+  out+=fold('Game recaps',rc.map(c=>sub(esc(c[0].replace(/^Game recap\s*·?\s*/,''))||'Recap',c[1])).join(''))+fold('More about this weekend',mo.map(c=>sub(esc(c[0]),c[1])).join(''));
+  return h+out+back;
 }
 
 /* Jump menu (owner, Nov 27 2026 11:32 AM: "the information is unreal, it's just too cluttered... navigation menus... take you straight to the information").
