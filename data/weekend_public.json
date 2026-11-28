@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 5:50 PM CT",
+ "updated": "Sat Nov 28, 5:56 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1082,35 +1082,51 @@
    },
    "bracket": {
     "title": "Quarterfinals · tonight",
-    "when": "Sat Nov 28 · times Eastern · win or go home",
+    "when": "Sat Nov 28 · times Eastern · win or go home · (seed) #North America rank, rating",
     "games": [
      {
       "t": "8:25 PM",
       "a": "Vaughan Kings",
       "sa": 7,
       "b": "Toronto Jr Canadiens",
-      "sb": 2
+      "sb": 2,
+      "ra": 2,
+      "ta": "95.98",
+      "rb": 5,
+      "tb": "95.42"
      },
      {
       "t": "8:55 PM",
       "a": "Chicago Mission",
       "sa": 5,
       "b": "Ottawa Myers Automotive",
-      "sb": 4
+      "sb": 4,
+      "ra": 13,
+      "ta": "93.98",
+      "rb": 30,
+      "tb": "92.27"
      },
      {
       "t": "9:00 PM",
       "a": "Pittsburgh Penguins Elite",
       "sa": 8,
       "b": "North Shore Whitecaps",
-      "sb": 1
+      "sb": 1,
+      "ra": 1,
+      "ta": "96.81",
+      "rb": 22,
+      "tb": "93.06"
      },
      {
       "t": "9:20 PM",
       "a": "Halton Hurricanes",
       "sa": 6,
       "b": "Little Caesars",
-      "sb": 3
+      "sb": 3,
+      "ra": 8,
+      "ta": "94.51",
+      "rb": 11,
+      "tb": "94.23"
      }
     ],
     "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Vaughan Kings (.815) and Pittsburgh Penguins Elite (.720). Five second-place teams finished 3-1 on 6 points; Hamilton Steel (.700) missed by .020, Toronto Marlboros (.667) and Oakland Jr Grizzlies (.556) were also left out.",
