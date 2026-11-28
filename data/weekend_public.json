@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 10:34 AM CT",
+ "updated": "Sat Nov 28, 10:42 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1921,6 +1921,26 @@
      "rink": "RSP (Canadian Tire)",
      "city": "",
      "note": "League",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "9:40 AM",
+     "a": "Syracuse Nationals",
+     "b": "Buffalo Bisons 12U AA",
+     "rink": "North Buffalo Ice Rink",
+     "city": "Buffalo, NY",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "4:00 PM",
+     "a": "Syracuse Nationals",
+     "b": "Buffalo Bisons 12U AA",
+     "rink": "Nichols Ice Rink",
+     "city": "Buffalo, NY",
+     "note": "",
      "tz": "CT"
     }
    ],
