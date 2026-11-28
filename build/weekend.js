@@ -171,6 +171,22 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
                   [a,b].forEach(t=>{if(R[o][t])return;[['c',x=>x==='W'||x==='T'],['e',x=>x==='E']].forEach(z=>{const os=[0,1,2].filter(v=>z[1](R2[v][t]));if(!os.length||os.length===3)return;res[t][z[0]].push({a:a2,b:b2,os,k:os.map(v=>R2[v][t]).join(''),day:g2[4].day,ct:g2[4].ct})})})});return res});
                 [a,b].forEach(t=>{if(!S0[t]&&!SNAP[t].own.some(x=>x.a===a&&x.b===b))SNAP[t].own.push({a,b,day:g[4].day,ct:g[4].ct,r:t===a?[W[0][t],W[1][t],W[2][t]]:[W[2][t],W[1][t],W[0][t]]})})}});
               ks.forEach(t=>{if(S0[t])return;[['c',x=>x==='W'||x==='T'],['e',x=>x==='E']].forEach(z=>{const os=[0,1,2].filter(o=>z[1](R[o][t]));if(!os.length||os.length===3)return;SNAP[t][z[0]].push({a,b,os,k:os.map(o=>R[o][t]).join(''),day:g[4].day,ct:g[4].ct})})})});window.__SNC[div]={k:__sk,v:SNAP}}}catch(e){}
+          /* owner Nov 28 2026 12:33 PM: "your storylines are pretty bad... merge what it takes [into them]... 'what it takes', I wouldn't know what that means... you figure out what is best". DECISION: the hand-rolled Storylines table is gone; in its place ONE section named PLAYOFF PICTURE, built from the exact stakes above:
+             who has clinched, the games still to play that decide a pool or a place (winner takes Pool X / clinches with a win / out with a loss), who is eliminated, how many are still alive. The one-line-per-team table sits under it in a fold. */
+          try{if(Object.keys(SNAP).length){const sh=t=>esc(String(t).replace(/ \((Elite|Mueller)\)$/,'')),bx=(col,t,b)=>`<div style="border-left:4px solid ${col};padding:6px 10px;margin:8px 0;background:rgba(128,128,128,.08);border-radius:0 8px 8px 0"><div style="font-weight:800;font-size:13px;letter-spacing:.03em;color:${col}">${t}</div>${b}</div>`;
+            const W=ks.filter(t=>SNAP[t].s==='W'),T=ks.filter(t=>SNAP[t].s==='T'),E=ks.filter(t=>SNAP[t].s==='E'),alive=ks.length-E.length;
+            let P='';if(W.length||T.length)P+=bx('#0a7d32','CLINCHED · IN THE QUARTERFINALS','<div>'+W.map(t=>`${tl(t)} <span class="small">won Pool ${B[t].p}</span>`).concat(T.map(t=>`${tl(t)} <span class="small">certain of a place</span>`)).join('<br>')+'</div>');
+            const own=(t,g,k)=>(SNAP[t][k]||[]).find(x=>x.a===g[0]&&x.b===g[1]),has=(x,v)=>x&&x.os.indexOf(v)>=0;
+            const rows=rem.map(g=>{const a=g[0],b=g[1],ca=own(a,g,'c'),cb=own(b,g,'c'),ea=own(a,g,'e'),eb=own(b,g,'e'),aw=has(ca,0),bw=has(cb,2),L=[];
+              if(aw&&bw&&/W/.test(ca.k)&&/W/.test(cb.k))L.push(`<b style="color:#0a7d32">Winner takes Pool ${B[a].p}.</b>`+(has(ca,1)?` A tie gives it to ${sh(a)}.`:has(cb,1)?` A tie gives it to ${sh(b)}.`:''));
+              else{if(aw)L.push(`<b style="color:#0a7d32">${sh(a)} ${/W/.test(ca.k)?'wins Pool '+B[a].p:'clinches a place'}</b> with a win${has(ca,1)?' or a tie':''}.`);if(bw)L.push(`<b style="color:#0a7d32">${sh(b)} ${/W/.test(cb.k)?'wins Pool '+B[b].p:'clinches a place'}</b> with a win${has(cb,1)?' or a tie':''}.`)}
+              if(has(ea,2))L.push(`<b style="color:#c8102e">${sh(a)} is out</b> with a loss${has(ea,1)?' or a tie':''}.`);if(has(eb,0))L.push(`<b style="color:#c8102e">${sh(b)} is out</b> with a loss${has(eb,1)?' or a tie':''}.`);
+              return L.length?`<tr><td style="${td}"><span class="small">${esc(g[4].day)} ${esc(g[4].ct)} · Pool ${B[a].p}</span><br>${tl(a)} v ${tl(b)}<br>${L.join(' ')}</td></tr>`:''}).filter(Boolean);
+            if(rows.length)P+=bx('#1652aa','GAMES THAT DECIDE IT','<table style="width:100%;border-collapse:collapse">'+rows.join('')+'</table>');
+            if(E.length)P+=bx('#c8102e','ELIMINATED','<div>'+ps.map(p=>{const x=E.filter(t=>B[t].p===p);return x.length?`<span class="small">Pool ${p}:</span> `+x.map(sh).join(', '):''}).filter(Boolean).join('<br>')+'</div>');
+            P+=`<p style="margin:8px 0 4px"><b>${alive-W.length-T.length} teams</b> are still playing for the <b>${Math.max(0,8-W.length-T.length)}</b> places left. 8 advance: the 6 pool winners and the 2 best second-place teams.</p>`;
+            NEED=NEED.replace(H('What each team needs'),H('Playoff picture')+P+'<details class="wksub"><summary>Every team, one line each</summary>')+'</details>'}
+            else NEED=NEED.replace(H('What each team needs'),H('Playoff picture'))}catch(e){}
           ks.forEach(t=>TT[t]={adv:adv[t]/N*100,pw:pw[t]/N*100,lik:Math.round(tp[t]/N),left:LEFT[t],pts:B[t].pts,p:B[t].p,say:say(t),sn:SNAP[t]||null});(window.__SSN=window.__SSN||{})[div]={T:TT,G:rem.map((g,j)=>{const L=LV[j],o={};Object.keys(CT[j]).forEach(t=>{const q=CT[j][t];o[t]=[pc2(q[0],L[0]),pc2(q[1],L[1]),q[2],q[3],pc2(q[4],q[2]),pc2(q[5],q[3]),q[4]===q[2],q[5]===q[3]]});return {a:g[0],b:g[1],day:g[4].day,ct:g[4].ct,n0:L[0],n1:L[1],aw:pc2(L[2],L[0]),al:pc2(L[3],L[1]),bw:pc2(L[5],L[1]),bl:pc2(L[4],L[0]),o}})}}catch(e){}}catch(e){NEED=''}
         let PJ='';try{const win=ps.map(p=>ks.filter(t=>B[t].p===p).sort((a,b)=>pw[b]-pw[a])[0]),ws=new Set(win),ep=t=>tp[t]/N;const sd=win.slice().sort((a,b)=>ep(b)-ep(a)).concat(ks.filter(t=>!ws.has(t)).sort((a,b)=>adv[b]-adv[a]).slice(0,2).sort((a,b)=>ep(b)-ep(a)));
           if(sd.length===8){let q=[[0,7],[1,6],[2,5],[3,4]];const cl=x=>x.every(m=>B[sd[m[0]]].p!==B[sd[m[1]]].p);if(!cl(q))q=[[[0,6],[1,7],[2,5],[3,4]],[[0,7],[1,5],[2,6],[3,4]],[[0,7],[1,6],[2,4],[3,5]],[[0,6],[1,7],[2,4],[3,5]],[[0,5],[1,6],[2,7],[3,4]]].find(cl)||q;
@@ -197,7 +213,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
        const unb=[];ps.forEach(p=>ST[p].forEach(r=>{if(r.gp>=2&&r.l===0&&r.d===0)unb.push(r)}));if(unb.length)SL.push(['Perfect so far',unb.sort((x,y)=>y.gp-x.gp||(y.gf-y.ga)-(x.gf-x.ga)).slice(0,8).map(r=>`${tl(r.t)} ${r.w}-0-0`).join(' · ')]);
        const stingy=[];ps.forEach(p=>ST[p].forEach(r=>{if(r.gp>=2)stingy.push(r)}));stingy.sort((x,y)=>x.ga/x.gp-y.ga/y.gp);if(stingy.length>=3)SL.push(['Fewest goals against',stingy.slice(0,3).map(r=>`${tl(r.t)} ${r.ga} in ${r.gp}`).join(' · ')+'. Goals against is the fifth tie-break.']);
        const w2=sec[1],w3=sec[2];if(w2&&w3&&w2.gp>=2&&w3.gp>=2){const why=w2.pts!==w3.pts?`${w2.pts} points to ${w3.pts}`:w2.w!==w3.w?`${w2.w} wins to ${w3.w}`:shp(w2)!==shp(w3)?`goal share ${shp(w2)} to ${shp(w3)}`:w2.ga!==w3.ga?`goals against ${w2.ga} to ${w3.ga}`:`goals for ${w2.gf} to ${w3.gf}`;SL.push(['Wildcard line',`${tl(w2.t)} holds the last spot over ${tl(w3.t)}: ${why}.`+(w2.pts===w3.pts?' One goal either way moves it.':'')])}
-       if(SL.length)n+=H('Storylines')+`<table style="width:100%;border-collapse:collapse">`+SL.map(r=>`<tr><td style="${td};white-space:nowrap!important;width:1%"><b>${r[0]}</b></td><td style="${td}">${r[1]}</td></tr>`).join('')+'</table>'}}
+       if(false&&SL.length)n+=H('Storylines')+`<table style="width:100%;border-collapse:collapse">`+SL.map(r=>`<tr><td style="${td};white-space:nowrap!important;width:1%"><b>${r[0]}</b></td><td style="${td}">${r[1]}</td></tr>`).join('')+'</table>'}}
       /* Upsets (owner, Nov 25 2026: "keep track of standings and upsets"): a pool-play final won by the team ranked at least 5 places lower in North America, biggest gap first. */
       {const poolOf=t=>ps.find(p=>P[p].indexOf(t)>=0)||'';const ups=PG.filter(g=>g[3]!==g[5]).map(g=>{const w=g[3]>g[5]?[g[2],g[3]]:[g[4],g[5]],l=g[3]>g[5]?[g[4],g[5]]:[g[2],g[3]];return {w,l,gap:R(w[0])-R(l[0])}}).filter(u=>R(u.w[0])<999&&R(u.l[0])<999&&u.gap>=5).sort((x,y)=>y.gap-x.gap);
        if(ups.length)n+=H('Upsets')+`<table style="width:100%;border-collapse:collapse">`+ups.slice(0,8).map(u=>`<tr><td style="${td}">${tl(u.w[0])} <b>${u.w[1]}</b>, ${tl(u.l[0])} <b>${u.l[1]}</b></td><td style="${td};white-space:nowrap!important;width:1%;color:var(--slate)">Pool ${poolOf(u.w[0])}</td></tr>`).join('')+'</table>'}
@@ -487,7 +503,7 @@ function renderTeamWk(S,team){ssLocal();
   if(__ss){const inner=__ss.replace(/^<div class="card"[^>]*>/,'').replace(/<\/div>$/,'');const P=inner.split('<h3 style="margin:14px 0 4px">');
     const S0=P[0].replace(/<h3 style="margin:4px 0 8px">[\s\S]*?<\/h3>/,'');const M={};P.slice(1).forEach(x=>{const i=x.indexOf('</h3>');M[x.slice(0,i).replace(/<[^>]+>/g,'').trim()]=x.slice(i+5)});
     const K=Object.keys(M),pk=K.find(k=>/^Pool /.test(k));
-    out+=fold('Silver Stick games · Pool '+ssP,S0,true)+fold('What it takes · what to root for',M['What it takes']||'',true)+fold('Pool '+ssP+' standings',pk?M[pk]:'')+
+    out+=fold('Silver Stick games · Pool '+ssP,S0,true)+fold('Playoff picture · what this team needs',M['What it takes']||'',true)+fold('Pool '+ssP+' standings',pk?M[pk]:'')+
       fold('Players',(M['Players to watch']?'<h3 style="margin:8px 0 4px">'+esc(team)+'</h3>'+M['Players to watch']:'')+(M['Their top scorers']?'<h3 style="margin:14px 0 4px">The rest of Pool '+ssP+'</h3>'+M['Their top scorers']:''))}
   if(!(ssP&&!__nsch)){const m=__sch.match(/^<div class="card"><h3 style="margin-top:0">([\s\S]*?)<\/h3>([\s\S]*)<\/div>$/);if(m)out+=fold(ssP?'Other games this weekend':(m[1].replace(/<span[\s\S]*$/,'').trim()||'Schedule and scores'),m[2],!ssP)}
   const cards=__rest.split('<div class="card"><h3 style="margin-top:0">').slice(1).map(x=>{const i=x.indexOf('</h3>');return [x.slice(0,i).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(),x.slice(i+5).replace(/<\/div>$/,'')]});
@@ -529,14 +545,15 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
   const up=F['Up next'];if(up){up.className='wkgrp';up.open=true;const I=document.createElement('div');I.className='wkin';[...up.childNodes].filter(x=>x.tagName!=='SUMMARY').forEach(x=>I.appendChild(x));up.appendChild(I)}
   const tail=[...card.childNodes].filter(x=>x.nodeType===1&&/^Tap any team/.test((x.textContent||'').trim()));
   const G=[
+    grp('Playoff picture · who is in, who is out, what decides it',inner(F['Playoff picture']),true),
     grp('Schedule and scores',inner(F['Full schedule'])),
-    grp('Pool play and standings',[F['Standings so far'],F['Who is likely to get in'],F['What each team needs'],allBtn,poolGrid]),
+    grp('Pool play and standings',[F['Standings so far'],F['Who is likely to get in'],allBtn,poolGrid]),
     grp('Silver Stick players · top 100 scorers',(()=>{const x=inner(F['Adjusted scoring leaders']);if(!x.length)return x;const p=document.createElement('p');p.className='small';p.style.cssText='margin:0 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px';p.innerHTML='These are this tournament\'s scorers, free for everyone. Full-season stats for every player (ice time, power play, scoring) are in the members\' <a href="players/#year='+div+'" style="color:var(--blue);font-weight:700">Player Database &rsaquo;</a>';return [p].concat(x)})()),
     grp('Goalies',inner(F['Goalies: adjusted goals against average'])),
     grp('Report card · who is over and under their rating',repNodes),
-    grp('More · storylines, upsets, how it works',[F['Storylines'],F['Upsets'],F['Who has had the harder road'],hiw])];
+    grp('More · upsets, how it works',[F['Upsets'],F['Who has had the harder road'],hiw])];
   const anchor=tail[0]||null;G.filter(Boolean).forEach(g=>card.insertBefore(g,anchor));
-  if(sch&&!sch.firstChild)sch.remove();if(G[0]&&!document.getElementById('sssched')){G[0].id='sssched';G[0].style.scrollMarginTop='178px'}}
+  if(sch&&!sch.firstChild)sch.remove();if(G[1]&&!document.getElementById('sssched')){G[1].id='sssched';G[1].style.scrollMarginTop='178px'}}
 
 /* Team search (owner, Nov 27 2026 12:17 PM: "if I don't know the team's rank, it's hard to scroll through that whole list... a search box where you can just type the team name"). */
 if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('input',e=>{const q=e.target;if(!q||q.id!=='wkteamq')return;const out=document.getElementById('wkteamres'),sel=document.getElementById('wkteamsel');if(!out||!sel)return;
