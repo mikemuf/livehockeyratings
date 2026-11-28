@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 12:20 PM CT",
+ "updated": "Sat Nov 28, 12:24 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -278,6 +278,16 @@
      "b": "Little Caesars",
      "rink": "Mount Clemens Ice Arena",
      "city": "Mount Clemens, MI",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "3:00 PM",
+     "a": "Oakville Rangers",
+     "b": "Jersey Hitmen",
+     "rink": "RWJ Barnabas Health Hockey House",
+     "city": "Newark, NJ",
      "note": "",
      "tz": "CT"
     }
@@ -2889,6 +2899,16 @@
      "b": "Boston Jr Terriers (Elite)",
      "rink": "Canton Sportsplex",
      "city": "",
+     "note": "League",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "10:00 AM",
+     "a": "Ottawa Valley Silver Seven AA",
+     "b": "Upper Ottawa Valley Aces",
+     "rink": "Beachburg Arena",
+     "city": "Beachburg, ON",
      "note": "League",
      "tz": "CT"
     }
