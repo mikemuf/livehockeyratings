@@ -568,6 +568,9 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
     grp('Goalies',inner(F['Goalies: adjusted goals against average'])),
     grp('Report card · who is over and under their rating',repNodes),
     grp('More · upsets, how it works',[F['Upsets'],F['Who has had the harder road'],hiw])];
+  try{const BR=((typeof WEEKEND!=='undefined'&&WEEKEND.divs[div])||{}).bracket;if(BR&&BR.games&&BR.games.length){const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),lk=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}">${e2(t)}</a>`,d=document.createElement('div');
+    d.innerHTML=`<div class="small" style="margin:0 0 6px">${e2(BR.when||'')}</div>`+BR.games.map(g=>`<div style="padding:7px 0;border-top:1px solid rgba(128,128,128,.25)"><div class="small">${e2(g.t)}${g.st?' · <b>'+e2(g.st)+'</b>':''}</div><div style="display:flex;justify-content:space-between;gap:8px"><span>(${g.sa}) ${lk(g.a)}</span><b>${g.as!=null?g.as:''}</b></div><div style="display:flex;justify-content:space-between;gap:8px"><span>(${g.sb}) ${lk(g.b)}</span><b>${g.bs!=null?g.bs:''}</b></div></div>`).join('')+(BR.seeds?`<div class="small" style="margin-top:8px">${e2(BR.seeds)}</div>`:'')+(BR.next?`<div class="small" style="margin-top:6px"><b>${e2(BR.next)}</b></div>`:'');
+    const bg=grp(BR.title||'Bracket',[d],true);if(bg)G.unshift(bg)}}catch(e){}
   const anchor=tail[0]||null;G.filter(Boolean).forEach(g=>card.insertBefore(g,anchor));
   if(sch&&!sch.firstChild)sch.remove();if(G[1]&&!document.getElementById('sssched')){G[1].id='sssched';G[1].style.scrollMarginTop='178px'}}
 
