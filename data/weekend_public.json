@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 10:31 AM CT",
+ "updated": "Sat Nov 28, 10:34 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -258,6 +258,26 @@
      "b": "Upper Canada College",
      "rink": "Wilder Arena & Sports Complex",
      "city": "",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "9:30 AM",
+     "a": "Elgin Middlesex Canucks",
+     "b": "Little Caesars",
+     "rink": "Mount Clemens Ice Arena",
+     "city": "Mount Clemens, MI",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "3:00 PM",
+     "a": "Elgin Middlesex Canucks",
+     "b": "Little Caesars",
+     "rink": "Mount Clemens Ice Arena",
+     "city": "Mount Clemens, MI",
      "note": "",
      "tz": "CT"
     }
