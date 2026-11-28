@@ -551,7 +551,7 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
   const up=F['Up next'];if(up){up.className='wkgrp';up.open=true;const I=document.createElement('div');I.className='wkin';[...up.childNodes].filter(x=>x.tagName!=='SUMMARY').forEach(x=>I.appendChild(x));up.appendChild(I)}
   const tail=[...card.childNodes].filter(x=>x.nodeType===1&&/^Tap any team/.test((x.textContent||'').trim()));
   const G=[
-    grp('Playoff picture · who is in, who is out, what decides it',inner(F['Playoff picture']),true),
+    grp('Playoff picture · who is in, who is out, what decides it',inner(F['Playoff picture']),false),
     grp('Schedule and scores',inner(F['Full schedule'])),
     grp('Pool play and standings',[F['Standings so far'],F['Who is likely to get in'],allBtn,poolGrid]),
     grp('Silver Stick players · top 100 scorers',(()=>{const x=inner(F['Adjusted scoring leaders']);if(!x.length)return x;const p=document.createElement('p');p.className='small';p.style.cssText='margin:0 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px';p.innerHTML='These are this tournament\'s scorers, free for everyone. Full-season stats for every player (ice time, power play, scoring) are in the members\' <a href="players/#year='+div+'" style="color:var(--blue);font-weight:700">Player Database &rsaquo;</a>';return [p].concat(x)})()),
