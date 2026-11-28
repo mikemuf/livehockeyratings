@@ -1,3 +1,5 @@
+>>> NO WILD-CARD / BUBBLE STORIES (owner, Sat Nov 28 4:04 PM: "Don't post any more stories about this wildcard bubble thing until we get it right"). No bubble, wild-card race or wild-card chance story for any age group until the owner says the list is right. Clinch and game stories go on as before.
+
 >>> INBOX WITH EVERY LIVE CHECK (owner, Sat Nov 28 2:47 PM: "who's checking my Instagram messages? how often?"): after the scores step of EVERY live check, open instagram.com/direct/inbox/ in a new tab, read the top of the thread list (unread = bold), close the tab. A new message that needs a reply: read it, draft the reply, and bring it to the owner in the check's closing message (send nothing without his yes; when he is in a back-and-forth and says "respond again", reply and tell him what was sent). Rule questions: say what the posted rules say, never a ruling.
 
 >>> OWNER, Sat Nov 28 11:21 AM: "elimination games are huge... what happens if one team wins, what happens if the other team wins... for every game... When a team wins a pool or locks up a wild card spot, a story should be posted, right when they win: clinches Pool A, clinches Pool B."
