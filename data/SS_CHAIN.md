@@ -278,3 +278,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - CHECK 72 (4:58 PM CT): 14U final Marlboros 3-1 Huron-Perth (Beauclair, 2nd period), on the site. Ops check run. Resent (trig_016ig32RCbZGLSkNTc9AYXAK). Owner is requesting the account data export (90 days) for a readable transcript of the thread.
 - 5:01 PM CT: the 5:00 PM 'LC 2012 v Elgin score check' message fired: nothing to do, both games were entered at 4:07 and 4:20 PM from season 15477 (its text 'no scoring page is known' is out of date). 14U final still 3-1 in progress. Two live chain messages pending (5:06, 5:08): the first runs the check and does not resend.
 - CHECK 73 (5:07 PM CT): 14U final still Marlboros 3-1, in progress. Not resent (5:08 message pending). Gemini 5 PM timer run failed (see HELPER_DESK.md).
+- CHECK 74 (5:09 PM CT): 14U final still Marlboros 3-1, in progress. Resent (trig_018unzzUhVRxYvBqfHgMWq8R).
