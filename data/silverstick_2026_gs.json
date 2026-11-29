@@ -1916,6 +1916,46 @@
 "ct": "6:45 AM",
 "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
 "p": "QF"
+},
+"3214305": {
+"y": "2013",
+"k": 60,
+"v": "Niagara North Stars",
+"h": "Waterloo Wolves",
+"date": "2026-11-29",
+"ct": "7:45 AM",
+"rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
+"p": "QF"
+},
+"3214306": {
+"y": "2013",
+"k": 61,
+"v": "Nor'easters",
+"h": "Huron-Perth Lakers",
+"date": "2026-11-29",
+"ct": "7:45 AM",
+"rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
+"p": "QF"
+},
+"3214307": {
+"y": "2013",
+"k": 62,
+"v": "Toronto Jr Canadiens",
+"h": "Mid-Fairfield",
+"date": "2026-11-29",
+"ct": "8:00 AM",
+"rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+"p": "QF"
+},
+"3214308": {
+"y": "2013",
+"k": 63,
+"v": "Chicago Mission",
+"h": "Toronto Marlboros",
+"date": "2026-11-29",
+"ct": "8:00 AM",
+"rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
+"p": "QF"
 }
 }
 }
