@@ -1836,6 +1836,46 @@
 "ct": "7:00 PM",
 "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
 "p": "F"
+},
+"3214034": {
+"y": "2011",
+"k": 60,
+"v": "Vaughan Kings",
+"h": "Toronto Jr Canadiens",
+"date": "2026-11-28",
+"ct": "7:25 PM",
+"rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
+"p": "QF"
+},
+"3214035": {
+"y": "2011",
+"k": 61,
+"v": "Chicago Mission",
+"h": "Ottawa Myers Automotive",
+"date": "2026-11-28",
+"ct": "7:55 PM",
+"rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
+"p": "QF"
+},
+"3214036": {
+"y": "2011",
+"k": 62,
+"v": "Pittsburgh Penguins Elite",
+"h": "North Shore Whitecaps",
+"date": "2026-11-28",
+"ct": "8:00 PM",
+"rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+"p": "QF"
+},
+"3214037": {
+"y": "2011",
+"k": 63,
+"v": "Halton Hurricanes",
+"h": "Little Caesars",
+"date": "2026-11-28",
+"ct": "8:20 PM",
+"rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
+"p": "QF"
 }
 }
 }
