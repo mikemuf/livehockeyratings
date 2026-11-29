@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 7:12 PM CT",
+ "updated": "Sat Nov 28, 7:13 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -2818,6 +2818,58 @@
     ],
     "from": "2026-11-26",
     "to": "2026-11-29"
+   },
+   "bracket": {
+    "title": "Quarterfinals · Sunday morning",
+    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · pairings by seed under the posted rules; the event confirms which game is at 7:30 and which at 7:45",
+    "games": [
+     {
+      "t": "Sun 7:30 or 7:45 AM",
+      "a": "Kitchener Jr Rangers",
+      "sa": 8,
+      "b": "Pittsburgh Penguins Elite (Mueller)",
+      "sb": 1,
+      "ra": 23,
+      "ta": "91.67",
+      "rb": 3,
+      "tb": "94.40"
+     },
+     {
+      "t": "Sun 7:30 or 7:45 AM",
+      "a": "Providence Capitals (Elite)",
+      "sa": 7,
+      "b": "Little Caesars",
+      "sb": 2,
+      "ra": 15,
+      "ta": "92.47",
+      "rb": 1,
+      "tb": "95.29"
+     },
+     {
+      "t": "Sun 7:30 or 7:45 AM",
+      "a": "Boston Jr Eagles (Elite)",
+      "sa": 6,
+      "b": "Don Mills Flyers",
+      "sb": 3,
+      "ra": 8,
+      "ta": "93.61",
+      "rb": 5,
+      "tb": "94.25"
+     },
+     {
+      "t": "Sun 7:30 or 7:45 AM",
+      "a": "Worcester Shamrocks",
+      "sa": 5,
+      "b": "Toronto Jr Canadiens",
+      "sb": 4,
+      "ra": 4,
+      "ta": "94.30",
+      "rb": 2,
+      "tb": "95.22"
+     }
+    ],
+    "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Providence Capitals (7 points) and Kitchener Jr Rangers (6 points, .643). Florida Surf (6 points, .625) missed by .018; London Jr Knights (.593) were next.",
+    "next": "Semifinals Sun 11:50 AM and 12:05 PM ET · Final Sun 3:25 PM ET"
    }
   },
   "2016": {
