@@ -334,7 +334,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
   return h.slice(0,__p1)+LIVEH+BIGH+h.slice(__p3,__p4)+mid(__p1,__p2)+OTH+FINH+LASTH;
 }
 
-const PERN={'1ST':'1st','2ND':'2nd','3RD':'3rd','OT':'OT','OT1':'OT','OT2':'2OT','SO':'Shootout','OVERTIME':'OT','SHOOTOUT':'Shootout'};
+const PERN={'1ST':'1st','2ND':'2nd','3RD':'3rd','OT':'OT','OT1':'OT','OT2':'2OT','2OT':'2OT','3OT':'3OT','4OT':'4OT','5OT':'5OT','SO':'Shootout','OVERTIME':'OT','SHOOTOUT':'Shootout'};
 /* owner, Nov 21 2026 (4:36 PM): no source link on the lists. It opens another browser tab, where Back cannot return to the site. A tap on a game opens OUR game page (score, goals, recap); the official source link sits at the bottom of that page. */
 function sheetLink(u){return '';return u?` <a class="small" href="${esc(u)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="white-space:nowrap;color:var(--blue)">Source ↗</a>`:''}
 function boxFor(dv,date,a,b){return (typeof WEEKEND_BOX!=='undefined'?WEEKEND_BOX:[]).findIndex(x=>x.div===dv&&x.date===date&&((x.v===a&&x.h===b)||(x.v===b&&x.h===a)))}
@@ -358,7 +358,7 @@ function renderBox(B){const tn=[B.v,B.h],pn=p=>/^Not Available$/i.test(p[1])?'Pl
 
 /* owner, Nov 26 2026 8:39 PM: "a little mini game summary... describes what happened in the game in a couple sentences". Written from the goals alone: the result, how the lead went, who scored the goal that decided it and when, and who had the big night. Nothing is written when the goal list is incomplete. */
 function wkStory(B){const G=B.goals||[];if(!G.length||G.length!==(B.vs+B.hs))return '';if(G.some(g=>!g[3]||!g[3][0]||/not available/i.test(g[3][0][1]||'')))return '';
-  const T=[B.v,B.h],e=esc,nm=p=>e(p[1]),left=c=>{const m=/^(\d+):(\d+)$/.exec(c||'');if(!m)return '';const mm=+m[1],ss=+m[2];return mm===0?ss+' second'+(ss===1?'':'s'):mm+':'+String(ss).padStart(2,'0')},per={'1ST':'first','2ND':'second','3RD':'third','OT':'overtime'};
+  const T=[B.v,B.h],e=esc,nm=p=>e(p[1]),left=c=>{const m=/^(\d+):(\d+)$/.exec(c||'');if(!m)return '';const mm=+m[1],ss=+m[2];return mm===0?ss+' second'+(ss===1?'':'s'):mm+':'+String(ss).padStart(2,'0')},per={'1ST':'first','2ND':'second','3RD':'third','OT':'overtime','2OT':'second overtime','3OT':'third overtime','4OT':'fourth overtime','5OT':'fifth overtime'};
   const run=[];let s=[0,0];G.forEach(g=>{s=s.slice();s[g[2]]++;run.push(s)});const tie=B.vs===B.hs,w=tie?-1:(B.vs>B.hs?0:1),l=1-w,out=[];
   const after=p=>{let r=[0,0];G.forEach((g,i)=>{if(g[0]===p||(p==='2ND'&&g[0]==='1ST'))r=run[i]});return r};
   if(tie){out.push(`${e(T[0])} and ${e(T[1])} tied ${B.vs}-${B.hs}.`);const last=G[G.length-1],i=G.length-1;if(run[i][0]===run[i][1]){const sd=last[2];let k=i;while(k>0&&G[k-1][2]===sd)k--;const down=k>0?Math.abs(run[k-1][0]-run[k-1][1]):1;

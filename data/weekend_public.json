@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 2:02 PM CT",
+ "updated": "Sun Nov 29, 2:04 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1936,11 +1936,22 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Semifinals · Sunday afternoon",
+    "title": "Final · Sunday 4:40 PM",
     "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "Semifinal · Sun 1:05 PM · Rink 1",
+      "t": "FINAL · Sun 4:40 PM · Iroquois Park",
+      "a": "Toronto Marlboros",
+      "sa": 4,
+      "b": "Huron-Perth Lakers",
+      "sb": 1,
+      "ra": 3,
+      "ta": "94.34",
+      "rb": 22,
+      "tb": "90.94"
+     },
+     {
+      "t": "SF · Sun 1:05 PM · Rink 1",
       "a": "Toronto Marlboros",
       "sa": 4,
       "b": "Mid-Fairfield",
@@ -1952,7 +1963,7 @@
       "id": 3214929
      },
      {
-      "t": "Semifinal · Sun 1:20 PM · Rink 2",
+      "t": "SF · Sun 1:20 PM · Rink 2",
       "a": "Niagara North Stars",
       "sa": 6,
       "b": "Huron-Perth Lakers",
@@ -2013,12 +2024,10 @@
      }
     ],
     "seeds": [
-     "Final four: (1) Huron-Perth Lakers, (2) Mid-Fairfield, (4) Toronto Marlboros, (6) Niagara North Stars.",
-     "Niagara, the 6 seed, beat 3 seed Waterloo 3-2.",
-     "Huron-Perth trailed the 8 seed Nor'easters 2-1 in the third and scored three in the last seven minutes.",
-     "Mid-Fairfield shut out Jr Canadiens 4-0. Marlboros beat Chicago Mission 5-2."
+     "Final · #3 Marlboros v #22 Huron-Perth: Huron-Perth are the top seed, 6-0 here with 8 goals allowed. Marlboros are 5-0-1.",
+     "Semifinals: Marlboros 4 Mid-Fairfield 3 in FOUR overtimes (Rafael Fata the winner) · Huron-Perth 3 Niagara 1."
     ],
-    "next": "Final Sun 4:40 PM ET"
+    "next": "Final: Sunday 4:40 PM Eastern, Iroquois Park, Whitby."
    }
   },
   "2014": {
