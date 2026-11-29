@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 9:28 AM CT",
+ "updated": "Sun Nov 29, 9:38 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1882,7 +1882,7 @@
      "b": [
       "Upset: Milwaukee Jr Admirals (#28, 90.26) beat the Chicago Reapers (#2, 94.36) 5-2 on Sunday afternoon, hours after the Reapers won the first game 8-0.",
       "Most of the rest of the top 20 were off ahead of the Silver Stick.",
-      "Toronto Marlboros (#4, 93.99) beat Vaughan Kings (#9, 92.73) 3-2 and Don Mills 5-1, and are still unbeaten at 21-0-1.",
+      "Toronto Marlboros (#4, 94.00) beat Vaughan Kings (#9, 92.73) 3-2 and Don Mills 5-1, and are still unbeaten at 21-0-1.",
       "Little Caesars (#6, 93.23) beat Compuware 10-1. Mid-Fairfield (#5, 93.45) swept Providence 8-2 and 9-3.",
       "Middlesex Islanders (#21, 90.99) won twice in New England, 5-3 over South Shore Kings and 5-2 over Providence."
      ]
@@ -1926,11 +1926,11 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Quarterfinals · Sunday morning",
-    "when": "Sun Nov 29 · times Eastern · win or go home · (seed) #North America rank, rating",
+    "title": "Semifinals · Sunday afternoon",
+    "when": "Sun Nov 29 · semifinals 1:05 and 1:20 PM Eastern · matchups to be announced · quarterfinal results below",
     "games": [
      {
-      "t": "Sun 8:45 AM",
+      "t": "QF",
       "a": "Nor'easters",
       "sa": 8,
       "b": "Huron-Perth Lakers",
@@ -1942,7 +1942,7 @@
       "id": 3214306
      },
      {
-      "t": "Sun 9:00 AM",
+      "t": "QF",
       "a": "Toronto Jr Canadiens",
       "sa": 7,
       "b": "Mid-Fairfield",
@@ -1954,7 +1954,7 @@
       "id": 3214307
      },
      {
-      "t": "Sun 8:45 AM",
+      "t": "QF",
       "a": "Niagara North Stars",
       "sa": 6,
       "b": "Waterloo Wolves",
@@ -1966,7 +1966,7 @@
       "id": 3214305
      },
      {
-      "t": "Sun 9:00 AM",
+      "t": "QF",
       "a": "Chicago Mission",
       "sa": 5,
       "b": "Toronto Marlboros",
@@ -1978,8 +1978,13 @@
       "id": 3214308
      }
     ],
-    "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards, and it took 7 points to get one: Toronto Jr Canadiens and the Nor'easters. Chicago Reapers and Middlesex Islanders both finished 3-1 on 6 points.",
-    "next": "Semifinals Sun 1:05 PM and 1:20 PM ET · Final Sun 4:40 PM ET"
+    "seeds": [
+     "Final four: (1) Huron-Perth Lakers, (2) Mid-Fairfield, (4) Toronto Marlboros, (6) Niagara North Stars.",
+     "Niagara, the 6 seed, beat 3 seed Waterloo 3-2.",
+     "Huron-Perth trailed the 8 seed Nor'easters 2-1 in the third and scored three in the last seven minutes.",
+     "Mid-Fairfield shut out Jr Canadiens 4-0. Marlboros beat Chicago Mission 5-2."
+    ],
+    "next": "Final Sun 4:40 PM ET"
    }
   },
   "2014": {
