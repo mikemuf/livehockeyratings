@@ -9,6 +9,7 @@ now=datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago'))
 day=now.strftime('%a'); iso=now.strftime('%Y-%m-%d')
 W=json.load(open('data/weekend_public.json')); P=json.load(open('data/pending_games.json')); B=json.load(open('data/gs_box.json'))
 B=[dict(v,div=k.split('|')[0]) for k,v in B.items()]
+SRC=json.load(open('data/team_sources.json'))['seasons']; OPEN=[]
 n=0
 for y,d in W['divs'].items():
     for g in d.get('watch',[]):
@@ -16,12 +17,25 @@ for y,d in W['divs'].items():
         try: t=datetime.datetime.strptime(iso+' '+g['time'],'%Y-%m-%d %I:%M %p').replace(tzinfo=now.tzinfo)
         except Exception: continue
         mins=(now-t).total_seconds()/60
-        if mins<0 or mins>120: continue
+        if mins<0: continue   # Nov 29 2026: no 2-hour cut-off any more. A game that started today and has no score stays on this list until it has one.
         pr={g.get('a'),g.get('b')}
         if any(p[0]==y and p[1]==iso and {p[2],p[4]}==pr for p in P): continue
         if any(str(x.get('div'))==y and x.get('date')==iso and {x.get('v'),x.get('h')}==pr for x in B): continue
         n+=1; print('NO LIVE SCORE ON PAGE:',y,g['time'],g.get('a'),'v',g.get('b'),'|',g.get('note','')[:30],'| sheet' if g.get('sheet') else '| no sheet link')
-print('live gaps',n)
+        # SOURCE DIRECTORY (owner Nov 29 2026, after the Little Caesars 2012 v Elgin miss): say WHERE to look, every time.
+        hits=[]
+        for s_ in SRC:
+            if s_.get('years') and y not in s_['years']: continue
+            for side,nm in (('home',g.get('b') or ''),('away',g.get('a') or '')):
+                if side=='away' and s_.get('home_only'): continue
+                if any(c in nm.lower().replace('-',' ') or c in nm.lower() for c in s_['clubs']): hits.append(s_); break
+        if hits:
+            for s_ in hits: print('   OPEN NOW ->',s_['name'],'|',s_['url'])
+        else:
+            print('   NO SOURCE ON FILE for either team -> write a Helper Desk request today and add the answer to data/team_sources.json')
+        OPEN.append({'year':y,'time':g['time'],'a':g.get('a'),'b':g.get('b'),'sources':[s_['id'] for s_ in hits]})
+json.dump({'at':now.strftime('%Y-%m-%d %H:%M'),'open':OPEN},open('data/live_gaps_open.json','w'),indent=1)
+print('live gaps',n,'(every one must be opened or sent to the Helper Desk before the check ends; list saved in data/live_gaps_open.json)' if n else '')
 
 # STALE-TEXT GUARD (owner, Nov 22 2026 12:23 PM): hand-typed player totals or "first N games" in section bullets go stale. Flag them at every publish.
 try:
