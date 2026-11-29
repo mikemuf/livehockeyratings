@@ -1,18 +1,298 @@
-{"_about":"SOURCE DIRECTORY (owner, Nov 29 2026). Where each club's games and live scores are found. One row per scoreboard season or page. tools/live_gaps.py reads this at every publish and prints the page to open for every game with no score. A team with no row here = a research request to the Helper Desk (Grok/Gemini) the same day. ADD A ROW every time a source is found; never search twice.",
- "seasons":[
-  {"id":"15477","name":"Michigan Tier 1 league (also outside visitors, listed as Non-MAHA Teams, type Exhibition)","url":"https://gamesheetstats.com/seasons/15477/games?filter%5Bstatus%5D=all","clubs":["little caesars","hb detroit","honeybaked","victory honda","oakland jr grizzlies","fox motors","belle tire","compuware","biggby"],"home_only":true,"ages":"15 Only=2011, 14U Major=2012, 13 Only=2013, 12U Major=2014, 12U Minor=2015, 10U Major=2016; times Eastern","found":"Nov 19 2026 Shattuck series; Nov 29 2026 Elgin Middlesex series"},
-  {"id":"15346","name":"Michigan exhibition games","url":"https://gamesheetstats.com/seasons/15346/games?filter%5Bstatus%5D=all","clubs":["little caesars","hb detroit","honeybaked","victory honda","oakland jr grizzlies","fox motors","belle tire","compuware","biggby"],"home_only":true,"ages":"","found":"listed Nov 21, not opened yet"},
-  {"id":"15488","name":"OMHA AAA","url":"https://gamesheetstats.com/seasons/15488/games?filter%5Bstatus%5D=all","clubs":["york simcoe","oakville","barrie","kingston","quinte","central ontario","peterborough","north central","grey bruce","halton","southern tier","ajax","niagara","credit river","north shore","markham waxers","whitby","guelph","burlington","hamilton"],"ages":"U16=2011 ... U11=2016"},
-  {"id":"15447","name":"Alliance AAA","url":"https://gamesheetstats.com/seasons/15447/games?filter%5Bstatus%5D=all","clubs":["london","elgin","huron","chatham","waterloo","windsor","sun county","sarnia","kitchener","cambridge","brantford","soo"],"ages":"U16=2011 ... U11=2016"},
-  {"id":"15483","name":"Northeast Pack","url":"https://gamesheetstats.com/seasons/15483/games?filter%5Bstatus%5D=all","clubs":["mount st charles","nj rockets","chicago mission","chicago reapers","woodbridge","bishop kearney","mid-fairfield","mid fairfield"],"years":["2011","2012"],"ages":"division 83551 = 14U"},
-  {"id":"15008","name":"EHF (New England Elite)","url":"https://gamesheetstats.com/seasons/15008/games?filter%5Bstatus%5D=all","clubs":["(elite)","boston jr eagles","top gun","south shore kings","providence capitals","bay state","minuteman","middlesex islanders","worcester","boston jr terriers"],"ages":"times Eastern"},
-  {"id":"gthl","name":"GTHL (Toronto AAA) results page","url":"https://gthlcanada.com/schedule/","clubs":["toronto","mississauga","vaughan","don mills","north york","markham majors"],"ages":"results only, late games by about 9 PM CT"},
-  {"id":"15647","name":"Ohio AAA Blue Jackets home games","url":"https://gamesheetstats.com/seasons/15647/games?filter%5Bstatus%5D=all","clubs":["ohio","blue jackets"],"home_only":true},
-  {"id":"15759","name":"Windy City Storm home games","url":"https://gamesheetstats.com/seasons/15759/games?filter%5Bstatus%5D=all","clubs":["windy city"],"home_only":true},
-  {"id":"15475","name":"St Louis AAA Blues home games","url":"https://gamesheetstats.com/seasons/15475/games?filter%5Bstatus%5D=all","clubs":["st louis","st. louis"],"home_only":true},
-  {"id":"15659","name":"Shattuck-St Mary's exhibition season","url":"https://gamesheetstats.com/seasons/15659/games?filter%5Bstatus%5D=all","clubs":["shattuck"],"home_only":true},
-  {"id":"15464","name":"Chicago Mission exhibition games","url":"https://gamesheetstats.com/seasons/15464/games?filter%5Bstatus%5D=all","clubs":["chicago mission"],"home_only":true},
-  {"id":"15356","name":"Reapers Hockey Club","url":"https://gamesheetstats.com/seasons/15356/games?filter%5Bstatus%5D=all","clubs":["reapers"],"home_only":true},
-  {"id":"15596","name":"Cleveland Barons 14U/16U season","url":"https://gamesheetstats.com/seasons/15596/games?filter%5Bstatus%5D=all","clubs":["cleveland barons"],"home_only":true},
-  {"id":"16136","name":"Jr Flyers Fall/Winter","url":"https://gamesheetstats.com/seasons/16136/games?filter%5Bstatus%5D=all","clubs":["jr flyers","little flyers"],"home_only":true}
- ]}
+{
+ "_about": "SOURCE DIRECTORY (owner, Nov 29 2026). Where each club's games and live scores are found. One row per scoreboard season or page. tools/live_gaps.py reads this at every publish and prints the page to open for every game with no score. A team with no row here = a research request to the Helper Desk (Grok/Gemini) the same day. ADD A ROW every time a source is found; never search twice.",
+ "seasons": [
+  {
+   "id": "15477",
+   "name": "Michigan Tier 1 league (also outside visitors, listed as Non-MAHA Teams, type Exhibition)",
+   "url": "https://gamesheetstats.com/seasons/15477/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "little caesars",
+    "hb detroit",
+    "honeybaked",
+    "victory honda",
+    "oakland jr grizzlies",
+    "fox motors",
+    "belle tire",
+    "compuware",
+    "biggby"
+   ],
+   "home_only": true,
+   "ages": "15 Only=2011, 14U Major=2012, 13 Only=2013, 12U Major=2014, 12U Minor=2015, 10U Major=2016; times Eastern",
+   "found": "Nov 19 2026 Shattuck series; Nov 29 2026 Elgin Middlesex series"
+  },
+  {
+   "id": "15346",
+   "name": "Michigan exhibition games",
+   "url": "https://gamesheetstats.com/seasons/15346/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "little caesars",
+    "hb detroit",
+    "honeybaked",
+    "victory honda",
+    "oakland jr grizzlies",
+    "fox motors",
+    "belle tire",
+    "compuware",
+    "biggby"
+   ],
+   "home_only": true,
+   "ages": "",
+   "found": "listed Nov 21, not opened yet"
+  },
+  {
+   "id": "15488",
+   "name": "OMHA AAA",
+   "url": "https://gamesheetstats.com/seasons/15488/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "york simcoe",
+    "oakville",
+    "barrie",
+    "kingston",
+    "quinte",
+    "central ontario",
+    "peterborough",
+    "north central",
+    "grey bruce",
+    "halton",
+    "southern tier",
+    "ajax",
+    "niagara",
+    "credit river",
+    "north shore",
+    "markham waxers",
+    "whitby",
+    "guelph",
+    "burlington",
+    "hamilton"
+   ],
+   "ages": "U16=2011 ... U11=2016"
+  },
+  {
+   "id": "15447",
+   "name": "Alliance AAA",
+   "url": "https://gamesheetstats.com/seasons/15447/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "london",
+    "elgin",
+    "huron",
+    "chatham",
+    "waterloo",
+    "windsor",
+    "sun county",
+    "sarnia",
+    "kitchener",
+    "cambridge",
+    "brantford",
+    "soo"
+   ],
+   "ages": "U16=2011 ... U11=2016"
+  },
+  {
+   "id": "15483",
+   "name": "Northeast Pack",
+   "url": "https://gamesheetstats.com/seasons/15483/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "mount st charles",
+    "nj rockets",
+    "chicago mission",
+    "chicago reapers",
+    "woodbridge",
+    "bishop kearney",
+    "mid-fairfield",
+    "mid fairfield"
+   ],
+   "years": [
+    "2011",
+    "2012"
+   ],
+   "ages": "division 83551 = 14U"
+  },
+  {
+   "id": "15008",
+   "name": "EHF (New England Elite)",
+   "url": "https://gamesheetstats.com/seasons/15008/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "(elite)",
+    "boston jr eagles",
+    "top gun",
+    "south shore kings",
+    "providence capitals",
+    "bay state",
+    "minuteman",
+    "middlesex islanders",
+    "worcester",
+    "boston jr terriers"
+   ],
+   "ages": "times Eastern"
+  },
+  {
+   "id": "gthl",
+   "name": "GTHL (Toronto AAA) results page",
+   "url": "https://gthlcanada.com/schedule/",
+   "clubs": [
+    "toronto",
+    "mississauga",
+    "vaughan",
+    "don mills",
+    "north york",
+    "markham majors"
+   ],
+   "ages": "results only, late games by about 9 PM CT"
+  },
+  {
+   "id": "15647",
+   "name": "Ohio AAA Blue Jackets home games",
+   "url": "https://gamesheetstats.com/seasons/15647/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "ohio",
+    "blue jackets"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15759",
+   "name": "Windy City Storm home games",
+   "url": "https://gamesheetstats.com/seasons/15759/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "windy city"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15475",
+   "name": "St Louis AAA Blues home games",
+   "url": "https://gamesheetstats.com/seasons/15475/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "st louis",
+    "st. louis"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15659",
+   "name": "Shattuck-St Mary's exhibition season",
+   "url": "https://gamesheetstats.com/seasons/15659/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "shattuck"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15464",
+   "name": "Chicago Mission exhibition games",
+   "url": "https://gamesheetstats.com/seasons/15464/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "chicago mission"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15356",
+   "name": "Reapers Hockey Club",
+   "url": "https://gamesheetstats.com/seasons/15356/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "reapers"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "15596",
+   "name": "Cleveland Barons 14U/16U season",
+   "url": "https://gamesheetstats.com/seasons/15596/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "cleveland barons"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "16136",
+   "name": "Jr Flyers Fall/Winter",
+   "url": "https://gamesheetstats.com/seasons/16136/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "jr flyers",
+    "little flyers"
+   ],
+   "home_only": true
+  },
+  {
+   "id": "heo-aaa",
+   "name": "HEO AAA league scoreboard (Ottawa area; no 2016 division)",
+   "url": "https://heoaaaleague.ca/Schedule/?Month=11&Year=2026",
+   "clubs": [
+    "ottawa valley titans",
+    "eastern ontario wild",
+    "ottawa myers",
+    "ottawa jr 67",
+    "upper canada cyclones"
+   ],
+   "years": [
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015"
+   ],
+   "ages": "Under 16=2011 ... Under 12=2015; times Eastern; a game's own page /Groups/<n>/Games/<id>/ shows the score first; the home page ticker too",
+   "found": "Grok REPORT-SOURCES-2026-11-29-1711"
+  },
+  {
+   "id": "heo-aa",
+   "name": "HEO Minor AA home page ticker",
+   "url": "https://heominoraa.ca/",
+   "clubs": [
+    "silver seven",
+    "upper ottawa valley"
+   ],
+   "ages": "Under 11 AA = 2016",
+   "found": "Grok Nov 29"
+  },
+  {
+   "id": "15453",
+   "name": "HEO league scoreboard (second place for the Ottawa clubs)",
+   "url": "https://gamesheetstats.com/seasons/15453/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "ottawa valley titans",
+    "eastern ontario wild",
+    "ottawa myers",
+    "ottawa jr 67",
+    "upper canada cyclones"
+   ],
+   "found": "Grok Nov 29, not yet read by Claude"
+  },
+  {
+   "id": "soo",
+   "name": "Soo Jr Greyhounds club ticker (all games) + NOHL/GNHL lists (Sudbury, Thunder Bay as opponents)",
+   "url": "https://saultmajorhockey.ca/",
+   "clubs": [
+    "soo",
+    "sudbury",
+    "thunder bay"
+   ],
+   "found": "Grok Nov 29"
+  },
+  {
+   "id": "ucc",
+   "name": "Upper Canada College schedule (finals appear when staff publish them)",
+   "url": "https://www.ucchockey.ca/schedule",
+   "clubs": [
+    "upper canada college"
+   ],
+   "years": [
+    "2011",
+    "2012"
+   ],
+   "found": "Grok Nov 29"
+  },
+  {
+   "id": "club-tickers",
+   "name": "Ontario club home page tickers (show today's finals before the league page does; Grok can read these)",
+   "url": "https://haltonhurricanes.ca/ | https://ysehockey.com/ | https://quintedevils.com/ | https://peterboroughminorpetes.ca/ | https://guelphminorhockey.com/ | https://suncountypanthers.com/ | https://huronperthlakers.ca/ | https://elgin-middlesexcanucks.ca/ | https://hamiltonsteelhockeyclub.com/",
+   "clubs": [],
+   "found": "Grok Nov 29: Halton 5-1 and York Simcoe 11-0 were on the club tickers and matched the scoreboard"
+  }
+ ],
+ "not_found": {
+  "as_of": "2026-11-29 5:11 PM",
+  "note": "Grok found NO public scoreboard for these; a browser read is still to try (T1EHL scores page, HPHL, WNYAHL scores app, AYHL): Buffalo Jr Sabres, Rochester Saints, Palmyra, Bishop Kearney, Chicago Fury (sign-in wall), Team Illinois, Chicago Mission, Chicago Reapers, Windy City Storm, Mid-Fairfield, Nor'easters, Pittsburgh Penguins Elite, Pittsburgh Vengeance, Cleveland Barons, Florida Surf, Syracuse Nationals, Milwaukee Jr Admirals"
+ }
+}
