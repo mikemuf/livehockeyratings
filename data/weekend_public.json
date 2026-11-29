@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 1:44 PM CT",
+ "updated": "Sun Nov 29, 1:53 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -2954,15 +2954,16 @@
     "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "FINAL · Sun 3:25 PM · Iroquois Park",
-      "a": "Toronto Jr Canadiens",
-      "sa": 4,
-      "b": "Don Mills Flyers",
-      "sb": 3,
-      "ra": 1,
-      "ta": "95.40",
-      "rb": 5,
-      "tb": "94.20"
+      "t": "FINAL · Sun 3:25 PM · Rink 2",
+      "a": "Don Mills Flyers",
+      "sa": 3,
+      "b": "Toronto Jr Canadiens",
+      "sb": 4,
+      "ra": 5,
+      "ta": "94.20",
+      "rb": 1,
+      "tb": "95.40",
+      "id": 3215472
      },
      {
       "t": "SF · Sun 11:50 AM · Rink 1",
@@ -3041,7 +3042,7 @@
      "Final · #1 Jr Canadiens v #5 Don Mills: both 6-0 here. Jr Canadiens have scored 34 goals in 6 games; Don Mills have allowed 6.",
      "Semifinals: Jr Canadiens 6 Little Caesars 3 · Don Mills 4 Kitchener 1."
     ],
-    "next": "Final: Sunday 3:25 PM Eastern, Iroquois Park, Whitby."
+    "next": "Final: Sunday 3:25 PM Eastern, Rink 2, Iroquois Park, Whitby."
    }
   },
   "2016": {
