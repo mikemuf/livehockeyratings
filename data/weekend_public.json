@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 7:46 PM CT",
+ "updated": "Sat Nov 28, 7:47 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1093,7 +1093,8 @@
       "ra": 2,
       "ta": "95.98",
       "rb": 5,
-      "tb": "95.42"
+      "tb": "95.42",
+      "id": 3214034
      },
      {
       "t": "8:55 PM",
@@ -1104,7 +1105,8 @@
       "ra": 13,
       "ta": "93.98",
       "rb": 30,
-      "tb": "92.27"
+      "tb": "92.27",
+      "id": 3214035
      },
      {
       "t": "9:00 PM",
@@ -1115,7 +1117,8 @@
       "ra": 1,
       "ta": "96.81",
       "rb": 22,
-      "tb": "93.06"
+      "tb": "93.06",
+      "id": 3214036
      },
      {
       "t": "9:20 PM",
@@ -1126,7 +1129,8 @@
       "ra": 8,
       "ta": "94.51",
       "rb": 11,
-      "tb": "94.23"
+      "tb": "94.23",
+      "id": 3214037
      }
     ],
     "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Vaughan Kings (.815) and Pittsburgh Penguins Elite (.720). Five second-place teams finished 3-1 on 6 points; Hamilton Steel (.700) missed by .020, Toronto Marlboros (.667) and Oakland Jr Grizzlies (.556) were also left out.",
@@ -2821,10 +2825,10 @@
    },
    "bracket": {
     "title": "Quarterfinals · Sunday morning",
-    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · pairings by seed under the posted rules; the event confirms which game is at 7:30 and which at 7:45",
+    "when": "Sun Nov 29 · times Eastern · win or go home · (seed) #North America rank, rating",
     "games": [
      {
-      "t": "Sun 7:30 or 7:45 AM",
+      "t": "Sun 7:45 AM",
       "a": "Kitchener Jr Rangers",
       "sa": 8,
       "b": "Pittsburgh Penguins Elite (Mueller)",
@@ -2832,10 +2836,11 @@
       "ra": 23,
       "ta": "91.67",
       "rb": 3,
-      "tb": "94.40"
+      "tb": "94.40",
+      "id": 3214209
      },
      {
-      "t": "Sun 7:30 or 7:45 AM",
+      "t": "Sun 7:30 AM",
       "a": "Providence Capitals (Elite)",
       "sa": 7,
       "b": "Little Caesars",
@@ -2843,10 +2848,11 @@
       "ra": 15,
       "ta": "92.47",
       "rb": 1,
-      "tb": "95.29"
+      "tb": "95.29",
+      "id": 3214207
      },
      {
-      "t": "Sun 7:30 or 7:45 AM",
+      "t": "Sun 7:45 AM",
       "a": "Boston Jr Eagles (Elite)",
       "sa": 6,
       "b": "Don Mills Flyers",
@@ -2857,7 +2863,7 @@
       "tb": "94.25"
      },
      {
-      "t": "Sun 7:30 or 7:45 AM",
+      "t": "Sun 7:30 AM",
       "a": "Worcester Shamrocks",
       "sa": 5,
       "b": "Toronto Jr Canadiens",
@@ -2865,7 +2871,8 @@
       "ra": 4,
       "ta": "94.30",
       "rb": 2,
-      "tb": "95.22"
+      "tb": "95.22",
+      "id": 3214208
      }
     ],
     "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Providence Capitals (7 points) and Kitchener Jr Rangers (6 points, .643). Florida Surf (6 points, .625) missed by .018; London Jr Knights (.593) were next.",

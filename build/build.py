@@ -186,6 +186,17 @@ rep('<style>','<style>.bar{flex-wrap:wrap;row-gap:6px}@media (max-width:560px){.
 h=h.replace("div==='2012'?'2012 Bantam Major':'2013 Bantam Minor'","({'2011':'2011 Midget Minor (15U)','2012':'2012 Bantam Major','2013':'2013 Bantam Minor','2014':'2014 Peewee Major (12U)','2015':'2015 Peewee Minor (11U)','2016':'2016 Squirt Major (10U)'})[div]")
 # --- public site: Weekend tab; hide internal tabs (Schedule, Add scores, Handoff)
 WK=json.load(open('data/weekend_public.json'))
+# bracket games carry a game id: live score and status are filled in at build time (Nov 28 2026), so the bracket updates with every live check
+try:
+    _BX=json.load(open('data/gs_box.json'))
+    for _y,_d in WK.get('divs',{}).items():
+        for _g in (_d.get('bracket') or {}).get('games',[]):
+            _b=next((v for k,v in _BX.items() if _g.get('id') and k.endswith('|'+str(_g['id']))),None)
+            if _b and str(_b.get('vs','')).isdigit():
+                _vs,_hs=int(_b['vs']),int(_b['hs']);_a_is_v=(_b.get('v')==_g['a'])
+                _g['as'],_g['bs']=(_vs,_hs) if _a_is_v else (_hs,_vs);_st=str(_b.get('st','')).upper()
+                _g['st']='Final' if 'FINAL' in _st else ('Live' if 'PROGRESS' in _st or 'LIVE' in _st else '')
+except Exception as _e: print('bracket fill skipped',_e)
 # each box score carries the address of its official scoresheet (owner, Nov 20 2026: "a link directly to that game ... for every game")
 def _sheet(k):
     dv,sid,gid=k.split('|')
