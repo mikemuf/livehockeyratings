@@ -552,7 +552,7 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
     '#v-wk details.wkgrp[open]>summary{border-radius:10px 10px 0 0}#v-wk details.wkgrp>.wkin{border:1.5px solid #1b2a4a;border-top:0;border-radius:0 0 10px 10px;padding:6px 12px 10px}'+
     '#v-wk details.wksub{margin:6px 0}#v-wk details.wksub>summary,#v-wk .wkin summary{cursor:pointer;font-weight:700;font-size:15px;padding:10px 12px;background:#eef2f8;border-radius:8px;color:#1b2a4a;text-transform:none;letter-spacing:0;margin:6px 0;border-bottom:0}';document.head.appendChild(st)}
   const old=document.getElementById('wknav');if(old)old.remove();
-  const sch=document.getElementById('sssched');const card=sch&&sch.closest('.card');if(!card||card.querySelector('details.wkgrp'))return;
+  const sch=document.getElementById('sssched');const card=sch&&sch.closest('.card');if(!card){try{wkNav1(R)}catch(e){}return}if(card.querySelector('details.wkgrp'))return;
   card.querySelectorAll('[data-ssx]').forEach(x=>x.remove());
   // 1. every heading becomes a fold (as before)
   const wrap=(h,t)=>{const D=document.createElement('details'),S=document.createElement('summary');S.setAttribute('data-fold','1');S.textContent=t;D.className='wksub';D.appendChild(S);
@@ -585,6 +585,38 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
   const anchor=tail[0]||null;G.filter(Boolean).forEach(g=>card.insertBefore(g,anchor));
   if(sch&&!sch.firstChild)sch.remove();if(G[1]&&!document.getElementById('sssched')){G[1].id='sssched';G[1].style.scrollMarginTop='178px'}}
 
+/* owner Nov 29 2026 12:19 AM: "organize the 2014, 2016, and 2012 tabs the same way we have the 11s, 13s, and 15s tabs... You can click on scores or live now. The drop-down menus."
+   Ages with no event card: every card with a heading becomes a big triangle (same look as the event ages). Live now stays open on top; nothing is removed.
+   Order: Live now, Games to watch, Schedule (grouped by day), Scores, Weekend report, Last weekend. Not run on team or game pages (WK_SEL set). */
+function wkNav1(R){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;if(R.querySelector('details.wkgrp'))return;
+  const cards=[...R.children].filter(c=>c.classList&&c.classList.contains('card'));const made=[];
+  cards.forEach((c,i)=>{const h=c.querySelector(':scope > h3');if(!h||i===0)return;const raw=(h.textContent||'').replace(/\s+/g,' ').trim();if(!raw)return;
+    let t=raw.replace(/\s*·\s*all times Central$/i,'').replace(/\s*·\s*best-ranked teams first$/i,''),key='z',open=false,note='';
+    if(/^Live now/i.test(t)){key='a';open=true}
+    else if(/^Games to watch/i.test(t)){key='b';open=true;t='Games to watch · top-30 matchups';note='All times Central.'}
+    else if(/^Other games/i.test(t)){key='c';t='Schedule · '+t.replace(/^Other games/i,'other games');note='All times Central.'}
+    else if(/^Final scores/i.test(t)){key='d';const n=(t.match(/\((\d+)\)/)||[])[1];t='Scores'+(n?' · '+n+' finals':'');note='Best-ranked teams first. Tap a final for the game.'}
+    else if(/^This weekend/i.test(t)){key='e';t='Weekend report'}
+    else if(/^Last weekend/i.test(t)){key='y'}
+    const D=document.createElement('details'),S=document.createElement('summary'),I=document.createElement('div');D.className='wkgrp';if(open)D.open=true;S.textContent=t;I.className='wkin';D.appendChild(S);D.appendChild(I);
+    if(note){const p=document.createElement('p');p.className='small';p.style.cssText='margin:4px 0 6px';p.textContent=note;I.appendChild(p)}
+    h.remove();while(c.firstChild)I.appendChild(c.firstChild);D.setAttribute('data-k',key);if(key==='a')D.querySelector('summary').style.background='#c8102e';
+    made.push([key,D,c])});
+  if(!made.length)return;const anchor=made[0][2];const holder=document.createElement('div');anchor.parentNode.insertBefore(holder,anchor);
+  made.sort((x,y)=>x[0]<y[0]?-1:x[0]>y[0]?1:0);
+  /* owner Nov 29 2026 12:20 AM: "start each tab with a weekend date, like November 26th through 29th as one tab... November 20th through 22nd is another tab. Collapsible tabs... within those, sections."
+     One big triangle per weekend (this one open), the sections inside it as smaller triangles. Live now stays on top by itself. */
+  const W0=(typeof WEEKEND!=='undefined'?WEEKEND:{}),MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],rng=(a,b)=>{try{const x=a.split('-'),y=b.split('-');return MN[+x[1]-1]+' '+(+x[2])+'–'+(x[1]===y[1]?'':MN[+y[1]-1]+' ')+(+y[2])}catch(e){return ''}};
+  const wkT=(W0.from&&W0.to?rng(W0.from,W0.to):'This weekend');
+  const outer=document.createElement('details'),oS=document.createElement('summary'),oI=document.createElement('div');outer.className='wkgrp';outer.open=true;oS.textContent=wkT+' · this weekend';oI.className='wkin';outer.appendChild(oS);outer.appendChild(oI);
+  made.forEach(m=>{const k=m[0],D=m[1];m[2].remove();
+    if(k==='a'){holder.appendChild(D);return}
+    if(k==='y'){const S=D.querySelector('summary');S.textContent=S.textContent.replace(/^Last weekend:\s*/i,'')+' · last weekend';D.setAttribute('data-k','y');return}
+    const d=document.createElement('details'),s2=document.createElement('summary');d.className='wksub';d.setAttribute('data-k',k);if(k==='b')d.open=true;s2.textContent=D.querySelector('summary').textContent;d.appendChild(s2);const I=D.querySelector('.wkin');while(I.firstChild)d.appendChild(I.firstChild);oI.appendChild(d)});
+  if(oI.firstChild)holder.appendChild(outer);made.filter(m=>m[0]==='y').forEach(m=>holder.appendChild(m[1]));
+  /* schedule: one small triangle per day */
+  const sc=holder.querySelector('details.wksub[data-k="c"]');if(sc){const kids=[...sc.children];let cur=null;const DAY=/^(Thu|Fri|Sat|Sun|Mon)\b/;kids.forEach(k=>{const tx=(k.textContent||'').trim();const dh=/\bwkd\b/.test(k.className||'')||(k.children.length===0&&DAY.test(tx)&&tx.length<24);if(dh){cur=document.createElement('details');cur.className='wksub';const s2=document.createElement('summary');s2.textContent=({Thu:'Thursday',Fri:'Friday',Sat:'Saturday',Sun:'Sunday',Mon:'Monday'})[tx]||tx;cur.appendChild(s2);sc.insertBefore(cur,k);k.remove()}else if(cur&&!/legend/.test(k.className||''))cur.appendChild(k)});
+    const ds=[...sc.querySelectorAll(':scope > details.wksub')];ds.forEach(d=>d.style.marginLeft='10px');const tm=e=>{const m=((e.querySelector('.num')||e).textContent||'').match(/(\d+):(\d\d)\s*([AP])M/);return m?((+m[1]%12)+(m[3]==='P'?12:0))*60+(+m[2]):9999};ds.forEach(d=>{[...d.children].filter(x=>x.tagName!=='SUMMARY').map((x,i)=>[tm(x),i,x]).sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(z=>d.appendChild(z[2]))});const today=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][new Date().getDay()];const td=ds.find(d=>d.querySelector('summary').textContent.trim().indexOf(today)===0);(td||ds[0]||{}).open=true}}
 /* Follow a team by email (owner Nov 28 2026 6:56 PM: yes to an email box on the free page; "put their email in and select their team").
    Saves email + team + birth year through the free_follow function (table free_follows). Nothing is emailed from here. */
 function wkFollow(team,teams){const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
