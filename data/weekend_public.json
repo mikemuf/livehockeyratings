@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 10:02 PM CT",
+ "updated": "Sat Nov 28, 10:47 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1155,7 +1155,14 @@
       "id": 3214037
      }
     ],
-    "seeds": "PREVIEW. 10:05 AM: Penguins Elite (#1, 4-1 here, 20 goals for, 8 against) are rated 1.25 goals better than Jr Canadiens (#5, unbeaten at 4-0-1, beat #2 Vaughan in overtime; top scorers Kade O'Rourke and Sebastian Arduini are both defensemen with 10 points). 10:20 AM: Little Caesars (#10, unbeaten at 4-0-1) and Chicago Mission (#13, 4-1) are 0.25 apart, a coin flip; both have scored 22 goals here. Drystan Thomas of Little Caesars leads the event with 14 points; Mission scored the last 7 goals of its quarterfinal. The rating gap is goals a game: likely, not certain.",
+    "seeds": [
+     "Semifinal 1 · #1 Penguins Elite v #5 Jr Canadiens: Penguins Elite are rated 1.25 goals better. Likely, not certain.",
+     "Penguins Elite: 4-1 here, 20 goals for, 8 against.",
+     "Jr Canadiens: unbeaten at 4-0-1, and beat #2 Vaughan in overtime. Top scorers Kade O'Rourke and Sebastian Arduini are both defensemen, 10 points each.",
+     "Semifinal 2 · #13 Mission v #10 Little Caesars: 0.25 apart, a coin flip. Both have scored 22 goals here.",
+     "Little Caesars: unbeaten at 4-0-1. Drystan Thomas leads the event with 14 points.",
+     "Chicago Mission: 4-1, and scored the last 7 goals of its quarterfinal."
+    ],
     "next": "Final Sun 2:45 PM ET"
    }
   },
