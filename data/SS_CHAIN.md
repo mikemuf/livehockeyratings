@@ -252,3 +252,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - Sun Nov 29 2:28 PM CT — CHECK 50: 16U FINAL LIVE: Mission 0-0 Jr Canadiens (started ~2:25 PM CT, 40 min late). LEAGUE READ (OMHA + Alliance): finals imported (see commit); the OMHA list output was cut off after 'York-Simcoe U15 11-0': re-read OMHA next league read with shorter rows. Live non-event at 2:28 PM: 7 OMHA, 2 Alliance games.
 - Sun Nov 29 2:35 PM CT — CHECK 51: 16U FINAL Jr Canadiens 1-0 Mission (1st); 12U FINAL started, Don Mills 0-0 Jr Canadiens. No new rows.
 - Sun Nov 29 2:43 PM CT — CHECK 52: no score change (16U final Jr Canadiens 1-0 Mission; 12U final 0-0). INBOX (three places): no text messages; attachments only (story shares/mentions: Nate Van Bree 20 min ago in Primary, Luke Strickler new in Requests). Nothing needs a reply. No further reply from Casey.
+- Sun Nov 29 2:50 PM CT — CHECK 53: 16U FINAL Jr Canadiens 2-0 Mission (late 1st); 12U FINAL 0-0.
