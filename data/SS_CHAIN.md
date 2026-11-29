@@ -196,3 +196,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
   FEED 2 of 12 (9:07 AM): 12U semifinal preview carousel (cover, 2 games, end slide). STORY 3 of 30 (9:10 AM): preview Jr Canadiens v Little Caesars, sticker 12U BRACKET. QUEUED STORY: /home/claude/ig_out/pv15/pvs_2015_2.png (Kitchener v Don Mills) at about 9:25 AM. Story composer: find the two Apply buttons by find() (the window size keeps changing), the form Apply first, then the dialog Apply.
   NEXT: 14U final four story + 14U preview when the last two QFs end and the event posts pairings; 16U semis live from 9:05.
 - Sun Nov 29 09:11 AM CT — CHECK 13: FINAL Mid-Fairfield 4 Jr Canadiens 0 (14U QF). Marlboros 3-2 Mission in the 3rd. 16U SF Penguins Elite-Jr Canadiens under way 0-0. Finals 191.
+- Sun Nov 29 09:19 AM CT — CHECK 14: 16U SF Penguins Elite 1-1 Jr Canadiens (1st); 14U QF Marlboros 3-2 Mission late 3rd. No new rows.
