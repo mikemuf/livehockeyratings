@@ -281,3 +281,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - CHECK 74 (5:09 PM CT): 14U final still Marlboros 3-1, in progress. Resent (trig_018unzzUhVRxYvBqfHgMWq8R).
 - CHECK 75 (5:18 PM CT): 14U final: game page read: THIRD PERIOD, Marlboros 3-1 Huron-Perth, shots 19-17, in progress (reader is right). Resent (trig_01ABWaupBgPULjqyJpMQqp3e).
 - CHECK 76 (5:24 PM CT): 14U final Marlboros 4-1 (3rd period), on the site. HELPER DESK: Grok's source report read and used (2 finals entered, 6 source rows; see HELPER_DESK.md). Helper desk chain resent for 6:22 PM. Live chain message pending 5:25 PM.
+- CHECK 77 (5:31 PM CT): 14U final still listed 4-1 IN PROGRESS. Champion spec drafted (player/build/ss_champ_13.json). Resent 5 min.
