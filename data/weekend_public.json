@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 8:35 PM CT",
+ "updated": "Sat Nov 28, 8:51 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -2912,7 +2912,8 @@
       "ra": 8,
       "ta": "93.61",
       "rb": 5,
-      "tb": "94.25"
+      "tb": "94.25",
+      "id": 3214210
      },
      {
       "t": "Sun 7:30 AM",

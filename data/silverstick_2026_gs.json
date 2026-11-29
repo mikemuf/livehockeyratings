@@ -1876,6 +1876,46 @@
 "ct": "8:20 PM",
 "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
 "p": "QF"
+},
+"3214207": {
+"y": "2015",
+"k": 60,
+"v": "Providence Capitals (Elite)",
+"h": "Little Caesars",
+"date": "2026-11-29",
+"ct": "6:30 AM",
+"rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
+"p": "QF"
+},
+"3214208": {
+"y": "2015",
+"k": 61,
+"v": "Worcester Shamrocks",
+"h": "Toronto Jr Canadiens",
+"date": "2026-11-29",
+"ct": "6:30 AM",
+"rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
+"p": "QF"
+},
+"3214209": {
+"y": "2015",
+"k": 62,
+"v": "Kitchener Jr Rangers",
+"h": "Pittsburgh Penguins Elite (Mueller)",
+"date": "2026-11-29",
+"ct": "6:45 AM",
+"rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+"p": "QF"
+},
+"3214210": {
+"y": "2015",
+"k": 63,
+"v": "Boston Jr Eagles (Elite)",
+"h": "Don Mills Flyers",
+"date": "2026-11-29",
+"ct": "6:45 AM",
+"rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
+"p": "QF"
 }
 }
 }
