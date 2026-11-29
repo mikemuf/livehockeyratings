@@ -276,3 +276,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - CHECK 70 (4:40 PM CT): 14U final Marlboros 2-1 Huron-Perth, in progress, on the site. Chain message now starts with ops_check.py. Resent (trig_01YYTReaJ9ndr1FKuNc7tVox).
 - CHECK 71 (4:49 PM CT): ops check run first. 14U final still Marlboros 2-1 Huron-Perth, in progress. Resent (trig_016sKdWWqUsCeJru5bdvuQin).
 - CHECK 72 (4:58 PM CT): 14U final Marlboros 3-1 Huron-Perth (Beauclair, 2nd period), on the site. Ops check run. Resent (trig_016ig32RCbZGLSkNTc9AYXAK). Owner is requesting the account data export (90 days) for a readable transcript of the thread.
+- 5:01 PM CT: the 5:00 PM 'LC 2012 v Elgin score check' message fired: nothing to do, both games were entered at 4:07 and 4:20 PM from season 15477 (its text 'no scoring page is known' is out of date). 14U final still 3-1 in progress. Two live chain messages pending (5:06, 5:08): the first runs the check and does not resend.
