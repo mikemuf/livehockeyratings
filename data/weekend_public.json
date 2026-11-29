@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 9:58 PM CT",
+ "updated": "Sat Nov 28, 10:02 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1081,11 +1081,33 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Quarterfinals · tonight",
-    "when": "Sat Nov 28 · times Eastern · win or go home · (seed) #North America rank, rating",
+    "title": "Semifinals · Sunday morning",
+    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "8:25 PM",
+      "t": "Sun 10:05 AM",
+      "a": "Pittsburgh Penguins Elite",
+      "sa": 8,
+      "b": "Toronto Jr Canadiens",
+      "sb": 2,
+      "ra": 1,
+      "ta": "96.81",
+      "rb": 5,
+      "tb": "95.56"
+     },
+     {
+      "t": "Sun 10:20 AM",
+      "a": "Chicago Mission",
+      "sa": 5,
+      "b": "Little Caesars",
+      "sb": 3,
+      "ra": 13,
+      "ta": "94.16",
+      "rb": 10,
+      "tb": "94.41"
+     },
+     {
+      "t": "QF · 8:25 PM",
       "a": "Vaughan Kings",
       "sa": 7,
       "b": "Toronto Jr Canadiens",
@@ -1097,7 +1119,7 @@
       "id": 3214034
      },
      {
-      "t": "8:55 PM",
+      "t": "QF · 8:55 PM",
       "a": "Chicago Mission",
       "sa": 5,
       "b": "Ottawa Myers Automotive",
@@ -1109,7 +1131,7 @@
       "id": 3214035
      },
      {
-      "t": "9:00 PM",
+      "t": "QF · 9:00 PM",
       "a": "Pittsburgh Penguins Elite",
       "sa": 8,
       "b": "North Shore Whitecaps",
@@ -1121,7 +1143,7 @@
       "id": 3214036
      },
      {
-      "t": "9:20 PM",
+      "t": "QF · 9:20 PM",
       "a": "Halton Hurricanes",
       "sa": 6,
       "b": "Little Caesars",
@@ -1133,8 +1155,8 @@
       "id": 3214037
      }
     ],
-    "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Vaughan Kings (.815) and Pittsburgh Penguins Elite (.720). Five second-place teams finished 3-1 on 6 points; Hamilton Steel (.700) missed by .020, Toronto Marlboros (.667) and Oakland Jr Grizzlies (.556) were also left out.",
-    "next": "Semifinals Sun 10:05 AM and 10:20 AM ET · Final Sun 2:45 PM ET"
+    "seeds": "PREVIEW. 10:05 AM: Penguins Elite (#1, 4-1 here, 20 goals for, 8 against) are rated 1.25 goals better than Jr Canadiens (#5, unbeaten at 4-0-1, beat #2 Vaughan in overtime; top scorers Kade O'Rourke and Sebastian Arduini are both defensemen with 10 points). 10:20 AM: Little Caesars (#10, unbeaten at 4-0-1) and Chicago Mission (#13, 4-1) are 0.25 apart, a coin flip; both have scored 22 goals here. Drystan Thomas of Little Caesars leads the event with 14 points; Mission scored the last 7 goals of its quarterfinal. The rating gap is goals a game: likely, not certain.",
+    "next": "Final Sun 2:45 PM ET"
    }
   },
   "2013": {
