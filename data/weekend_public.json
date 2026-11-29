@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 7:43 AM CT",
+ "updated": "Sun Nov 29, 7:44 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1093,7 +1093,8 @@
       "ra": 1,
       "ta": "96.81",
       "rb": 5,
-      "tb": "95.56"
+      "tb": "95.56",
+      "id": 3214361
      },
      {
       "t": "Sun 10:20 AM",
@@ -1104,7 +1105,8 @@
       "ra": 13,
       "ta": "94.16",
       "rb": 10,
-      "tb": "94.41"
+      "tb": "94.41",
+      "id": 3214362
      },
      {
       "t": "QF · 8:25 PM",
@@ -2909,11 +2911,33 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Quarterfinals · Sunday morning",
-    "when": "Sun Nov 29 · times Eastern · win or go home · (seed) #North America rank, rating",
+    "title": "Semifinals · Sunday",
+    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "Sun 7:45 AM",
+      "t": "Semifinal · Sun 11:50 AM or 12:05 PM",
+      "a": "Kitchener Jr Rangers",
+      "sa": 8,
+      "b": "Little Caesars",
+      "sb": 2,
+      "ra": 23,
+      "ta": "91.67",
+      "rb": 1,
+      "tb": "95.29"
+     },
+     {
+      "t": "Semifinal · Sun 11:50 AM or 12:05 PM",
+      "a": "Toronto Jr Canadiens",
+      "sa": 4,
+      "b": "Don Mills Flyers",
+      "sb": 3,
+      "ra": 2,
+      "ta": "95.22",
+      "rb": 5,
+      "tb": "94.25"
+     },
+     {
+      "t": "QF",
       "a": "Kitchener Jr Rangers",
       "sa": 8,
       "b": "Pittsburgh Penguins Elite (Mueller)",
@@ -2925,7 +2949,7 @@
       "id": 3214209
      },
      {
-      "t": "Sun 7:30 AM",
+      "t": "QF",
       "a": "Providence Capitals (Elite)",
       "sa": 7,
       "b": "Little Caesars",
@@ -2937,7 +2961,7 @@
       "id": 3214207
      },
      {
-      "t": "Sun 7:45 AM",
+      "t": "QF",
       "a": "Boston Jr Eagles (Elite)",
       "sa": 6,
       "b": "Don Mills Flyers",
@@ -2949,7 +2973,7 @@
       "id": 3214210
      },
      {
-      "t": "Sun 7:30 AM",
+      "t": "QF",
       "a": "Worcester Shamrocks",
       "sa": 5,
       "b": "Toronto Jr Canadiens",
@@ -2961,8 +2985,13 @@
       "id": 3214208
      }
     ],
-    "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards: Providence Capitals (7 points) and Kitchener Jr Rangers (6 points, .643). Florida Surf (6 points, .625) missed by .018; London Jr Knights (.593) were next.",
-    "next": "Semifinals Sun 11:50 AM and 12:05 PM ET · Final Sun 3:25 PM ET"
+    "seeds": [
+     "Kitchener Jr Rangers, the 8 seed and last team in, beat top seed Penguins Elite 3-2.",
+     "Little Caesars trailed Providence 2-0, then scored six straight.",
+     "Jr Canadiens beat Worcester 5-2. Don Mills beat Boston Jr Eagles 4-1.",
+     "Semifinal pairings shown by seed (highest plays lowest); rinks and exact times follow when the event posts them."
+    ],
+    "next": "Final Sun 3:25 PM ET"
    }
   },
   "2016": {
