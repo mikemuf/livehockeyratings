@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 10:55 AM CT",
+ "updated": "Sun Nov 29, 11:03 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1022,12 +1022,12 @@
      "t": "Silver Stick: players to watch",
      "b": [
       "The top scorers coming to Whitby in each pool, by points a game this season (eight or more games on record).",
-      "Pool A: Hudson Bryan, Hamilton Steel (#11, 94.46): 21 goals and 25 assists in 23 games; Brett Rossetto, Hamilton Steel (#11, 94.46): 22 goals and 20 assists in 23 games; Mason Marek, Chicago Mission (#13, 94.22): 8 goals and 17 assists in 17 games.",
+      "Pool A: Hudson Bryan, Hamilton Steel (#10, 94.46): 21 goals and 25 assists in 23 games; Brett Rossetto, Hamilton Steel (#10, 94.46): 22 goals and 20 assists in 23 games; Mason Marek, Chicago Mission (#13, 94.28): 8 goals and 17 assists in 17 games.",
       "Pool B: Beckham Hunter, Halton Hurricanes (#8, 94.56): 48 goals and 30 assists in 27 games; Isaac Cartier, Halton Hurricanes (#8, 94.56): 24 goals and 36 assists in 27 games; Cameron Cline, Pittsburgh Penguins Elite (#1, 96.81): 25 goals and 23 assists in 25 games.",
       "Pool C: Shihan Wang, Toronto Jr Canadiens (#5, 95.69): 19 goals and 24 assists in 22 games; Smith Vantine, Bishop Kearney Selects (#4, 95.79): 15 goals and 29 assists in 26 games; Kade O'Rourke, Toronto Jr Canadiens (#5, 95.69): 19 goals and 18 assists in 22 games.",
       "Pool D: Nicholas Nacevic, North Shore Whitecaps (#21, 93.30): 23 goals and 25 assists in 25 games; Jayden Challenger, Toronto Marlboros (#7, 94.70): 20 goals and 26 assists in 24 games; Jake Mancino, Toronto Marlboros (#7, 94.70): 17 goals and 29 assists in 25 games.",
-      "Pool E: Preston Hebert, Vaughan Kings (#2, 96.09): 18 goals and 25 assists in 26 games; Niko Fegaras, Vaughan Kings (#2, 96.09): 21 goals and 18 assists in 26 games; Joshua Muise, Ottawa Myers Automotive (#31, 92.32): 8 goals and 22 assists in 23 games.",
-      "Pool F: Drystan Thomas, Little Caesars (#9, 94.48): 21 goals and 32 assists in 27 games; Keaton Niereisel, Waterloo Wolves (#17, 93.49): 20 goals and 18 assists in 21 games; Liam Weiss, Waterloo Wolves (#17, 93.49): 17 goals and 21 assists in 23 games.",
+      "Pool E: Preston Hebert, Vaughan Kings (#2, 96.09): 18 goals and 25 assists in 26 games; Niko Fegaras, Vaughan Kings (#2, 96.09): 21 goals and 18 assists in 26 games; Joshua Muise, Ottawa Myers Automotive (#30, 92.32): 8 goals and 22 assists in 23 games.",
+      "Pool F: Drystan Thomas, Little Caesars (#11, 94.42): 21 goals and 32 assists in 27 games; Keaton Niereisel, Waterloo Wolves (#17, 93.49): 20 goals and 18 assists in 21 games; Liam Weiss, Waterloo Wolves (#17, 93.49): 17 goals and 21 assists in 23 games.",
       "Open any team's page for its pool, its four games and its own players to watch."
      ]
     },
@@ -1036,7 +1036,7 @@
      "b": [
       "Bishop Kearney (#4, 95.79) had the best weekend in the age group: 3-0 in Pittsburgh, including a 4-2 win over Pittsburgh Penguins Elite (#1, 96.81). It leads the Northeast Pack with 25 points.",
       "Mount St Charles (#3, 95.85) has won eight straight league games and sits two points back.",
-      "Chicago Mission (#13, 94.22) went 1-2: a 5-4 loss to Mount St Charles, a 3-2 win over Mid-Fairfield with three power-play goals, and a 7-3 loss to Penguins Elite.",
+      "Chicago Mission (#13, 94.28) went 1-2: a 5-4 loss to Mount St Charles, a 3-2 win over Mid-Fairfield with three power-play goals, and a 7-3 loss to Penguins Elite.",
       "In Toronto, Vaughan Kings (#2, 96.09) shut out Toronto Jr Canadiens (#5, 95.69) 2-0 and are still unbeaten at 26-0-1.",
       "Toronto Jr Canadiens (#5, 95.69) answered Sunday with a 3-1 win over Toronto Marlboros (#7, 94.70).",
       "Oakland Jr Grizzlies (#12, 94.32) held off Fox Motors 5-4."
@@ -1081,11 +1081,22 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Semifinals · Sunday morning",
-    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
+    "title": "Final · Sunday 2:45 PM Eastern",
+    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · semifinal and quarterfinal results below",
     "games": [
      {
-      "t": "Sun 10:05 AM",
+      "t": "Final · Sun 2:45 PM",
+      "a": "Chicago Mission",
+      "sa": 5,
+      "ra": 13,
+      "ta": "94.16",
+      "b": "Toronto Jr Canadiens",
+      "sb": 2,
+      "rb": 5,
+      "tb": "95.56"
+     },
+     {
+      "t": "SF",
       "a": "Pittsburgh Penguins Elite",
       "sa": 8,
       "b": "Toronto Jr Canadiens",
@@ -1097,7 +1108,7 @@
       "id": 3214361
      },
      {
-      "t": "Sun 10:20 AM",
+      "t": "SF",
       "a": "Chicago Mission",
       "sa": 5,
       "b": "Little Caesars",
@@ -1158,14 +1169,12 @@
      }
     ],
     "seeds": [
-     "Semifinal 1 · #1 Penguins Elite v #5 Jr Canadiens: Penguins Elite are rated 1.25 goals better. Likely, not certain.",
-     "Penguins Elite: 4-1 here, 20 goals for, 8 against.",
-     "Jr Canadiens: unbeaten at 4-0-1, and beat #2 Vaughan in overtime. Top scorers Kade O'Rourke and Sebastian Arduini are both defensemen, 10 points each.",
-     "Semifinal 2 · #13 Mission v #10 Little Caesars: 0.25 apart, a coin flip. Both have scored 22 goals here.",
-     "Little Caesars: unbeaten at 4-0-1. Drystan Thomas leads the event with 14 points.",
-     "Chicago Mission: 4-1, and scored the last 7 goals of its quarterfinal."
+     "#13 Chicago Mission v #5 Jr Canadiens for the 16U title.",
+     "Mission, the 5 seed, beat Little Caesars 4-2: tied 2-2 after two, two goals in the last 6:02.",
+     "Jr Canadiens beat #1 Penguins Elite 4-3 and are unbeaten here at 5-0-1.",
+     "Jr Canadiens are rated 1.4 goals better. Likely, not certain."
     ],
-    "next": "Final Sun 2:45 PM ET"
+    "next": ""
    }
   },
   "2013": {
