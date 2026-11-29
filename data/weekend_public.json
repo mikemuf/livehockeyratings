@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 8:52 AM CT",
+ "updated": "Sun Nov 29, 9:02 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1869,11 +1869,11 @@
      "b": [
       "The top scorers coming to Whitby in each pool, by points a game this season (eight or more games on record).",
       "Pool A: Ralph Su, Toronto Jr Canadiens (#8, 93.05): 12 goals and 23 assists in 23 games; Tristan Hingtgen, Milwaukee Jr Admirals (#28, 90.26): 17 goals and 25 assists in 30 games; James Hao, Toronto Jr Canadiens (#8, 93.05): 18 goals and 19 assists in 27 games.",
-      "Pool B: Julian Wiles, Little Caesars (#6, 93.22): 38 goals and 33 assists in 32 games; Brian Charlebois, Ottawa Valley Titans (#40, 89.51): 25 goals and 20 assists in 21 games; Hayes Kirian, Little Caesars (#6, 93.22): 31 goals and 25 assists in 32 games.",
-      "Pool C: Harley George, Chicago Reapers (#2, 94.36): 40 goals and 45 assists in 39 games; Kellen Cicerchia, Mid-Fairfield (#5, 93.37): 10 goals and 16 assists in 12 games; David Mullen, Mid-Fairfield (#5, 93.37): 14 goals and 12 assists in 12 games.",
+      "Pool B: Julian Wiles, Little Caesars (#6, 93.21): 38 goals and 33 assists in 32 games; Brian Charlebois, Ottawa Valley Titans (#40, 89.51): 25 goals and 20 assists in 21 games; Hayes Kirian, Little Caesars (#6, 93.21): 31 goals and 25 assists in 32 games.",
+      "Pool C: Harley George, Chicago Reapers (#2, 94.36): 40 goals and 45 assists in 39 games; Kellen Cicerchia, Mid-Fairfield (#5, 93.36): 10 goals and 16 assists in 12 games; David Mullen, Mid-Fairfield (#5, 93.36): 14 goals and 12 assists in 12 games.",
       "Pool D: Preston Ostapyk, Ottawa Myers Automotive (#29, 90.25): 19 goals and 28 assists in 27 games; Nathan O'Sullivan, Vaughan Kings (#9, 92.73): 25 goals and 15 assists in 24 games; Giacomo De Bartolo, Vaughan Kings (#9, 92.73): 14 goals and 13 assists in 21 games.",
-      "Pool E: Zander Millas, Syracuse Nationals (#10, 92.58): 17 goals and 9 assists in 10 games; Walker Trew, Syracuse Nationals (#10, 92.58): 11 goals and 10 assists in 10 games; Deklan Mattern, Nor'easters (#16, 91.28): 11 goals and 9 assists in 10 games.",
-      "Pool F: Kash Nelson, Quinte Red Devils (#14, 91.49): 19 goals and 15 assists in 21 games; Noah Pizzuto, Toronto Nationals (#11, 92.19): 13 goals and 22 assists in 22 games; Jack Schwab, Toronto Nationals (#11, 92.19): 22 goals and 13 assists in 22 games.",
+      "Pool E: Zander Millas, Syracuse Nationals (#10, 92.57): 17 goals and 9 assists in 10 games; Walker Trew, Syracuse Nationals (#10, 92.57): 11 goals and 10 assists in 10 games; Deklan Mattern, Nor'easters (#17, 91.23): 11 goals and 9 assists in 10 games.",
+      "Pool F: Kash Nelson, Quinte Red Devils (#14, 91.50): 19 goals and 15 assists in 21 games; Noah Pizzuto, Toronto Nationals (#11, 92.19): 13 goals and 22 assists in 22 games; Jack Schwab, Toronto Nationals (#11, 92.19): 22 goals and 13 assists in 22 games.",
       "Open any team's page for its pool, its four games and its own players to watch."
      ]
     },
@@ -1882,9 +1882,9 @@
      "b": [
       "Upset: Milwaukee Jr Admirals (#28, 90.26) beat the Chicago Reapers (#2, 94.36) 5-2 on Sunday afternoon, hours after the Reapers won the first game 8-0.",
       "Most of the rest of the top 20 were off ahead of the Silver Stick.",
-      "Toronto Marlboros (#4, 94.00) beat Vaughan Kings (#9, 92.73) 3-2 and Don Mills 5-1, and are still unbeaten at 21-0-1.",
-      "Little Caesars (#6, 93.22) beat Compuware 10-1. Mid-Fairfield (#5, 93.37) swept Providence 8-2 and 9-3.",
-      "Middlesex Islanders (#21, 90.99) won twice in New England, 5-3 over South Shore Kings and 5-2 over Providence."
+      "Toronto Marlboros (#4, 93.99) beat Vaughan Kings (#9, 92.73) 3-2 and Don Mills 5-1, and are still unbeaten at 21-0-1.",
+      "Little Caesars (#6, 93.21) beat Compuware 10-1. Mid-Fairfield (#5, 93.36) swept Providence 8-2 and 9-3.",
+      "Middlesex Islanders (#21, 90.98) won twice in New England, 5-3 over South Shore Kings and 5-2 over Providence."
      ]
     }
    ],
@@ -2915,26 +2915,28 @@
     "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "Semifinal · Sun 11:50 AM or 12:05 PM",
-      "a": "Kitchener Jr Rangers",
-      "sa": 8,
-      "b": "Little Caesars",
-      "sb": 2,
-      "ra": 23,
-      "ta": "91.67",
-      "rb": 1,
-      "tb": "95.29"
-     },
-     {
-      "t": "Semifinal · Sun 11:50 AM or 12:05 PM",
+      "t": "Semifinal · Sun 11:50 AM · Rink 1",
       "a": "Toronto Jr Canadiens",
       "sa": 4,
-      "b": "Don Mills Flyers",
-      "sb": 3,
+      "b": "Little Caesars",
+      "sb": 2,
       "ra": 2,
       "ta": "95.22",
+      "rb": 1,
+      "tb": "95.29",
+      "id": 3214845
+     },
+     {
+      "t": "Semifinal · Sun 12:05 PM · Rink 2",
+      "a": "Kitchener Jr Rangers",
+      "sa": 8,
+      "b": "Don Mills Flyers",
+      "sb": 3,
+      "ra": 23,
+      "ta": "91.67",
       "rb": 5,
-      "tb": "94.25"
+      "tb": "94.25",
+      "id": 3214846
      },
      {
       "t": "QF",
@@ -2986,10 +2988,9 @@
      }
     ],
     "seeds": [
-     "Kitchener Jr Rangers, the 8 seed and last team in, beat top seed Penguins Elite 3-2.",
-     "Little Caesars trailed Providence 2-0, then scored six straight.",
-     "Jr Canadiens beat Worcester 5-2. Don Mills beat Boston Jr Eagles 4-1.",
-     "Semifinal pairings shown by seed (highest plays lowest); rinks and exact times follow when the event posts them."
+     "Semifinal 1 · #2 Jr Canadiens v #1 Little Caesars: the top two teams in North America, both 5-0 here. Rated 0.07 apart.",
+     "Semifinal 2 · #23 Kitchener v #5 Don Mills: Kitchener, the 8 seed, beat top seed Penguins Elite 3-2. Don Mills have allowed 5 goals in 5 games.",
+     "Little Caesars trailed Providence 2-0 in their quarterfinal, then scored six straight."
     ],
     "next": "Final Sun 3:25 PM ET"
    }

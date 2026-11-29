@@ -1976,6 +1976,26 @@
    "ct": "9:20 AM",
    "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
    "p": "SF"
+  },
+  "3214845": {
+   "y": "2015",
+   "k": 66,
+   "v": "Toronto Jr Canadiens",
+   "h": "Little Caesars",
+   "date": "2026-11-29",
+   "ct": "10:50 AM",
+   "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
+   "p": "SF"
+  },
+  "3214846": {
+   "y": "2015",
+   "k": 67,
+   "v": "Kitchener Jr Rangers",
+   "h": "Don Mills Flyers",
+   "date": "2026-11-29",
+   "ct": "11:05 AM",
+   "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+   "p": "SF"
   }
  }
 }
