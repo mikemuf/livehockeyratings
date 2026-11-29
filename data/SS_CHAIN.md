@@ -1,3 +1,5 @@
+>>> SUN NOV 29 9:20 AM: build/weekend.js CHANGED ON MAIN BY ANOTHER CONVERSATION at the owner's word (CAN #n on the game page; locked columns = +/−, Time on ice, Power play time on ice). `git pull --rebase` before publishing; never overwrite these. Details: DECISIONS_INDEX.md last line.
+
 >>> SUNDAY NOV 29 CAPS (owner Sat 9:47 PM): 30 stories, up to 12 feed posts.
 
 >>> STORY CAP SAT NOV 28 = 45 (owner 9:44 PM; was 40). Feed posts stay 14.
