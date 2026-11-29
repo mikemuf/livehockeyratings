@@ -255,3 +255,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - Sun Nov 29 2:50 PM CT — CHECK 53: 16U FINAL Jr Canadiens 2-0 Mission (late 1st); 12U FINAL 0-0.
 - Sun Nov 29 2:57 PM CT — CHECK 54: 12U FINAL Don Mills 1-0 Jr Canadiens (2nd); 16U FINAL Jr Canadiens 2-0 Mission.
 - Sun Nov 29 3:04 PM CT — CHECK 55: 16U FINAL Jr Canadiens 3-0 Mission (2nd); 12U FINAL Don Mills 1-0 Jr Canadiens (2nd).
+  NEW TOOL 3:08 PM: player/build/ss_champion.py SPEC OUTDIR -> champ_YEAR_feed.png (1080x1350) + champ_YEAR_story.png. Spec: year, team, score, record, gfga, path[], players[], line. Use for each of the three champions (story at once, feed post right after; read the game's own page for overtime first; facts from ss_teamline.py).
