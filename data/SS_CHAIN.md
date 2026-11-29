@@ -254,3 +254,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
 - Sun Nov 29 2:43 PM CT — CHECK 52: no score change (16U final Jr Canadiens 1-0 Mission; 12U final 0-0). INBOX (three places): no text messages; attachments only (story shares/mentions: Nate Van Bree 20 min ago in Primary, Luke Strickler new in Requests). Nothing needs a reply. No further reply from Casey.
 - Sun Nov 29 2:50 PM CT — CHECK 53: 16U FINAL Jr Canadiens 2-0 Mission (late 1st); 12U FINAL 0-0.
 - Sun Nov 29 2:57 PM CT — CHECK 54: 12U FINAL Don Mills 1-0 Jr Canadiens (2nd); 16U FINAL Jr Canadiens 2-0 Mission.
+- Sun Nov 29 3:04 PM CT — CHECK 55: 16U FINAL Jr Canadiens 3-0 Mission (2nd); 12U FINAL Don Mills 1-0 Jr Canadiens (2nd).
