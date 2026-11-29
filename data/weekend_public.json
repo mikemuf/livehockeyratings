@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 11:03 AM CT",
+ "updated": "Sun Nov 29, 11:12 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1093,7 +1093,8 @@
       "b": "Toronto Jr Canadiens",
       "sb": 2,
       "rb": 5,
-      "tb": "95.56"
+      "tb": "95.56",
+      "id": 3215138
      },
      {
       "t": "SF",
