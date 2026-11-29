@@ -1,0 +1,10 @@
+// tools/league_list.js : read a whole league's recent results from its GameSheet games page in ONE call (worked Nov 29 2026, 12:10 AM).
+// Open a NEW tab on https://gamesheetstats.com/seasons/<SEASON>/games (the list opens at NOW; older games are above), paste this, wait ~10-20 s, then read window.__lgr.
+// It scrolls UP collecting rows until it sees STOP (a date before the window you want). Start it WITHOUT await (long awaits time out at 45 s) and poll window.__lgr.
+// OMHA AAA = 15488 (rows: "Nov 28, 2026 VISITOR U15 East 3-0 HOME U15 West RINK GAME#"), Alliance = 15447, MAHA = 15477, NE Pack = 15483.
+// EHF 15008 is too big to scroll: use /seasons/15008/games?filter%5Bquery%5D=<club word> (Jr.%20Eagles, Breakers, Flames, Kings, Terriers...) and keep rows whose division says "20xx Elite".
+// A row with a clock time instead of a score has not been played. A score in the list can be a game IN PROGRESS: import a score only when the game started 2h15m or more ago, or its game page says FINAL.
+// Then: lines "U15~28~Visitor~3-0~Home~OT" into a file -> python3 tools/league_import.py FILE [--write] (U16=2011 ... U11=2016; "Barrie AAA ZONE" = Barrie Colts; GTHL: "Reps Hockey Club" = Toronto Reps, "Jr. Canadiens" = Toronto Jr Canadiens, "Toronto Young Nationals" = Toronto Nationals).
+window.__lgr=null;(async(STOP)=>{const sc=[...document.querySelectorAll('div')].find(d=>/overflow-auto|overflow-y/.test(d.className)&&d.scrollHeight>d.clientHeight+200)||document.scrollingElement;const rows=new Map();let still=0,done=false;
+for(let i=0;i<300&&still<6&&!done;i++){document.querySelectorAll('tr,div').forEach(e=>{if(e.children.length<4)return;const t=e.innerText;if(!t||t.length>280||!/^\s*[A-Z][a-z]{2} \d+, 20\d\d/.test(t))return;const s=t.replace(/\s+/g,' ').trim();rows.set(s.replace(/Watch.*$/,''),s);if(STOP.test(s))done=true});
+const b=sc.scrollTop;sc.scrollTop-=400;await new Promise(r=>setTimeout(r,220));if(sc.scrollTop===b)still++;else still=0}window.__lgr=[...rows.values()]})(window.__STOP||/Nov 25, 2026/);'started'
