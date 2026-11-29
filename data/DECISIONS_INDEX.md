@@ -1,3 +1,5 @@
+**FIRST (owner Nov 29 2026): read /home/claude/player/build/COMPANY.md (departments, intake rule, standard answers) and /home/claude/player/build/TASKS.md (the one list of open work). Every new request = name the department, follow its rule file, and if not finished this turn add a line to TASKS.md.**
+
 # DECISIONS INDEX (My Player Data). READ THE RELEVANT DEPARTMENT BEFORE PROPOSING OR CHANGING ANYTHING, and name the existing rule in the reply.
 Agreed with the owner Nov 21, 2026, 6:47 PM. One line per decision: what, when, where it lives. A new request ADJUSTS what is here; it never silently replaces it. Add a line the moment a decision is made; add a lesson the moment a mistake is found.
 Detail files: SCHEDULING.md (page and planner rules), LIVE_CHECK.md (weekend log, finals procedure, miss logs), WEEKEND_SOURCES.md (league table, search log), ROUNDUP_QUEUE.md; in /home/claude/player: build/IG_SLOT.md, IG_POSTING.md, IG_INBOX.md, IG_PLAYER_HANDLES.md, SALES.md, OWNER_CHECKLIST.md, member/NOTES.md.

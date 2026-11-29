@@ -1,3 +1,5 @@
+**FIRST (owner Nov 29 2026): read /home/claude/player/build/COMPANY.md (departments, intake rule, standard answers) and /home/claude/player/build/TASKS.md (the one list of open work). Every new request = name the department, follow its rule file, and if not finished this turn add a line to TASKS.md.**
+
 # Handoff from the live-ratings thread (Nov 18, 2026)
 
 All live-ratings work moved to the player-database thread on Nov 18. This file holds what was known here and is not already in README.md, SCHEDULING.md, WEEKEND_SOURCES.md or the weekend_*.txt runbooks.

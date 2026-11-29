@@ -1,3 +1,5 @@
+**FIRST (owner Nov 29 2026): read /home/claude/player/build/COMPANY.md (departments, intake rule, standard answers) and /home/claude/player/build/TASKS.md (the one list of open work). Every new request = name the department, follow its rule file, and if not finished this turn add a line to TASKS.md.**
+
 >>> SUN NOV 29 9:20 AM: build/weekend.js CHANGED ON MAIN BY ANOTHER CONVERSATION at the owner's word (CAN #n on the game page; locked columns = +/−, Time on ice, Power play time on ice). `git pull --rebase` before publishing; never overwrite these. Details: DECISIONS_INDEX.md last line.
 
 >>> SUNDAY NOV 29 CAPS (owner Sat 9:47 PM): 30 stories, up to 12 feed posts.
