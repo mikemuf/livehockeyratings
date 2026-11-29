@@ -258,3 +258,4 @@ The owner cleaned up Chrome at ~1:00 AM and this session's tab group was dissolv
   NEW TOOL 3:08 PM: player/build/ss_champion.py SPEC OUTDIR -> champ_YEAR_feed.png (1080x1350) + champ_YEAR_story.png. Spec: year, team, score, record, gfga, path[], players[], line. Use for each of the three champions (story at once, feed post right after; read the game's own page for overtime first; facts from ss_teamline.py).
 - Sun Nov 29 3:11 PM CT — CHECK 56: 12U FINAL Don Mills 2-0 Jr Canadiens (late 2nd, Sararas both); 16U FINAL Jr Canadiens 3-0 Mission.
 - Sun Nov 29 3:18 PM CT — CHECK 57: 12U FINAL Don Mills 3-0 Jr Canadiens (3rd, 11:30 left at the goal); 16U FINAL Jr Canadiens 3-0 Mission (no entry since ~3:00). Comments process added (4th inbox place).
+- Sun Nov 29 3:27 PM CT — CHECK 58: 12U FINAL Don Mills 4-1 Jr Canadiens (3rd, 6:15 left at the last goal); 16U FINAL Jr Canadiens 3-0 Mission. Comment reply to RJ Mattern posted ~3:25 PM from instagram.com.
