@@ -1996,6 +1996,26 @@
    "ct": "11:05 AM",
    "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
    "p": "SF"
+  },
+  "3214929": {
+   "y": "2013",
+   "k": 68,
+   "v": "Toronto Marlboros",
+   "h": "Mid-Fairfield",
+   "date": "2026-11-29",
+   "ct": "12:05 PM",
+   "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
+   "p": "SF"
+  },
+  "3214930": {
+   "y": "2013",
+   "k": 69,
+   "v": "Niagara North Stars",
+   "h": "Huron-Perth Lakers",
+   "date": "2026-11-29",
+   "ct": "12:20 PM",
+   "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+   "p": "SF"
   }
  }
 }
