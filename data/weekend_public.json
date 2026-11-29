@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 12:22 PM CT",
+ "updated": "Sun Nov 29, 12:24 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -2950,11 +2950,22 @@
     "to": "2026-11-29"
    },
    "bracket": {
-    "title": "Semifinals · Sunday",
+    "title": "Final · Sunday 3:25 PM",
     "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
     "games": [
      {
-      "t": "Semifinal · Sun 11:50 AM · Rink 1",
+      "t": "FINAL · Sun 3:25 PM · Iroquois Park",
+      "a": "Toronto Jr Canadiens",
+      "sa": 4,
+      "b": "Don Mills Flyers",
+      "sb": 3,
+      "ra": 1,
+      "ta": "95.40",
+      "rb": 5,
+      "tb": "94.20"
+     },
+     {
+      "t": "SF · Sun 11:50 AM · Rink 1",
       "a": "Toronto Jr Canadiens",
       "sa": 4,
       "b": "Little Caesars",
@@ -2966,7 +2977,7 @@
       "id": 3214845
      },
      {
-      "t": "Semifinal · Sun 12:05 PM · Rink 2",
+      "t": "SF · Sun 12:05 PM · Rink 2",
       "a": "Kitchener Jr Rangers",
       "sa": 8,
       "b": "Don Mills Flyers",
@@ -3027,11 +3038,10 @@
      }
     ],
     "seeds": [
-     "Semifinal 1 · #2 Jr Canadiens v #1 Little Caesars: the top two teams in North America, both 5-0 here. Rated 0.07 apart.",
-     "Semifinal 2 · #23 Kitchener v #5 Don Mills: Kitchener, the 8 seed, beat top seed Penguins Elite 3-2. Don Mills have allowed 5 goals in 5 games.",
-     "Little Caesars trailed Providence 2-0 in their quarterfinal, then scored six straight."
+     "Final · #1 Jr Canadiens v #5 Don Mills: both 6-0 here. Jr Canadiens have scored 34 goals in 6 games; Don Mills have allowed 6.",
+     "Semifinals: Jr Canadiens 6 Little Caesars 3 · Don Mills 4 Kitchener 1."
     ],
-    "next": "Final Sun 3:25 PM ET"
+    "next": "Final: Sunday 3:25 PM Eastern, Iroquois Park, Whitby."
    }
   },
   "2016": {
