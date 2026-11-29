@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sat Nov 28, 8:01 PM CT",
+ "updated": "Sat Nov 28, 8:02 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1893,6 +1893,58 @@
     ],
     "from": "2026-11-26",
     "to": "2026-11-29"
+   },
+   "bracket": {
+    "title": "Quarterfinals · Sunday morning",
+    "when": "Sun Nov 29 · times Eastern · win or go home · (seed) #North America rank, rating · pairings by seed under the posted rules; the event confirms each game time",
+    "games": [
+     {
+      "t": "Sun 8:45 or 9:00 AM",
+      "a": "Nor'easters",
+      "sa": 8,
+      "b": "Huron-Perth Lakers",
+      "sb": 1,
+      "ra": 16,
+      "ta": "91.27",
+      "rb": 17,
+      "tb": "91.26"
+     },
+     {
+      "t": "Sun 8:45 or 9:00 AM",
+      "a": "Toronto Jr Canadiens",
+      "sa": 7,
+      "b": "Mid-Fairfield",
+      "sb": 2,
+      "ra": 8,
+      "ta": "93.03",
+      "rb": 5,
+      "tb": "93.36"
+     },
+     {
+      "t": "Sun 8:45 or 9:00 AM",
+      "a": "Niagara North Stars",
+      "sa": 6,
+      "b": "Waterloo Wolves",
+      "sb": 3,
+      "ra": 26,
+      "ta": "90.52",
+      "rb": 13,
+      "tb": "91.77"
+     },
+     {
+      "t": "Sun 8:45 or 9:00 AM",
+      "a": "Chicago Mission",
+      "sa": 5,
+      "b": "Toronto Marlboros",
+      "sb": 4,
+      "ra": 15,
+      "ta": "91.39",
+      "rb": 4,
+      "tb": "93.98"
+     }
+    ],
+    "seeds": "Seeds 1 to 6 are the pool winners in order of points, wins, then goal share. 7 and 8 are the wild cards, and it took 7 points to get one: Toronto Jr Canadiens and the Nor'easters. Chicago Reapers and Middlesex Islanders both finished 3-1 on 6 points.",
+    "next": "Semifinals Sun 1:05 PM and 1:20 PM ET · Final Sun 4:40 PM ET"
    }
   },
   "2014": {
