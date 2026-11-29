@@ -30,7 +30,11 @@ for y,d in W['divs'].items():
                 if side=='away' and s_.get('home_only'): continue
                 if any(c in nm.lower().replace('-',' ') or c in nm.lower() for c in s_['clubs']): hits.append(s_); break
         if hits:
-            for s_ in hits: print('   OPEN NOW ->',s_['name'],'|',s_['url'])
+            import urllib.parse as _u
+            for s_ in hits:
+                w=next((c for c in s_['clubs'] if c in (g.get('b') or '').lower().replace('-',' ') or c in (g.get('b') or '').lower()),None) or next((c for c in s_['clubs'] if c in (g.get('a') or '').lower().replace('-',' ')),'')
+                u=s_['url'].split('?')[0]+('?filter%5Bquery%5D='+_u.quote(w.title()) if w and 'gamesheetstats' in s_['url'] else '')
+                print('   OPEN NOW ->',s_['name'],'|',u)
         else:
             print('   NO SOURCE ON FILE for either team -> write a Helper Desk request today and add the answer to data/team_sources.json')
         OPEN.append({'year':y,'time':g['time'],'a':g.get('a'),'b':g.get('b'),'sources':[s_['id'] for s_ in hits]})
