@@ -42,3 +42,11 @@ STILL OPEN: Western Canada U13 list for the 2014 page (list number not found yet
 
 ## WHEN TO RUN (owner, Nov 24 2026 9:00 PM): MONDAY NIGHT ONLY. Never Tuesday night: the official weekly update lands about 1 AM Wednesday and replaces it.
 The Nov 24 Tuesday run (145 games) is live but only stands until the 1:15 AM Wednesday update; nothing from it needs redoing.
+
+## Sun Nov 29 2026, 7:30-7:47 PM run (17 minutes, 13 lists, 305 team pages)
+- This week's settings: the script's defaults were changed in the tab to SINCE '2026-11-25' and days Nov 25 to 30. CHANGE THESE TWO EACH WEEK.
+- Two lists per browser batch times out the tool's reply but the lists still run; ONE list per batch (8 waits of 10 s for 30 teams, 6 for 20).
+- 278 lines: 237 ours-only (their pages not updated yet on Sunday night, normal), 41 misses. 28 added, 5 outside the ratings.
+- MISTAKE CAUGHT BY HAND: 4 lines for "Northern CT Nor'Easter (Showcase)" were the Silver Stick games we already hold under "Nor'easters" (the in-tab matcher chose the wrong one of two similar names). PREVENTION: before adding, for every addition look for a held game the same day with the same score and the same OPPONENT under any name; if found, it is a duplicate under another spelling. To build into tools/mhr_top_diff.py.
+- It also closed three open gaps: 2012 Jr Eagles 1 Minuteman 1, 2012 Hamilton 5 UCC 4, 2014 Buffalo Jr Sabres 13 Rochester 3.
+- From Nov 30 the research helper delivers this as a file (JOB 5 WEEKLY GAME CHECK, format in the helper folder); this browser run becomes the back-up.
