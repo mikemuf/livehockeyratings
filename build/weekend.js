@@ -601,7 +601,8 @@ if(typeof document!=='undefined'&&document.addEventListener)document.addEventLis
    what teams to search for, and then next week, this week, last week by date. Once I click it, then it can open." ONE BUTTON PER WEEKEND, ALL CLOSED, in every birth year.
    Inside a weekend: each tournament or showcase is its own section; every other game belongs to the plain games sections. A "Live now" block is the only thing left open.
    What the visitor opens stays open across the page's own refreshes (window.__wkOpen). Not run on team or game pages. */
-function wkTidy(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wktidy'))return;{const mk=document.createElement('span');mk.id='wktidy';mk.style.display='none';R.appendChild(mk)}
+function wkTidy(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');/* the done-mark sits on a section that is redrawn with the page, so a refresh that redraws the lists is always tidied (closed) again */
+  if(!R)return;{const g0=R.querySelector('details.wkgrp,details');if(!g0||g0.getAttribute('data-tidy'))return;g0.setAttribute('data-tidy','1')}
   const W0=(typeof WEEKEND!=='undefined'?WEEKEND:{}),MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],rng=(a,b)=>{try{const x=a.split('-'),y=b.split('-');return MN[+x[1]-1]+' '+(+x[2])+'–'+(x[1]===y[1]?'':MN[+y[1]-1]+' ')+(+y[2])}catch(e){return ''}};
   const cards=[...R.children].filter(c=>c.classList&&c.classList.contains('card'));
   const evc=cards.find(c=>c.querySelector('#sssched')||c.querySelector(':scope > details.wkgrp'));
@@ -713,7 +714,7 @@ function wkNav1(R){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;if(R.querySelec
      One big triangle per weekend (this one open), the sections inside it as smaller triangles. Live now stays on top by itself. */
   const W0=(typeof WEEKEND!=='undefined'?WEEKEND:{}),MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],rng=(a,b)=>{try{const x=a.split('-'),y=b.split('-');return MN[+x[1]-1]+' '+(+x[2])+'–'+(x[1]===y[1]?'':MN[+y[1]-1]+' ')+(+y[2])}catch(e){return ''}};
   const wkT=(W0.from&&W0.to?rng(W0.from,W0.to):'This weekend');
-  const outer=document.createElement('details'),oS=document.createElement('summary'),oI=document.createElement('div');outer.className='wkgrp';outer.id='wkthis';outer.open=true;oS.textContent=wkRng(0)||wkT;oI.className='wkin';outer.appendChild(oS);outer.appendChild(oI);
+  const outer=document.createElement('details'),oS=document.createElement('summary'),oI=document.createElement('div');outer.className='wkgrp';outer.id='wkthis';oS.textContent=wkRng(0)||wkT;oI.className='wkin';outer.appendChild(oS);outer.appendChild(oI);
   made.forEach(m=>{const k=m[0],D=m[1];m[2].remove();
     if(k==='a'){holder.appendChild(D);return}
     if(k==='y'){const S=D.querySelector('summary');S.textContent=wkRng(-1)||S.textContent.replace(/^Last weekend:\s*/i,'');D.setAttribute('data-k','y');return}
