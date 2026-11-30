@@ -77,7 +77,7 @@ function solveLite(dv,extra){
   for(let it=0;it<60;it++){const nr={};
     for(const k of keys){const x=T[k];const m=x.opp.length;if(!m){nr[k]=x.R;continue}
       const N=x.n+m;const agd=(x.agd*x.n+x.dsum)/N;const sch=(x.sch*x.n+x.opp.reduce((s,o)=>s+T[o].r,0))/N;nr[k]=agd+sch+x.adj}
-    const sh={};for(const d of LITE_DIVS){let top=-Infinity;for(const k of keys)if(T[k].dv===d)top=Math.max(top,nr[k]);sh[d]=used.some(g=>g[0]===d)?LITE_TOPS[d]-top:0}
+    const sh={};for(const d of LITE_DIVS){let top=-Infinity;for(const k of keys)if(T[k].dv===d)top=Math.max(top,nr[k]);sh[d]=(LITE_TOPS[d]>=99.9&&used.some(g=>g[0]===d))?LITE_TOPS[d]-top:0}   // PIN ONLY A FULL POOL'S 99.99 TOP (owner Nov 29 2026 7:53 PM: 'only the top teams... pinned to 99.99'). 2011 is rated inside the 16U pool (top 96.81): its top team MOVES like any other; pinning it lifted all 120 idle teams +0.24 on Nov 26-29 when it lost twice.
     for(const k of keys)T[k].r=nr[k]+sh[T[k].dv]}
   const rows=[];for(const k of keys){const x=T[k];if(x.dv!==dv)continue;const m=x.opp.length,N=x.n+m;
     const agd=m?(x.agd*x.n+x.dsum)/N:x.agd,sch=m?(x.sch*x.n+x.opp.reduce((s,o)=>s+T[o].r,0))/N:x.sch;
