@@ -5,6 +5,7 @@ that weekend's games sorted by KIND (Tournament, Showcase, League games), then b
   omha.txt / alliance.txt : AGE|day|time ET|away|home|rink        (U16=2011 ... U11=2016)
   michigan.txt            : DIVISION|day|time ET|away|home|SHOW or blank|rink
   clubs.txt               : YEAR|day|time CENTRAL|away|home|rink|region   (club home games and exhibitions, from each club's own scoreboard season)
+  research.txt            : YEAR|day|time|away|home|rink|kind|group name|tz   (research department's slate, written by script from its report)
   sarnia.txt              : date|time ET|away|home|pool|game|rink|id   (an event file; any event file with this shape works)
 League times are shown in Central (Eastern minus one hour); a tournament's games stay in the rink's own time (owner's rule)."""
 import sys, json, os, re, datetime, collections
@@ -31,6 +32,8 @@ for a, d, t, v, h, s, r in rd('michigan.txt'):
     K[MI[a]][k][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
 for y, d, t, v, h, r, region in rd('clubs.txt'):   # club home games and exhibitions read from each club's own scoreboard season; times already Central
     K[y][('Exhibition and home games', region, 'Central')][DAY[d]].append((key(t), t, nm(v), nm(h), r))
+for y, d, t, v, h, r, kind, name, tz in rd('research.txt'):   # research department's slate (parsed from its REPORT-SLATE by script); times as written for tz
+    K[y][(kind, name, tz)][DAY[d]].append((key(t), t, nm(v), nm(h), r))
 pools = collections.defaultdict(set)
 for row in rd('sarnia.txt')[1:]:
     dt, t, v, h, pool, g, rink, gid = row; d = str(int(dt[-2:]))
@@ -42,7 +45,7 @@ for y in D['divs']:
     kinds = []
     for (kind, name, tz), days in sorted(K.get(y, {}).items(), key=lambda kv: (ORDER[kv[0][0]], kv[0][1])):
         o = {'kind': kind, 'name': name, 'tz': tz, 'n': sum(len(v) for v in days.values()), 'days': [{'d': d, 'g': [list(x[1:]) for x in sorted(days[d])]} for d in DAY.values() if d in days]}
-        if kind == 'Tournament' and pools: o['pools'] = {p.replace('Pool ', ''): sorted(t) for p, t in sorted(pools.items()) if p != 'Pool ?'}
+        if name.startswith('International Silver Stick') and pools: o['pools'] = {p.replace('Pool ', ''): sorted(t) for p, t in sorted(pools.items()) if p != 'Pool ?'}
         kinds.append(o)
     D['divs'][y]['nextwk'] = {'title': 'Next weekend · Dec 3 to 6 · preview', 'note': 'Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.', 'kinds': kinds, 'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}
     print(y, [(k['kind'], k['name'], k['n']) for k in kinds])
