@@ -545,7 +545,31 @@ function renderTeamWk(S,team){ssLocal();
 
 /* Jump menu (owner, Nov 27 2026 11:32 AM: "the information is unreal, it's just too cluttered... navigation menus... take you straight to the information").
    Built from the headings already on the page, so nothing is removed and a new section gets its chip by itself. */
-function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}}
+function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}try{wkMiss()}catch(e){}}
+/* owner Nov 29 2026 8:05 PM: "add a tab that says, are we missing a game? let a user submit the time and the date of the game and the teams that are playing...
+   if it's a verifiable game, we put it in our system." A closed button under the weekend buttons. Saves through the report_game function (table game_reports,
+   player/member/report_game.sql). NOTHING a visitor sends goes on the site by itself: each report is checked against a public page first. Not on team or game pages. */
+function wkMiss(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wkmiss'))return;
+  const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),names=Object.keys((typeof RK!=='undefined'&&RK[div])||{}).sort();
+  const inp='width:100%;box-sizing:border-box;padding:10px;margin:0 0 8px;border-radius:8px;border:1px solid rgba(128,128,128,.5);font-size:16px;background:transparent;color:inherit',lb='display:block;font-size:13px;font-weight:700;margin:0 0 3px';
+  const D=document.createElement('details');D.className='wkgrp';D.id='wkmiss';D.setAttribute('data-div',div);
+  D.innerHTML=`<summary>Are we missing a game? Tell us</summary><div class="wkin"><p class="small" style="margin:0 0 10px">Send us the game and we will check it and add it. ${e2(div)} birth year.</p>
+<datalist id="wkm-teams">${names.map(n=>`<option value="${e2(n)}">`).join('')}</datalist>
+<label style="${lb}">Date of the game</label><input class="wkm-date" type="date" style="${inp}">
+<label style="${lb}">Start time <span class="small" style="font-weight:400">(if you know it)</span></label><input class="wkm-time" type="time" style="${inp}">
+<label style="${lb}">Team</label><input class="wkm-a" list="wkm-teams" autocomplete="off" placeholder="Team name" style="${inp}">
+<label style="${lb}">Opponent</label><input class="wkm-b" list="wkm-teams" autocomplete="off" placeholder="Team name" style="${inp}">
+<label style="${lb}">Final score <span class="small" style="font-weight:400">(if it has been played)</span></label><input class="wkm-score" inputmode="text" placeholder="for example 4-2" style="${inp}">
+<label style="${lb}">Where is it posted? <span class="small" style="font-weight:400">(a link helps us confirm it)</span></label><input class="wkm-where" type="url" inputmode="url" placeholder="https://" style="${inp}">
+<label style="${lb}">Your email <span class="small" style="font-weight:400">(only if you want to hear back)</span></label><input class="wkm-email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" style="${inp}">
+<button type="button" class="wkm-go" style="padding:11px 18px;border-radius:8px;border:0;background:#1652aa;color:#fff;font-weight:800;font-size:15px">Send</button><div class="wkm-msg small" style="margin-top:8px"></div></div>`;
+  const tops=[...R.children].filter(c=>c.tagName==='DETAILS'||(c.querySelector&&c.querySelector(':scope > details.wkgrp')));const last=tops[tops.length-1];if(last&&last.nextSibling)R.insertBefore(D,last.nextSibling);else R.appendChild(D)}
+if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('.wkm-go');if(!b)return;const box=b.closest('#wkmiss'),q=c=>(box.querySelector(c).value||'').trim(),msg=box.querySelector('.wkm-msg');
+  const dt=q('.wkm-date'),ta=q('.wkm-a'),tb=q('.wkm-b'),em=q('.wkm-email');if(!dt){msg.textContent='Add the date of the game.';return}if(!ta||!tb){msg.textContent='Add both teams.';return}if(em&&!/^[^@\s]+@[^@\s]+\.[A-Za-z]{2,}$/.test(em)){msg.textContent='That email does not look right.';return}
+  b.disabled=true;msg.textContent='Sending…';let dv='';try{dv=localStorage.getItem('mpd_dev')||localStorage.getItem('mpd_d')||''}catch(_){}
+  try{const SB='https://nhojjvbgmyafckejcnbj.supabase.co',K='sb_publishable_1mANzeeTvpb5YYMJ-_W5yA_N3i3cIi0';const r=await fetch(SB+'/rest/v1/rpc/report_game',{method:'POST',headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json'},body:JSON.stringify({p_yr:box.getAttribute('data-div')||'',p_date:dt,p_time:q('.wkm-time'),p_a:ta,p_b:tb,p_score:q('.wkm-score'),p_where:q('.wkm-where'),p_note:'',p_email:em,p_device:dv,p_src:'live'})});const j=await r.json();
+    if(j&&j.ok){['.wkm-a','.wkm-b','.wkm-score','.wkm-where','.wkm-time'].forEach(c=>box.querySelector(c).value='');msg.innerHTML='<b>Thank you. We will check it and add it.</b>';try{(parent.mpdLog||window.mpdLog||function(){})('report_game')}catch(_){}}
+    else msg.textContent=(j&&j.why==='limit')?'That is a lot of games for one day. Email support@myplayerdata.com with the rest.':(j&&j.why==='email')?'That email does not look right.':'Could not send that. Try again in a minute.'}catch(_){msg.textContent='Could not send that. Try again in a minute.'}b.disabled=false},true);
 /* owner Nov 29 2026 8:01 PM: "When you open the app... none of the boxes or the drop downs should be open. It should just be: what time the app was last updated,
    what teams to search for, and then next week, this week, last week by date. Once I click it, then it can open." ONE BUTTON PER WEEKEND, ALL CLOSED, in every birth year.
    Inside a weekend: each tournament or showcase is its own section; every other game belongs to the plain games sections. A "Live now" block is the only thing left open.
