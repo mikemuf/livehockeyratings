@@ -537,3 +537,44 @@
 2016|5|7:15 PM|Windsor Jr Spitfires|Markham Waxers|Liuna - Yellow, Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2016|5|7:30 PM|Peterborough Jr Petes|Waterloo Wolves|Liuna - Green, Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2016|5|7:30 PM|Hamilton Steel|Soo Jr. Greyhounds|Liuna - Red, Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2011|5|7:30 AM|Credit River Capitals|Barrie Jr Colts|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|5|4:00 PM|NOHA Black (not on LIST150 for this birth year)|Ajax-Pickering Raiders|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|5|5:30 PM|Grey-Bruce Highlanders|Quinte Red Devils (not on LIST150 for this birth year)|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|7:00 AM|Greater Kingston Jr Gaels (not on LIST150 for this birth year)|Niagara North Stars|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|7:30 AM|Markham Waxers|NOHA Red (not on LIST150 for this birth year)|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|9:30 AM|Whitby Wildcats|NOHA Black (not on LIST150 for this birth year)|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|3:00 PM|Quinte Red Devils (not on LIST150 for this birth year)|Credit River Capitals|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|5:00 PM|Barrie Jr Colts|Guelph Gryphons|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2012|5|7:15 PM|Whitby Wildcats|Central Ontario Wolves (not on LIST150 for this birth year)|Scugog (2)|League games|Ontario: OMHA|Central
+2012|6|3:00 PM|Central Ontario Wolves (not on LIST150 for this birth year)|Markham Waxers|Village (Village)|League games|Ontario: OMHA|Central
+2013|5|5:30 PM|Barrie Jr Colts|North Shore Whitecaps|Delpark Homes (1)|League games|Ontario: OMHA|Central
+2013|6|5:15 PM|Sun County Panthers|London Jr Knights|Western Fair (Chik-fil-a)|League games|Ontario: Alliance|Central
+2013|6|1:30 PM|Barrie Jr Colts|Central Ontario Wolves|Woodville/Eldon (Woodville/Eldon)|League games|Ontario: OMHA|Central
+2014|4|7:00 PM|North Central Predators|Greater Kingston Jr Gaels (not on LIST150 for this birth year)|INVISTA (MNP)|League games|Ontario: OMHA|Central
+2014|6|4:00 PM|Greater Kingston Jr Gaels (not on LIST150 for this birth year)|Markham Waxers|Angus Glen (1 - West)|League games|Ontario: OMHA|Central
+2014|6|4:15 PM|Barrie Jr Colts|Peterborough Petes|Healthy Planet (Sign-A-Field)|League games|Ontario: OMHA|Central
+2014|6|5:00 PM|Grey-Bruce Highlanders|Guelph Gryphons|WERC (1)|League games|Ontario: OMHA|Central
+2015|4|7:00 PM|Quinte Red Devils|Barrie Jr Colts|Peggy Hill (Arena 2)|League games|Ontario: OMHA|Central
+2015|5|4:30 PM|Barrie Jr Colts|Markham Waxers|Village (Village)|League games|Ontario: OMHA|Central
+2015|6|3:00 PM|York-Simcoe Express|Barrie Jr Colts|Peggy Hill (Arena 2)|League games|Ontario: OMHA|Central
+2015|6|4:45 PM|North Shore Whitecaps|Central Ontario Wolves|Lindsay Rec (2)|League games|Ontario: OMHA|Central
+2016|5|1:00 PM|Barrie Jr Colts|North Central Predators|MASK (MASK)|League games|Ontario: OMHA|Central
+2016|5|3:00 PM|Ajax-Pickering Raiders|Greater Kingston Jr Gaels (not on LIST150 for this birth year)|Cataraqui (Kinsmen)|League games|Ontario: OMHA|Central
+2016|6|11:00 AM|Barrie Jr Colts|North Shore Whitecaps|Rickard (Toyota)|League games|Ontario: OMHA|Central
+2016|6|3:00 PM|Greater Kingston Jr Gaels (not on LIST150 for this birth year)|York-Simcoe Express|St. Andrews College (St. Andrews College)|League games|Ontario: OMHA|Central
+2011|3|8:15 PM|Reps Hockey Club (first-listed)|Mississauga Rebels (second-listed)|Iceland, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|4|8:00 PM|Jr. Canadiens (first-listed)|Toronto Red Wings (second-listed)|Chesswood Arena, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|4|8:10 PM|North York Rangers (first-listed)|Toronto Marlboros (second-listed)|Etobicoke Centennial Arena, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|5|12:45 PM|Toronto Red Wings (first-listed)|North York Rangers (second-listed)|Herbert H. Carnegie Centennial Centre, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|5|1:15 PM|Toronto Young Nationals (first-listed)|Vaughan Kings (second-listed)|Westwood Arena, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|5|2:55 PM|Mississauga Rebels (first-listed)|Toronto Titans (second-listed)|Scotiabank Pond, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|6|1:45 PM|Toronto Marlboros (first-listed)|Markham Majors (second-listed)|Thornhill Community Centre, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|6|3:45 PM|Don Mills Flyers (first-listed)|Jr. Canadiens (second-listed)|Scotiabank Pond, city skipped per Claude's GTHL answer|League games|Ontario: OMHA|Central
+2011|5|2:00 PM|NOHA Red|Greater Kingston Jr Gaels|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|5|4:00 PM|NOHA Black|Ajax-Pickering Raiders|Joshua Creek (Blue)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|7:30 AM|Markham Waxers|NOHA Red|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|6|9:30 AM|Whitby Wildcats|NOHA Black|Joshua Creek (Red)|Showcase|OMHA AAA Showcase · Oakville|Central
+2011|4|2:00 PM|San Jose Jr Sharks|Sioux Falls Power|South Suburban Sports Complex, Rink 3, Highlands Ranch, CO|Tournament|Colorado event · Denver area|Mountain
+2011|4|8:10 PM|OHC|San Jose Jr Sharks|South Suburban Sports Complex, Rink 2, Highlands Ranch, CO|Tournament|Colorado event · Denver area|Mountain
+2011|5|2:15 PM|Rocky Mountain RoughRiders|San Jose Jr Sharks|Ice Centre at the Promenade, Red, Westminster, CO|Tournament|Colorado event · Denver area|Mountain
+2011|6|12:10 PM|San Jose Jr Sharks|OHA Penticton|South Suburban Sports Complex, Rink 2, Highlands Ranch, CO|Tournament|Colorado event · Denver area|Mountain

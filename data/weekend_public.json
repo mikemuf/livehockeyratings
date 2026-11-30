@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Mon Nov 30, 9:21 AM CT",
+ "updated": "Mon Nov 30, 9:23 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -943,7 +943,7 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 7,
+      "n": 9,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -981,6 +981,12 @@
           "7:15 PM",
           "Whitby Wildcats",
           "Central Ontario Wolves",
+          "Scugog (2)"
+         ],
+         [
+          "7:15 PM",
+          "Whitby Wildcats",
+          "Central Ontario Wolves",
           "Scugog"
          ]
         ]
@@ -993,6 +999,12 @@
           "Guelph Gryphons",
           "Southern Tier Admirals",
           "Meridian CC"
+         ],
+         [
+          "3:00 PM",
+          "Central Ontario Wolves",
+          "Markham Waxers",
+          "Village (Village)"
          ],
          [
           "3:00 PM",
@@ -1224,7 +1236,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   },
   "2011": {
@@ -2097,6 +2109,53 @@
     "kinds": [
      {
       "kind": "Tournament",
+      "name": "Colorado event · Denver area",
+      "tz": "Mountain",
+      "n": 4,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "2:00 PM",
+          "San Jose Jr Sharks",
+          "Sioux Falls Power",
+          "South Suburban Sports Complex, Rink 3, Highlands Ranch, CO"
+         ],
+         [
+          "8:10 PM",
+          "OHC",
+          "San Jose Jr Sharks",
+          "South Suburban Sports Complex, Rink 2, Highlands Ranch, CO"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "2:15 PM",
+          "Rocky Mountain RoughRiders",
+          "San Jose Jr Sharks",
+          "Ice Centre at the Promenade, Red, Westminster, CO"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:10 PM",
+          "San Jose Jr Sharks",
+          "OHA Penticton",
+          "South Suburban Sports Complex, Rink 2, Highlands Ranch, CO"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Tournament",
       "name": "USHL American Cup · Rochester, New York",
       "tz": "Eastern",
       "n": 32,
@@ -2521,6 +2580,96 @@
       ]
      },
      {
+      "kind": "Showcase",
+      "name": "OMHA AAA Showcase · Oakville",
+      "tz": "Central",
+      "n": 12,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:30 AM",
+          "Credit River Capitals",
+          "Barrie Colts",
+          "Joshua Creek (Red)"
+         ],
+         [
+          "2:00 PM",
+          "NOHA Red",
+          "Greater Kingston Jr Gaels",
+          "Joshua Creek (Blue)"
+         ],
+         [
+          "4:00 PM",
+          "NOHA Black",
+          "Ajax Pickering Raiders",
+          "Joshua Creek (Blue)"
+         ],
+         [
+          "4:00 PM",
+          "NOHA Black (not on LIST150 for this birth year)",
+          "Ajax Pickering Raiders",
+          "Joshua Creek (Blue)"
+         ],
+         [
+          "5:30 PM",
+          "Grey Bruce Highlanders",
+          "Quinte Red Devils",
+          "Joshua Creek (Red)"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "7:00 AM",
+          "Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+          "Niagara North Stars",
+          "Joshua Creek (Blue)"
+         ],
+         [
+          "7:30 AM",
+          "Markham Waxers",
+          "NOHA Red",
+          "Joshua Creek (Red)"
+         ],
+         [
+          "7:30 AM",
+          "Markham Waxers",
+          "NOHA Red (not on LIST150 for this birth year)",
+          "Joshua Creek (Red)"
+         ],
+         [
+          "9:30 AM",
+          "Whitby Wildcats",
+          "NOHA Black",
+          "Joshua Creek (Red)"
+         ],
+         [
+          "9:30 AM",
+          "Whitby Wildcats",
+          "NOHA Black (not on LIST150 for this birth year)",
+          "Joshua Creek (Red)"
+         ],
+         [
+          "3:00 PM",
+          "Quinte Red Devils",
+          "Credit River Capitals",
+          "Joshua Creek (Blue)"
+         ],
+         [
+          "5:00 PM",
+          "Barrie Colts",
+          "Guelph Gryphons",
+          "Joshua Creek (Blue)"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "League games",
       "name": "Atlantic league",
       "tz": "Central",
@@ -2692,7 +2841,7 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 1,
+      "n": 9,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -2702,6 +2851,69 @@
           "Oakville Rangers",
           "Burlington Eagles",
           "Appleby"
+         ],
+         [
+          "8:15 PM",
+          "Reps Hockey Club (first-listed)",
+          "Mississauga Rebels",
+          "Iceland, city skipped per Claude's GTHL answer"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:00 PM",
+          "Jr Canadiens (first-listed)",
+          "Toronto Red Wings",
+          "Chesswood Arena, city skipped per Claude's GTHL answer"
+         ],
+         [
+          "8:10 PM",
+          "North York Rangers",
+          "Toronto Marlboros",
+          "Etobicoke Centennial Arena, city skipped per Claude's GTHL answer"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:45 PM",
+          "Toronto Red Wings",
+          "North York Rangers",
+          "Herbert H. Carnegie Centennial Centre, city skipped per Claude's GTHL answer"
+         ],
+         [
+          "1:15 PM",
+          "Toronto Young Nationals (first-listed)",
+          "Vaughan Kings",
+          "Westwood Arena, city skipped per Claude's GTHL answer"
+         ],
+         [
+          "2:55 PM",
+          "Mississauga Rebels",
+          "Toronto Titans",
+          "Scotiabank Pond, city skipped per Claude's GTHL answer"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "1:45 PM",
+          "Toronto Marlboros",
+          "Markham Majors",
+          "Thornhill Community Centre, city skipped per Claude's GTHL answer"
+         ],
+         [
+          "3:45 PM",
+          "Don Mills Flyers",
+          "Jr Canadiens (second-listed)",
+          "Scotiabank Pond, city skipped per Claude's GTHL answer"
          ]
         ]
        }
@@ -2944,7 +3156,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   },
   "2013": {
@@ -4510,7 +4722,7 @@
       "kind": "League games",
       "name": "Ontario: Alliance",
       "tz": "Central",
-      "n": 5,
+      "n": 6,
       "days": [
        {
         "d": "Sat Dec 5",
@@ -4549,6 +4761,12 @@
           "Elgin Middlesex Canucks",
           "Huron-Perth Lakers",
           "Zurich"
+         ],
+         [
+          "5:15 PM",
+          "Sun County Panthers",
+          "London Jr Knights",
+          "Western Fair (Chik-fil-a)"
          ]
         ]
        }
@@ -4558,7 +4776,7 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 11,
+      "n": 13,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -4607,6 +4825,12 @@
           "5:30 PM",
           "Barrie Colts",
           "North Shore Whitecaps",
+          "Delpark Homes (1)"
+         ],
+         [
+          "5:30 PM",
+          "Barrie Colts",
+          "North Shore Whitecaps",
           "Delpark Homes"
          ]
         ]
@@ -4619,6 +4843,12 @@
           "Markham Waxers",
           "Quinte Red Devils",
           "Quinte S & WC"
+         ],
+         [
+          "1:30 PM",
+          "Barrie Colts",
+          "Central Ontario Wolves",
+          "Woodville/Eldon (Woodville/Eldon)"
          ],
          [
           "1:30 PM",
@@ -4780,7 +5010,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   },
   "2014": {
@@ -5745,11 +5975,17 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 7,
+      "n": 11,
       "days": [
        {
         "d": "Fri Dec 4",
         "g": [
+         [
+          "7:00 PM",
+          "North Central Predators",
+          "Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+          "INVISTA (MNP)"
+         ],
          [
           "7:00 PM",
           "North Central Predators",
@@ -5798,9 +6034,27 @@
          ],
          [
           "4:00 PM",
+          "Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+          "Markham Waxers",
+          "Angus Glen (1 - West)"
+         ],
+         [
+          "4:15 PM",
+          "Barrie Colts",
+          "Peterborough Jr Petes",
+          "Healthy Planet (Sign-A-Field)"
+         ],
+         [
+          "4:00 PM",
           "Kingston Jr Gaels",
           "Markham Waxers",
           "Angus Glen"
+         ],
+         [
+          "5:00 PM",
+          "Grey Bruce Highlanders",
+          "Guelph Gryphons",
+          "WERC (1)"
          ]
         ]
        }
@@ -5943,7 +6197,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   },
   "2015": {
@@ -7428,11 +7682,17 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 10,
+      "n": 14,
       "days": [
        {
         "d": "Fri Dec 4",
         "g": [
+         [
+          "7:00 PM",
+          "Quinte Red Devils",
+          "Barrie Colts",
+          "Peggy Hill (Arena 2)"
+         ],
          [
           "7:00 PM",
           "Quinte Red Devils",
@@ -7461,6 +7721,12 @@
           "Whitby Wildcats",
           "York Simcoe Express",
           "St. Andrews College"
+         ],
+         [
+          "4:30 PM",
+          "Barrie Colts",
+          "Markham Waxers",
+          "Village (Village)"
          ],
          [
           "4:00 PM",
@@ -7495,7 +7761,19 @@
           "3:00 PM",
           "York Simcoe Express",
           "Barrie Colts",
+          "Peggy Hill (Arena 2)"
+         ],
+         [
+          "3:00 PM",
+          "York Simcoe Express",
+          "Barrie Colts",
           "Peggy Hill"
+         ],
+         [
+          "4:45 PM",
+          "North Shore Whitecaps",
+          "Central Ontario Wolves",
+          "Lindsay Rec (2)"
          ],
          [
           "4:00 PM",
@@ -7702,7 +7980,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   },
   "2016": {
@@ -8817,7 +9095,7 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 9,
+      "n": 13,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -8834,6 +9112,12 @@
         "d": "Sat Dec 5",
         "g": [
          [
+          "1:00 PM",
+          "Barrie Colts",
+          "North Central Predators",
+          "MASK (MASK)"
+         ],
+         [
           "12:30 PM",
           "Guelph Gryphons",
           "Southern Tier Admirals",
@@ -8844,6 +9128,12 @@
           "Barrie Colts",
           "North Central Predators",
           "MASK"
+         ],
+         [
+          "3:00 PM",
+          "Ajax Pickering Raiders",
+          "Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+          "Cataraqui (Kinsmen)"
          ],
          [
           "3:00 PM",
@@ -8866,6 +9156,12 @@
           "11:00 AM",
           "Barrie Colts",
           "North Shore Whitecaps",
+          "Rickard (Toyota)"
+         ],
+         [
+          "11:00 AM",
+          "Barrie Colts",
+          "North Shore Whitecaps",
           "Rickard"
          ],
          [
@@ -8873,6 +9169,12 @@
           "Ajax Pickering Raiders",
           "North Central Predators",
           "MASK"
+         ],
+         [
+          "3:00 PM",
+          "Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+          "York Simcoe Express",
+          "St. Andrews College (St. Andrews College)"
          ],
          [
           "3:00 PM",
@@ -9109,7 +9411,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 22:45"
+    "built": "2026-11-30 09:23"
    }
   }
  },
