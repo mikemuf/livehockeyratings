@@ -550,7 +550,7 @@ function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catc
    if it's a verifiable game, we put it in our system." A closed button under the weekend buttons. Saves through the report_game function (table game_reports,
    player/member/report_game.sql). NOTHING a visitor sends goes on the site by itself: each report is checked against a public page first. Not on team or game pages. */
 function wkMiss(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wkmiss'))return;
-  const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),names=Object.keys((typeof RK!=='undefined'&&RK[div])||{}).sort();
+  const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),names=(()=>{try{return solve(div).rows.filter(x=>x.mhr).map(x=>x.t).sort()}catch(e){return []}})();
   const inp='width:100%;box-sizing:border-box;padding:10px;margin:0 0 8px;border-radius:8px;border:1px solid rgba(128,128,128,.5);font-size:16px;background:transparent;color:inherit',lb='display:block;font-size:13px;font-weight:700;margin:0 0 3px';
   const D=document.createElement('details');D.className='wkgrp';D.id='wkmiss';D.setAttribute('data-div',div);
   D.innerHTML=`<summary>Missing a game? Add it to the schedule</summary><div class="wkin"><p class="small" style="margin:0 0 10px">Is a game not on a team's schedule here? Send it and we will check it and add it. A game that has been played can include the final score. ${e2(div)} birth year.</p>
@@ -597,13 +597,15 @@ function wkTidy(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document
    Same triangle style as the event sections. Not shown on team or game pages. Next step (Dec 1): every past weekend becomes one button the same way. */
 function wkNext(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wknext'))return;
   const N=((typeof WEEKEND!=='undefined'&&WEEKEND.divs[div])||{}).nextwk;if(!N||!N.kinds||!N.kinds.length)return;
-  const e2=x=>String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),tl=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(128,128,128,.5);text-underline-offset:3px">${e2(t)}</a>`,known=new Set(Object.keys((typeof RK!=='undefined'&&RK[div])||{}));
-  const nmk=t=>known.size&&known.has(t)?tl(t):e2(t);
+  const e2=x=>String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),tl=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(128,128,128,.5);text-underline-offset:3px">${e2(t)}</a>`,_S=(()=>{try{return solve(div)}catch(e){return {rows:[]}}})(),_rk={},_rt={};
+  _S.rows.filter(x=>x.mhr).forEach((x,i)=>{_rk[x.t]=i+1});_S.rows.forEach(x=>{_rt[x.t]=x.r});
+  /* owner Nov 29 2026 8:25 PM: the schedule rows had no rank or rating. Every team that is in the ratings shows #rank, a link to its page, and its rating. */
+  const nmk=t=>_rt[t]===undefined?e2(t):`${_rk[t]?'<span class="small"><b>#'+_rk[t]+'</b></span> ':''}${tl(t)} <span class="small">(${(+_rt[t]).toFixed(2)})</span>`;
   const D=document.createElement('details');D.className='wkgrp';D.id='wknext';const S=document.createElement('summary');S.textContent=N.title;D.appendChild(S);const I=document.createElement('div');I.className='wkin';D.appendChild(I);
   let h=`<p class="small" style="margin:0 0 8px">${e2(N.note||'')}</p>`;
   N.kinds.forEach(k=>{h+=`<details class="wksub"><summary>${e2(k.kind)} · ${e2(k.name)} <span class="small">· ${k.n} game${k.n===1?'':'s'}</span></summary><p class="small" style="margin:4px 0 6px">Times ${e2(k.tz)}.</p>`;
     if(k.pools)h+=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:8px 20px;margin:0 0 8px">`+Object.keys(k.pools).map(p=>`<div><b>Pool ${e2(p)}</b><div class="small">${k.pools[p].map(e2).join(' · ')}</div></div>`).join('')+'</div>';
-    k.days.forEach(d=>{h+=`<div class="wkd">${e2(d.d)}</div>`+d.g.map(g=>`<div style="padding:6px 0;border-bottom:1px solid rgba(128,128,128,.22)"><span class="small num" style="display:inline-block;min-width:68px">${e2(g[0])}</span> ${e2(g[1])} <span class="small">at</span> <b>${e2(g[2])}</b>${g[3]?`<div class="small" style="margin-left:72px">${e2(g[3])}</div>`:''}</div>`).join('')});
+    k.days.forEach(d=>{h+=`<div class="wkd">${e2(d.d)}</div>`+d.g.map(g=>`<div style="padding:6px 0;border-bottom:1px solid rgba(128,128,128,.22)"><span class="small num" style="display:inline-block;min-width:68px">${e2(g[0])}</span> ${nmk(g[1])} <span class="small">at</span> ${nmk(g[2])}${g[3]?`<div class="small" style="margin-left:72px">${e2(g[3])}</div>`:''}</div>`).join('')});
     h+='</details>'});
   I.innerHTML=h;const first=R.querySelector('details.wkgrp');if(first)first.parentNode.insertBefore(D,first);else{const c=R.querySelector('.card');if(c)c.parentNode.insertBefore(D,c);else R.insertBefore(D,R.firstChild)}}
 function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelectorAll||!document.createElement)return;
