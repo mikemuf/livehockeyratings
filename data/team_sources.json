@@ -295,5 +295,36 @@
   "as_of": "2026-11-29 5:11 PM",
   "note": "Grok found NO public scoreboard for these; a browser read is still to try (T1EHL scores page, HPHL, WNYAHL scores app, AYHL): Buffalo Jr Sabres, Rochester Saints, Palmyra, Bishop Kearney, Chicago Fury (sign-in wall), Team Illinois, Chicago Mission, Chicago Reapers, Windy City Storm, Mid-Fairfield, Nor'easters, Pittsburgh Penguins Elite, Pittsburgh Vengeance, Cleveland Barons, Florida Surf, Syracuse Nationals, Milwaukee Jr Admirals"
  },
- "club_accounts_note": "CLUB SCOREBOARD ACCOUNTS (owner Nov 29 6:22 PM: 'Mission has its own account, Reapers has its own account... I'm sure other teams have their own'). Every club that scores its own home games has a season here. KNOWN: Chicago Mission 15464, Chicago Reapers 15356, Windy City Storm 15759, St Louis AAA Blues 15475, Ohio Blue Jackets 15647, Shattuck 15659, Cleveland Barons 15596 (and 15033 showcase series), Jr Flyers 16136, Michigan league 15477 + Michigan exhibition 15346, Team Illinois showcase 16444. TO FIND (search each club name at gamesheetinc.com/stats, one at a time, and add a row): Team Illinois regular season, Chicago Fury, Pittsburgh Penguins Elite, Pittsburgh Vengeance, Mid-Fairfield, Buffalo Jr Sabres, Rochester, Syracuse, Bishop Kearney, Mount St Charles, Florida Surf, Dallas Stars Elite, Colorado, Minnesota clubs, LA Jr Kings, Anaheim, Nashville, Indiana Elite, Chicago Phantoms, Milwaukee Jr Admirals, Madison Capitols (season exists), New Jersey and Long Island clubs. READ a season's coming games: open /seasons/ID/games, scroll DOWN, keep rows dated in the wanted days (reader saved in WEEKEND_SOURCES.md, Nov 29)."
+ "club_accounts_note": "CLUB SCOREBOARD ACCOUNTS (owner Nov 29 6:22 PM: 'Mission has its own account, Reapers has its own account... I'm sure other teams have their own'). Every club that scores its own home games has a season here. KNOWN: Chicago Mission 15464, Chicago Reapers 15356, Windy City Storm 15759, St Louis AAA Blues 15475, Ohio Blue Jackets 15647, Shattuck 15659, Cleveland Barons 15596 (and 15033 showcase series), Jr Flyers 16136, Michigan league 15477 + Michigan exhibition 15346, Team Illinois showcase 16444. TO FIND (search each club name at gamesheetinc.com/stats, one at a time, and add a row): Team Illinois regular season, Chicago Fury, Pittsburgh Penguins Elite, Pittsburgh Vengeance, Mid-Fairfield, Buffalo Jr Sabres, Rochester, Syracuse, Bishop Kearney, Mount St Charles, Florida Surf, Dallas Stars Elite, Colorado, Minnesota clubs, LA Jr Kings, Anaheim, Nashville, Indiana Elite, Chicago Phantoms, Milwaukee Jr Admirals, Madison Capitols (season exists), New Jersey and Long Island clubs. READ a season's coming games: open /seasons/ID/games, scroll DOWN, keep rows dated in the wanted days (reader saved in WEEKEND_SOURCES.md, Nov 29).",
+ "research_1129_1845": {
+  "note": "Score pages handed over by research Nov 29 6:45 PM (REPORT-SLATE-2026-12-03-1845). Mission games in it matched Claude's own read 9 of 9.",
+  "rows": [
+   "GTHL (Toronto) | <https://www.agilex.ca/SSP/schedules.aspx?event=187> (the schedule frame inside <https://gthlcanada.com/schedule/>) | all GTHL AAA U11-U16 teams | all league games",
+   "HEO Minor AA | <https://heominoraa.ca/Schedule/?Month=12&Year=2026> | Ottawa-area U11-U16 AA teams | all league games",
+   "AYHL | <https://atlantichockey.org/schedule/> (game pages atlantichockey.org/games/{id}/preview/) | AYHL teams 2011-2016 | all league games",
+   "T1EHL | <https://gamesheetstats.com/seasons/16077> | 12U and 13O teams | showcase games",
+   "NE Pack | <https://gamesheetstats.com/seasons/15483> | 13O-18U member clubs | league games (none Dec 3-6)",
+   "USHL American Cup | <https://gamesheetstats.com/seasons/16635> | event teams | all event games",
+   "Florida Premier Invite | <https://gamesheetstats.com/seasons/16750> | event teams | all event games",
+   "Dayton Silver Stick Qualifier | <https://gamesheetstats.com/seasons/16996> | event teams | all event games",
+   "CSDHL (Chicago) | <https://gamesheetstats.com/seasons/15220> | CSDHL teams | all league games",
+   "PHLNE | <https://gamesheetstats.com/seasons/15279> | New England teams | all league games",
+   "Chicago Mission | <https://gamesheetstats.com/seasons/15464> | Mission teams | games the club entered (home and exhibition). The club website still embeds an old season (4209).",
+   "Pittsburgh Penguins Elite | <https://gamesheetstats.com/seasons/15065> and <https://www.pittsburghpenguinselite.com/schedule/print/team_instance/10544190?schedule_type=index&subseason=961529> (13O) | Pens Elite teams | club-entered games",
+   "CarShield AAA | <https://gamesheetstats.com/seasons/15215> | club teams | club-entered games",
+   "Team Illinois | <https://gamesheetstats.com/seasons/15296> | club teams | club-entered games",
+   "Indiana Elite 10U | <https://gamesheetstats.com/seasons/15301> | 10U | club-entered games",
+   "Reapers Hockey Club | <https://gamesheetstats.com/seasons/15356> | club teams | club-entered games",
+   "Chicago Phantoms AAA | <https://gamesheetstats.com/seasons/15418> | club teams | club-entered games",
+   "Ohio AAA Blue Jackets | <https://gamesheetstats.com/seasons/15647> | club teams | club-entered games",
+   "Madison Capitols | <https://gamesheetstats.com/seasons/15650> | club teams | club-entered games",
+   "Elite Hockey Academy | <https://gamesheetstats.com/seasons/16355> | club teams | club-entered games",
+   "NYSAHA Tier I | <https://gamesheetstats.com/seasons/15387> | New York teams | league games",
+   "Tier I (Colorado) | <https://gamesheetstats.com/seasons/15508> | Colorado AAA teams | league games",
+   "RMHF | <https://gamesheetstats.com/seasons/15250> | Colorado AA teams | league games",
+   "PAHL | <https://gamesheetstats.com/seasons/15887> | Pittsburgh-area AA/A teams | league games",
+   "EJEPL | <https://gamesheetstats.com/seasons/15109> | NJ/NY teams | league games",
+   "Utica Comets Cup | <https://gamesheetstats.com/seasons/16627> | event teams | all event games"
+  ]
+ }
 }
