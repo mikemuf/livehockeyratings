@@ -70,7 +70,7 @@ for y in D['divs']:
         o = {'kind': kind, 'name': name, 'tz': tz, 'n': sum(len(v) for v in days.values()), 'days': [{'d': d, 'g': [list(x[1:]) for x in sorted(days[d])]} for d in DAY.values() if d in days]}
         if name.startswith('International Silver Stick') and pools: o['pools'] = {p.replace('Pool ', ''): sorted(t) for p, t in sorted(pools.items()) if p != 'Pool ?'}
         kinds.append(o)
-    D['divs'][y]['nextwk'] = {'title': 'Next weekend · Dec 3 to 6 · preview', 'note': 'Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.', 'kinds': kinds, 'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}
+    D['divs'][y]['nextwk'] = {'title': 'Dec 3–6 · preview', 'note': 'Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.', 'kinds': kinds, 'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}
     print(y, [(k['kind'], k['name'], k['n']) for k in kinds])
 json.dump(D, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(UNM, open('data/nextwk_unmatched.json', 'w'), indent=1, ensure_ascii=False); print('UNMATCHED team names:', {y: len(v) for y, v in UNM.items()}, '-> data/nextwk_unmatched.json')
