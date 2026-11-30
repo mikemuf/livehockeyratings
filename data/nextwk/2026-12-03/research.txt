@@ -578,3 +578,6 @@
 2011|4|8:10 PM|OHC|San Jose Jr Sharks|South Suburban Sports Complex, Rink 2, Highlands Ranch, CO|Tournament|Colorado event · Denver area|Mountain
 2011|5|2:15 PM|Rocky Mountain RoughRiders|San Jose Jr Sharks|Ice Centre at the Promenade, Red, Westminster, CO|Tournament|Colorado event · Denver area|Mountain
 2011|6|12:10 PM|San Jose Jr Sharks|OHA Penticton|South Suburban Sports Complex, Rink 2, Highlands Ranch, CO|Tournament|Colorado event · Denver area|Mountain
+2011|4|8:30 AM|Rocky Mountain RoughRiders|Anaheim Jr Ducks|Ice Centre at the Promenade, Westminster, CO|Tournament|Colorado event · Denver area|Mountain
+2011|4|3:40 PM|Rocky Mountain RoughRiders|Dallas Stars Elite|Family Sports Center, Centennial, CO|Tournament|Colorado event · Denver area|Mountain
+2011|5|7:25 PM|Rocky Mountain RoughRiders|Phoenix Jr Coyotes|Family Sports Center, Centennial, CO|Tournament|Colorado event · Denver area|Mountain
