@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Sun Nov 29, 8:20 PM CT",
+ "updated": "Sun Nov 29, 8:22 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -358,6 +358,300 @@
           "Navy Youth Hockey",
           "Florida Surf",
           "Clearwater - Pro"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 46,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:15 AM",
+          "The Hill Academy",
+          "Syracuse Nationals",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Sun County Panthers",
+          "North Central Predators",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "9:30 AM",
+          "Waterloo Wolves",
+          "Hamilton Steel",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Credit River Capitals",
+          "Kitchener Jr Rangers",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Sarnia-Lambton Jr Sting",
+          "Buffalo Regals",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "10:45 AM",
+          "West Seneca Wings (14U AA)",
+          "Cambridge Hawks",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "Kuper Academy",
+          "Windsor Jr Spitfires",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "North Bay Trappers",
+          "Grey Bruce Highlanders",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "12:00 PM",
+          "Quinte Red Devils",
+          "London Jr Knights",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Hamilton Steel",
+          "Thunder Bay Kings",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "2:45 PM",
+          "Buffalo Regals",
+          "Ottawa Jr 67's",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "2:45 PM",
+          "Kitchener Jr Rangers",
+          "Sudbury Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "3:00 PM",
+          "Syracuse Nationals",
+          "Waterloo Wolves",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "North Central Predators",
+          "Toronto Young Nationals",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "4:15 PM",
+          "Windsor Jr Spitfires",
+          "Pittsburgh Predators",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "5:15 PM",
+          "Cambridge Hawks",
+          "Credit River Capitals",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "5:15 PM",
+          "Grey Bruce Highlanders",
+          "Sarnia-Lambton Jr Sting",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "5:30 PM",
+          "London Jr Knights",
+          "Kuper Academy",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Thunder Bay Kings",
+          "The Hill Academy",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Timmins Jr Rock",
+          "Sun County Panthers",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "7:15 PM",
+          "Sudbury Wolves",
+          "West Seneca Wings (14U AA)",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "8:15 PM",
+          "Ottawa Jr 67's",
+          "North Bay Trappers",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "8:30 PM",
+          "Pittsburgh Predators",
+          "Quinte Red Devils",
+          "Chedoke-Green, Hamilton, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:00 AM",
+          "Buffalo Regals",
+          "Grey Bruce Highlanders",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "8:15 AM",
+          "Kitchener Jr Rangers",
+          "Cambridge Hawks",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Sarnia-Lambton Jr Sting",
+          "North Bay Trappers",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "9:30 AM",
+          "Credit River Capitals",
+          "West Seneca Wings (14U AA)",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Amherst Knights",
+          "North Central Predators",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "10:30 AM",
+          "Windsor Jr Spitfires",
+          "London Jr Knights",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "10:45 AM",
+          "Kuper Academy",
+          "Quinte Red Devils",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "The Hill Academy",
+          "Waterloo Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "Toronto Young Nationals",
+          "Sun County Panthers",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "12:00 PM",
+          "Syracuse Nationals",
+          "Hamilton Steel",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "1:30 PM",
+          "Grey Bruce Highlanders",
+          "Ottawa Jr 67's",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "2:45 PM",
+          "North Bay Trappers",
+          "Buffalo Regals",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "3:00 PM",
+          "West Seneca Wings (14U AA)",
+          "Kitchener Jr Rangers",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "London Jr Knights",
+          "Pittsburgh Predators",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "North Central Predators",
+          "Timmins Jr Rock",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "4:15 PM",
+          "Thunder Bay Kings",
+          "Syracuse Nationals",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "5:15 PM",
+          "Quinte Red Devils",
+          "Windsor Jr Spitfires",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "5:15 PM",
+          "Sun County Panthers",
+          "Amherst Knights",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "5:30 PM",
+          "Hamilton Steel",
+          "The Hill Academy",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Ottawa Jr 67's",
+          "Sarnia-Lambton Jr Sting",
+          "Morgan Firestone-1, Ancaster, ON"
+         ],
+         [
+          "7:15 PM",
+          "Sudbury Wolves",
+          "Credit River Capitals",
+          "Chedoke-Green, Hamilton, ON"
+         ],
+         [
+          "8:15 PM",
+          "Pittsburgh Predators",
+          "Kuper Academy",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "8:30 PM",
+          "Waterloo Wolves",
+          "Thunder Bay Kings",
+          "Chedoke-Green, Hamilton, ON"
          ]
         ]
        }
@@ -930,7 +1224,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   },
   "2011": {
@@ -2377,6 +2671,25 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: North",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:30 PM",
+          "Sudbury Wolves",
+          "North Bay Trappers",
+          "WFCU Place - Redpath (city not shown on page)"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
       "n": 1,
@@ -2631,7 +2944,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   },
   "2013": {
@@ -3492,6 +3805,180 @@
     "kinds": [
      {
       "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 26,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "9:15 AM",
+          "Buffalo Regals (Elliott)",
+          "Cambridge Hawks",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "9:30 AM",
+          "Halton Hurricanes",
+          "North Central Predators",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "9:45 AM",
+          "Guelph Gryphons",
+          "Brantford 99ers",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "10:00 AM",
+          "Hamilton Steel",
+          "North Bay Trappers",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Southern Tier Admirals",
+          "Kingston Jr Gaels",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "10:45 AM",
+          "Kuper Academy",
+          "Oakville Rangers",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "3:15 PM",
+          "North Central Predators",
+          "Buffalo Regals (Elliott)",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "3:30 PM",
+          "Cambridge Hawks",
+          "Hamilton Steel",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "North Bay Trappers",
+          "Halton Hurricanes",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "4:15 PM",
+          "North York Rangers",
+          "Guelph Gryphons",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "4:30 PM",
+          "Kingston Jr Gaels",
+          "Kuper Academy",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "4:45 PM",
+          "Brantford 99ers",
+          "Southern Tier Admirals",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "9:00 PM",
+          "Oakville Rangers",
+          "North York Rangers",
+          "Liuna - Red, Hamilton, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:15 AM",
+          "Southern Tier Admirals",
+          "Kuper Academy",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Cambridge Hawks",
+          "North Bay Trappers",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "9:45 AM",
+          "Brantford 99ers",
+          "North York Rangers",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "10:00 AM",
+          "Hamilton Steel",
+          "North Central Predators",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Oakville Rangers",
+          "Kingston Jr Gaels",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "10:45 AM",
+          "Halton Hurricanes",
+          "Buffalo Regals (Elliott)",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "3:15 PM",
+          "Guelph Gryphons",
+          "Kingston Jr Gaels",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "3:30 PM",
+          "North York Rangers",
+          "Southern Tier Admirals",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "Oakville Rangers",
+          "Brantford 99ers",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "4:15 PM",
+          "North Central Predators",
+          "North Bay Trappers",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "4:30 PM",
+          "Cambridge Hawks",
+          "Halton Hurricanes",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "4:45 PM",
+          "Buffalo Regals (Elliott)",
+          "Hamilton Steel",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "9:00 PM",
+          "Kuper Academy",
+          "Guelph Gryphons",
+          "Liuna - Red, Hamilton, ON"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Tournament",
       "name": "USHL American Cup · Rochester, New York",
       "tz": "Eastern",
       "n": 12,
@@ -4293,7 +4780,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   },
   "2014": {
@@ -4482,6 +4969,258 @@
           "Florida Alliance",
           "Music City Marauders",
           "Clearwater - Lightning"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 39,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:00 AM",
+          "Chatham Kent Cyclones",
+          "York Simcoe Express",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "8:00 AM",
+          "London Jr Knights",
+          "Halton Hurricanes",
+          "Bill Friday Arena, Hamilton, ON"
+         ],
+         [
+          "8:00 AM",
+          "Waterloo Wolves",
+          "Kuper Academy M13 D1",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "8:15 AM",
+          "Oakland Jr Grizzlies",
+          "Kitchener Jr Rangers",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Ajax Pickering Raiders",
+          "Toronto Young Nationals",
+          "Bill Friday Arena, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Oakville Rangers",
+          "Central Ontario Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Credit River Capitals",
+          "Brantford 99ers",
+          "Bill Friday Arena, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "Cambridge Hawks",
+          "Markham Majors",
+          "Bill Friday Arena, Hamilton, ON"
+         ],
+         [
+          "1:30 PM",
+          "Kuper Academy M13 D1",
+          "Buffalo Regals (Rainey)",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Halton Hurricanes",
+          "North Bay Trappers",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "2:00 PM",
+          "Kitchener Jr Rangers",
+          "Chatham Kent Cyclones",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "2:15 PM",
+          "York Simcoe Express",
+          "Hamilton Steel",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "3:00 PM",
+          "Toronto Young Nationals",
+          "London Jr Knights",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "4:00 PM",
+          "Central Ontario Wolves",
+          "Waterloo Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "4:15 PM",
+          "Brantford 99ers",
+          "Upper Canada Cyclones",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "5:30 PM",
+          "Markham Majors",
+          "Credit River Capitals",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "7:15 PM",
+          "North Bay Trappers",
+          "Ajax Pickering Raiders",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "8:15 PM",
+          "Buffalo Regals (Rainey)",
+          "Oakville Rangers",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "8:30 PM",
+          "Upper Canada Cyclones",
+          "Cambridge Hawks",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "8:45 PM",
+          "Hamilton Steel",
+          "Oakland Jr Grizzlies",
+          "Liuna - Green, Hamilton, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:00 AM",
+          "Central Ontario Wolves",
+          "Kuper Academy M13 D1",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "8:15 AM",
+          "Brantford 99ers",
+          "Markham Majors",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "8:30 AM",
+          "Kitchener Jr Rangers",
+          "York Simcoe Express",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "8:45 AM",
+          "Chatham Kent Cyclones",
+          "Hamilton Steel",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Oakville Rangers",
+          "Waterloo Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "9:30 AM",
+          "Credit River Capitals",
+          "Cambridge Hawks",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "10:45 AM",
+          "Toronto Young Nationals",
+          "Halton Hurricanes",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "12:00 PM",
+          "Ajax Pickering Raiders",
+          "London Jr Knights",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "1:30 PM",
+          "Buffalo Regals (Rainey)",
+          "Central Ontario Wolves",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Markham Majors",
+          "Upper Canada Cyclones",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "2:45 PM",
+          "Hamilton Steel",
+          "Kitchener Jr Rangers",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "2:45 PM",
+          "Kuper Academy M13 D1",
+          "Oakville Rangers",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "3:00 PM",
+          "York Simcoe Express",
+          "Oakland Jr Grizzlies",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "4:15 PM",
+          "Halton Hurricanes",
+          "Ajax Pickering Raiders",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "5:30 PM",
+          "Cambridge Hawks",
+          "Brantford 99ers",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "7:00 PM",
+          "Waterloo Wolves",
+          "Buffalo Regals (Rainey)",
+          "Chedoke-Red, Hamilton, ON"
+         ],
+         [
+          "7:15 PM",
+          "Upper Canada Cyclones",
+          "Credit River Capitals",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "8:30 PM",
+          "London Jr Knights",
+          "North Bay Trappers",
+          "Morgan Firestone-2, Ancaster, ON"
+         ],
+         [
+          "8:45 PM",
+          "Oakland Jr Grizzlies",
+          "Chatham Kent Cyclones",
+          "Liuna - Green, Hamilton, ON"
          ]
         ]
        }
@@ -5204,7 +5943,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   },
   "2015": {
@@ -6166,6 +6905,204 @@
       ]
      },
      {
+      "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 30,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:30 AM",
+          "Ajax Pickering Raiders",
+          "Southern Tier Admirals",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "8:45 AM",
+          "Soo Jr Greyhounds",
+          "Hamilton Steel",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Markham Majors",
+          "Niagara North Stars",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "10:45 AM",
+          "Brantford 99ers",
+          "Credit River Capitals",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "11:45 AM",
+          "Mississauga Senators",
+          "Guelph Gryphons",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "12:00 PM",
+          "West Seneca Wings (Gold) 11U AA",
+          "Sarnia-Lambton Jr Sting",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "2:45 PM",
+          "Hamilton Steel",
+          "Connecticut Jr Rangers",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "3:00 PM",
+          "Southern Tier Admirals",
+          "Soo Jr Greyhounds",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "Niagara North Stars",
+          "Saints Hockey Club",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "4:15 PM",
+          "Guelph Gryphons",
+          "Kingston Jr Gaels",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "5:15 PM",
+          "Credit River Capitals",
+          "Markham Majors",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "5:30 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Mississauga Senators",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "8:15 PM",
+          "Saints Hockey Club",
+          "Brantford 99ers",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "8:30 PM",
+          "Connecticut Jr Rangers",
+          "Ajax Pickering Raiders",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "8:30 PM",
+          "Kingston Jr Gaels",
+          "West Seneca Wings (Gold) 11U AA",
+          "Dofasco-West, Stoney Creek, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:00 AM",
+          "Soo Jr Greyhounds",
+          "Connecticut Jr Rangers",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "9:20 AM",
+          "Hamilton Steel",
+          "Ajax Pickering Raiders",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "10:30 AM",
+          "Markham Majors",
+          "Brantford 99ers",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "10:45 AM",
+          "Credit River Capitals",
+          "Saints Hockey Club",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "11:45 AM",
+          "Mississauga Senators",
+          "Kingston Jr Gaels",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "12:00 PM",
+          "Guelph Gryphons",
+          "West Seneca Wings (Gold) 11U AA",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "2:00 PM",
+          "Connecticut Jr Rangers",
+          "Southern Tier Admirals",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "2:15 PM",
+          "Ajax Pickering Raiders",
+          "Soo Jr Greyhounds",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "4:00 PM",
+          "Brantford 99ers",
+          "Niagara North Stars",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "4:15 PM",
+          "Kingston Jr Gaels",
+          "Sarnia-Lambton Jr Sting",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "5:15 PM",
+          "Saints Hockey Club",
+          "Markham Majors",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "5:30 PM",
+          "West Seneca Wings (Gold) 11U AA",
+          "Mississauga Senators",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "8:15 PM",
+          "Niagara North Stars",
+          "Credit River Capitals",
+          "Dofasco-East, Stoney Creek, ON"
+         ],
+         [
+          "8:30 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Guelph Gryphons",
+          "Dofasco-West, Stoney Creek, ON"
+         ],
+         [
+          "8:30 PM",
+          "Southern Tier Admirals",
+          "Hamilton Steel",
+          "Liuna - Yellow, Hamilton, ON"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "League games",
       "name": "Atlantic league",
       "tz": "Central",
@@ -6765,7 +7702,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   },
   "2016": {
@@ -7013,6 +7950,216 @@
           "Boston Junior Eagles",
           "Tampa Jr Bulls",
           "Tampa Bay Skating Academy South Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 32,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "11:00 AM",
+          "Amherst Knights",
+          "Markham Waxers",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "11:15 AM",
+          "Hamilton Steel",
+          "Waterloo Wolves",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "Peterborough Jr Petes",
+          "Soo Jr Greyhounds",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "12:00 PM",
+          "Windsor Jr Spitfires",
+          "Pittsburgh Penguins Elite (Laschon)",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "12:15 PM",
+          "Cambridge Hawks",
+          "Saints Hockey Club",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "12:30 PM",
+          "Halton Hurricanes",
+          "Huron-Perth Lakers",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "1:30 PM",
+          "Central Ontario Wolves",
+          "Quinte Red Devils",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Buffalo Regals (Lines)",
+          "Nepean Raiders AA",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "5:45 PM",
+          "Pittsburgh Penguins Elite (Laschon)",
+          "Hamilton Steel",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "6:00 PM",
+          "Waterloo Wolves",
+          "Windsor Jr Spitfires",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "6:15 PM",
+          "Soo Jr Greyhounds",
+          "Amherst Knights",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "6:30 PM",
+          "Markham Waxers",
+          "Peterborough Jr Petes",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Quinte Red Devils",
+          "Cambridge Hawks",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "7:15 PM",
+          "Saints Hockey Club",
+          "Central Ontario Wolves",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "7:30 PM",
+          "Nepean Raiders AA",
+          "Halton Hurricanes",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "7:45 PM",
+          "Huron-Perth Lakers",
+          "Buffalo Regals (Lines)",
+          "Liuna - Red, Hamilton, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:00 AM",
+          "Cambridge Hawks",
+          "Nepean Raiders AA",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "11:15 AM",
+          "Halton Hurricanes",
+          "Quinte Red Devils",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "11:45 AM",
+          "Buffalo Regals (Lines)",
+          "Saints Hockey Club",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "12:00 PM",
+          "Central Ontario Wolves",
+          "Huron-Perth Lakers",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "12:15 PM",
+          "Pittsburgh Penguins Elite (Laschon)",
+          "Peterborough Jr Petes",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "12:30 PM",
+          "Soo Jr Greyhounds",
+          "Windsor Jr Spitfires",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "1:30 PM",
+          "Waterloo Wolves",
+          "Amherst Knights",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Markham Waxers",
+          "Hamilton Steel",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "5:45 PM",
+          "Nepean Raiders AA",
+          "Central Ontario Wolves",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "6:00 PM",
+          "Huron-Perth Lakers",
+          "Cambridge Hawks",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "6:15 PM",
+          "Quinte Red Devils",
+          "Buffalo Regals (Lines)",
+          "Liuna - Green, Hamilton, ON"
+         ],
+         [
+          "6:15 PM",
+          "Saints Hockey Club",
+          "Halton Hurricanes",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Amherst Knights",
+          "Pittsburgh Penguins Elite (Laschon)",
+          "Liuna - Blue, Hamilton, ON"
+         ],
+         [
+          "7:15 PM",
+          "Windsor Jr Spitfires",
+          "Markham Waxers",
+          "Liuna - Yellow, Hamilton, ON"
+         ],
+         [
+          "7:30 PM",
+          "Hamilton Steel",
+          "Soo Jr Greyhounds",
+          "Liuna - Red, Hamilton, ON"
+         ],
+         [
+          "7:30 PM",
+          "Peterborough Jr Petes",
+          "Waterloo Wolves",
+          "Liuna - Green, Hamilton, ON"
          ]
         ]
        }
@@ -7962,7 +9109,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 19:00"
+    "built": "2026-11-29 20:22"
    }
   }
  },
