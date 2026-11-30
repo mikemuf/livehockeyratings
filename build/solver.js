@@ -63,6 +63,8 @@ function solveFull(dv,extra){
 // and every newer game is folded in with MHR's formula: AGD and schedule are running averages over all games,
 // rating = AGD + schedule + the team's published adjustment. Iterated so opponents' new ratings feed back in.
 const LITE_DIVS=Object.keys(LITE);
+// NO_RANK (owner Nov 30 2026 1:28 AM: 'take those two teams out of the ratings if you don't have their records'): teams whose full season record we do not hold are not given a rank. Their games still count for their opponents. Put a team back by deleting its line once its record is on file.
+const NO_RANK=new Set(['2014|Kuper Academy M13 D1','2014|South Fraser Alliance U13 AA']);
 // the top team of the first anchored division keeps its published rating (99.99 in a full pool; lower for 15U, which MHR rates inside the 16U pool)
 // each anchored division is its own MHR pool (2011 inside 16U, 2016 = 10U): its top team keeps its published rating
 const LITE_TOPS=Object.fromEntries(LITE_DIVS.map(d=>[d,Math.max(...Object.values(LITE[d]).map(a=>a[0]))]));
@@ -86,7 +88,7 @@ function solveLite(dv,extra){
     for(const k of keys)T[k].r=nr[k]+sh[T[k].dv]}
   const rows=[];for(const k of keys){const x=T[k];if(x.dv!==dv)continue;const m=x.opp.length,N=x.n+m;
     const agd=m?(x.agd*x.n+x.dsum)/N:x.agd,sch=m?(x.sch*x.n+x.opp.reduce((s,o)=>s+T[o].r,0))/N:x.sch;
-    rows.push({t:x.t,r:(LITE_TOPS[x.dv]>=99.9?Math.min(x.r,LITE_TOPS[x.dv]):x.r),rec:[x.w,x.l,x.ti],agd,sched:sch,gp:N,mhr:true,adj:x.r-(agd+sch)})}
+    rows.push({t:x.t,r:(LITE_TOPS[x.dv]>=99.9?Math.min(x.r,LITE_TOPS[x.dv]):x.r),rec:[x.w,x.l,x.ti],agd,sched:sch,gp:N,mhr:!NO_RANK.has(x.dv+'|'+x.t),adj:x.r-(agd+sch)})}
   rows.sort((a,b)=>b.r-a.r);
   const byName=Object.fromEntries(rows.map(x=>[x.t,x]));
   for(const k of keys){const x=T[k];if(x.dv!==dv&&!byName[x.t]&&x.opp.length)byName[x.t]={t:x.t,r:x.r,rec:[x.w,x.l,x.ti],agd:x.agd,sched:x.sch,gp:x.n+x.opp.length,mhr:true,adj:0,other:true}}
