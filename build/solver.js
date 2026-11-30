@@ -40,7 +40,9 @@ function solvePool(extra,pool){
   /* ANCHOR BETWEEN WEDNESDAYS (owner Nov 30 2026 12:16 AM, replaces 'pin the top team'): the FIELD is held still. The shift is chosen so the median move of the teams that have not played since the last official update is zero; the top team floats, and no rating is shown above the pool's published top (99.99). WHY: with the top team pinned, its own results slid every other team (2012 +0.02, 2014 and 2015 -0.05 on Nov 26-29) and a ranking slide showed a whole column of minus. Wednesday's update re-anchors to the official numbers as before. */
   if(n&&live){const vals=Object.values(M);if(vals.length){const top=Math.max(...vals);const pl=new Set();for(const g of G)if(g[1]>MHR_THROUGH){pl.add(g[2]);pl.add(g[4])}
     const dv=[];for(let i=0;i<n;i++)if(teams[i] in M&&!pl.has(teams[i]))dv.push(r[i]-M[teams[i]]);dv.sort((a,b)=>a-b);
-    const sh=dv.length?-(dv.length%2?dv[(dv.length-1)/2]:(dv[dv.length/2-1]+dv[dv.length/2])/2):0;for(let i=0;i<n;i++){r[i]+=sh;if(top>=99.9&&teams[i] in M&&r[i]>top)r[i]=top}}}
+    /* which anchor: if the published top team has NOT played since the update it cannot have moved, so it keeps its number (Shattuck St Mary's 2012 on Nov 30: idle, stays 99.99); if it HAS played, the idle field is held still instead. */
+    let ti=-1;for(let i=0;i<n;i++)if(teams[i] in M&&(ti<0||M[teams[i]]>M[teams[ti]]))ti=i;
+    const sh=(ti>=0&&!pl.has(teams[ti]))?top-r[ti]:(dv.length?-(dv.length%2?dv[(dv.length-1)/2]:(dv[dv.length/2-1]+dv[dv.length/2])/2):0);for(let i=0;i<n;i++){r[i]+=sh;if(top>=99.9&&teams[i] in M&&r[i]>top)r[i]=top}}}
   const sched=r.map((_,i)=>opp[i].reduce((s,j)=>s+r[j],0)/gp[i]);
   const v={teams,ix,r,rec,agd,sched,gp,M,G,GB,ncomp:cur.ncomp,base};_c.k=key;_c.v=v;return v;
 }
