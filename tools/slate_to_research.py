@@ -16,13 +16,14 @@ for fn in ('research.txt','omha.txt','alliance.txt'):
 add=[];skip=0;bad=[]
 for rp in sys.argv[1:-1]:
     for l in open(rp):
-        if not re.match(r'^\* 2026-12-0[3-6] \|',l):continue
-        f=[x.strip() for x in l[2:].split('|')]
+        if not re.match(r'^\* (20\d\d \| )?2026-12-0[3-6] \|',l):continue
+        f=[x.strip() for x in l[2:].split('|')];yr=None
+        if re.match(r'^20\d\d$',f[0]): yr=f[0];f=f[1:]   # Nov 30 2:00 PM report onward: the line starts with the birth year
         day=str(int(f[0][-2:]));tm=re.match(r'(\d{1,2}:\d\d [AP]M)',f[1]);rest=' | '.join(f[5:])
         a=re.sub(r'\s*\[.*?\]','',f[2]).replace('NAME UNCONFIRMED','').strip();b=re.sub(r'\s*\[.*?\]','',f[3]).replace('NAME UNCONFIRMED','').strip()
         m=re.search(r'\bU(1[1-6])\b|Under (1[1-6])|U(1[1-6])[A-Z-]',rest)
-        if not tm or not m:bad.append(l[:120]);continue
-        y=AGE[m.group(1) or m.group(2) or m.group(3)]
+        if not tm or not (m or yr):bad.append(l[:120]);continue
+        y=yr or AGE[m.group(1) or m.group(2) or m.group(3)]
         sc='-SC' in rest
         grp='OMHA AAA Showcase · Oakville' if sc else ('Ontario: Alliance' if 'ALLIANCE' in rest.upper() else 'Ontario: Ottawa area' if 'HEO' in rest.upper() else 'Ontario: OMHA')
         k=(y,day,frozenset((n(a),n(b))))
