@@ -1,0 +1,997 @@
+{
+"_about": "Season-schedule status per team from the research department (JOB 4). Built from REPORT-SCHEDULES-2026-11-30-0227 STATUS INDEX; rebuild from the newest report. schedule = where the season schedule is, club = club site, scores = where scores show.",
+"teams": {
+"2011|Pittsburgh Penguins Elite": {
+"n": 1,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/39918/",
+"club": "https://www.pittsburghpenguinselite.com/",
+"scores": "Silver Stick page"
+},
+"2011|Vaughan Kings": {
+"n": 2,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://www.agilex.ca/SSP/schedules.aspx?event=187",
+"club": "https://www.vaughankings.com/",
+"scores": "GTHL Agilex page"
+},
+"2011|Bishop Kearney Selects": {
+"n": 3,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/40001/",
+"club": "NOT FOUND",
+"scores": "NE Pack GameSheet"
+},
+"2011|Mount St Charles Hockey Academy": {
+"n": 4,
+"status": "DONE",
+"checked": "2026-11-26",
+"schedule": "https://mountsaintcharles.org/teams/u15-academy-26/",
+"club": "https://mountsaintcharles.org/",
+"scores": "https://mountsaintcharles.org/teams/u15-academy-26/"
+},
+"2011|Toronto Jr Canadiens": {
+"n": 5,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://www.agilex.ca/SSP/schedules.aspx?event=187",
+"club": "NOT FOUND",
+"scores": "GTHL Agilex page; Silver Stick page"
+},
+"2011|Shattuck St Mary's": {
+"n": 6,
+"status": "DONE",
+"checked": "2026-11-26",
+"schedule": "https://www.s-sm.org/athletics/hockey-center-of-excellence/boys-15o-hockey",
+"club": "https://www.s-sm.org/",
+"scores": "https://www.s-sm.org/athletics/hockey-center-of-excellence/boys-15o-hockey"
+},
+"2011|Toronto Marlboros": {
+"n": 7,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://www.agilex.ca/SSP/schedules.aspx?event=187",
+"club": "NOT FOUND",
+"scores": "GTHL Agilex page; Silver Stick page"
+},
+"2011|Halton Hurricanes": {
+"n": 8,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "this run: https://omha-aaa.net/Groups/1219/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; prior: https://haltonhurricanes.ca/Teams/1165/Schedule/",
+"club": "https://haltonhurricanes.ca/",
+"scores": "https://haltonhurricanes.ca/Teams/1165/"
+},
+"2011|Chicago Reapers": {
+"n": 9,
+"status": "DONE",
+"checked": "2026-11-26",
+"schedule": "https://www.reapershockey.org/schedule/team_instance/10547873?subseason=961709",
+"club": "https://www.reapershockey.org/",
+"scores": "https://www.reapershockey.org/schedule/team_instance/10547873?subseason=961709"
+},
+"2011|Hamilton Steel": {
+"n": 10,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "this run: https://omha-aaa.net/Groups/1219/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; prior: https://hamiltonsteelhockeyclub.com/Teams/1294/Schedule/",
+"club": "https://hamiltonsteelhockeyclub.com/",
+"scores": "https://hamiltonsteelhockeyclub.com/Teams/1294/Schedule/ and https://omha-aaa.net/Schedule/"
+},
+"2011|Little Caesars": {
+"n": 11,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/39937/",
+"club": "NOT FOUND",
+"scores": "Silver Stick page; league page not opened"
+},
+"2011|Oakland Jr Grizzlies": {
+"n": 12,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "Club page https://www.oaklandjuniorgrizzlies.org/u15aaaschedule loads but the schedule box is EMPTY to this reader: PAGE UNREADABLE. Read instead: https://silverstick.org/Tournaments/32303/Teams/40007/ and https://www.compuwarehockey.org/game/show/45922265?subseason=960519",
+"club": "https://www.oaklandjuniorgrizzlies.org/",
+"scores": "Compuware game page; Silver Stick page"
+},
+"2011|Chicago Mission": {
+"n": 13,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "Club schedules page https://chicagomission.com/mission-schedules/ shows only contact text: PAGE UNREADABLE. Read instead: https://silverstick.org/Tournaments/32303/Teams/40048/ and https://www.nepackhockey.com/schedules",
+"club": "https://chicagomission.com/",
+"scores": "NE Pack GameSheet"
+},
+"2011|Woodbridge Wolfpack": {
+"n": 14,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "Club page https://www.woodbridgewolfpack.com/season_management_season_page/tab_schedule?page_node_id=9096988 shows only the menu",
+"club": "https://www.woodbridgewolfpack.com/",
+"scores": "https://hockeystatscentral.com/team/thf-2026-27/15u/woodbridge-wolfpack-pure-15u-premier"
+},
+"2011|Mississauga Rebels": {
+"n": 15,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://www.agilex.ca/SSP/schedules.aspx?event=187",
+"club": "https://www.mississaugarebels.com/",
+"scores": "GTHL Agilex page; Silver Stick page"
+},
+"2011|York Simcoe Express": {
+"n": 16,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "this run: https://omha-aaa.net/Groups/1219/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; prior: https://ysehockey.com/Teams/1222/Schedule/",
+"club": "https://ysehockey.com/",
+"scores": "https://ysehockey.com/Teams/1222/Schedule/"
+},
+"2011|Waterloo Wolves": {
+"n": 17,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "this run: https://alliancehockey.com/Groups/2728/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; prior: https://waterloominorhockey.com/Teams/6245/Schedule/",
+"club": "https://waterloominorhockey.com/",
+"scores": "https://waterloominorhockey.com/Teams/6245/Schedule/"
+},
+"2011|Toronto Nationals": {
+"n": 18,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://www.agilex.ca/SSP/schedules.aspx?event=187",
+"club": "NOT FOUND",
+"scores": "GTHL Agilex page; Silver Stick page"
+},
+"2011|Masters Academy": {
+"n": 19,
+"status": "PARTIAL",
+"checked": "2026-11-26",
+"schedule": "https://hockeystatscentral.com/team/thf-2026-27/15u/masters-academy-15u",
+"club": "NOT FOUND",
+"scores": "https://hockeystatscentral.com/team/thf-2026-27/15u/masters-academy-15u"
+},
+"2011|Central Ontario Wolves": {
+"n": 20,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "this run: https://omha-aaa.net/Groups/1219/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; prior: https://cowha.com/Teams/1307/Schedule/",
+"club": "https://cowha.com/",
+"scores": "https://cowha.com/Teams/1307/Schedule/"
+},
+"2011|Middlesex Islanders East (Prep)": {
+"n": 21,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://islandershockeyclub.com/teams/u15/",
+"club": "https://islandershockeyclub.com/",
+"scores": "UNKNOWN"
+},
+"2011|St Louis Blues": {
+"n": 22,
+"status": "DONE",
+"checked": "2026-11-27",
+"schedule": "https://www.stlaaablues.com/team/232242/games",
+"club": "https://www.stlaaablues.com/",
+"scores": "https://www.stlaaablues.com/team/232242/games"
+},
+"2011|North Shore Whitecaps": {
+"n": 23,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://whitecapsaaahockey.com/Teams/1055/Schedule/ and https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "https://whitecapsaaahockey.com/",
+"scores": "OMHA schedule page; Silver Stick page"
+},
+"2011|Peterborough Jr Petes": {
+"n": 24,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "https://peterboroughminorpetes.ca/",
+"scores": "OMHA schedule page"
+},
+"2011|Philadelphia Jr Flyers": {
+"n": 25,
+"status": "DONE",
+"checked": "2026-11-27",
+"schedule": "https://www.jrflyers.org/schedule/team_instance/10514449?subseason=960316",
+"club": "https://www.jrflyers.org/",
+"scores": "same SportsEngine schedule page"
+},
+"2011|Pittsburgh Vengeance": {
+"n": 26,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/40056/ (club TeamSnap schedule PAGE UNREADABLE)",
+"club": "https://vengeancehockey.teamsnapsites.com/",
+"scores": "Silver Stick page"
+},
+"2011|Boston Jr Eagles": {
+"n": 27,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-27",
+"schedule": "https://bostonjunioreagles.com/team/97633/program/19508/schedule?navigationTeamID=28104",
+"club": "https://bostonjunioreagles.com/",
+"scores": "UNKNOWN"
+},
+"2011|Palmyra Black Knights": {
+"n": 28,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/39957/",
+"club": "https://www.palmyrablackknights.org/",
+"scores": "Silver Stick page"
+},
+"2011|Ottawa Jr 67's": {
+"n": 29,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://heoaaaleague.ca/Rounds/33325/2026-2027_Under_16_Regular_Season/",
+"club": "http://ottawajr67s.ca/ (U16 page HTTP 500)",
+"scores": "HEO Under 16 page; Silver Stick page"
+},
+"2011|Seacoast Performance Academy": {
+"n": 30,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-27",
+"schedule": "https://seacoastperformanceacademy.sportngin.com/page/show/9582040-spa15o",
+"club": "https://seacoastperformanceacademy.com/hockey/",
+"scores": "UNKNOWN"
+},
+"2011|Elgin Middlesex Canucks": {
+"n": 31,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://elgin-middlesexcanucks.ca/Teams/1197/Schedule/ and https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "https://elgin-middlesexcanucks.ca/",
+"scores": "Alliance schedule page; Silver Stick page"
+},
+"2011|Mississauga Senators": {
+"n": 32,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://silverstick.org/Tournaments/32303/Teams/39910/ (GTHL Agilex invalid this run)",
+"club": "https://www.mississaugasenators.com/",
+"scores": "Silver Stick page"
+},
+"2011|Ottawa Myers Automotive": {
+"n": 33,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://heoaaaleague.ca/Rounds/33325/2026-2027_Under_16_Regular_Season/",
+"club": "https://www.myersaaa.ca/",
+"scores": "HEO Under 16 page; Silver Stick page"
+},
+"2011|Team Wisconsin": {
+"n": 34,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://www.teamwisconsin.net/schedule/team_instance/10454299?subseason=958078",
+"club": "https://www.teamwisconsin.net/",
+"scores": "same SportsEngine schedule page"
+},
+"2011|Notre Dame Hockey Academy": {
+"n": 35,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-27",
+"schedule": "https://www.ndhockeyacademy.com/schedule-1",
+"club": "https://www.ndhockeyacademy.com/",
+"scores": "UNKNOWN"
+},
+"2011|North York Rangers": {
+"n": 36,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://www.northyorkrangers.org/teams/1999404-NYR-U16-ice-hockey-team-website (GTHL Agilex invalid this run)",
+"club": "https://www.northyorkrangers.org/",
+"scores": "UNKNOWN this run"
+},
+"2011|London Jr Knights": {
+"n": 37,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://londonjuniorknights.com/Teams/3317/Schedule/ and https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "https://londonjuniorknights.com/",
+"scores": "club U16 schedule page; Alliance schedule page"
+},
+"2011|Kingston Jr Gaels": {
+"n": 38,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026 and https://silverstick.org/Tournaments/32303/Teams/40187/",
+"club": "https://greaterkingstonhockey.com/",
+"scores": "OMHA schedule page; Silver Stick page"
+},
+"2011|Buffalo Jr Sabres": {
+"n": 39,
+"status": "PARTIAL",
+"checked": "2026-11-27",
+"schedule": "https://www.buffalojuniorsabres.com/ (LeagueApps calendar PAGE UNREADABLE)",
+"club": "https://www.buffalojuniorsabres.com/",
+"scores": "UNKNOWN"
+},
+"2011|North Jersey Avalanche": {
+"n": 40,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-27",
+"schedule": "https://www.icehousenj.com/avalanche-teams",
+"club": "https://www.icehousenj.com/avalanche-teams",
+"scores": "UNKNOWN"
+},
+"2011|Victory Honda": {
+"n": 41,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-28",
+"schedule": "https://victoryhondahockey.com/schedule/",
+"club": "https://victoryhondahockey.com/",
+"scores": "UNKNOWN"
+},
+"2011|Cape Cod Whalers": {
+"n": 42,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-28",
+"schedule": "https://www.capecodwhalers.com/page/show/5171273-schedule",
+"club": "https://capecodwhalers.com/",
+"scores": "UNKNOWN"
+},
+"2011|HB Detroit": {
+"n": 43,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-28",
+"schedule": "https://www.hbdetroit.com/15u",
+"club": "https://www.hbdetroit.com/",
+"scores": "UNKNOWN"
+},
+"2011|Ottawa Valley Titans": {
+"n": 44,
+"status": "DONE",
+"checked": "2026-11-28",
+"schedule": "https://heoaaaleague.ca/Leagues/1024/Schedule/",
+"club": "https://www.ottawavalleytitans.ca/",
+"scores": "HEO league scoreboard https://heoaaaleague.ca/Groups/1068/"
+},
+"2011|Northeast Generals": {
+"n": 45,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-28",
+"schedule": "https://northeastgenerals.leagueapps.com/clubteams/4879414/schedule",
+"club": "https://northeastgenerals.com/",
+"scores": "UNKNOWN"
+},
+"2011|New Jersey Rockets (Premier)": {
+"n": 46,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://www.rocketshockeyclub.com/team/232980/games",
+"club": "https://www.rocketshockeyclub.com/",
+"scores": "https://www.rocketshockeyclub.com/team/232980/games"
+},
+"2011|Neponset Valley River Rats": {
+"n": 47,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-29",
+"schedule": "https://neponsetvalleyriverrats.com/teams/15o-tier-1 and https://neponsetvalleyriverrats.leagueapps.com/clubteams/4223896/schedule",
+"club": "https://neponsetvalleyriverrats.com/",
+"scores": "UNKNOWN"
+},
+"2011|Indiana Elite": {
+"n": 48,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://www.indianastatehockey.com/ie and IE_Season_Guide_26-27.pdf; T1EHL 15O GameSheet https://gamesheetstats.com/seasons/16077/games?configuration=773&filter[division]=87459",
+"club": "https://www.indianastatehockey.com/ie",
+"scores": "T1EHL GameSheet (no games posted from 2026-11-29 forward)"
+},
+"2011|Mid-Fairfield Hockey Club (National)": {
+"n": 49,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://www.midfairfieldhockey.com/team/53545/games",
+"club": "https://www.midfairfieldhockey.com/",
+"scores": "https://www.midfairfieldhockey.com/team/53545/games"
+},
+"2011|Okanagan Hockey Colorado": {
+"n": 50,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://www.okanagancolorado.hockey/team/143261/games",
+"club": "https://www.okanagancolorado.hockey/",
+"scores": "https://www.okanagancolorado.hockey/team/143261/games"
+},
+"2011|Omaha Mastery": {
+"n": 51,
+"status": "NO SCHEDULE POSTED",
+"checked": "2026-11-29",
+"schedule": "https://www.omahaaaahockeyclub.com/2025-202615u (2025-26 page only); T1EHL 15O GameSheet (no remaining games)",
+"club": "https://www.omahaaaahockeyclub.com/",
+"scores": "T1EHL GameSheet (no games posted from 2026-11-29 forward)"
+},
+"2011|Southern Tier Admirals": {
+"n": 52,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "https://southerntieradmirals.ca/",
+"scores": "OMHA schedule page"
+},
+"2011|MN Blue Ox": {
+"n": 53,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-29",
+"schedule": "https://www.minnesotahockey.org/schedule/team_instance/10562468?subseason=962556",
+"club": "https://www.minnesotahockey.org/",
+"scores": "UNKNOWN (schedule page awaiting games)"
+},
+"2011|Sioux Falls Power": {
+"n": 54,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://siouxfallspower.com/15o/ (captcha, unread); T1EHL 15O GameSheet https://gamesheetstats.com/seasons/16077/games?configuration=773&filter[division]=87459",
+"club": "https://siouxfallspower.com/",
+"scores": "T1EHL GameSheet (no games posted from 2026-11-29 forward)"
+},
+"2011|Milwaukee Jr Admirals": {
+"n": 55,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://www.milwaukeejradmirals.com/schedule/team_instance/10521624?subseason=960769",
+"club": "https://www.milwaukeejradmirals.com/",
+"scores": "same SportsEngine schedule page"
+},
+"2011|Upper Canada Cyclones": {
+"n": 56,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://heoaaaleague.ca/Leagues/1024/Schedule/",
+"club": "https://www.uccaaa.com/",
+"scores": "HEO league scoreboard https://heoaaaleague.ca/Groups/1068/"
+},
+"2011|Soo Jr Greyhounds": {
+"n": 57,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://saultmajorhockey.ca/Teams/2192/Schedule/?Month=12&Year=2026",
+"club": "https://saultmajorhockey.ca/",
+"scores": "same club schedule pages"
+},
+"2011|Fox Motors": {
+"n": 58,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://foxmotorshockey.leagueapps.com/clubteams/4945172/schedule (unread); T1EHL 15O GameSheet https://gamesheetstats.com/seasons/16077/games?configuration=773&filter[division]=87459",
+"club": "https://foxmotorshockey.com/",
+"scores": "T1EHL GameSheet (no games posted from 2026-11-29 forward)"
+},
+"2011|Markham Waxers": {
+"n": 59,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026 ; https://waxers.com/Teams/3101/Schedule/",
+"club": "https://waxers.com/",
+"scores": "OMHA schedule page; club team schedule page"
+},
+"2011|Windsor Jr Spitfires": {
+"n": 60,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "https://windsoraaazone.net/",
+"scores": "ALLIANCE schedule page"
+},
+"2011|Oakville Rangers": {
+"n": 61,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026 ; https://oakvillerangers.ca/Teams/8526/Schedule/",
+"club": "https://oakvillerangers.ca/",
+"scores": "OMHA schedule page; club team schedule page"
+},
+"2011|Eastern Ontario Wild": {
+"n": 62,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://heoaaaleague.ca/Leagues/1024/Schedule/",
+"club": "https://wildaaa.ca/ (HTTP 403 this run)",
+"scores": "HEO league scoreboard https://heoaaaleague.ca/Groups/1068/"
+},
+"2011|Chatham-Kent Cyclones": {
+"n": 63,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Schedule/?Month=12&Year=2026 ; https://chathamkentcyclones.ca/Schedule/",
+"club": "https://chathamkentcyclones.ca/",
+"scores": "ALLIANCE schedule page; club schedule page"
+},
+"2011|Burlington Eagles": {
+"n": 64,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "https://burlingtoneagles.com/",
+"scores": "OMHA schedule page"
+},
+"2011|CarShield": {
+"n": 65,
+"status": "DONE",
+"checked": "2026-11-29",
+"schedule": "https://www.carshieldaaahockey.com/team/67499/games",
+"club": "https://www.carshieldaaahockey.com/",
+"scores": "same club games page"
+},
+"2016|Little Caesars": {
+"n": 1,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/41187/",
+"club": "NOT FOUND this run (2011 index also had no club website)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114183/)"
+},
+"2016|Whitby Wildcats": {
+"n": 2,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/41116/ ; https://omha-aaa.net/Groups/1214/Schedule/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages; OMHA U11 game pages (example https://omha-aaa.net/Groups/1214/Games/2380295/)"
+},
+"2016|Buffalo Jr Sabres": {
+"n": 3,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40383/",
+"club": "https://www.buffalojuniorsabres.com/",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114189/)"
+},
+"2016|Toronto Marlboros": {
+"n": 4,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40368/",
+"club": "NOT FOUND (same as 2011 STATUS INDEX)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114186/)"
+},
+"2016|Toronto Jr Canadiens": {
+"n": 5,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42387/",
+"club": "NOT FOUND (same as 2011 STATUS INDEX)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114188/)"
+},
+"2016|Vaughan Kings": {
+"n": 7,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40376/",
+"club": "https://www.vaughankings.com/",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114189/)"
+},
+"2016|Team Illinois": {
+"n": 8,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40419/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114187/)"
+},
+"2016|Florida Surf": {
+"n": 11,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40526/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114206/)"
+},
+"2016|Elgin Middlesex Canucks": {
+"n": 12,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40377/ ; https://alliancehockey.com/Groups/2713/Schedule/",
+"club": "https://elgin-middlesexcanucks.ca/",
+"scores": "Silver Stick game pages; ALLIANCE U11 AAA game pages (example https://alliancehockey.com/Groups/2713/Games/2373709/)"
+},
+"2016|Chicago Fury": {
+"n": 17,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40560/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114186/)"
+},
+"2016|Toronto Nationals": {
+"n": 18,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40427/",
+"club": "NOT FOUND (same as 2011 STATUS INDEX)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114190/)"
+},
+"2016|HB Detroit": {
+"n": 19,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42431/",
+"club": "https://www.hbdetroit.com/ (HTTP 403, page title Checking Your Request, this run)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114190/)"
+},
+"2016|Kitchener Jr Rangers": {
+"n": 22,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42503/ ; https://alliancehockey.com/Groups/2713/Schedule/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages; ALLIANCE U11 AAA game pages (example https://alliancehockey.com/Groups/2713/Games/2373655/)"
+},
+"2016|London Jr Knights": {
+"n": 25,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42284/ ; https://alliancehockey.com/Groups/2713/Schedule/",
+"club": "https://londonjuniorknights.com/",
+"scores": "Silver Stick game pages; ALLIANCE U11 AAA game pages (example https://alliancehockey.com/Groups/2713/Games/2373709/)"
+},
+"2016|Oakville Rangers": {
+"n": 27,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42087/ ; https://omha-aaa.net/Groups/1214/Schedule/",
+"club": "https://oakvillerangers.ca/",
+"scores": "Silver Stick game pages; OMHA U11 game pages (example https://omha-aaa.net/Groups/1214/Games/2386437/)"
+},
+"2016|Niagara North Stars": {
+"n": 28,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40422/ ; https://omha-aaa.net/Groups/1214/Schedule/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages; OMHA U11 game pages (example https://omha-aaa.net/Groups/1214/Games/2386437/)"
+},
+"2016|Biggby Coffee": {
+"n": 36,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42505/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114196/)"
+},
+"2016|Toronto Red Wings": {
+"n": 41,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/41960/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114183/)"
+},
+"2016|Sarnia-Lambton Jr Sting": {
+"n": 58,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/40428/ ; https://alliancehockey.com/Groups/2713/Schedule/",
+"club": "NOT FOUND this run",
+"scores": "Silver Stick game pages; ALLIANCE U11 AAA game pages (example https://alliancehockey.com/Groups/2713/Games/2373690/)"
+},
+"2016|Oakland Jr Grizzlies": {
+"n": 68,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://silverstick.org/Tournaments/31385/Teams/42569/",
+"club": "https://www.oaklandjuniorgrizzlies.org/ (HTTP 403, page title Checking Your Request, this run)",
+"scores": "Silver Stick game pages (example https://silverstick.org/Tournaments/31385/Games/114211/)"
+},
+"2012|York Simcoe Express": {
+"n": 13,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1218/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1218/Games/2381214/"
+},
+"2012|Ottawa Valley Titans": {
+"n": 17,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://heoaaaleague.ca/Groups/1067/Schedule/; https://heoaaaleague.ca/Schedule/?Month=1&Year=2027; https://heoaaaleague.ca/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://heoaaaleague.ca/Groups/1067/Games/2383891/"
+},
+"2012|Oakville Rangers": {
+"n": 21,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1218/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1218/Games/2385905/"
+},
+"2012|Chatham-Kent Cyclones": {
+"n": 22,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2725/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2725/Games/2374882/"
+},
+"2012|Niagara North Stars": {
+"n": 26,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1218/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1218/Games/2382071/"
+},
+"2013|Waterloo Wolves": {
+"n": 13,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2722/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2722/Games/2374732/"
+},
+"2013|Quinte Red Devils": {
+"n": 14,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1217/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1217/Games/2382292/"
+},
+"2013|Huron-Perth Lakers": {
+"n": 22,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2722/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2722/Games/2374732/"
+},
+"2013|Ottawa Myers Automotive": {
+"n": 28,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://heoaaaleague.ca/Groups/1066/Schedule/; https://heoaaaleague.ca/Schedule/?Month=1&Year=2027; https://heoaaaleague.ca/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://heoaaaleague.ca/Groups/1066/Games/2383816/"
+},
+"2013|Niagara North Stars": {
+"n": 30,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1217/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1217/Games/2382010/"
+},
+"2014|Huron-Perth Lakers": {
+"n": 4,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2719/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2719/Games/2374553/"
+},
+"2014|Sun County Panthers": {
+"n": 21,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2719/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2719/Games/2374596/"
+},
+"2014|Ottawa Jr 67's": {
+"n": 24,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://heoaaaleague.ca/Groups/1065/Schedule/; https://heoaaaleague.ca/Schedule/?Month=1&Year=2027; https://heoaaaleague.ca/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://heoaaaleague.ca/Groups/1065/Games/2383759/"
+},
+"2014|Quinte Red Devils": {
+"n": 31,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1216/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1216/Games/2382523/"
+},
+"2014|Whitby Wildcats": {
+"n": 38,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1216/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1216/Games/2382514/"
+},
+"2015|Whitby Wildcats": {
+"n": 18,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1215/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1215/Games/2380436/"
+},
+"2015|Elgin Middlesex Canucks": {
+"n": 20,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2716/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2716/Games/2374241/"
+},
+"2015|Kitchener Jr Rangers": {
+"n": 24,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2716/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2716/Games/2374289/"
+},
+"2015|Grey Bruce Highlanders": {
+"n": 26,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://omha-aaa.net/Groups/1215/Schedule/; https://omha-aaa.net/Schedule/?Month=1&Year=2027; https://omha-aaa.net/Schedule/?Month=11&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://omha-aaa.net/Groups/1215/Games/2383111/"
+},
+"2015|London Jr Knights": {
+"n": 28,
+"status": "PARTIAL",
+"checked": "2026-11-29",
+"schedule": "https://alliancehockey.com/Groups/2716/Schedule/; https://alliancehockey.com/Schedule/?Month=1&Year=2027; https://alliancehockey.com/Schedule/?Month=12&Year=2026",
+"club": "NOT FOUND this run (league pages only)",
+"scores": "https://alliancehockey.com/Groups/2716/Games/2374354/ 2011"
+},
+"2011|Don Mills Flyers": {
+"n": 67,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://www.rivalscores.com/division/gthl-u16-aaa-2026-27/schedule (aggregator; LEAD) ; club https://www.donmillsflyers.com/schedule.php (PAGE UNREADABLE: schedule table empty)",
+"club": "https://www.donmillsflyers.com/",
+"scores": "UNKNOWN"
+},
+"2011|Markham Majors": {
+"n": 68,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://www.rivalscores.com/division/gthl-u16-aaa-2026-27/schedule (aggregator; LEAD)",
+"club": "NOT FOUND (club site not located; https://www.markhammajors.com/ did not respond)",
+"scores": "UNKNOWN"
+},
+"2011|Northern CT Nor'Easter": {
+"n": 69,
+"status": "SITE NOT FOUND",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND",
+"club": "NOT FOUND (club site not located)",
+"scores": "UNKNOWN"
+},
+"2011|Windy City Storm": {
+"n": 70,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND",
+"club": "https://www.windycitystorm.com/team/140364/calendar",
+"scores": "UNKNOWN"
+},
+"2011|Niagara North Stars": {
+"n": 71,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://omha-aaa.net/Groups/1219/Schedule/ ; https://omha-aaa.net/Schedule/?Month=12&Year=2026 (also Month=11 2026; Month=1, 2 2027)",
+"club": "NOT FOUND (club site not located)",
+"scores": "official Game Details pages on omha-aaa.net (MBSportsWeb game page)"
+},
+"2011|Pittsburgh Predators": {
+"n": 72,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND (club home page shows a weekend list without dates)",
+"club": "https://www.pittsburghpredators.com/",
+"scores": "UNKNOWN"
+},
+"2011|New Jersey Colonials": {
+"n": 73,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-30",
+"schedule": "https://njcolonials.leagueapps.com/clubteams/4963823/schedule (page text: \"You need to enable JavaScript to run this app\")",
+"club": "https://colonialshockey.org/ (seen as a search result; not opened)",
+"scores": "UNKNOWN"
+},
+"2011|Colorado Thunderbirds": {
+"n": 74,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-30",
+"schedule": "https://tbirdhockey.org/team_list/15o-aaa/ (opened: shows a \"Team schedule\" link only, no games in the text)",
+"club": "https://tbirdhockey.org/",
+"scores": "UNKNOWN"
+},
+"2011|Long Island Arrows": {
+"n": 75,
+"status": "PAGE UNREADABLE",
+"checked": "2026-11-30",
+"schedule": "https://www.arrowsyouthhockey.org/team/20278/games (opened; page header reads \"Travel Season 2023- 24\", so it is not trusted as 2026-27)",
+"club": "https://www.arrowsyouthhockey.org/",
+"scores": "UNKNOWN"
+},
+"2011|Pittsburgh Stars": {
+"n": 76,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://hockeystatscentral.com/team/thf-2026-27/15u/pittsburgh-stars-15u (third party; LEAD)",
+"club": "https://www.pittsburghstarshockey.com/ (team page URLs tried returned 404)",
+"scores": "UNKNOWN"
+},
+"2011|Team North Dakota": {
+"n": 77,
+"status": "SITE NOT FOUND",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND",
+"club": "NOT FOUND (club site not located)",
+"scores": "UNKNOWN"
+},
+"2011|Thunder Bay Kings": {
+"n": 78,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND (club page only)",
+"club": "https://thunderbaykings.com/u16-2026-27-roster/u16-2026-27-schedule/",
+"scores": "UNKNOWN"
+},
+"2011|Huron-Perth Lakers": {
+"n": 79,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://alliancehockey.com/Groups/2728/Schedule/ ; https://alliancehockey.com/Schedule/?Month=12&Year=2026 (also Month=11 2026; Month=1, 2 2027)",
+"club": "NOT FOUND (club site not located)",
+"scores": "official Game Details pages on alliancehockey.com (MBSportsWeb game page)"
+},
+"2011|San Jose Jr Sharks": {
+"n": 80,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://www.sjjrsharks.com/schedule/team_instance/10600936?subseason=964878",
+"club": "https://www.sjjrsharks.com/",
+"scores": "NOT FOUND (SportsEngine game pages not linked in page text); UNKNOWN"
+},
+"2011|Toronto Red Wings": {
+"n": 81,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://www.rivalscores.com/division/gthl-u16-aaa-2026-27/schedule (aggregator; LEAD)",
+"club": "NOT FOUND (club site not located)",
+"scores": "UNKNOWN"
+},
+"2011|Philadelphia Hockey Club": {
+"n": 82,
+"status": "SITE NOT FOUND",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND",
+"club": "NOT FOUND (club site not located)",
+"scores": "UNKNOWN"
+},
+"2011|Ohio Blue Jackets": {
+"n": 83,
+"status": "SITE NOT FOUND",
+"checked": "2026-11-30",
+"schedule": "NOT FOUND",
+"club": "NOT FOUND (no official site address seen)",
+"scores": "UNKNOWN"
+},
+"2011|Anaheim Jr Ducks": {
+"n": 84,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://norcalpuck.com/team/722 (aggregator; LEAD)",
+"club": "https://www.jrducks.com/jd2627 (lists Jr Ducks 15O AAA (2011), no schedule)",
+"scores": "UNKNOWN"
+},
+"2011|Brantford 99ers": {
+"n": 85,
+"status": "PARTIAL",
+"checked": "2026-11-30",
+"schedule": "https://alliancehockey.com/Groups/2728/Schedule/ ; https://alliancehockey.com/Schedule/?Month=12&Year=2026 (also Month=11 2026; Month=1, 2 2027)",
+"club": "NOT FOUND (club site not located)",
+"scores": "official Game Details pages on alliancehockey.com (MBSportsWeb game page)"
+}
+}
+}
