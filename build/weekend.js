@@ -73,7 +73,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
   const nice=d=>{const x=new Date(d+'T12:00:00');return x.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})};
   /* owner, Nov 26 2026 8:27 PM: in an event week the big week title and the Events card are gone (they repeat the event card); one slim line keeps the status and the updated time. */
   const __EV=!!(((W.ss||{})[div]||{}).pools);
-  let h=__EV?`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0"><b>${esc(W.status||'')}</b> · updated ${esc(W.updated||'')}</p>`:`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0">Updated ${esc(W.updated||'')}</p>`;
+  let h=__EV?`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0">${W.status?'<b>'+esc(W.status)+'</b> · updated ':'Updated '}${esc(W.updated||'')}</p>`:`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0">Updated ${esc(W.updated||'')}</p>`;
   if(W.note)h+=`<p class="small" style="margin:4px 0 0">${esc(W.note)}</p>`;
   // Layout since Nov 19, 2026 (owner): short sections with bullets instead of one long list. D.sections=[{t:title,b:[bullets]}];
   // when a division has no sections the old D.summary list is shown. Order: events, where the top teams are, one card per section, games.
@@ -411,7 +411,7 @@ function renderGame(S,key){
 }
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.wtsel&&t.value)location.hash='#wkteam='+div+'|'+encodeURIComponent(t.value)},true);
 function wkFocusPl(){const nm=(window.__WKPL||'').toLowerCase();if(!nm)return;let n=0;const go=()=>{n++;const G=[...document.querySelectorAll('details.wkgrp')].find(d=>/top 100 scorers/i.test((d.querySelector('summary')||{}).textContent||''));if(!G){if(n<25)setTimeout(go,150);return}
-  G.open=true;const row=[...G.querySelectorAll('tr')].find(r=>r.textContent.toLowerCase().includes(nm));window.__WKPL='';if(row){let d=row.closest('details.wksub');if(d)d.open=true;row.style.transition='background 1.2s';row.style.background='rgba(244,211,94,.45)';setTimeout(()=>row.scrollIntoView({block:'center'}),60);setTimeout(()=>{row.style.background=''},4500)}else{const f=G.querySelector('details.wksub');if(f)f.open=true;G.scrollIntoView({block:'start'})}};setTimeout(go,120)}
+  G.open=true;for(let p=G.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;const row=[...G.querySelectorAll('tr')].find(r=>r.textContent.toLowerCase().includes(nm));window.__WKPL='';if(row){let d=row.closest('details.wksub');if(d)d.open=true;row.style.transition='background 1.2s';row.style.background='rgba(244,211,94,.45)';setTimeout(()=>row.scrollIntoView({block:'center'}),60);setTimeout(()=>{row.style.background=''},4500)}else{const f=G.querySelector('details.wksub');if(f)f.open=true;G.scrollIntoView({block:'start'})}};setTimeout(go,120)}
 document.addEventListener('click',e=>{const pl=e.target.closest&&e.target.closest('[data-pl]');if(pl){e.preventDefault();e.stopPropagation();window.__WKPL=pl.dataset.pl;const hh='#wk='+pl.dataset.dv;if(location.hash===hh){wkFocusPl()}else{location.hash=hh;wkFocusPl()}return}const wt=e.target.closest&&e.target.closest('[data-wt]');if(wt){location.hash='#wkteam='+div+'|'+encodeURIComponent(wt.dataset.wt);return}const g=e.target.closest&&e.target.closest('[data-gm]');if(g){location.hash='#game='+div+'-'+g.dataset.gm;return}
   if(e.target.closest&&e.target.closest('.seg button,nav.tabs button'))WK_SEL=null},true);
 
@@ -545,7 +545,28 @@ function renderTeamWk(S,team){ssLocal();
 
 /* Jump menu (owner, Nov 27 2026 11:32 AM: "the information is unreal, it's just too cluttered... navigation menus... take you straight to the information").
    Built from the headings already on the page, so nothing is removed and a new section gets its chip by itself. */
-function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}}
+function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}}
+/* owner Nov 29 2026 8:01 PM: "When you open the app... none of the boxes or the drop downs should be open. It should just be: what time the app was last updated,
+   what teams to search for, and then next week, this week, last week by date. Once I click it, then it can open." ONE BUTTON PER WEEKEND, ALL CLOSED, in every birth year.
+   Inside a weekend: each tournament or showcase is its own section; every other game belongs to the plain games sections. A "Live now" block is the only thing left open.
+   What the visitor opens stays open across the page's own refreshes (window.__wkOpen). Not run on team or game pages. */
+function wkTidy(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wkthis'))return;
+  const W0=(typeof WEEKEND!=='undefined'?WEEKEND:{}),MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],rng=(a,b)=>{try{const x=a.split('-'),y=b.split('-');return MN[+x[1]-1]+' '+(+x[2])+'–'+(x[1]===y[1]?'':MN[+y[1]-1]+' ')+(+y[2])}catch(e){return ''}};
+  const cards=[...R.children].filter(c=>c.classList&&c.classList.contains('card'));
+  const evc=cards.find(c=>c.querySelector('#sssched')||c.querySelector(':scope > details.wkgrp'));
+  if(evc){const nx=evc.querySelector('#wknext');
+    const outer=document.createElement('details'),oS=document.createElement('summary'),oI=document.createElement('div');outer.className='wkgrp';outer.id='wkthis';oS.textContent=(W0.from&&W0.to?rng(W0.from,W0.to):'This weekend')+' · this weekend';oI.className='wkin';outer.appendChild(oS);outer.appendChild(oI);
+    const hd=[...evc.children].find(x=>x.tagName!=='DETAILS'&&(x.textContent||'').trim()),nm=hd?(((hd.querySelector('b')||hd).textContent||'').split('·')[0].trim()):'';
+    const sub=document.createElement('details'),s2=document.createElement('summary');sub.className='wksub';s2.textContent='Tournament · '+(nm||'event');sub.appendChild(s2);
+    [...evc.childNodes].forEach(n=>{if(n!==nx)sub.appendChild(n)});oI.appendChild(sub);
+    const lasts=[];cards.forEach(c=>{if(c===evc||cards.indexOf(c)<cards.indexOf(evc))return;const h=c.querySelector(':scope > h3');if(!h)return;const t=(h.textContent||'').replace(/\s+/g,' ').trim();if(!t)return;
+      if(/^Last weekend/i.test(t)){const D=document.createElement('details'),S=document.createElement('summary'),I=document.createElement('div');D.className='wkgrp';S.textContent=t.replace(/^Last weekend:\s*/i,'')+' · last weekend';I.className='wkin';D.appendChild(S);D.appendChild(I);h.remove();while(c.firstChild)I.appendChild(c.firstChild);lasts.push(D);c.remove();return}
+      const d=document.createElement('details'),sm=document.createElement('summary');d.className='wksub';sm.textContent=t.replace(/^Other games/i,'All other games').replace(/\s*·\s*all times Central$/i,'');d.appendChild(sm);h.remove();while(c.firstChild)d.appendChild(c.firstChild);oI.appendChild(d);c.remove()});
+    const par=evc.parentNode;if(nx)par.insertBefore(nx,evc);par.insertBefore(outer,evc);lasts.forEach(D=>par.insertBefore(D,evc));evc.remove()}
+  else{const o=[...R.querySelectorAll('details.wkgrp')].find(d=>/this weekend$/i.test((d.querySelector('summary')||{}).textContent||''));if(o)o.id='wkthis'}
+  const key=d=>div+'|'+((d.querySelector(':scope > summary')||{}).textContent||'').replace(/\s+/g,' ').trim().slice(0,60),OP=(window.__wkOpen=window.__wkOpen||{});
+  R.querySelectorAll('details').forEach(d=>{const live=/^Live now/i.test(((d.querySelector(':scope > summary')||{}).textContent||'').trim())||d.getAttribute('data-k')==='a';d.open=live||!!OP[key(d)]});
+  if(!window.__wkTg){window.__wkTg=1;document.addEventListener('toggle',e=>{const d=e.target;if(!d||d.tagName!=='DETAILS'||!d.closest||!d.closest('#v-wk'))return;try{const k=div+'|'+((d.querySelector(':scope > summary')||{}).textContent||'').replace(/\s+/g,' ').trim().slice(0,60);if(d.open)window.__wkOpen[k]=1;else delete window.__wkOpen[k]}catch(_){}},true)}}
 /* owner Nov 29 2026 6:07 PM: THE NEXT-WEEKEND BUTTON. One drop-down on top of Game Day, a preview of the coming weekend, its games sorted by KIND
    (Tournament, Showcase, League games) and by day. Data = divs[year].nextwk, written by tools/next_weekend.py from saved schedules (never typed).
    Same triangle style as the event sections. Not shown on team or game pages. Next step (Dec 1): every past weekend becomes one button the same way. */
