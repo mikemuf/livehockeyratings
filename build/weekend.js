@@ -438,7 +438,7 @@ function renderTeamWk(S,team){ssLocal();
   const wdate=d=>{const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(String(d||'').slice(0,3));if(DN>=0&&W.from&&W.to){for(let t=new Date(W.from+'T12:00:00Z');t<=new Date(W.to+'T12:00:00Z');t=new Date(t.getTime()+864e5)){if(t.getUTCDay()===DN)return t.toISOString().slice(0,10)}}return ''};
   let w=0,l=0,ti=0;FIN.forEach(g=>{const me=g[2]===team?g[3]:g[5],op=g[2]===team?g[5]:g[3];me>op?w++:me<op?l++:ti++});
   let h=back+`<div class="card"><p class="small" style="margin:0">${div} birth year</p><h2 style="margin:4px 0 0">${pre(team)}${esc(team)}${tag(team)}</h2>`+
-    `<p style="margin:8px 0 0">${row&&row.rec?`Season record <b>${row.rec.join('-')}</b> · `:''}This weekend <b>${w}-${l}-${ti}</b>${FIN.length?'':' (no games played yet)'}</p></div>`;
+    (FIN.length?`<p style="margin:8px 0 0">This weekend <b>${w}-${l}-${ti}</b></p>`:'')+`</div>`;
   // Silver Stick card (owner, Nov 24 2026): pool, four games, what it takes, players to watch. Data: WEEKEND.ss[div] from tools/silverstick_team.py.
   const SSD=(W.ss||{})[div],ssP=SSD?Object.keys(SSD.pools).find(p=>SSD.pools[p].includes(team)):null;
   const past=!!(W.to&&Date.now()>Date.parse(W.to+'T23:59:59-06:00'));
