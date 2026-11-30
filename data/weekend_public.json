@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 6:11 PM CT",
+ "updated": "Sun Nov 29, 6:25 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -505,9 +505,56 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 4,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "4:00 PM",
+          "St Louis AAA Blues",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:50 AM",
+          "St Louis AAA Blues",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ],
+         [
+          "4:50 PM",
+          "St Louis AAA Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:10 AM",
+          "St Louis AAA Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   },
   "2011": {
@@ -1691,9 +1738,62 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:10 PM",
+          "St Louis AAA Blues",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ],
+         [
+          "8:00 PM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:00 AM",
+          "St Louis AAA Blues",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ],
+         [
+          "7:00 PM",
+          "St Louis AAA Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:40 AM",
+          "St Louis AAA Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   },
   "2013": {
@@ -2723,9 +2823,28 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "9:40 AM",
+          "Windy City Storm",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   },
   "2014": {
@@ -2995,9 +3114,28 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "2:40 PM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   },
   "2015": {
@@ -4088,9 +4226,39 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "5:30 PM",
+          "Chicago Mission",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "8:00 AM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   },
   "2016": {
@@ -4714,9 +4882,28 @@
         ]
        }
       ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "Chicago",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:10 AM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
+         ]
+        ]
+       }
+      ]
      }
     ],
-    "built": "2026-11-29 18:11"
+    "built": "2026-11-29 18:25"
    }
   }
  },

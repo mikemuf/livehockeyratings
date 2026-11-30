@@ -4,6 +4,7 @@ THE "NEXT WEEKEND" BUTTON (owner Nov 29 2026 6:07 PM): one button per birth year
 that weekend's games sorted by KIND (Tournament, Showcase, League games), then by day. Built from source files so it is rebuilt, never typed:
   omha.txt / alliance.txt : AGE|day|time ET|away|home|rink        (U16=2011 ... U11=2016)
   michigan.txt            : DIVISION|day|time ET|away|home|SHOW or blank|rink
+  clubs.txt               : YEAR|day|time CENTRAL|away|home|rink|region   (club home games and exhibitions, from each club's own scoreboard season)
   sarnia.txt              : date|time ET|away|home|pool|game|rink|id   (an event file; any event file with this shape works)
 League times are shown in Central (Eastern minus one hour); a tournament's games stay in the rink's own time (owner's rule)."""
 import sys, json, os, re, datetime, collections
@@ -25,13 +26,15 @@ for a, d, t, v, h, r in rd('alliance.txt'):
 for a, d, t, v, h, s, r in rd('michigan.txt'):
     k = ('Showcase', 'Michigan December Showcase', 'Central') if s else ('League games', 'Michigan', 'Central')
     K[MI[a]][k][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
+for y, d, t, v, h, r, region in rd('clubs.txt'):   # club home games and exhibitions read from each club's own scoreboard season; times already Central
+    K[y][('Exhibition and home games', region, 'Central')][DAY[d]].append((key(t), t, nm(v), nm(h), r))
 pools = collections.defaultdict(set)
 for row in rd('sarnia.txt')[1:]:
     dt, t, v, h, pool, g, rink, gid = row; d = str(int(dt[-2:]))
     named = not re.search(r'Place Pool|Seed', v + h)
     if named: pools[pool].update([nm(v), nm(h)])
     K['2016'][('Tournament', 'International Silver Stick · Sarnia, Ontario', 'Eastern')][DAY[d]].append((key(t), t.replace(' ET', ''), nm(v), nm(h), (pool if named else 'Playoff') + ' · ' + rink))
-ORDER = {'Tournament': 0, 'Showcase': 1, 'League games': 2}
+ORDER = {'Tournament': 0, 'Showcase': 1, 'League games': 2, 'Exhibition and home games': 3}
 for y in D['divs']:
     kinds = []
     for (kind, name, tz), days in sorted(K.get(y, {}).items(), key=lambda kv: (ORDER[kv[0][0]], kv[0][1])):
