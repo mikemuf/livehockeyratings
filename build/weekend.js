@@ -437,7 +437,7 @@ function renderTeamWk(S,team){ssLocal();
   const MON={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
   const wdate=d=>{const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(String(d||'').slice(0,3));if(DN>=0&&W.from&&W.to){for(let t=new Date(W.from+'T12:00:00Z');t<=new Date(W.to+'T12:00:00Z');t=new Date(t.getTime()+864e5)){if(t.getUTCDay()===DN)return t.toISOString().slice(0,10)}}return ''};
   let w=0,l=0,ti=0;FIN.forEach(g=>{const me=g[2]===team?g[3]:g[5],op=g[2]===team?g[5]:g[3];me>op?w++:me<op?l++:ti++});
-  let h=back+`<div class="card"><p class="small" style="margin:0">${esc(W.label||'This weekend')} · ${div} age group</p><h2 style="margin:4px 0 0">${pre(team)}${esc(team)}${tag(team)}</h2>`+
+  let h=back+`<div class="card"><p class="small" style="margin:0">${div} birth year</p><h2 style="margin:4px 0 0">${pre(team)}${esc(team)}${tag(team)}</h2>`+
     `<p style="margin:8px 0 0">${row&&row.rec?`Season record <b>${row.rec.join('-')}</b> · `:''}This weekend <b>${w}-${l}-${ti}</b>${FIN.length?'':' (no games played yet)'}</p></div>`;
   // Silver Stick card (owner, Nov 24 2026): pool, four games, what it takes, players to watch. Data: WEEKEND.ss[div] from tools/silverstick_team.py.
   const SSD=(W.ss||{})[div],ssP=SSD?Object.keys(SSD.pools).find(p=>SSD.pools[p].includes(team)):null;
@@ -539,6 +539,24 @@ function renderTeamWk(S,team){ssLocal();
   const cards=__rest.split('<div class="card"><h3 style="margin-top:0">').slice(1).map(x=>{const i=x.indexOf('</h3>');return [x.slice(0,i).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim(),x.slice(i+5).replace(/<\/div>$/,'')]});
   const rc=cards.filter(c=>/^Game recap/.test(c[0])),mo=cards.filter(c=>!/^Game recap/.test(c[0]));
   out+=fold('Game recaps',rc.map(c=>sub(esc(c[0].replace(/^Game recap\s*·?\s*/,''))||'Recap',c[1])).join(''));/* owner Nov 28 3:15 PM: a team page is about that team only; the weekend/event summary cards (mo) stay on the event page */
+  /* owner Nov 29 2026 9:23 PM (looking at Chicago Mission 2012: one empty section): "an entire season summary of what's going on for them on this page, for all teams... and what's happening this weekend."
+     EVERY team page now carries: a season line in the header (games on file, record, goals, last five, record against the top 30), then closed sections:
+     Next weekend (its games from the preview list) and Season game log (every game on file, newest first: result, score, opponent with rank and rating; a final from this weekend opens its box score).
+     No formula and no per-game rating numbers are shown (rule of Nov 19: the public never sees how numbers are calculated). */
+  try{const _rowT=(t)=>{const rated=rt[t]!==undefined;return `<div style="display:flex;align-items:baseline;gap:6px;padding:1px 0"><span class="small num" style="flex:0 0 36px;text-align:right;font-weight:800;white-space:nowrap">${rated&&rkn[t]?'#'+rkn[t]:''}</span><span style="flex:1 1 auto;min-width:0;overflow-wrap:anywhere">${t===team?'<b>'+esc(t)+'</b>':(rated?`<a href="#wkteam=${div}|${encodeURIComponent(t)}">${esc(t)}</a>`:esc(t))}</span><span class="small num" style="flex:0 0 auto;white-space:nowrap">${rated?f2(rt[t]):''}</span></div>`};
+    const NW=(D.nextwk||{}).kinds||[];let nx='';NW.forEach(k=>{k.days.forEach(d=>{d.g.filter(g=>g[1]===team||g[2]===team).forEach(g=>{nx+=`<div style="padding:9px 2px;border-bottom:1px solid rgba(128,128,128,.22)"><div class="small" style="margin:0 0 3px"><b>${esc(d.d)} · <span class="num">${esc(g[0])}</span></b> <span style="opacity:.7">${k.tz&&k.tz!=='Central'?esc(k.tz)+' time ':''}· ${esc(k.name)}${g[3]?' · '+esc(g[3]):''}</span></div>${_rowT(g[1])}${_rowT(g[2])}</div>`})})});
+    const seen=new Set(),AG=(typeof allGames==='function'?allGames():[]).filter(g=>g[0]===div&&(g[2]===team||g[4]===team)).filter(g=>{const k=g[1]+'|'+[g[2]+':'+g[3],g[4]+':'+g[5]].sort().join('|');if(seen.has(k))return false;seen.add(k);return true}).sort((x,y)=>x[1]<y[1]?1:x[1]>y[1]?-1:0);
+    let sw=0,sl=0,st=0,gf=0,ga=0,tw=0,tl2=0,tt=0;const res=g=>{const me=g[2]===team?g[3]:g[5],op=g[2]===team?g[5]:g[3];return [me,op,me>op?'W':me<op?'L':'T',g[2]===team?g[4]:g[2]]};
+    AG.forEach(g=>{const [me,op,r,o]=res(g);gf+=me;ga+=op;r==='W'?sw++:r==='L'?sl++:st++;if(rkn[o]&&rkn[o]<=30){r==='W'?tw++:r==='L'?tl2++:tt++}});
+    const last5=AG.slice(0,5).map(g=>res(g)[2]).join(' ');
+    if(AG.length){const k=h.lastIndexOf('</div>');const line=`<p class="small" style="margin:8px 0 0"><b>Season on file:</b> ${AG.length} games · <b>${sw}-${sl}-${st}</b> · goals ${gf} for, ${ga} against${(tw+tl2+tt)?` · against the top 30: <b>${tw}-${tl2}-${tt}</b>`:''}${last5?` · last ${Math.min(5,AG.length)}: <b>${last5}</b>`:''}</p>`;h=h.slice(0,k)+line+h.slice(k)}
+    const MONS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];let lg='',cm='';
+    AG.forEach(g=>{const [me,op,r,o]=res(g),m=MONS[+g[1].slice(5,7)-1]+' '+g[1].slice(0,4);if(m!==cm){cm=m;lg+=`<div class="wkd" style="margin-top:8px">${m}</div>`}
+      const gi=WEEKEND_GAMES.findIndex(x=>x[0]===div&&x[1]===g[1]&&[x[2],x[4]].sort().join('|')===[g[2],g[4]].sort().join('|')&&x[3]+x[5]===g[3]+g[5]);
+      lg+=`<div ${gi>=0?`class="wkclick" data-gm="r${gi}" `:''}style="display:flex;align-items:baseline;gap:8px;padding:7px 2px;border-bottom:1px solid rgba(128,128,128,.22)${gi>=0?';cursor:pointer':''}"><span class="small num" style="flex:0 0 46px;white-space:nowrap">${MONS[+g[1].slice(5,7)-1]} ${+g[1].slice(8)}</span><b class="num" style="flex:0 0 58px;white-space:nowrap;color:${r==='W'?'#0a7d32':r==='L'?'#c8102e':'inherit'}">${r} ${me}-${op}</b><span style="flex:1 1 auto;min-width:0;overflow-wrap:anywhere">${rkn[o]?'<span class="small"><b>#'+rkn[o]+'</b></span> ':''}${rt[o]!==undefined?`<a href="#wkteam=${div}|${encodeURIComponent(o)}">${esc(o)}</a>`:esc(o)}</span><span class="small num" style="flex:0 0 auto;white-space:nowrap">${rt[o]!==undefined?f2(rt[o]):''}${gi>=0?' ›':''}</span></div>`});
+    out+=fold('Next weekend · '+(nx?'games':'no games on the list yet'),nx||'<p class="small">No games found for this team next weekend yet. Schedules are added as they are posted.</p>');
+    out+=fold('Season game log · '+AG.length+' games on file',lg?`<p class="small" style="margin:0 0 4px">Newest first. Result and score, then the opponent with its rank today and its rating.</p>`+lg:'');
+  }catch(e){}
   out+=wkFollow(team);
   return h+out+back;
 }
