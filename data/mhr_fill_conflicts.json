@@ -1,30 +1,44 @@
 [
 [
-"2014",
-"2026-09-13",
-"Fox Motors",
+"2015",
+"2026-11-14",
+"Mid-Fairfield Hockey Club (Elite)",
+9,
+"Middlesex Islanders East (Elite)",
 4,
-"Team Illinois",
-1,
 "we hold",
-"2026-09-13",
+"2026-11-14",
 {
-"Fox Motors": 5,
-"Team Illinois": 3
+"Mid-Fairfield Hockey Club (Elite)": 10,
+"Middlesex Islanders East (Elite)": 4
 }
 ],
 [
-"2014",
-"2026-10-10",
-"Hartford Jr Wolfpack",
-1,
-"Mid-Fairfield Hockey Club (T1)",
-13,
+"2016",
+"2026-11-20",
+"Ohio Blue Jackets",
+12,
+"Philadelphia Jr Flyers",
+0,
 "we hold",
-"2026-10-10",
+"2026-11-21",
 {
-"Hartford Jr Wolfpack": 1,
-"Mid-Fairfield Hockey Club (T1)": 12
+"Ohio Blue Jackets": 9,
+"Philadelphia Jr Flyers": 2
+}
+],
+[
+"2016",
+"2026-11-29",
+"Middlesex Islanders East (Elite)",
+11,
+"South Shore Kings (Elite)",
+0,
+"we hold",
+"2026-11-29",
+{
+"Middlesex Islanders East (Elite)": 10,
+"South Shore Kings (Elite)": 0
 }
 ]
 ]
