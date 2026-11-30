@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 6:25 PM CT",
+ "updated": "Sun Nov 29, 6:28 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -507,6 +507,25 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "Ontario: Ottawa area",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "11:00 AM",
+          "Ottawa Myers Automotive",
+          "Ottawa Valley Titans",
+          "Arnprior"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -554,7 +573,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   },
   "2011": {
@@ -1521,110 +1540,11 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "Ontario: Alliance",
+      "kind": "Showcase",
+      "name": "OMHA 16U Showcase · Oakville, Ontario",
       "tz": "Central",
-      "n": 10,
+      "n": 17,
       "days": [
-       {
-        "d": "Thu Dec 3",
-        "g": [
-         [
-          "5:15 PM",
-          "Sarnia-Lambton Jr Sting",
-          "Chatham-Kent Cyclones",
-          "Memorial"
-         ]
-        ]
-       },
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "7:00 PM",
-          "Waterloo Wolves",
-          "Cambridge Jr RedHawks",
-          "Sports Park"
-         ],
-         [
-          "7:30 PM",
-          "London Jr Knights",
-          "Windsor Jr Spitfires",
-          "Central Park"
-         ]
-        ]
-       },
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "12:45 PM",
-          "Huron-Perth Lakers",
-          "Elgin-Middlesex Canucks",
-          "Komoka CW&RC"
-         ],
-         [
-          "2:00 PM",
-          "London Jr Knights",
-          "Chatham-Kent Cyclones",
-          "Memorial"
-         ],
-         [
-          "3:00 PM",
-          "Brantford 99ers",
-          "Windsor Jr Spitfires",
-          "Central Park"
-         ],
-         [
-          "3:00 PM",
-          "Waterloo Wolves",
-          "Kitchener Jr Rangers",
-          "Activa"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "12:00 PM",
-          "Brantford 99ers",
-          "Windsor Jr Spitfires",
-          "Central Park"
-         ],
-         [
-          "12:30 PM",
-          "Elgin-Middlesex Canucks",
-          "Cambridge Jr RedHawks",
-          "Galt Arena"
-         ],
-         [
-          "2:15 PM",
-          "Sarnia-Lambton Jr Sting",
-          "Huron-Perth Lakers",
-          "Rotary Complex"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "League games",
-      "name": "Ontario: OMHA",
-      "tz": "Central",
-      "n": 18,
-      "days": [
-       {
-        "d": "Thu Dec 3",
-        "g": [
-         [
-          "6:15 PM",
-          "Oakville Rangers",
-          "Burlington Eagles",
-          "Appleby"
-         ]
-        ]
-       },
        {
         "d": "Sat Dec 5",
         "g": [
@@ -1740,6 +1660,113 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 10,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:15 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "7:00 PM",
+          "Waterloo Wolves",
+          "Cambridge Jr RedHawks",
+          "Sports Park"
+         ],
+         [
+          "7:30 PM",
+          "London Jr Knights",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:45 PM",
+          "Huron-Perth Lakers",
+          "Elgin-Middlesex Canucks",
+          "Komoka CW&RC"
+         ],
+         [
+          "2:00 PM",
+          "London Jr Knights",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ],
+         [
+          "3:00 PM",
+          "Brantford 99ers",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "3:00 PM",
+          "Waterloo Wolves",
+          "Kitchener Jr Rangers",
+          "Activa"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:00 PM",
+          "Brantford 99ers",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "12:30 PM",
+          "Elgin-Middlesex Canucks",
+          "Cambridge Jr RedHawks",
+          "Galt Arena"
+         ],
+         [
+          "2:15 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Huron-Perth Lakers",
+          "Rotary Complex"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:15 PM",
+          "Oakville Rangers",
+          "Burlington Eagles",
+          "Appleby"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -1793,7 +1820,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   },
   "2013": {
@@ -2825,6 +2852,36 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "Ontario: Ottawa area",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "1:00 PM",
+          "Ottawa Jr 67's",
+          "Ottawa Myers Automotive",
+          "Sportsplex"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:00 PM",
+          "Ottawa Myers Automotive",
+          "Ottawa Valley Titans",
+          "Arnprior"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -2844,7 +2901,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   },
   "2014": {
@@ -3116,6 +3173,25 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "Ontario: Ottawa area",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:00 PM",
+          "Ottawa Myers Automotive",
+          "Ottawa Jr 67's",
+          "Sandy Hill Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -3135,7 +3211,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   },
   "2015": {
@@ -4258,7 +4334,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   },
   "2016": {
@@ -4903,7 +4979,7 @@
       ]
      }
     ],
-    "built": "2026-11-29 18:25"
+    "built": "2026-11-29 18:27"
    }
   }
  },

@@ -20,7 +20,10 @@ K = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.
 def rd(n): 
     p = os.path.join(F, n); return [l.strip().split('|') for l in open(p) if l.strip()] if os.path.exists(p) else []
 for a, d, t, v, h, r in rd('omha.txt'):
-    K[AGE[a]][('League games', 'Ontario: OMHA', 'Central')][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
+    k = ('Showcase', 'OMHA 16U Showcase · Oakville, Ontario', 'Central') if a == 'U16' and 'Joshua Creek' in r else ('League games', 'Ontario: OMHA', 'Central')
+    K[AGE[a]][k][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
+for a, d, t, v, h, r in rd('heo.txt'):   # Ottawa-area league; partial until research hands over the full month
+    K[AGE[a]][('League games', 'Ontario: Ottawa area', 'Central')][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
 for a, d, t, v, h, r in rd('alliance.txt'):
     K[AGE[a]][('League games', 'Ontario: Alliance', 'Central')][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
 for a, d, t, v, h, s, r in rd('michigan.txt'):
