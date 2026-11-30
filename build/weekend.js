@@ -73,7 +73,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
   const nice=d=>{const x=new Date(d+'T12:00:00');return x.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})};
   /* owner, Nov 26 2026 8:27 PM: in an event week the big week title and the Events card are gone (they repeat the event card); one slim line keeps the status and the updated time. */
   const __EV=!!(((W.ss||{})[div]||{}).pools);
-  let h=__EV?`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0"><b>${esc(W.status||'')}</b> · updated ${esc(W.updated||'')}</p>`:`<div class="card"><h2 style="margin-top:0">${esc(W.label||'This weekend')}</h2><p class="small">${esc(W.status||'')} · updated ${esc(W.updated||'')}</p>`;
+  let h=__EV?`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0"><b>${esc(W.status||'')}</b> · updated ${esc(W.updated||'')}</p>`:`<div class="card" style="padding:8px 16px"><p class="small" style="margin:0">Updated ${esc(W.updated||'')}</p>`;
   if(W.note)h+=`<p class="small" style="margin:4px 0 0">${esc(W.note)}</p>`;
   // Layout since Nov 19, 2026 (owner): short sections with bullets instead of one long list. D.sections=[{t:title,b:[bullets]}];
   // when a division has no sections the old D.summary list is shown. Order: events, where the top teams are, one card per section, games.
