@@ -17,7 +17,7 @@ for y in sorted(a):
     idle = [a[y][n]['rating'] - b[y][n]['rating'] for n in a[y] if n in b[y] and n not in played]
     if not idle: continue
     med = st.median(idle); over = sum(abs(x) > 0.10 for x in idle)
-    bad = abs(med) > 0.10 or over > len(idle) * 0.2
+    bad = abs(med) > 0.03 or over > len(idle) * 0.2   # median limit tightened from 0.10 to 0.03 (owner Nov 30 2026): a block move of 0.05 passed on Nov 26-29
     print(('DRIFT ALARM ' if bad else 'drift ok    ') + y, 'idle teams', len(idle), 'median %+.3f' % med, 'moved over 0.10:', over)
     if bad: alarm[y] = {'median': round(med, 3), 'over': over, 'idle': len(idle)}
 json.dump(alarm, open(R + '/data/drift_alarm.json', 'w'))

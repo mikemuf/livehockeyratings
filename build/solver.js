@@ -37,7 +37,10 @@ function solvePool(extra,pool){
     for(let i=0;i<n;i++){let s=0;for(const j of opp[i])s+=r[j];
       const v=p[i]>0?(s+gd[i]+p[i]*c[i])/(gp[i]+p[i]):(s+gd[i])/gp[i]+corr[i];nw[i]=0.5*r[i]+0.5*v}
     r=nw}
-  if(n){const vals=Object.values(M);if(vals.length){const top=Math.max(...vals);let mx=-Infinity;for(let i=0;i<n;i++)if(teams[i] in M&&r[i]>mx)mx=r[i];if(isFinite(mx)){const sh=top-mx;for(let i=0;i<n;i++)r[i]+=sh}}}
+  /* ANCHOR BETWEEN WEDNESDAYS (owner Nov 30 2026 12:16 AM, replaces 'pin the top team'): the FIELD is held still. The shift is chosen so the median move of the teams that have not played since the last official update is zero; the top team floats, and no rating is shown above the pool's published top (99.99). WHY: with the top team pinned, its own results slid every other team (2012 +0.02, 2014 and 2015 -0.05 on Nov 26-29) and a ranking slide showed a whole column of minus. Wednesday's update re-anchors to the official numbers as before. */
+  if(n&&live){const vals=Object.values(M);if(vals.length){const top=Math.max(...vals);const pl=new Set();for(const g of G)if(g[1]>MHR_THROUGH){pl.add(g[2]);pl.add(g[4])}
+    const dv=[];for(let i=0;i<n;i++)if(teams[i] in M&&!pl.has(teams[i]))dv.push(r[i]-M[teams[i]]);dv.sort((a,b)=>a-b);
+    const sh=dv.length?-(dv.length%2?dv[(dv.length-1)/2]:(dv[dv.length/2-1]+dv[dv.length/2])/2):0;for(let i=0;i<n;i++){r[i]+=sh;if(top>=99.9&&teams[i] in M&&r[i]>top)r[i]=top}}}
   const sched=r.map((_,i)=>opp[i].reduce((s,j)=>s+r[j],0)/gp[i]);
   const v={teams,ix,r,rec,agd,sched,gp,M,G,GB,ncomp:cur.ncomp,base};_c.k=key;_c.v=v;return v;
 }
@@ -77,11 +80,11 @@ function solveLite(dv,extra){
   for(let it=0;it<60;it++){const nr={};
     for(const k of keys){const x=T[k];const m=x.opp.length;if(!m){nr[k]=x.R;continue}
       const N=x.n+m;const agd=(x.agd*x.n+x.dsum)/N;const sch=(x.sch*x.n+x.opp.reduce((s,o)=>s+T[o].r,0))/N;nr[k]=agd+sch+x.adj}
-    const sh={};for(const d of LITE_DIVS){let top=-Infinity;for(const k of keys)if(T[k].dv===d)top=Math.max(top,nr[k]);sh[d]=(LITE_TOPS[d]>=99.9&&used.some(g=>g[0]===d))?LITE_TOPS[d]-top:0}   // PIN ONLY A FULL POOL'S 99.99 TOP (owner Nov 29 2026 7:53 PM: 'only the top teams... pinned to 99.99'). 2011 is rated inside the 16U pool (top 96.81): its top team MOVES like any other; pinning it lifted all 120 idle teams +0.24 on Nov 26-29 when it lost twice.
+    const sh={};for(const d of LITE_DIVS){let top=-Infinity;for(const k of keys)if(T[k].dv===d)top=Math.max(top,nr[k]);sh[d]=0}   /* Nov 30 2026 12:16 AM (owner): no pin. Idle teams keep their published rating exactly; the top team floats and is shown no higher than the pool's published top (see rows below). Earlier rule kept for history: */ //   // PIN ONLY A FULL POOL'S 99.99 TOP (owner Nov 29 2026 7:53 PM: 'only the top teams... pinned to 99.99'). 2011 is rated inside the 16U pool (top 96.81): its top team MOVES like any other; pinning it lifted all 120 idle teams +0.24 on Nov 26-29 when it lost twice.
     for(const k of keys)T[k].r=nr[k]+sh[T[k].dv]}
   const rows=[];for(const k of keys){const x=T[k];if(x.dv!==dv)continue;const m=x.opp.length,N=x.n+m;
     const agd=m?(x.agd*x.n+x.dsum)/N:x.agd,sch=m?(x.sch*x.n+x.opp.reduce((s,o)=>s+T[o].r,0))/N:x.sch;
-    rows.push({t:x.t,r:x.r,rec:[x.w,x.l,x.ti],agd,sched:sch,gp:N,mhr:true,adj:x.r-(agd+sch)})}
+    rows.push({t:x.t,r:(LITE_TOPS[x.dv]>=99.9?Math.min(x.r,LITE_TOPS[x.dv]):x.r),rec:[x.w,x.l,x.ti],agd,sched:sch,gp:N,mhr:true,adj:x.r-(agd+sch)})}
   rows.sort((a,b)=>b.r-a.r);
   const byName=Object.fromEntries(rows.map(x=>[x.t,x]));
   for(const k of keys){const x=T[k];if(x.dv!==dv&&!byName[x.t]&&x.opp.length)byName[x.t]={t:x.t,r:x.r,rec:[x.w,x.l,x.ti],agd:x.agd,sched:x.sch,gp:x.n+x.opp.length,mhr:true,adj:0,other:true}}
