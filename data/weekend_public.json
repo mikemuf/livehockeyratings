@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "Live coverage",
- "updated": "Sun Nov 29, 5:57 PM CT",
+ "updated": "Sun Nov 29, 6:11 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -311,7 +311,204 @@
       "Pat Quinn Classic: Yale Hockey Academy won the title, 3-2 over Delta Hockey Academy in the final, and finished 5-0."
      ]
     }
-   ]
+   ],
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "Showcase",
+      "name": "Michigan December Showcase",
+      "tz": "Central",
+      "n": 12,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "1:00 PM",
+          "Biggby",
+          "HB Detroit",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "2:45 PM",
+          "Compuware",
+          "Victory Honda",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "4:30 PM",
+          "Belle Tire",
+          "Little Caesars",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "6:15 PM",
+          "Oakland Jr Grizzlies",
+          "Fox Motors",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "10:00 AM",
+          "HB Detroit",
+          "Little Caesars",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "11:45 AM",
+          "Biggby",
+          "Oakland Jr Grizzlies",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "1:30 PM",
+          "Belle Tire",
+          "Victory Honda",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "3:15 PM",
+          "Fox Motors",
+          "Compuware",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:30 AM",
+          "Fox Motors",
+          "Belle Tire",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "11:15 AM",
+          "Compuware",
+          "Biggby",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "1:00 PM",
+          "Little Caesars",
+          "Victory Honda",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "2:45 PM",
+          "Oakland Jr Grizzlies",
+          "HB Detroit",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "6:00 PM",
+          "Elgin-Middlesex Canucks",
+          "Brantford 99ers",
+          "Gretzky Center"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:30 PM",
+          "Elgin-Middlesex Canucks",
+          "Chatham-Kent Cyclones",
+          "Blenheim"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 7,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:45 PM",
+          "North Shore Whitecaps",
+          "York Simcoe Express",
+          "St. Andrews College"
+         ],
+         [
+          "7:15 PM",
+          "Niagara North Stars",
+          "Halton Hurricanes",
+          "Sherwood"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "2:00 PM",
+          "Peterborough Jr Petes",
+          "York Simcoe Express",
+          "St. Andrews College"
+         ],
+         [
+          "5:30 PM",
+          "Oakville Rangers",
+          "Southern Tier Admirals",
+          "Welland"
+         ],
+         [
+          "7:15 PM",
+          "Whitby Wildcats",
+          "Central Ontario Wolves",
+          "Scugog"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "1:30 PM",
+          "Guelph Gryphons",
+          "Southern Tier Admirals",
+          "Meridian CC"
+         ],
+         [
+          "3:00 PM",
+          "Central Ontario Wolves",
+          "Markham Waxers",
+          "Village"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
+   }
   },
   "2011": {
    "summary": [],
@@ -1176,6 +1373,327 @@
      "Jr Canadiens are rated 1.4 goals better. Likely, not certain."
     ],
     "next": ""
+   },
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "Showcase",
+      "name": "Michigan December Showcase",
+      "tz": "Central",
+      "n": 12,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "11:00 AM",
+          "Belle Tire",
+          "Fox Motors",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "1:00 PM",
+          "Biggby",
+          "Victory Honda",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "3:00 PM",
+          "HB Detroit",
+          "Compuware",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "5:00 PM",
+          "Little Caesars",
+          "Oakland Jr Grizzlies",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:30 AM",
+          "Fox Motors",
+          "Biggby",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "10:30 AM",
+          "Little Caesars",
+          "Compuware",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "12:30 PM",
+          "Belle Tire",
+          "HB Detroit",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "2:30 PM",
+          "Oakland Jr Grizzlies",
+          "Victory Honda",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "8:00 AM",
+          "Compuware",
+          "Oakland Jr Grizzlies",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "10:00 AM",
+          "Fox Motors",
+          "HB Detroit",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "12:00 PM",
+          "Victory Honda",
+          "Little Caesars",
+          "Buffalo Wild Wings Arena"
+         ],
+         [
+          "2:00 PM",
+          "Belle Tire",
+          "Biggby",
+          "Buffalo Wild Wings Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 10,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:15 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "7:00 PM",
+          "Waterloo Wolves",
+          "Cambridge Jr RedHawks",
+          "Sports Park"
+         ],
+         [
+          "7:30 PM",
+          "London Jr Knights",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:45 PM",
+          "Huron-Perth Lakers",
+          "Elgin-Middlesex Canucks",
+          "Komoka CW&RC"
+         ],
+         [
+          "2:00 PM",
+          "London Jr Knights",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ],
+         [
+          "3:00 PM",
+          "Brantford 99ers",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "3:00 PM",
+          "Waterloo Wolves",
+          "Kitchener Jr Rangers",
+          "Activa"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:00 PM",
+          "Brantford 99ers",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "12:30 PM",
+          "Elgin-Middlesex Canucks",
+          "Cambridge Jr RedHawks",
+          "Galt Arena"
+         ],
+         [
+          "2:15 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Huron-Perth Lakers",
+          "Rotary Complex"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 18,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:15 PM",
+          "Oakville Rangers",
+          "Burlington Eagles",
+          "Appleby"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:30 AM",
+          "Credit River Capitals",
+          "Barrie Colts",
+          "Joshua Creek"
+         ],
+         [
+          "8:00 AM",
+          "Guelph Gryphons",
+          "North Central Predators",
+          "Joshua Creek"
+         ],
+         [
+          "9:30 AM",
+          "Burlington Eagles",
+          "Whitby Wildcats",
+          "Joshua Creek"
+         ],
+         [
+          "10:00 AM",
+          "Oakville Rangers",
+          "York Simcoe Express",
+          "Joshua Creek"
+         ],
+         [
+          "11:30 AM",
+          "Halton Hurricanes",
+          "Peterborough Jr Petes",
+          "Joshua Creek"
+         ],
+         [
+          "12:00 PM",
+          "Southern Tier Admirals",
+          "North Shore Whitecaps",
+          "Joshua Creek"
+         ],
+         [
+          "1:30 PM",
+          "Hamilton Steel",
+          "Central Ontario Wolves",
+          "Joshua Creek"
+         ],
+         [
+          "3:30 PM",
+          "Niagara North Stars",
+          "Markham Waxers",
+          "Joshua Creek"
+         ],
+         [
+          "5:30 PM",
+          "Grey-Bruce Highlanders",
+          "Quinte Red Devils",
+          "Joshua Creek"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "7:00 AM",
+          "Kingston Jr Gaels",
+          "Niagara North Stars",
+          "Joshua Creek"
+         ],
+         [
+          "9:00 AM",
+          "Ajax-Pickering Raiders",
+          "Burlington Eagles",
+          "Joshua Creek"
+         ],
+         [
+          "11:00 AM",
+          "North Central Predators",
+          "Grey-Bruce Highlanders",
+          "Joshua Creek"
+         ],
+         [
+          "11:30 AM",
+          "Central Ontario Wolves",
+          "Halton Hurricanes",
+          "Joshua Creek"
+         ],
+         [
+          "1:00 PM",
+          "York Simcoe Express",
+          "Southern Tier Admirals",
+          "Joshua Creek"
+         ],
+         [
+          "1:30 PM",
+          "Peterborough Jr Petes",
+          "Hamilton Steel",
+          "Joshua Creek"
+         ],
+         [
+          "3:00 PM",
+          "Quinte Red Devils",
+          "Credit River Capitals",
+          "Joshua Creek"
+         ],
+         [
+          "3:30 PM",
+          "North Shore Whitecaps",
+          "Oakville Rangers",
+          "Joshua Creek"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
    }
   },
   "2013": {
@@ -2029,6 +2547,185 @@
      "Semifinals: Marlboros 4 Mid-Fairfield 3 in FOUR overtimes (Rafael Fata the winner) · Huron-Perth 3 Niagara 1."
     ],
     "next": "Final: Sunday 4:40 PM Eastern, Rink 1, Iroquois Park, Whitby."
+   },
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "League games",
+      "name": "Michigan",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "7:40 PM",
+          "Oakland Jr Grizzlies",
+          "Compuware",
+          "USA Hockey Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "2:15 PM",
+          "Oakland Jr Grizzlies",
+          "HB Detroit",
+          "Suburban Ice Farmington Hills"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:30 AM",
+          "Waterloo Wolves",
+          "Huron-Perth Lakers",
+          "PERC"
+         ],
+         [
+          "12:30 PM",
+          "London Jr Knights",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ],
+         [
+          "6:00 PM",
+          "Elgin-Middlesex Canucks",
+          "Sun County Panthers",
+          "Nature Fresh RC"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "2:00 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Chatham-Kent Cyclones",
+          "Memorial"
+         ],
+         [
+          "3:30 PM",
+          "Elgin-Middlesex Canucks",
+          "Huron-Perth Lakers",
+          "Zurich"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 11,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:00 PM",
+          "Peterborough Jr Petes",
+          "Quinte Red Devils",
+          "Quinte S & WC"
+         ],
+         [
+          "7:00 PM",
+          "Burlington Eagles",
+          "Niagara North Stars",
+          "S-H SEC"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:15 PM",
+          "Credit River Capitals",
+          "Burlington Eagles",
+          "Appleby"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "3:00 PM",
+          "Ajax-Pickering Raiders",
+          "Central Ontario Wolves",
+          "Lindsay Rec"
+         ],
+         [
+          "4:30 PM",
+          "Markham Waxers",
+          "Quinte Red Devils",
+          "Quinte S & WC"
+         ],
+         [
+          "5:30 PM",
+          "Barrie Colts",
+          "North Shore Whitecaps",
+          "Delpark Homes"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:30 PM",
+          "Markham Waxers",
+          "Quinte Red Devils",
+          "Quinte S & WC"
+         ],
+         [
+          "1:30 PM",
+          "Barrie Colts",
+          "Central Ontario Wolves",
+          "Woodville/Eldon"
+         ],
+         [
+          "2:00 PM",
+          "Ajax-Pickering Raiders",
+          "North Shore Whitecaps",
+          "Rickard"
+         ],
+         [
+          "4:15 PM",
+          "Peterborough Jr Petes",
+          "York Simcoe Express",
+          "St. Andrews College"
+         ],
+         [
+          "4:25 PM",
+          "Grey-Bruce Highlanders",
+          "Credit River Capitals",
+          "Susan Fennell"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
    }
   },
   "2014": {
@@ -2163,7 +2860,145 @@
       "In Toronto, Toronto Marlboros (#5, 98.86) beat Don Mills (#12, 96.93) 4-1. Don Mills then tied Markham 1-1 on Sunday."
      ]
     }
-   ]
+   ],
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "League games",
+      "name": "Michigan",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:10 PM",
+          "HB Detroit",
+          "Compuware",
+          "USA Hockey Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 4,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "7:00 PM",
+          "Windsor Jr Spitfires",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "1:15 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "10:30 AM",
+          "Elgin-Middlesex Canucks",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "4:00 PM",
+          "Elgin-Middlesex Canucks",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 7,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "7:00 PM",
+          "North Central Predators",
+          "Kingston Jr Gaels",
+          "INVISTA"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:30 AM",
+          "North Central Predators",
+          "Quinte Red Devils",
+          "Lehigh Arena"
+         ],
+         [
+          "12:30 PM",
+          "Guelph Gryphons",
+          "Grey-Bruce Highlanders",
+          "Chesley"
+         ],
+         [
+          "6:15 PM",
+          "Niagara North Stars",
+          "Southern Tier Admirals",
+          "Meridian CC"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:00 PM",
+          "North Central Predators",
+          "Quinte Red Devils",
+          "Sunny Life"
+         ],
+         [
+          "12:15 PM",
+          "Whitby Wildcats",
+          "North Shore Whitecaps",
+          "Rickard"
+         ],
+         [
+          "4:00 PM",
+          "Kingston Jr Gaels",
+          "Markham Waxers",
+          "Angus Glen"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
+   }
   },
   "2015": {
    "summary": [],
@@ -3053,6 +3888,209 @@
      "Semifinals: Jr Canadiens 6 Little Caesars 3 · Don Mills 4 Kitchener 1."
     ],
     "next": "Final: Sunday 3:25 PM Eastern, Rink 2, Iroquois Park, Whitby."
+   },
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "League games",
+      "name": "Michigan",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "9:45 AM",
+          "Victory Honda",
+          "HB Detroit",
+          "Suburban Ice Farmington Hills"
+         ],
+         [
+          "4:00 PM",
+          "Oakland Jr Grizzlies",
+          "Compuware",
+          "USA Ice Arena, Plymouth"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:00 AM",
+          "HB Detroit",
+          "Little Caesars",
+          "Hazel Park"
+         ],
+         [
+          "12:00 PM",
+          "Oakland Jr Grizzlies",
+          "Belle Tire",
+          "Redford Ice Arena"
+         ],
+         [
+          "12:30 PM",
+          "Compuware",
+          "Fox Motors",
+          "Southside Ice Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 7,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:00 PM",
+          "London Jr Knights",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "2:45 PM",
+          "Waterloo Wolves",
+          "Sun County Panthers",
+          "Essex"
+         ],
+         [
+          "3:00 PM",
+          "Kitchener Jr Rangers",
+          "London Jr Knights",
+          "Nichols"
+         ],
+         [
+          "5:30 PM",
+          "Huron-Perth Lakers",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:00 AM",
+          "Waterloo Wolves",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ],
+         [
+          "11:15 AM",
+          "London Jr Knights",
+          "Elgin-Middlesex Canucks",
+          "Komoka CW&RC"
+         ],
+         [
+          "2:30 PM",
+          "Huron-Perth Lakers",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 10,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "7:00 PM",
+          "Quinte Red Devils",
+          "Barrie Colts",
+          "East Peggy Hill"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:00 AM",
+          "Burlington Eagles",
+          "Grey-Bruce Highlanders",
+          "Chesley"
+         ],
+         [
+          "11:15 AM",
+          "Oakville Rangers",
+          "Halton Hurricanes",
+          "Sherwood"
+         ],
+         [
+          "12:30 PM",
+          "Whitby Wildcats",
+          "York Simcoe Express",
+          "St. Andrews College"
+         ],
+         [
+          "4:00 PM",
+          "Quinte Red Devils",
+          "North Central Predators",
+          "MASK"
+         ],
+         [
+          "4:30 PM",
+          "Barrie Colts",
+          "Markham Waxers",
+          "Village"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:00 PM",
+          "Halton Hurricanes",
+          "Grey-Bruce Highlanders",
+          "Chesley"
+         ],
+         [
+          "1:30 PM",
+          "Quinte Red Devils",
+          "North Central Predators",
+          "MASK"
+         ],
+         [
+          "3:00 PM",
+          "York Simcoe Express",
+          "Barrie Colts",
+          "Peggy Hill"
+         ],
+         [
+          "4:00 PM",
+          "Peterborough Jr Petes",
+          "Markham Waxers",
+          "Milliken Mills"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
    }
   },
   "2016": {
@@ -3217,7 +4255,469 @@
       "Toronto Jr Canadiens (#3, 98.25) edged Toronto Titans (#29, 95.07) 2-1 on Sunday."
      ]
     }
-   ]
+   ],
+   "nextwk": {
+    "title": "Next weekend · Dec 3 to 6 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "Tournament",
+      "name": "International Silver Stick · Sarnia, Ontario",
+      "tz": "Eastern",
+      "n": 46,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:15 PM",
+          "Little Caesars",
+          "Toronto Red Wings",
+          "Pool A · Progressive Auto Sales Arena"
+         ],
+         [
+          "5:15 PM",
+          "Team Illinois",
+          "Niagara North Stars",
+          "Pool C · Clearwater Blue"
+         ],
+         [
+          "5:30 PM",
+          "Buffalo Jr Sabres",
+          "Vaughan Kings",
+          "Pool D · Clearwater Red"
+         ],
+         [
+          "5:30 PM",
+          "Whitby Wildcats",
+          "London Jr Knights",
+          "Pool B · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "6:45 PM",
+          "Elgin Middlesex Canucks",
+          "Oakville Rangers",
+          "Pool A · Progressive Auto Sales Arena"
+         ],
+         [
+          "6:45 PM",
+          "Toronto Jr Canadiens",
+          "Kitchener Jr Rangers",
+          "Pool C · Clearwater Blue"
+         ],
+         [
+          "7:00 PM",
+          "HB Detroit",
+          "Toronto Nationals",
+          "Pool D · Clearwater Red"
+         ],
+         [
+          "7:00 PM",
+          "Toronto Marlboros",
+          "Chicago Fury",
+          "Pool B · Progressive Auto Sales Arena 2"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "10:00 AM",
+          "London Jr Knights",
+          "Toronto Marlboros",
+          "Pool B · Pat Stapleton Arena"
+         ],
+         [
+          "10:00 AM",
+          "Toronto Red Wings",
+          "Elgin Middlesex Canucks",
+          "Pool A · Clearwater Blue"
+         ],
+         [
+          "10:15 AM",
+          "Niagara North Stars",
+          "Toronto Jr Canadiens",
+          "Pool C · Clearwater Red"
+         ],
+         [
+          "10:15 AM",
+          "Vaughan Kings",
+          "HB Detroit",
+          "Pool D · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "11:30 AM",
+          "Chicago Fury",
+          "Biggby",
+          "Pool B · Progressive Auto Sales Arena"
+         ],
+         [
+          "11:30 AM",
+          "Oakville Rangers",
+          "Florida Surf",
+          "Pool A · Clearwater Blue"
+         ],
+         [
+          "11:45 AM",
+          "Kitchener Jr Rangers",
+          "Oakland Jr Grizzlies",
+          "Pool C · Clearwater Red"
+         ],
+         [
+          "11:45 AM",
+          "Toronto Nationals",
+          "Sarnia-Lambton Jr Sting",
+          "Pool D · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "3:00 PM",
+          "HB Detroit",
+          "Buffalo Jr Sabres",
+          "Pool D · Clearwater Blue"
+         ],
+         [
+          "3:00 PM",
+          "Toronto Jr Canadiens",
+          "Team Illinois",
+          "Pool C · Progressive Auto Sales Arena"
+         ],
+         [
+          "3:15 PM",
+          "Elgin Middlesex Canucks",
+          "Little Caesars",
+          "Pool A · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "3:15 PM",
+          "Toronto Marlboros",
+          "Whitby Wildcats",
+          "Pool B · Clearwater Red"
+         ],
+         [
+          "5:00 PM",
+          "Kitchener Jr Rangers",
+          "Niagara North Stars",
+          "Pool C · Progressive Auto Sales Arena"
+         ],
+         [
+          "5:00 PM",
+          "Toronto Nationals",
+          "Vaughan Kings",
+          "Pool D · Clearwater Blue"
+         ],
+         [
+          "5:15 PM",
+          "Chicago Fury",
+          "London Jr Knights",
+          "Pool B · Clearwater Red"
+         ],
+         [
+          "5:15 PM",
+          "Oakville Rangers",
+          "Toronto Red Wings",
+          "Pool A · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "6:30 PM",
+          "Biggby",
+          "Whitby Wildcats",
+          "Pool B · Clearwater Blue"
+         ],
+         [
+          "6:30 PM",
+          "Sarnia-Lambton Jr Sting",
+          "Buffalo Jr Sabres",
+          "Pool D · Progressive Auto Sales Arena"
+         ],
+         [
+          "6:45 PM",
+          "Florida Surf",
+          "Little Caesars",
+          "Pool A · Clearwater Red"
+         ],
+         [
+          "6:45 PM",
+          "Oakland Jr Grizzlies",
+          "Team Illinois",
+          "Pool C · Progressive Auto Sales Arena 2"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:00 AM",
+          "Elgin Middlesex Canucks",
+          "Florida Surf",
+          "Pool A · Progressive Auto Sales Arena"
+         ],
+         [
+          "8:00 AM",
+          "HB Detroit",
+          "Sarnia-Lambton Jr Sting",
+          "Pool D · Clearwater Blue"
+         ],
+         [
+          "8:15 AM",
+          "Toronto Jr Canadiens",
+          "Oakland Jr Grizzlies",
+          "Pool C · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "8:15 AM",
+          "Toronto Marlboros",
+          "Biggby",
+          "Pool B · Clearwater Red"
+         ],
+         [
+          "11:30 AM",
+          "Chicago Fury",
+          "Whitby Wildcats",
+          "Pool B · Progressive Auto Sales Arena"
+         ],
+         [
+          "11:30 AM",
+          "Kitchener Jr Rangers",
+          "Team Illinois",
+          "Pool C · Clearwater Blue"
+         ],
+         [
+          "11:45 AM",
+          "Little Caesars",
+          "Oakville Rangers",
+          "Pool A · Clearwater Red"
+         ],
+         [
+          "12:45 PM",
+          "Toronto Nationals",
+          "Buffalo Jr Sabres",
+          "Pool D · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "1:00 PM",
+          "London Jr Knights",
+          "Biggby",
+          "Pool B · Progressive Auto Sales Arena"
+         ],
+         [
+          "1:00 PM",
+          "Vaughan Kings",
+          "Sarnia-Lambton Jr Sting",
+          "Pool D · Clearwater Blue"
+         ],
+         [
+          "1:15 PM",
+          "Toronto Red Wings",
+          "Florida Surf",
+          "Pool A · Clearwater Red"
+         ],
+         [
+          "2:15 PM",
+          "Niagara North Stars",
+          "Oakland Jr Grizzlies",
+          "Pool C · Progressive Auto Sales Arena 2"
+         ],
+         [
+          "5:30 PM",
+          "2nd Place Pool A",
+          "1st Place Pool C",
+          "Playoff · Clearwater Blue"
+         ],
+         [
+          "5:30 PM",
+          "2nd Place Pool C",
+          "1st Place Pool A",
+          "Playoff · Progressive Auto Sales Arena"
+         ],
+         [
+          "5:45 PM",
+          "2nd Place Pool B",
+          "1st Place Pool D",
+          "Playoff · Clearwater Red"
+         ],
+         [
+          "5:45 PM",
+          "2nd Place Pool D",
+          "1st Place Pool B",
+          "Playoff · Progressive Auto Sales Arena 2"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "8:00 AM",
+          "Lower Seed A/C QF winners",
+          "Highest Ranked Seed A/C QF winners",
+          "Playoff · Progressive Auto Sales Arena"
+         ],
+         [
+          "8:15 AM",
+          "Lower Seed B/D QF winners",
+          "Highest Ranked Seed B/D QF winners",
+          "Playoff · Progressive Auto Sales Arena 2"
+         ]
+        ]
+       }
+      ],
+      "pools": {
+       "A": [
+        "Elgin Middlesex Canucks",
+        "Florida Surf",
+        "Little Caesars",
+        "Oakville Rangers",
+        "Toronto Red Wings"
+       ],
+       "B": [
+        "Biggby",
+        "Chicago Fury",
+        "London Jr Knights",
+        "Toronto Marlboros",
+        "Whitby Wildcats"
+       ],
+       "C": [
+        "Kitchener Jr Rangers",
+        "Niagara North Stars",
+        "Oakland Jr Grizzlies",
+        "Team Illinois",
+        "Toronto Jr Canadiens"
+       ],
+       "D": [
+        "Buffalo Jr Sabres",
+        "HB Detroit",
+        "Sarnia-Lambton Jr Sting",
+        "Toronto Nationals",
+        "Vaughan Kings"
+       ]
+      }
+     },
+     {
+      "kind": "League games",
+      "name": "Michigan",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:00 AM",
+          "Compuware",
+          "Fox Motors",
+          "Southside Ice Arena"
+         ],
+         [
+          "3:30 PM",
+          "Fox Motors",
+          "Compuware",
+          "Southside Ice Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:00 PM",
+          "Chatham-Kent Cyclones",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 9,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "5:30 PM",
+          "Southern Tier Admirals",
+          "Hamilton Steel",
+          "LIUNA 4"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:30 PM",
+          "Guelph Gryphons",
+          "Southern Tier Admirals",
+          "Vale"
+         ],
+         [
+          "1:00 PM",
+          "Barrie Colts",
+          "North Central Predators",
+          "MASK"
+         ],
+         [
+          "3:00 PM",
+          "Ajax-Pickering Raiders",
+          "Kingston Jr Gaels",
+          "Cataraqui"
+         ],
+         [
+          "4:00 PM",
+          "York Simcoe Express",
+          "North Shore Whitecaps",
+          "Delpark Homes"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "11:00 AM",
+          "Barrie Colts",
+          "North Shore Whitecaps",
+          "Rickard"
+         ],
+         [
+          "12:00 PM",
+          "Ajax-Pickering Raiders",
+          "North Central Predators",
+          "MASK"
+         ],
+         [
+          "3:00 PM",
+          "Kingston Jr Gaels",
+          "York Simcoe Express",
+          "St. Andrews College"
+         ],
+         [
+          "3:15 PM",
+          "Grey-Bruce Highlanders",
+          "Credit River Capitals",
+          "Susan Fennell"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-11-29 18:11"
+   }
   }
  },
  "recaps": {},

@@ -1,0 +1,29 @@
+U16|3|6:15 PM|Sarnia-Lambton Jr Sting|Chatham-Kent Cyclones|Memorial
+U13|3|8:00 PM|Windsor Jr Spitfires|Sun County Panthers|Essex
+U12|4|7:00 PM|London Jr Knights|Windsor Jr Spitfires|Central Park
+U16|4|8:00 PM|Waterloo Wolves|Cambridge Jr RedHawks|Sports Park
+U16|4|8:30 PM|London Jr Knights|Windsor Jr Spitfires|Central Park
+U14|5|12:30 PM|Waterloo Wolves|Huron-Perth Lakers|PERC
+U11|5|1:00 PM|Chatham-Kent Cyclones|Sun County Panthers|Essex
+U14|5|1:30 PM|London Jr Knights|Chatham-Kent Cyclones|Memorial
+U16|5|1:45 PM|Huron-Perth Lakers|Elgin-Middlesex Canucks|Komoka CW&RC
+U13|5|2:15 PM|Sarnia-Lambton Jr Sting|Sun County Panthers|Essex
+U16|5|3:00 PM|London Jr Knights|Chatham-Kent Cyclones|Memorial
+U12|5|3:45 PM|Waterloo Wolves|Sun County Panthers|Essex
+U16|5|4:00 PM|Waterloo Wolves|Kitchener Jr Rangers|Activa
+U16|5|4:00 PM|Brantford 99ers|Windsor Jr Spitfires|Central Park
+U12|5|4:00 PM|Kitchener Jr Rangers|London Jr Knights|Nichols
+U12|5|6:30 PM|Huron-Perth Lakers|Windsor Jr Spitfires|Central Park
+U15|5|7:00 PM|Elgin-Middlesex Canucks|Brantford 99ers|Gretzky Center
+U14|5|7:00 PM|Elgin-Middlesex Canucks|Sun County Panthers|Nature Fresh RC
+U12|6|10:00 AM|Waterloo Wolves|Windsor Jr Spitfires|Central Park
+U13|6|11:30 AM|Elgin-Middlesex Canucks|Windsor Jr Spitfires|Central Park
+U12|6|12:15 PM|London Jr Knights|Elgin-Middlesex Canucks|Komoka CW&RC
+U16|6|1:00 PM|Brantford 99ers|Windsor Jr Spitfires|Central Park
+U15|6|1:30 PM|Elgin-Middlesex Canucks|Chatham-Kent Cyclones|Blenheim
+U16|6|1:30 PM|Elgin-Middlesex Canucks|Cambridge Jr RedHawks|Galt Arena
+U14|6|3:00 PM|Sarnia-Lambton Jr Sting|Chatham-Kent Cyclones|Memorial
+U16|6|3:15 PM|Sarnia-Lambton Jr Sting|Huron-Perth Lakers|Rotary Complex
+U12|6|3:30 PM|Huron-Perth Lakers|Sun County Panthers|Essex
+U14|6|4:30 PM|Elgin-Middlesex Canucks|Huron-Perth Lakers|Zurich
+U13|6|5:00 PM|Elgin-Middlesex Canucks|Sun County Panthers|Essex

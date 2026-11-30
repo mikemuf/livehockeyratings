@@ -1,0 +1,47 @@
+date|time ET|away|home|pool|game|rink|silverstick game id
+2026-12-03|5:15 PM ET|Little Caesars|Toronto Red Wings|Pool A|game 1|Progressive Auto Sales Arena|114183
+2026-12-03|5:15 PM ET|Team Illinois|Niagara North Stars|Pool C|game 5|Clearwater Blue|114187
+2026-12-03|5:30 PM ET|Buffalo Jr Sabres|Vaughan Kings|Pool D|game 7|Clearwater Red|114189
+2026-12-03|5:30 PM ET|Whitby Wildcats|London Jr. Knights|Pool B|game 3|Progressive Auto Sales Arena 2|114185
+2026-12-03|6:45 PM ET|Elgin Middlesex Canucks|Oakville Rangers|Pool A|game 2|Progressive Auto Sales Arena|114184
+2026-12-03|6:45 PM ET|Toronto Jr. Canadiens|Kitchener Junior Rangers U11 AAA|Pool C|game 6|Clearwater Blue|114188
+2026-12-03|7:00 PM ET|HB Detroit|Toronto Nationals|Pool D|game 8|Clearwater Red|114190
+2026-12-03|7:00 PM ET|Toronto Marlboros|Chicago Fury|Pool B|game 4|Progressive Auto Sales Arena 2|114186
+2026-12-04|10:00 AM ET|London Jr. Knights|Toronto Marlboros|Pool B|game 10|Pat Stapleton Arena|114193
+2026-12-04|10:00 AM ET|Toronto Red Wings|Elgin Middlesex Canucks|Pool A|game 25|Clearwater Blue|114205
+2026-12-04|10:15 AM ET|Niagara North Stars|Toronto Jr. Canadiens|Pool C|game 32|Clearwater Red|114210
+2026-12-04|10:15 AM ET|Vaughan Kings|HB Detroit|Pool D|game 18|Progressive Auto Sales Arena 2|114200
+2026-12-04|11:30 AM ET|Chicago Fury|2016 Biggby AAA|Pool B|game 11|Progressive Auto Sales Arena|114196
+2026-12-04|11:30 AM ET|Oakville Rangers|Florida Surf|Pool A|game 26|Clearwater Blue|114206
+2026-12-04|11:45 AM ET|Kitchener Junior Rangers U11 AAA|Oakland Jr Grizzlies|Pool C|game 33|Clearwater Red|114211
+2026-12-04|11:45 AM ET|Toronto Nationals|Sarnia-Lambton Jr. Sting|Pool D|game 19|Progressive Auto Sales Arena 2|114201
+2026-12-04|3:00 PM ET|HB Detroit|Buffalo Jr Sabres|Pool D|game 28|Clearwater Blue|114207
+2026-12-04|3:00 PM ET|Toronto Jr. Canadiens|Team Illinois|Pool C|game 13|Progressive Auto Sales Arena|114197
+2026-12-04|3:15 PM ET|Elgin Middlesex Canucks|Little Caesars|Pool A|game 21|Progressive Auto Sales Arena 2|114202
+2026-12-04|3:15 PM ET|Toronto Marlboros|Whitby Wildcats|Pool B|game 35|Clearwater Red|114212
+2026-12-04|5:00 PM ET|Kitchener Junior Rangers U11 AAA|Niagara North Stars|Pool C|game 14|Progressive Auto Sales Arena|114198
+2026-12-04|5:00 PM ET|Toronto Nationals|Vaughan Kings|Pool D|game 29|Clearwater Blue|114208
+2026-12-04|5:15 PM ET|Chicago Fury|London Jr. Knights|Pool B|game 36|Clearwater Red|114213
+2026-12-04|5:15 PM ET|Oakville Rangers|Toronto Red Wings|Pool A|game 22|Progressive Auto Sales Arena 2|114203
+2026-12-04|6:30 PM ET|2016 Biggby AAA|Whitby Wildcats|Pool B|game 30|Clearwater Blue|114209
+2026-12-04|6:30 PM ET|Sarnia-Lambton Jr. Sting|Buffalo Jr Sabres|Pool D|game 15|Progressive Auto Sales Arena|114199
+2026-12-04|6:45 PM ET|Florida Surf|Little Caesars|Pool A|game 37|Clearwater Red|114214
+2026-12-04|6:45 PM ET|Oakland Jr Grizzlies|Team Illinois|Pool C|game 23|Progressive Auto Sales Arena 2|114204
+2026-12-05|11:30 AM ET|Chicago Fury|Whitby Wildcats|Pool B|game 40|Progressive Auto Sales Arena|114216
+2026-12-05|11:30 AM ET|Kitchener Junior Rangers U11 AAA|Team Illinois|Pool C|game 53|Clearwater Blue|114223
+2026-12-05|11:45 AM ET|Little Caesars|Oakville Rangers|Pool A|game 59|Clearwater Red|114226
+2026-12-05|12:45 PM ET|Toronto Nationals|Buffalo Jr Sabres|Pool D|game 47|Progressive Auto Sales Arena 2|114220
+2026-12-05|1:00 PM ET|London Jr. Knights|2016 Biggby AAA|Pool B|game 41|Progressive Auto Sales Arena|114217
+2026-12-05|1:00 PM ET|Vaughan Kings|Sarnia-Lambton Jr. Sting|Pool D|game 54|Clearwater Blue|114224
+2026-12-05|1:15 PM ET|Toronto Red Wings|Florida Surf|Pool A|game 60|Clearwater Red|114227
+2026-12-05|2:15 PM ET|Niagara North Stars|Oakland Jr Grizzlies|Pool C|game 48|Progressive Auto Sales Arena 2|114221
+2026-12-05|5:30 PM ET|2nd Place Pool A|1st Place Pool C|Pool ?|game 56|Clearwater Blue|114230
+2026-12-05|5:30 PM ET|2nd Place Pool C|1st Place Pool A|Pool ?|game 43|Progressive Auto Sales Arena|114228
+2026-12-05|5:45 PM ET|2nd Place Pool B|1st Place Pool D|Pool ?|game 62|Clearwater Red|114231
+2026-12-05|5:45 PM ET|2nd Place Pool D|1st Place Pool B|Pool ?|game 50|Progressive Auto Sales Arena 2|114229
+2026-12-05|8:00 AM ET|Elgin Middlesex Canucks|Florida Surf|Pool A|game 38|Progressive Auto Sales Arena|114215
+2026-12-05|8:00 AM ET|HB Detroit|Sarnia-Lambton Jr. Sting|Pool D|game 51|Clearwater Blue|114222
+2026-12-05|8:15 AM ET|Toronto Jr. Canadiens|Oakland Jr Grizzlies|Pool C|game 45|Progressive Auto Sales Arena 2|114219
+2026-12-05|8:15 AM ET|Toronto Marlboros|2016 Biggby AAA|Pool B|game 57|Clearwater Red|114225
+2026-12-06|8:00 AM ET|Lower Seed A/C QF winners|Highest Ranked Seed A/C QF winners|Pool ?|game 63|Progressive Auto Sales Arena|114232
+2026-12-06|8:15 AM ET|Lower Seed B/D QF winners|Highest Ranked Seed B/D QF winners|Pool ?|game 65|Progressive Auto Sales Arena 2|114233

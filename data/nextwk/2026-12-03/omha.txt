@@ -1,0 +1,62 @@
+U11|3|6:30 PM|Southern Tier Admirals|Hamilton Steel|LIUNA 4
+U15|3|6:45 PM|North Shore Whitecaps|York-Simcoe Express|St. Andrews College
+U14|3|7:00 PM|Peterborough Petes|Quinte Red Devils|Quinte S & WC
+U16|3|7:15 PM|Oakville Rangers|Burlington Eagles|Appleby
+U14|3|8:00 PM|Burlington Eagles|Niagara North Stars|S-H SEC
+U15|3|8:15 PM|Niagara North Stars|Halton Hurricanes|Sherwood
+U14|4|7:15 PM|Credit River Capitals|Burlington Eagles|Appleby
+U12|4|8:00 PM|Quinte Red Devils|Barrie AAA ZONE|East Peggy Hill
+U13|4|8:00 PM|North Central Predators|Greater Kingston Jr. Gaels|INVISTA
+U16|5|8:30 AM|Credit River Capitals|Barrie AAA ZONE|Joshua Creek
+U16|5|9:00 AM|Guelph Gryphons|North Central Predators|Joshua Creek
+U16|5|10:30 AM|Burlington Eagles|Whitby Wildcats|Joshua Creek
+U16|5|11:00 AM|Oakville Rangers|York-Simcoe Express|Joshua Creek
+U12|5|12:00 PM|Burlington Eagles|Grey-Bruce Highlanders|Chesley
+U12|5|12:15 PM|Oakville Rangers|Halton Hurricanes|Sherwood
+U13|5|12:30 PM|North Central Predators|Quinte Red Devils|Lehigh Arena
+U16|5|12:30 PM|Halton Hurricanes|Peterborough Petes|Joshua Creek
+U16|5|1:00 PM|Southern Tier Admirals|North Shore WhiteCaps|Joshua Creek
+U13|5|1:30 PM|Guelph Gryphons|Grey-Bruce Highlanders|Chesley
+U12|5|1:30 PM|Whitby Wildcats|York-Simcoe Express|St. Andrews College
+U11|5|1:30 PM|Guelph Gryphons|Southern Tier Admirals|Vale
+U11|5|2:00 PM|Barrie AAA ZONE|North Central Predators|MASK
+U16|5|2:30 PM|Hamilton Steel|Central Ontario Wolves|Joshua Creek
+U15|5|3:00 PM|Peterborough Petes|York-Simcoe Express|St. Andrews College
+U14|5|4:00 PM|Ajax-Pickering Raiders|Central Ontario Wolves|Lindsay Rec
+U11|5|4:00 PM|Ajax-Pickering Raiders|Greater Kingston Jr. Gaels|Cataraqui
+U16|5|4:30 PM|Niagara North Stars|Markham Waxers|Joshua Creek
+U12|5|5:00 PM|Quinte Red Devils|North Central Predators|MASK
+U11|5|5:00 PM|York-Simcoe Express|North Shore WhiteCaps|Delpark Homes
+U14|5|5:30 PM|Markham Waxers|Quinte Red Devils|Quinte S & WC
+U12|5|5:30 PM|Barrie AAA ZONE|Markham Waxers|Village
+U14|5|6:30 PM|Barrie AAA ZONE|North Shore WhiteCaps|Delpark Homes
+U15|5|6:30 PM|Oakville Rangers|Southern Tier Admirals|Welland
+U16|5|6:30 PM|Grey-Bruce Highlanders|Quinte Red Devils|Joshua Creek
+U13|5|7:15 PM|Niagara North Stars|Southern Tier Admirals|Meridian CC
+U15|5|8:15 PM|Whitby Wildcats|Central Ontario Wolves|Scugog
+U16|6|8:00 AM|Greater Kingston Jr. Gaels|Niagara North Stars|Joshua Creek
+U16|6|10:00 AM|Ajax-Pickering Raiders|Burlington Eagles|Joshua Creek
+U16|6|12:00 PM|North Central Predators|Grey-Bruce Highlanders|Joshua Creek
+U11|6|12:00 PM|Barrie AAA ZONE|North Shore WhiteCaps|Rickard
+U16|6|12:30 PM|Central Ontario Wolves|Halton Hurricanes|Joshua Creek
+U13|6|1:00 PM|North Central Predators|Quinte Red Devils|Sunny Life
+U11|6|1:00 PM|Ajax-Pickering Raiders|North Central Predators|MASK
+U12|6|1:00 PM|Halton Hurricanes|Grey-Bruce Highlanders|Chesley
+U13|6|1:15 PM|Whitby Wildcats|North Shore WhiteCaps|Rickard
+U14|6|1:30 PM|Markham Waxers|Quinte Red Devils|Quinte S & WC
+U16|6|2:00 PM|York-Simcoe Express|Southern Tier Admirals|Joshua Creek
+U16|6|2:30 PM|Peterborough Petes|Hamilton Steel|Joshua Creek
+U15|6|2:30 PM|Guelph Gryphons|Southern Tier Admirals|Meridian CC
+U14|6|2:30 PM|Barrie AAA ZONE|Central Ontario Wolves|Woodville/Eldon
+U12|6|2:30 PM|Quinte Red Devils|North Central Predators|MASK
+U14|6|3:00 PM|Ajax-Pickering Raiders|North Shore WhiteCaps|Rickard
+U16|6|4:00 PM|Quinte Red Devils|Credit River Capitals|Joshua Creek
+U15|6|4:00 PM|Central Ontario Wolves|Markham Waxers|Village
+U11|6|4:00 PM|Greater Kingston Jr. Gaels|York-Simcoe Express|St. Andrews College
+U12|6|4:00 PM|York-Simcoe Express|Barrie AAA ZONE|Peggy Hill
+U11|6|4:15 PM|Grey-Bruce Highlanders|Credit River Capitals|Susan Fennell
+U16|6|4:30 PM|North Shore WhiteCaps|Oakville Rangers|Joshua Creek
+U13|6|5:00 PM|Greater Kingston Jr. Gaels|Markham Waxers|Angus Glen
+U12|6|5:00 PM|Peterborough Petes|Markham Waxers|Milliken Mills
+U14|6|5:15 PM|Peterborough Petes|York-Simcoe Express|St. Andrews College
+U14|6|5:25 PM|Grey-Bruce Highlanders|Credit River Capitals|Susan Fennell

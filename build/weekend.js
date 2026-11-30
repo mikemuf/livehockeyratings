@@ -545,7 +545,21 @@ function renderTeamWk(S,team){ssLocal();
 
 /* Jump menu (owner, Nov 27 2026 11:32 AM: "the information is unreal, it's just too cluttered... navigation menus... take you straight to the information").
    Built from the headings already on the page, so nothing is removed and a new section gets its chip by itself. */
-function wkNav(){try{wkNav0()}catch(e){}}
+function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}}
+/* owner Nov 29 2026 6:07 PM: THE NEXT-WEEKEND BUTTON. One drop-down on top of Game Day, a preview of the coming weekend, its games sorted by KIND
+   (Tournament, Showcase, League games) and by day. Data = divs[year].nextwk, written by tools/next_weekend.py from saved schedules (never typed).
+   Same triangle style as the event sections. Not shown on team or game pages. Next step (Dec 1): every past weekend becomes one button the same way. */
+function wkNext(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R||R.querySelector('#wknext'))return;
+  const N=((typeof WEEKEND!=='undefined'&&WEEKEND.divs[div])||{}).nextwk;if(!N||!N.kinds||!N.kinds.length)return;
+  const e2=x=>String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),tl=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}" style="color:inherit;text-decoration:underline;text-decoration-color:rgba(128,128,128,.5);text-underline-offset:3px">${e2(t)}</a>`,known=new Set(Object.keys((typeof RK!=='undefined'&&RK[div])||{}));
+  const nmk=t=>known.size&&known.has(t)?tl(t):e2(t);
+  const D=document.createElement('details');D.className='wkgrp';D.id='wknext';const S=document.createElement('summary');S.textContent=N.title;D.appendChild(S);const I=document.createElement('div');I.className='wkin';D.appendChild(I);
+  let h=`<p class="small" style="margin:0 0 8px">${e2(N.note||'')}</p>`;
+  N.kinds.forEach(k=>{h+=`<details class="wksub"><summary>${e2(k.kind)} · ${e2(k.name)} <span class="small">· ${k.n} game${k.n===1?'':'s'}</span></summary><p class="small" style="margin:4px 0 6px">Times ${e2(k.tz)}.</p>`;
+    if(k.pools)h+=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:8px 20px;margin:0 0 8px">`+Object.keys(k.pools).map(p=>`<div><b>Pool ${e2(p)}</b><div class="small">${k.pools[p].map(e2).join(' · ')}</div></div>`).join('')+'</div>';
+    k.days.forEach(d=>{h+=`<div class="wkd">${e2(d.d)}</div>`+d.g.map(g=>`<div style="padding:6px 0;border-bottom:1px solid rgba(128,128,128,.22)"><span class="small num" style="display:inline-block;min-width:68px">${e2(g[0])}</span> ${e2(g[1])} <span class="small">at</span> <b>${e2(g[2])}</b>${g[3]?`<div class="small" style="margin-left:72px">${e2(g[3])}</div>`:''}</div>`).join('')});
+    h+='</details>'});
+  I.innerHTML=h;const first=R.querySelector('details.wkgrp');if(first)first.parentNode.insertBefore(D,first);else{const c=R.querySelector('.card');if(c)c.parentNode.insertBefore(D,c);else R.insertBefore(D,R.firstChild)}}
 function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelectorAll||!document.createElement)return;
   /* owner Nov 27 2026 12:11 PM: "Everything other than live scores should be inside a drop down menu, categorized"; "having them look like clickable links is critical".
      The page is built as before (nothing removed from the data); this pass files every section under a few big triangles and styles what can be tapped. */
