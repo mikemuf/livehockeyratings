@@ -610,6 +610,12 @@ function renderTeamWk(S,team){ssLocal();
    Built from the headings already on the page, so nothing is removed and a new section gets its chip by itself. */
 /* owner Nov 29 2026 10:44 PM: every weekend is named by its DATES (Thursday to Sunday), never 'this', 'next' or 'last' weekend, so a label never has to be changed; newest on top; same in all six birth years and on team pages. */
 function wkRng(k){try{const W0=WEEKEND,MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],a=new Date(W0.from+'T12:00:00Z'),b=new Date(W0.to+'T12:00:00Z');a.setUTCDate(a.getUTCDate()-((a.getUTCDay()+3)%7)+7*k);b.setUTCDate(b.getUTCDate()+((7-b.getUTCDay())%7)+7*k);return MN[a.getUTCMonth()]+' '+a.getUTCDate()+'–'+(a.getUTCMonth()===b.getUTCMonth()?'':MN[b.getUTCMonth()]+' ')+b.getUTCDate()}catch(e){return ''}}
+/* owner Dec 1 2026 5:44 PM: "I would like the back button to take me just back to the previous page ... I don't have to re-navigate".
+   Each page remembers which folds were open and how far down it was scrolled (this visit only); coming back to it shows it as it was left. */
+const WK_KEEP={};
+function wkKeep(e){const h=(e&&e.oldURL&&e.oldURL.indexOf('#')>=0)?e.oldURL.slice(e.oldURL.indexOf('#')):'#';const R=document.getElementById('v-wk');if(!R)return;const o=[];R.querySelectorAll('details').forEach((d,i)=>{if(d.open)o.push(i)});WK_KEEP[h]={o:o,y:window.scrollY||document.documentElement.scrollTop||0,n:R.querySelectorAll('details').length}}
+function wkBackTo(){const k=WK_KEEP[location.hash||'#'];if(!k)return;const go=()=>{const R=document.getElementById('v-wk');if(!R)return;const D=R.querySelectorAll('details');if(D.length===k.n)k.o.forEach(i=>{if(D[i])D[i].open=true});window.scrollTo(0,k.y)};go();setTimeout(go,60);setTimeout(go,350)}
+
 function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}try{wkMiss()}catch(e){}try{wkMine()}catch(e){}try{wkDoor()}catch(e){}}
 /* FRONT DOOR (owner Dec 1 2026 11:48 and 11:54 AM): a first visit shows the name, the motto and six birth-year buttons; the choice is remembered (localStorage mpd.year) and later visits open
    straight on that year. Links that already point somewhere (a # address, an ad or story link with utm_ or y=) skip the door. No sign-up wall: guests use everything. */
