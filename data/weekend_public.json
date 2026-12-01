@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Tue Dec 1, 12:30 PM CT",
+ "updated": "Tue Dec 1, 2:41 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1154,63 +1154,10 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
-      "tz": "Central",
-      "n": 5,
-      "days": [
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "6:00 PM",
-          "Rochester",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ]
-        ]
-       },
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "2:30 PM",
-          "Nashville Jr. Predators",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ],
-         [
-          "4:50 PM",
-          "St.Louis",
-          "Chicago Mission",
-          "Elk Grove Ice Arena West Rink"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "8:00 AM",
-          "Nashville Jr. Predators",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ],
-         [
-          "9:10 AM",
-          "St.Louis",
-          "Chicago Mission",
-          "Elk Grove Ice Arena West Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
       "kind": "Exhibition and home games",
-      "name": "Chicago",
+      "name": "USA club games",
       "tz": "Central",
-      "n": 6,
+      "n": 13,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -1220,6 +1167,12 @@
           "St. Louis Blues",
           "Chicago Reapers",
           "Mount Prospect Ice Arena"
+         ],
+         [
+          "6:00 PM",
+          "Rochester",
+          "Shattuck St Mary's",
+          "Faribault, MN"
          ]
         ]
        },
@@ -1233,10 +1186,22 @@
           "Mount Prospect Ice Arena"
          ],
          [
+          "2:30 PM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
+         [
           "3:00 PM",
           "Windy City Storm",
           "Team Illinois",
           "Addison Ice Arena NHL Rink"
+         ],
+         [
+          "3:30 PM",
+          "Upper Canada Cyclones",
+          "Pittsburgh Penguins Elite",
+          "UPMC Lemieux Sports Complex FedEx Rink 1"
          ],
          [
           "4:50 PM",
@@ -1251,6 +1216,12 @@
         "g": [
          [
           "8:00 AM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
+         [
+          "8:00 AM",
           "Windy City Storm",
           "Team Illinois",
           "Addison Ice Arena NHL Rink"
@@ -1260,31 +1231,7 @@
           "St. Louis Blues",
           "Chicago Mission",
           "Elk Grove Ice Arena, West Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "US clubs",
-      "tz": "Central",
-      "n": 4,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "3:30 PM",
-          "Upper Canada Cyclones",
-          "Pittsburgh Penguins Elite",
-          "UPMC Lemieux Sports Complex FedEx Rink 1"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
+         ],
          [
           "10:10 AM",
           "Chicago Phantoms",
@@ -1308,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   },
   "2011": {
@@ -3185,63 +3132,10 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
-      "tz": "Central",
-      "n": 5,
-      "days": [
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "8:10 PM",
-          "Indiana Elite",
-          "Chicago Mission",
-          "Elk Grove Ice Arena East Rink"
-         ]
-        ]
-       },
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "12:20 PM",
-          "Chicago Fury",
-          "Madison Capitols",
-          "Bob Suter's Legacy 20 Arena Middleton Rink A"
-         ],
-         [
-          "12:40 PM",
-          "Gilmour Academy",
-          "Chicago Mission",
-          "Elk Grove Ice Arena West Rink"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "9:00 AM",
-          "Chicago Fury",
-          "Madison Capitols",
-          "Bob Suter's Legacy 20 Arena Middleton Rink B"
-         ],
-         [
-          "9:40 AM",
-          "St.Louis",
-          "Chicago Mission",
-          "Elk Grove Ice Arena East Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
       "kind": "Exhibition and home games",
-      "name": "Chicago",
+      "name": "USA club games",
       "tz": "Central",
-      "n": 5,
+      "n": 16,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -3257,6 +3151,12 @@
           "Indiana Elite",
           "Chicago Mission",
           "Elk Grove Ice Arena, East Rink"
+         ],
+         [
+          "8:10 PM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
          ]
         ]
        },
@@ -3270,36 +3170,6 @@
           "Mount Prospect Ice Arena"
          ],
          [
-          "7:00 PM",
-          "St Louis Blues",
-          "Chicago Mission",
-          "Elk Grove Ice Arena, West Rink"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "9:40 AM",
-          "St Louis Blues",
-          "Chicago Mission",
-          "Elk Grove Ice Arena, East Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "US clubs",
-      "tz": "Central",
-      "n": 7,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
           "12:00 PM",
           "Midwest Warriors",
           "CarShield",
@@ -3312,6 +3182,18 @@
           "Bob Suter's Legacy 20 Arena Middleton Rink A"
          ],
          [
+          "12:20 PM",
+          "Chicago Fury",
+          "Madison Capitols",
+          "Bob Suter's Legacy 20 Arena Middleton Rink A"
+         ],
+         [
+          "12:40 PM",
+          "Gilmour Academy",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ],
+         [
           "4:55 PM",
           "15O Upper Canada College",
           "Pittsburgh Penguins Elite",
@@ -3322,6 +3204,12 @@
           "Midwest Warriors",
           "CarShield",
           "CarShield Sportsplex Hockey Home Safe Rink"
+         ],
+         [
+          "7:00 PM",
+          "St Louis Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
          ]
         ]
        },
@@ -3333,6 +3221,18 @@
           "Chicago Fury",
           "Madison Capitols",
           "Bob Suter's Legacy 20 Arena Middleton Rink B"
+         ],
+         [
+          "9:00 AM",
+          "Chicago Fury",
+          "Madison Capitols",
+          "Bob Suter's Legacy 20 Arena Middleton Rink B"
+         ],
+         [
+          "9:40 AM",
+          "St Louis Blues",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
          ],
          [
           "10:40 AM",
@@ -3351,7 +3251,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   },
   "2013": {
@@ -4898,7 +4798,8 @@
        "Friday and Saturday: group games.",
        "Saturday night: Connor and Larkin cross over. First in one group plays second in the other; those are the semifinals. The rest play placement games.",
        "Sunday morning: each flight plays a championship game, a 3rd place game and consolation games.",
-       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss.",
+       "Connor and Larkin: crossover games by seed Fri-Sat Dec 5, then championship, 3rd place and consolation games Sun Dec 6. Slavin: one group of 10, placement games Dec 6."
       ],
       "url": "https://t1ehl.com/"
      },
@@ -5483,8 +5384,8 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
+      "kind": "Exhibition and home games",
+      "name": "USA club games",
       "tz": "Central",
       "n": 2,
       "days": [
@@ -5504,25 +5405,6 @@
         "g": [
          [
           "9:40 AM",
-          "Music City Marauders",
-          "Chicago Mission",
-          "Elk Grove Ice Arena West Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "Chicago",
-      "tz": "Central",
-      "n": 1,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "9:40 AM",
           "Windy City Storm",
           "Chicago Mission",
           "Elk Grove Ice Arena, West Rink"
@@ -5532,7 +5414,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   },
   "2014": {
@@ -6404,7 +6286,8 @@
        "Saturday and Sunday: every team plays the other three teams in its group.",
        "Sunday evening: A1 v B2 and A2 v B1 are the semifinals. A3 v B4 and A4 v B3 start the consolation side.",
        "Monday: each flight plays a championship game, a 3rd place game and two consolation games.",
-       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss.",
+       "Sat Dec 6: every team plays a crossover by seed inside its flight (A1 v B2, A2 v B1, A3 v B4, A4 v B3). Sun Dec 7: championship, 3rd place and consolation games."
       ],
       "url": "https://t1ehl.com/"
      },
@@ -7041,10 +6924,10 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
+      "kind": "Exhibition and home games",
+      "name": "USA club games",
       "tz": "Central",
-      "n": 2,
+      "n": 4,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -7057,25 +6940,6 @@
          ]
         ]
        },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "2:40 PM",
-          "Chicago Phantoms",
-          "Chicago Mission",
-          "Elk Grove Ice Arena East Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "Chicago",
-      "tz": "Central",
-      "n": 3,
-      "days": [
        {
         "d": "Sat Dec 5",
         "g": [
@@ -7107,7 +6971,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   },
   "2015": {
@@ -8897,76 +8761,10 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
-      "tz": "Central",
-      "n": 2,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "5:30 PM",
-          "Chicago Mission",
-          "Reapers Hockey 11U",
-          "Mount Prospect Ice Arena  South"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "8:00 AM",
-          "Indiana Elite",
-          "Chicago Mission",
-          "Elk Grove Ice Arena East Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
       "kind": "Exhibition and home games",
-      "name": "Chicago",
+      "name": "USA club games",
       "tz": "Central",
-      "n": 3,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "2:20 PM",
-          "Windy City Storm",
-          "Chicago Phantoms",
-          "Downers Grove Ice Arena"
-         ],
-         [
-          "5:30 PM",
-          "Chicago Mission",
-          "Chicago Reapers",
-          "Mount Prospect Ice Arena"
-         ]
-        ]
-       },
-       {
-        "d": "Sun Dec 6",
-        "g": [
-         [
-          "8:00 AM",
-          "Indiana Elite",
-          "Chicago Mission",
-          "Elk Grove Ice Arena, East Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "US clubs",
-      "tz": "Central",
-      "n": 4,
+      "n": 8,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -8989,6 +8787,24 @@
           "OhioHealth Chiller North"
          ],
          [
+          "2:20 PM",
+          "Windy City Storm",
+          "Chicago Phantoms",
+          "Downers Grove Ice Arena"
+         ],
+         [
+          "5:30 PM",
+          "Chicago Mission",
+          "Chicago Reapers",
+          "Mount Prospect Ice Arena"
+         ],
+         [
+          "5:30 PM",
+          "Chicago Mission",
+          "Reapers Hockey 11U",
+          "Mount Prospect Ice Arena  South"
+         ],
+         [
           "5:40 PM",
           "Pens Elite Black",
           "Ohio Blue Jackets",
@@ -9000,6 +8816,12 @@
         "d": "Sun Dec 6",
         "g": [
          [
+          "8:00 AM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, East Rink"
+         ],
+         [
           "11:00 AM",
           "CarShield",
           "Madison Capitols",
@@ -9010,7 +8832,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   },
   "2016": {
@@ -10424,48 +10246,10 @@
       ]
      },
      {
-      "kind": "League games",
-      "name": "USA: club games",
-      "tz": "Central",
-      "n": 1,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "11:10 AM",
-          "Chicago Phantoms",
-          "Chicago Mission",
-          "Elk Grove Ice Arena West Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
       "kind": "Exhibition and home games",
-      "name": "Chicago",
+      "name": "USA club games",
       "tz": "Central",
-      "n": 1,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "11:10 AM",
-          "Chicago Phantoms",
-          "Chicago Mission",
-          "Elk Grove Ice Arena, West Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Exhibition and home games",
-      "name": "US clubs",
-      "tz": "Central",
-      "n": 6,
+      "n": 7,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -10486,6 +10270,12 @@
           "Indiana Elite",
           "St Louis Blues",
           "Centene Community Ice Center USA Arena"
+         ],
+         [
+          "11:10 AM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Elk Grove Ice Arena, West Rink"
          ],
          [
           "4:00 PM",
@@ -10521,7 +10311,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:35"
+    "built": "2026-12-01 14:41"
    }
   }
  },

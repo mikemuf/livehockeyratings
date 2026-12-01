@@ -50,11 +50,19 @@ for a, d, t, v, h, s, r in rd('michigan.txt'):
     k = ('Showcase', 'Michigan December Showcase', 'Central') if s else ('League games', 'Michigan', 'Central')
     CUR[0] = MI[a]
     K[MI[a]][k][DAY[d]].append((key(t), ct(t), nm(v), nm(h), r))
+CLUBSEC = ('Exhibition and home games', 'USA club games', 'Central'); CLUBSLOT = set(); CLUBDROP = []
 for y, d, t, v, h, r, region in rd('clubs.txt'):   # club home games and exhibitions read from each club's own scoreboard season; times already Central
     CUR[0] = y
-    K[y][('Exhibition and home games', region, 'Central')][DAY[d]].append((key(t), t, nm(v), nm(h), r))
+    # owner Dec 1 2026 2:40 PM: the same kind of game showed in two sections ("Exhibition and home games · Chicago" from a club's own page, "League games · USA: club games"
+    # from the research slate). ONE section for all of them: CLUBSEC. A club's own page is added first, so it wins when the slate lists another game in the same home slot.
+    K[y][CLUBSEC][DAY[d]].append((key(t), t, nm(v), nm(h), r)); CLUBSLOT.add((y, DAY[d], key(t), nm(h)))
 for y, d, t, v, h, r, kind, name, tz in rd('research.txt'):   # research department's slate (parsed from its REPORT-SLATE by script); times as written for tz
     CUR[0] = y
+    if name == 'USA: club games' or kind == 'Exhibition and home games':
+        if (y, DAY[d], key(t), nm(h)) in CLUBSLOT:
+            if not any(x[2] == nm(v) and x[3] == nm(h) and x[0] == key(t) for x in K[y][CLUBSEC][DAY[d]]): CLUBDROP.append((y, DAY[d], t, nm(v), nm(h)))
+            continue
+        K[y][CLUBSEC][DAY[d]].append((key(t), t, nm(v), nm(h), r)); continue
     K[y][(kind, name, tz)][DAY[d]].append((key(t), t, nm(v), nm(h), r))
 pools = collections.defaultdict(set)
 for row in rd('sarnia.txt')[1:]:
@@ -100,3 +108,4 @@ for y in D['divs']:
     print(y, [(k['kind'], k['name'], k['n']) for k in kinds])
 json.dump(D, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(UNM, open('data/nextwk_unmatched.json', 'w'), indent=1, ensure_ascii=False); print('UNMATCHED team names:', {y: len(v) for y, v in UNM.items()}, '-> data/nextwk_unmatched.json')
+if CLUBDROP: print('club slot conflicts (slate game dropped, club page kept):', CLUBDROP)
