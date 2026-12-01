@@ -11,6 +11,7 @@ W['updated']=datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftim
 json.dump(W,open('data/weekend_public.json','w'),ensure_ascii=False,indent=1)
 P
 python3 build/build.py >/dev/null
+python3 tools/video_box.py >/dev/null   # scorers for every game on the pages that we hold on video (Nov 30 2026)
 git checkout build/__pycache__ 2>/dev/null || true
 # current ratings -> player/data/ratings.json, refresh rank/rating mentions in the Weekend text, then check (Nov 20, 2026: the check had been reading a stale ratings.json)
 (cd /home/claude/player/data && node ../build/ratings_from_site.js /home/claude/livehockeyratings/index.html ratings.json >/dev/null)
