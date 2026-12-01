@@ -678,6 +678,6 @@
 2014|6|12:55 PM|Vaughan Kings|Jr. Canadiens|Scotiabank Pond|League games|Ontario: GTHL|Central
 2015|4|5:30 PM|Toronto Young Nationals|Toronto Marlboros|Etobicoke Centennial Arena|League games|Ontario: GTHL|Central
 2015|6|11:55 AM|Toronto Red Wings|Toronto Young Nationals|Westwood Arena|League games|Ontario: GTHL|Central
-2012|4|6:00 PM|Rochester|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central
-2012|5|2:30 PM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central
-2012|6|8:00 AM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central
+2012|4|6:00 PM|Rochester|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central
+2012|5|2:30 PM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central
+2012|6|8:00 AM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central

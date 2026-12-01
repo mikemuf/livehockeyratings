@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Mon Nov 30, 8:23 PM CT",
+ "updated": "Mon Nov 30, 8:32 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -962,7 +962,7 @@
       "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 12,
+      "n": 9,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -982,25 +982,8 @@
         ]
        },
        {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "6:00 PM",
-          "Rochester",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ]
-        ]
-       },
-       {
         "d": "Sat Dec 5",
         "g": [
-         [
-          "2:30 PM",
-          "Nashville Jr. Predators",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ],
          [
           "2:00 PM",
           "Peterborough Jr Petes",
@@ -1030,12 +1013,6 @@
        {
         "d": "Sun Dec 6",
         "g": [
-         [
-          "8:00 AM",
-          "Nashville Jr. Predators",
-          "Shattuck St Mary's",
-          "Faribault, MN"
-         ],
          [
           "1:30 PM",
           "Guelph Gryphons",
@@ -1180,11 +1157,28 @@
       "kind": "League games",
       "name": "USA: club games",
       "tz": "Central",
-      "n": 2,
+      "n": 5,
       "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:00 PM",
+          "Rochester",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ]
+        ]
+       },
        {
         "d": "Sat Dec 5",
         "g": [
+         [
+          "2:30 PM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
          [
           "4:50 PM",
           "St.Louis",
@@ -1196,6 +1190,12 @@
        {
         "d": "Sun Dec 6",
         "g": [
+         [
+          "8:00 AM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
          [
           "9:10 AM",
           "St.Louis",
