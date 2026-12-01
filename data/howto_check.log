@@ -1,1 +1,1 @@
-how-to videos: page code changed, all 11 scripts still run. If the LOOK of a screen changed, re-shoot that video.
+HOW-TO VIDEOS BROKEN BY THIS CHANGE (1 of 11): FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect');  -> re-shoot them (see data/howto_alarm.json)
