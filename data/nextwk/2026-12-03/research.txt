@@ -581,3 +581,103 @@
 2011|4|8:30 AM|Rocky Mountain RoughRiders|Anaheim Jr Ducks|Ice Centre at the Promenade, Westminster, CO|Tournament|Colorado event · Denver area|Mountain
 2011|4|3:40 PM|Rocky Mountain RoughRiders|Dallas Stars Elite|Family Sports Center, Centennial, CO|Tournament|Colorado event · Denver area|Mountain
 2011|5|7:25 PM|Rocky Mountain RoughRiders|Phoenix Jr Coyotes|Family Sports Center, Centennial, CO|Tournament|Colorado event · Denver area|Mountain
+2013|4|8:45 AM|Ohio AAA Blue Jackets|Dallas Stars Elite|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|8:45 AM|Colorado Rampage|Westchester Express|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|10:00 AM|Anaheim Jr Ducks|St Louis AAA Blues|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|10:00 AM|NJ Avalanche|Washington Little Caps|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|1:00 PM|Cleveland Barons (Eldred)|Chicago Fury 13O (2013)|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|1:15 PM|SE Blades|Vegas Jr Golden Knights|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|2:45 PM|Philadelphia Jr Flyers|Dallas Stars Elite|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|2:45 PM|Nashville Jr Predators|Westchester Express|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|4:15 PM|St Louis AAA Blues|Colorado Thunderbirds|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|4:15 PM|Sioux Falls Power|NJ Avalanche|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|5:30 PM|Washington Little Caps|Florida Alliance|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|7:00 PM|Chicago Fury 13O (2013)|Phoenix Jr Coyotes|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|4|7:15 PM|Cleveland Barons (Eldred)|SE Blades|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|6:00 AM|NJ Avalanche|Westchester Express|Garden City|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|6:00 AM|San Jose Jr Sharks|SE Blades|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|6:15 AM|Colorado Rampage|Washington Little Caps|Victory Ice|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|7:30 AM|Cleveland Barons (Eldred)|Fox Motors|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|9:00 AM|Ohio AAA Blue Jackets|LA Jr Kings|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|10:30 AM|SE Blades|Phoenix Jr Coyotes|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|10:30 AM|Vegas Jr Golden Knights|Chicago Fury 13O (2013)|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|10:30 AM|Victory Honda|St Louis AAA Blues|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|10:45 AM|St Louis AAA Blues|Milwaukee Jr Admirals|Victory Ice|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|12:00 PM|Dallas Stars Elite|Cleveland Barons|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|12:00 PM|NJ Avalanche|Buffalo Jr Sabres|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|3:00 PM|Nashville Jr Predators|NJ Avalanche|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|3:00 PM|Belle Tire|Ohio AAA Blue Jackets|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|4:30 PM|Westchester Express|Belle Tire|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|4:30 PM|Dallas Stars Elite|St Louis AAA Blues|Belle Tire|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|5:00 PM|Team Dallas|Washington Little Caps|Victory Ice|Showcase|T1EHL Youth Championships · Detroit|Central
+2013|5|5:00 PM|Sioux Falls Power|Colorado Rampage|Garden City|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|6:00 PM|NJ Avalanche|Chicago Fury|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|5|6:30 PM|Carolina Jr Hurricanes|SE Blades|Garden City|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|10:30 AM|Indiana Elite|Ohio AAA Blue Jackets|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|12:15 PM|St Louis AAA Blues|Florida Alliance|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|12:15 PM|Anaheim Jr Ducks|NJ Avalanche|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|1:30 PM|Carolina Jr Hurricanes|San Jose Jr Sharks|DISC - Kilpatrick|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|1:45 PM|SE Blades|Philadelphia Jr Flyers|Tittle Brothers Construction|Showcase|T1EHL Youth Championships · Detroit|Central
+2014|6|1:45 PM|Nashville Jr Predators|Washington Little Caps|DISC - Adray|Showcase|T1EHL Youth Championships · Detroit|Central
+2016|5|7:00 AM|Bay State Breakers 2016 Elite|South Shore Kings 2016 Elite Morrell|Foxboro Sports Center Rink #1|League games|USA: Eastern Hockey Federation|Central
+2014|5|7:30 AM|Boston Jr. Terriers Elite - Pee Wee Major 2014|Providence Capitals 2014 Elite - Rotz|Providence College - Schneider Arena Rink #1|League games|USA: Eastern Hockey Federation|Central
+2015|5|9:40 AM|TopGun 2015 Elite|Minuteman Flames Kelly|New England Sports Center 5|League games|USA: Eastern Hockey Federation|Central
+2016|5|10:30 AM|Minuteman Flames Bellefeuille|Mid Farifield Jr Rangers|Chelsea Piers CT North Rink|League games|USA: Eastern Hockey Federation|Central
+2015|5|11:05 AM|Boston Jr. Eagles - Sabo|South Shore Kings 2015 Elite Ciarletta|Foxboro Sports Center Rink #1|League games|USA: Eastern Hockey Federation|Central
+2014|5|11:45 AM|Minuteman Flames Boyer|Mid Farifield Jr Rangers|Chelsea Piers CT South Rink|League games|USA: Eastern Hockey Federation|Central
+2015|5|1:20 PM|Providence Capitals 2015 Elite - Vanacore|Bay State Breakers 2015 Elite|Bog 1|League games|USA: Eastern Hockey Federation|Central
+2013|5|1:30 PM|South Shore Kings 2013 Elite Jonasson|Mid Farifield Jr Rangers|Chelsea Piers CT North Rink|League games|USA: Eastern Hockey Federation|Central
+2013|5|2:10 PM|Bay State Breakers 2013 Elite|IHC 13 Elite|Merrimack|League games|USA: Eastern Hockey Federation|Central
+2013|5|2:10 PM|Providence Capitals 13o Elite NB - Noble|Minuteman Flames Duquette|New England Sports Center 5|League games|USA: Eastern Hockey Federation|Central
+2015|6|8:20 AM|South Shore Kings 2015 Elite Ciarletta|Boston Jr. Terriers Elite - Pee Wee Minor 2015|Canton Sportsplex Rink #1|League games|USA: Eastern Hockey Federation|Central
+2015|6|9:00 AM|IHC 15 Elite|Bay State Breakers 2015 Elite|Bog 1|League games|USA: Eastern Hockey Federation|Central
+2016|6|10:20 AM|Boston Jr. Eagles - Spina|South Shore Kings 2016 Elite Morrell|Foxboro Sports Center Rink #1|League games|USA: Eastern Hockey Federation|Central
+2015|6|10:45 AM|Providence Capitals 2015 Elite - Vanacore|TopGun 2015 Elite|Salem Ice Center - Olympic|League games|USA: Eastern Hockey Federation|Central
+2013|6|11:40 AM|Providence Capitals 13o Elite NB - Noble|South Shore Kings 2013 Elite Jonasson|Foxboro Sports Center Rink #1|League games|USA: Eastern Hockey Federation|Central
+2014|6|12:10 PM|Bay State Breakers 2014 Elite|TopGun 2014 Elite|Salem Ice Center - Olympic|League games|USA: Eastern Hockey Federation|Central
+2014|6|12:20 PM|South Shore Kings 2014 Elite Dwyer|Boston Jr. Terriers Elite - Pee Wee Major 2014|Canton Sportsplex Rink #1|League games|USA: Eastern Hockey Federation|Central
+2016|6|2:20 PM|Providence Capitals 2016 Elite - Boulis|Minuteman Flames Bellefeuille|New England Sports Center 6|League games|USA: Eastern Hockey Federation|Central
+2013|6|2:25 PM|Minuteman Flames Duquette|Boston Jr. Eagles-Harney|Warrior Ice Arena|League games|USA: Eastern Hockey Federation|Central
+2013|6|2:50 PM|Bay State Breakers 2013 Elite|TopGun 2013 Elite|Salem Ice Center - Olympic|League games|USA: Eastern Hockey Federation|Central
+2015|6|3:50 PM|Minuteman Flames Kelly|Boston Jr. Eagles - Sabo|Boston Sports Institute Raider Rink|League games|USA: Eastern Hockey Federation|Central
+2014|6|3:50 PM|Boston Jr. Eagles - Vineburgh|Minuteman Flames Boyer|New England Sports Center 6|League games|USA: Eastern Hockey Federation|Central
+2013|5|11:40 AM|Bulldogs Hockey Club|Minuteman Flames|New England Sports Center 3|League games|USA: Eastern Hockey Federation|Central
+2013|5|1:50 PM|Minuteman Flames|Top Gun - Rogers|Salem Ice Center - NHL|League games|USA: Eastern Hockey Federation|Central
+2013|6|2:50 PM|Spartans - Laganas|Minuteman Flames|New England Sports Center 2|League games|USA: Eastern Hockey Federation|Central
+2011|4|8:10 PM|Indiana Elite|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
+2011|5|12:20 PM|Chicago Fury|Madison Capitols AAA|Bob Suter's Legacy 20 Arena Middleton Rink A|League games|USA: club games|Central
+2011|5|12:40 PM|Gilmour Academy|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
+2011|6|9:00 AM|Chicago Fury|Madison Capitols AAA|Bob Suter's Legacy 20 Arena Middleton Rink B|League games|USA: club games|Central
+2011|6|9:40 AM|St.Louis|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
+2012|5|4:50 PM|St.Louis|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
+2012|6|9:10 AM|St.Louis|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
+2013|3|8:10 PM|Windy City Storm|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
+2013|5|9:40 AM|Music City Marauders|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
+2014|4|7:30 PM|Little Caesars|Novi Fire Cats 14|Novi Ice Arena Red Rink|League games|USA: club games|Central
+2014|5|11:00 AM|New Jersey Colonials|South Westchester Blackhawks|Aviator Sports Center - Rink A|League games|USA: EJEPL|Central
+2014|5|12:00 PM|New Jersey Colonials|Prestige Stars - Jones|Skate Zone Atlantic City|League games|USA: EJEPL|Central
+2014|5|3:30 PM|Snider Hockey|New Jersey Colonials|Aviator Sports Center - Rink A|League games|USA: EJEPL|Central
+2014|5|5:00 PM|New Rochelle Lightning|New Jersey Colonials|Skate Zone Atlantic City|League games|USA: EJEPL|Central
+2014|6|9:00 AM|Metro Militia NY|New Jersey Colonials|Skate Zone Atlantic City|League games|USA: EJEPL|Central
+2014|6|10:00 AM|Aviator Hockey Club|New Jersey Colonials|Aviator Sports Center - Rink A|League games|USA: EJEPL|Central
+2014|6|2:40 PM|Chicago Phantoms|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
+2014|6|3:00 PM|Snider Hockey|New Jersey Colonials|Skate Zone Atlantic City|League games|USA: EJEPL|Central
+2014|6|3:45 PM|New Jersey Colonials|Long Island Kings - Napoli|Aviator Sports Center - Rink B|League games|USA: EJEPL|Central
+2015|5|5:30 PM|Chicago Mission|Reapers Hockey 11U|Mount Prospect Ice Arena  South|League games|USA: club games|Central
+2015|6|8:00 AM|Indiana Elite|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
+2016|5|11:10 AM|Chicago Phantoms|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
+2016|5|7:15 PM|New Jersey Titans - Divers|New Jersey Colonials|Mennen Arena|League games|USA: EJEPL|Central
+2011|3|8:15 PM|Reps Hockey Club|Mississauga Rebels|Iceland|League games|Ontario: GTHL|Central
+2011|4|8:00 PM|Jr. Canadiens|Toronto Red Wings|Chesswood Arena|League games|Ontario: GTHL|Central
+2011|5|1:15 PM|Toronto Young Nationals|Vaughan Kings|Westwood Arena|League games|Ontario: GTHL|Central
+2011|6|3:45 PM|Don Mills Flyers|Jr. Canadiens|Scotiabank Pond|League games|Ontario: GTHL|Central
+2012|6|2:15 PM|Reps Hockey Club|Jr. Canadiens|Scotiabank Pond|League games|Ontario: GTHL|Central
+2013|5|10:30 AM|Toronto Young Nationals|Vaughan Kings|Westwood Arena|League games|Ontario: GTHL|Central
+2014|4|6:25 PM|Reps Hockey Club|Toronto Marlboros|Etobicoke Centennial Arena|League games|Ontario: GTHL|Central
+2014|4|6:45 PM|Jr. Canadiens|Toronto Red Wings|Chesswood Arena|League games|Ontario: GTHL|Central
+2014|6|12:55 PM|Vaughan Kings|Jr. Canadiens|Scotiabank Pond|League games|Ontario: GTHL|Central
+2015|4|5:30 PM|Toronto Young Nationals|Toronto Marlboros|Etobicoke Centennial Arena|League games|Ontario: GTHL|Central
+2015|6|11:55 AM|Toronto Red Wings|Toronto Young Nationals|Westwood Arena|League games|Ontario: GTHL|Central
+2012|4|6:00 PM|Rochester|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central
+2012|5|2:30 PM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central
+2012|6|8:00 AM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|Ontario: OMHA|Central

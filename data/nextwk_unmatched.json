@@ -32,36 +32,154 @@
   ],
   "NOHA Black": [],
   "OHC": [],
-  "OHA Penticton": []
+  "OHA Penticton": [],
+  "Gilmour Academy": [],
+  "St.Louis": [
+   "St Louis Blues"
+  ],
+  "Reps Hockey Club": [
+   "Toronto Reps"
+  ],
+  "Jr Canadiens": [
+   "Toronto Jr Canadiens"
+  ],
+  "Toronto Young Nationals": [
+   "Toronto Nationals"
+  ]
  },
  "2012": {
   "Navy Youth Hockey": [],
-  "New Jersey Colonials Premier": []
+  "New Jersey Colonials Premier": [],
+  "St.Louis": [
+   "St. Louis Blues",
+   "St Louis Knights (14U AA)"
+  ],
+  "Reps Hockey Club": [
+   "Toronto Reps"
+  ],
+  "Jr Canadiens": [
+   "Toronto Jr Canadiens"
+  ],
+  "Rochester": [
+   "Rochester Mustangs",
+   "Rochester Jr Americans"
+  ]
  },
  "2013": {
   "Long Island Gulls": [
    "Long Island Royals",
    "Long Island Rebels (14U A)"
+  ],
+  "NJ Avalanche": [],
+  "Washington Little Caps": [
+   "Washington Little Capitals"
+  ],
+  "Cleveland Barons (Eldred)": [
+   "Cleveland Barons AA",
+   "Cleveland Barons"
+  ],
+  "Chicago Fury 13O (2013)": [
+   "Chicago Fury"
+  ],
+  "SE Blades": [
+   "Southeast Blades"
+  ],
+  "South Shore Kings 2013 Elite Jonasson": [
+   "South Shore Kings (Elite)"
+  ],
+  "Mid Farifield Jr Rangers": [],
+  "IHC 13 Elite": [],
+  "Providence Capitals 13o Elite NB - Noble": [
+   "Providence Capitals"
+  ],
+  "Minuteman Flames Duquette": [
+   "Minuteman Flames"
+  ],
+  "Boston Jr Eagles-Harney": [
+   "Boston Jr Eagles"
+  ],
+  "TopGun 2013 Elite": [],
+  "Bulldogs Hockey Club": [
+   "Detroit Bulldogs (Gold)"
+  ],
+  "Top Gun - Rogers": [
+   "Top Gun (Elite)"
+  ],
+  "Spartans - Laganas": [],
+  "Toronto Young Nationals": [
+   "Toronto Nationals"
   ]
  },
  "2014": {
-  "San Jose Jr Sharks": [],
-  "Bulldogs Hockey Club": [
-   "Yale Bulldogs"
+  "San Jose Jr Sharks": [
+   "San Jose Jr Sharks (#2)",
+   "San Jose Jr Sharks (#1)"
   ],
-  "Arvada 12U AA": [],
+  "Bulldogs Hockey Club": [
+   "Yale Bulldogs",
+   "Florida Bulldogs"
+  ],
+  "Arvada 12U AA": [
+   "Arvada"
+  ],
   "DU Jr Pioneers 12U AA": [],
   "CT Blue Devil Rangers": [
+   "West Haven Blue Devil Rangers",
    "West Haven Blue Devil Rangers 12U AA"
   ],
   "NCYH 12U AA": [],
   "TB NYH0053-005 NYC Hockey Club 12U Rayner": [],
   "Arapahoe Warriors 12U AA Navy": [
-   "Wissahickon Warriors 12U AA",
-   "Texas Warriors 12U AA"
+   "Arapahoe Warriors (Navy)",
+   "Arapahoe Warriors (Maize)"
   ],
   "Greater Kingston Jr Gaels (not on LIST150 for this birth year)": [
    "Kingston Jr Gaels"
+  ],
+  "SE Blades": [
+   "Southeast Blades",
+   "Minnesota Blades (Silver)"
+  ],
+  "NJ Avalanche": [],
+  "Boston Jr Terriers Elite - Pee Wee Major 2014": [],
+  "Providence Capitals 2014 Elite - Rotz": [
+   "Providence Capitals (Elite)",
+   "Providence Capitals South (Silvia)"
+  ],
+  "Minuteman Flames Boyer": [
+   "Minuteman Flames (T1-Platinum)",
+   "Minuteman Flames (Graham)"
+  ],
+  "Mid Farifield Jr Rangers": [],
+  "Bay State Breakers 2014 Elite": [
+   "Bay State Breakers (T1-Upper)",
+   "Bay State Breakers (T1-Platinum)"
+  ],
+  "TopGun 2014 Elite": [],
+  "South Shore Kings 2014 Elite Dwyer": [
+   "South Shore Kings (T1-Platinum)",
+   "South Shore Kings (T1-Gold)"
+  ],
+  "Boston Jr Eagles - Vineburgh": [
+   "Boston Jr Eagles (T1)",
+   "Boston Jr Eagles (Elite)"
+  ],
+  "Novi Fire Cats 14": [],
+  "South Westchester Blackhawks": [],
+  "Prestige Stars - Jones": [],
+  "Snider Hockey": [],
+  "New Rochelle Lightning": [],
+  "Metro Militia NY": [],
+  "Aviator Hockey Club": [],
+  "Long Island Kings - Napoli": [
+   "Long Island Royals",
+   "Long Island Rebels (Major)"
+  ],
+  "Reps Hockey Club": [
+   "Toronto Reps"
+  ],
+  "Jr Canadiens": [
+   "Toronto Jr Canadiens"
   ]
  },
  "2015": {
@@ -72,7 +190,7 @@
   "Florida Jr Panthers": [],
   "Seacoast Spartans": [
    "Seacoast Spartans (T1-Upper)",
-   "Seacoast Spartans (T1-Lower)"
+   "Seacoast Spartans (T1-Platinum)"
   ],
   "Elite Hockey": [],
   "Pens Elite Black": [],
@@ -88,6 +206,32 @@
   ],
   "Saints Hockey Club": [
    "Rochester Saints"
+  ],
+  "TopGun 2015 Elite": [],
+  "Minuteman Flames Kelly": [
+   "Minuteman Flames (T1-Upper)",
+   "Minuteman Flames (T1-Platinum)"
+  ],
+  "Boston Jr Eagles - Sabo": [
+   "Boston Jr Eagles (T1)",
+   "Boston Jr Eagles (Elite)"
+  ],
+  "South Shore Kings 2015 Elite Ciarletta": [
+   "South Shore Kings (T1-Platinum)",
+   "South Shore Kings (T1-Gold)"
+  ],
+  "Providence Capitals 2015 Elite - Vanacore": [
+   "Providence Capitals (Elite)",
+   "Providence Capitals South (Lheureux)"
+  ],
+  "Bay State Breakers 2015 Elite": [
+   "Bay State Breakers (T1-Upper)",
+   "Bay State Breakers (T1-Platinum)"
+  ],
+  "Boston Jr Terriers Elite - Pee Wee Minor 2015": [],
+  "Reapers Hockey 11U": [],
+  "Toronto Young Nationals": [
+   "Toronto Nationals"
   ]
  },
  "2016": {
@@ -122,6 +266,25 @@
   ],
   "Greater Kingston Jr Gaels (not on LIST150 for this birth year)": [
    "Kingston Jr Gaels"
+  ],
+  "South Shore Kings 2016 Elite Morrell": [
+   "South Shore Kings (T1-Platinum)",
+   "South Shore Kings (Elite)"
+  ],
+  "Minuteman Flames Bellefeuille": [
+   "Minuteman Flames (Elite)"
+  ],
+  "Mid Farifield Jr Rangers": [],
+  "Boston Jr Eagles - Spina": [
+   "Boston Jr Eagles (T1)",
+   "Boston Jr Eagles (Elite)"
+  ],
+  "Providence Capitals 2016 Elite - Boulis": [
+   "Providence Capitals (Elite)"
+  ],
+  "New Jersey Titans - Divers": [
+   "New Jersey Jr Titans (Red) 10U AA",
+   "New Jersey Rockets"
   ],
   "2nd Place Pool A": [],
   "1st Place Pool C": [],

@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Mon Nov 30, 7:22 PM CT",
+ "updated": "Mon Nov 30, 8:23 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -941,9 +941,28 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: GTHL",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "2:15 PM",
+          "Reps Hockey Club",
+          "Jr Canadiens",
+          "Scotiabank Pond"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
-      "n": 9,
+      "n": 12,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -963,8 +982,25 @@
         ]
        },
        {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:00 PM",
+          "Rochester",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ]
+        ]
+       },
+       {
         "d": "Sat Dec 5",
         "g": [
+         [
+          "2:30 PM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
          [
           "2:00 PM",
           "Peterborough Jr Petes",
@@ -994,6 +1030,12 @@
        {
         "d": "Sun Dec 6",
         "g": [
+         [
+          "8:00 AM",
+          "Nashville Jr. Predators",
+          "Shattuck St Mary's",
+          "Faribault, MN"
+         ],
          [
           "1:30 PM",
           "Guelph Gryphons",
@@ -1135,6 +1177,36 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "4:50 PM",
+          "St.Louis",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:10 AM",
+          "St.Louis",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -1236,7 +1308,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   },
   "2011": {
@@ -2838,6 +2910,58 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: GTHL",
+      "tz": "Central",
+      "n": 4,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "8:15 PM",
+          "Reps Hockey Club",
+          "Mississauga Rebels",
+          "Iceland"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:00 PM",
+          "Jr Canadiens",
+          "Toronto Red Wings",
+          "Chesswood Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "1:15 PM",
+          "Toronto Young Nationals",
+          "Vaughan Kings",
+          "Westwood Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "3:45 PM",
+          "Don Mills Flyers",
+          "Jr Canadiens",
+          "Scotiabank Pond"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: North",
       "tz": "Central",
       "n": 1,
@@ -3061,6 +3185,59 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:10 PM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:20 PM",
+          "Chicago Fury",
+          "Madison Capitols",
+          "Bob Suter's Legacy 20 Arena Middleton Rink A"
+         ],
+         [
+          "12:40 PM",
+          "Gilmour Academy",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:00 AM",
+          "Chicago Fury",
+          "Madison Capitols",
+          "Bob Suter's Legacy 20 Arena Middleton Rink B"
+         ],
+         [
+          "9:40 AM",
+          "St.Louis",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -3174,7 +3351,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   },
   "2013": {
@@ -4299,6 +4476,168 @@
      },
      {
       "kind": "Showcase",
+      "name": "T1EHL Youth Championships · Detroit",
+      "tz": "Central",
+      "n": 24,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:45 AM",
+          "Colorado Rampage",
+          "Westchester Express (Elite)",
+          "DISC - Adray"
+         ],
+         [
+          "8:45 AM",
+          "Ohio Jr Bluejackets",
+          "Dallas Stars",
+          "Belle Tire"
+         ],
+         [
+          "10:00 AM",
+          "Anaheim Jr Ducks",
+          "St. Louis Blues",
+          "Tittle Brothers Construction"
+         ],
+         [
+          "10:00 AM",
+          "NJ Avalanche",
+          "Washington Little Caps",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "1:00 PM",
+          "Cleveland Barons (Eldred)",
+          "Chicago Fury 13O (2013)",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "1:15 PM",
+          "SE Blades",
+          "Vegas Jr Golden Knights",
+          "Belle Tire"
+         ],
+         [
+          "2:45 PM",
+          "Nashville Jr. Predators",
+          "Westchester Express (Elite)",
+          "DISC - Adray"
+         ],
+         [
+          "2:45 PM",
+          "Philadelphia Jr Flyers",
+          "Dallas Stars",
+          "Belle Tire"
+         ],
+         [
+          "4:15 PM",
+          "Sioux Falls Power",
+          "NJ Avalanche",
+          "DISC - Adray"
+         ],
+         [
+          "4:15 PM",
+          "St. Louis Blues",
+          "Colorado Thunderbirds",
+          "Belle Tire"
+         ],
+         [
+          "5:30 PM",
+          "Washington Little Caps",
+          "Florida Alliance",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "7:00 PM",
+          "Chicago Fury 13O (2013)",
+          "Phoenix Jr Coyotes",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "7:15 PM",
+          "Cleveland Barons (Eldred)",
+          "SE Blades",
+          "DISC - Adray"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "6:00 AM",
+          "NJ Avalanche",
+          "Westchester Express (Elite)",
+          "Garden City"
+         ],
+         [
+          "6:15 AM",
+          "Colorado Rampage",
+          "Washington Little Caps",
+          "Victory Ice"
+         ],
+         [
+          "7:30 AM",
+          "Cleveland Barons (Eldred)",
+          "Fox Motors",
+          "DISC - Adray"
+         ],
+         [
+          "10:30 AM",
+          "SE Blades",
+          "Phoenix Jr Coyotes",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "10:30 AM",
+          "Vegas Jr Golden Knights",
+          "Chicago Fury 13O (2013)",
+          "DISC - Adray"
+         ],
+         [
+          "10:45 AM",
+          "St. Louis Blues",
+          "Milwaukee Jr Admirals",
+          "Victory Ice"
+         ],
+         [
+          "12:00 PM",
+          "Dallas Stars",
+          "Cleveland Barons",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "3:00 PM",
+          "Nashville Jr. Predators",
+          "NJ Avalanche",
+          "DISC - Adray"
+         ],
+         [
+          "4:30 PM",
+          "Westchester Express (Elite)",
+          "Belle Tire",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "5:00 PM",
+          "Sioux Falls Power",
+          "Colorado Rampage",
+          "Garden City"
+         ],
+         [
+          "5:00 PM",
+          "Team Dallas",
+          "Washington Little Caps",
+          "Victory Ice"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Showcase",
       "name": "Tier 1 Elite League Showcase · Detroit area",
       "tz": "Central",
       "n": 49,
@@ -4792,6 +5131,25 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: GTHL",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "10:30 AM",
+          "Toronto Young Nationals",
+          "Vaughan Kings",
+          "Westwood Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
       "n": 13,
@@ -5009,6 +5367,108 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: Eastern Hockey Federation",
+      "tz": "Central",
+      "n": 9,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:40 AM",
+          "Bulldogs Hockey Club",
+          "Minuteman Flames",
+          "New England Sports Center 3"
+         ],
+         [
+          "1:30 PM",
+          "South Shore Kings 2013 Elite Jonasson",
+          "Mid Farifield Jr Rangers",
+          "Chelsea Piers CT North Rink"
+         ],
+         [
+          "1:50 PM",
+          "Minuteman Flames",
+          "Top Gun - Rogers",
+          "Salem Ice Center - NHL"
+         ],
+         [
+          "2:10 PM",
+          "Bay State Breakers",
+          "IHC 13 Elite",
+          "Merrimack"
+         ],
+         [
+          "2:10 PM",
+          "Providence Capitals 13o Elite NB - Noble",
+          "Minuteman Flames Duquette",
+          "New England Sports Center 5"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "11:40 AM",
+          "Providence Capitals 13o Elite NB - Noble",
+          "South Shore Kings 2013 Elite Jonasson",
+          "Foxboro Sports Center Rink #1"
+         ],
+         [
+          "2:25 PM",
+          "Minuteman Flames Duquette",
+          "Boston Jr Eagles-Harney",
+          "Warrior Ice Arena"
+         ],
+         [
+          "2:50 PM",
+          "Bay State Breakers",
+          "TopGun 2013 Elite",
+          "Salem Ice Center - Olympic"
+         ],
+         [
+          "2:50 PM",
+          "Spartans - Laganas",
+          "Minuteman Flames",
+          "New England Sports Center 2"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "8:10 PM",
+          "Windy City Storm",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "9:40 AM",
+          "Music City Marauders",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -5028,7 +5488,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   },
   "2014": {
@@ -5186,7 +5646,7 @@
          [
           "2:00 PM",
           "Florida Alliance",
-          "Dallas Penguins 12U AA",
+          "Dallas Penguins",
           "Tampa Bay Skating Academy North Rink"
          ]
         ]
@@ -5202,20 +5662,20 @@
          ],
          [
           "9:45 AM",
-          "Music City Marauders (French) 12U AA",
+          "Music City Marauders (French)",
           "Tampa Bay Jr Lightning",
           "Clearwater - Lightning"
          ],
          [
           "2:00 PM",
           "Tampa Bay Jr Lightning",
-          "Dallas Penguins 12U AA",
+          "Dallas Penguins",
           "Tampa Bay Skating Academy North Rink"
          ],
          [
           "2:15 PM",
           "Florida Alliance",
-          "Music City Marauders (French) 12U AA",
+          "Music City Marauders (French)",
           "Clearwater - Lightning"
          ]
         ]
@@ -5469,6 +5929,108 @@
           "Oakland Jr Grizzlies",
           "Chatham-Kent Cyclones",
           "Liuna - Green, Hamilton, ON"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Showcase",
+      "name": "T1EHL Youth Championships · Detroit",
+      "tz": "Central",
+      "n": 14,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "6:00 AM",
+          "San Jose Jr Sharks",
+          "SE Blades",
+          "DISC - Adray"
+         ],
+         [
+          "9:00 AM",
+          "Ohio Blue Jackets",
+          "LA Jr Kings",
+          "Tittle Brothers Construction"
+         ],
+         [
+          "10:30 AM",
+          "Victory Honda",
+          "St Louis Blues",
+          "Belle Tire"
+         ],
+         [
+          "12:00 PM",
+          "NJ Avalanche",
+          "Buffalo Jr Sabres",
+          "Belle Tire"
+         ],
+         [
+          "3:00 PM",
+          "Belle Tire",
+          "Ohio Blue Jackets",
+          "Tittle Brothers Construction"
+         ],
+         [
+          "4:30 PM",
+          "Dallas Stars Elite",
+          "St Louis Blues",
+          "Belle Tire"
+         ],
+         [
+          "6:00 PM",
+          "NJ Avalanche",
+          "Chicago Fury",
+          "Tittle Brothers Construction"
+         ],
+         [
+          "6:30 PM",
+          "Carolina Junior Canes",
+          "SE Blades",
+          "Garden City"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "10:30 AM",
+          "Indiana Elite",
+          "Ohio Blue Jackets",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "12:15 PM",
+          "Anaheim Jr Ducks",
+          "NJ Avalanche",
+          "DISC - Adray"
+         ],
+         [
+          "12:15 PM",
+          "St Louis Blues",
+          "Florida Alliance",
+          "Tittle Brothers Construction"
+         ],
+         [
+          "1:30 PM",
+          "Carolina Junior Canes",
+          "San Jose Jr Sharks",
+          "DISC - Kilpatrick"
+         ],
+         [
+          "1:45 PM",
+          "Nashville Jr Predators",
+          "Washington Little Capitals",
+          "DISC - Adray"
+         ],
+         [
+          "1:45 PM",
+          "SE Blades",
+          "Philadelphia Jr Flyers",
+          "Tittle Brothers Construction"
          ]
         ]
        }
@@ -5991,6 +6553,42 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: GTHL",
+      "tz": "Central",
+      "n": 3,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:25 PM",
+          "Reps Hockey Club",
+          "Toronto Marlboros",
+          "Etobicoke Centennial Arena"
+         ],
+         [
+          "6:45 PM",
+          "Jr Canadiens",
+          "Toronto Red Wings",
+          "Chesswood Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:55 PM",
+          "Vaughan Kings",
+          "Jr Canadiens",
+          "Scotiabank Pond"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
       "n": 11,
@@ -6179,6 +6777,150 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: EJEPL",
+      "tz": "Central",
+      "n": 8,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:00 AM",
+          "New Jersey Colonials",
+          "South Westchester Blackhawks",
+          "Aviator Sports Center - Rink A"
+         ],
+         [
+          "12:00 PM",
+          "New Jersey Colonials",
+          "Prestige Stars - Jones",
+          "Skate Zone Atlantic City"
+         ],
+         [
+          "3:30 PM",
+          "Snider Hockey",
+          "New Jersey Colonials",
+          "Aviator Sports Center - Rink A"
+         ],
+         [
+          "5:00 PM",
+          "New Rochelle Lightning",
+          "New Jersey Colonials",
+          "Skate Zone Atlantic City"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:00 AM",
+          "Metro Militia NY",
+          "New Jersey Colonials",
+          "Skate Zone Atlantic City"
+         ],
+         [
+          "10:00 AM",
+          "Aviator Hockey Club",
+          "New Jersey Colonials",
+          "Aviator Sports Center - Rink A"
+         ],
+         [
+          "3:00 PM",
+          "Snider Hockey",
+          "New Jersey Colonials",
+          "Skate Zone Atlantic City"
+         ],
+         [
+          "3:45 PM",
+          "New Jersey Colonials",
+          "Long Island Kings - Napoli",
+          "Aviator Sports Center - Rink B"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: Eastern Hockey Federation",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:30 AM",
+          "Boston Jr Terriers Elite - Pee Wee Major 2014",
+          "Providence Capitals 2014 Elite - Rotz",
+          "Providence College - Schneider Arena Rink #1"
+         ],
+         [
+          "11:45 AM",
+          "Minuteman Flames Boyer",
+          "Mid Farifield Jr Rangers",
+          "Chelsea Piers CT South Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:10 PM",
+          "Bay State Breakers 2014 Elite",
+          "TopGun 2014 Elite",
+          "Salem Ice Center - Olympic"
+         ],
+         [
+          "12:20 PM",
+          "South Shore Kings 2014 Elite Dwyer",
+          "Boston Jr Terriers Elite - Pee Wee Major 2014",
+          "Canton Sportsplex Rink #1"
+         ],
+         [
+          "3:50 PM",
+          "Boston Jr Eagles - Vineburgh",
+          "Minuteman Flames Boyer",
+          "New England Sports Center 6"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "7:30 PM",
+          "Little Caesars",
+          "Novi Fire Cats 14",
+          "Novi Ice Arena Red Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "2:40 PM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -6215,7 +6957,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   },
   "2015": {
@@ -7698,6 +8440,36 @@
      },
      {
       "kind": "League games",
+      "name": "Ontario: GTHL",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "5:30 PM",
+          "Toronto Young Nationals",
+          "Toronto Marlboros",
+          "Etobicoke Centennial Arena"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "11:55 AM",
+          "Toronto Red Wings",
+          "Toronto Young Nationals",
+          "Westwood Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
       "name": "Ontario: OMHA",
       "tz": "Central",
       "n": 14,
@@ -7915,6 +8687,96 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: Eastern Hockey Federation",
+      "tz": "Central",
+      "n": 7,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "9:40 AM",
+          "TopGun 2015 Elite",
+          "Minuteman Flames Kelly",
+          "New England Sports Center 5"
+         ],
+         [
+          "11:05 AM",
+          "Boston Jr Eagles - Sabo",
+          "South Shore Kings 2015 Elite Ciarletta",
+          "Foxboro Sports Center Rink #1"
+         ],
+         [
+          "1:20 PM",
+          "Providence Capitals 2015 Elite - Vanacore",
+          "Bay State Breakers 2015 Elite",
+          "Bog 1"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "8:20 AM",
+          "South Shore Kings 2015 Elite Ciarletta",
+          "Boston Jr Terriers Elite - Pee Wee Minor 2015",
+          "Canton Sportsplex Rink #1"
+         ],
+         [
+          "9:00 AM",
+          "Middlesex Islanders East (Elite)",
+          "Bay State Breakers 2015 Elite",
+          "Bog 1"
+         ],
+         [
+          "10:45 AM",
+          "Providence Capitals 2015 Elite - Vanacore",
+          "TopGun 2015 Elite",
+          "Salem Ice Center - Olympic"
+         ],
+         [
+          "3:50 PM",
+          "Minuteman Flames Kelly",
+          "Boston Jr Eagles - Sabo",
+          "Boston Sports Institute Raider Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "5:30 PM",
+          "Chicago Mission",
+          "Reapers Hockey 11U",
+          "Mount Prospect Ice Arena  South"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "8:00 AM",
+          "Indiana Elite",
+          "Chicago Mission",
+          "Elk Grove Ice Arena East Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -7998,7 +8860,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   },
   "2016": {
@@ -9351,6 +10213,86 @@
       ]
      },
      {
+      "kind": "League games",
+      "name": "USA: EJEPL",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:15 PM",
+          "New Jersey Titans - Divers",
+          "New Jersey Colonials",
+          "Mennen Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: Eastern Hockey Federation",
+      "tz": "Central",
+      "n": 4,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:00 AM",
+          "Bay State Breakers (Elite)",
+          "South Shore Kings 2016 Elite Morrell",
+          "Foxboro Sports Center Rink #1"
+         ],
+         [
+          "10:30 AM",
+          "Minuteman Flames Bellefeuille",
+          "Mid Farifield Jr Rangers",
+          "Chelsea Piers CT North Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "10:20 AM",
+          "Boston Jr Eagles - Spina",
+          "South Shore Kings 2016 Elite Morrell",
+          "Foxboro Sports Center Rink #1"
+         ],
+         [
+          "2:20 PM",
+          "Providence Capitals 2016 Elite - Boulis",
+          "Minuteman Flames Bellefeuille",
+          "New England Sports Center 6"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "USA: club games",
+      "tz": "Central",
+      "n": 1,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:10 AM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Elk Grove Ice Arena West Rink"
+         ]
+        ]
+       }
+      ]
+     },
+     {
       "kind": "Exhibition and home games",
       "name": "Chicago",
       "tz": "Central",
@@ -9429,7 +10371,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 14:22"
+    "built": "2026-11-30 20:23"
    }
   }
  },
