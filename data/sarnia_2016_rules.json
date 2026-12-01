@@ -1,0 +1,55 @@
+{
+ "name": "International Silver Stick Finals, Sarnia",
+ "age": "2016",
+ "dates": "Dec 3-6 2026",
+ "site": "https://silverstick.org/Tournaments/31385/Divisions/31386/",
+ "points": {
+  "win": 2,
+  "tie": 1
+ },
+ "periods": "10-15-15",
+ "pool_games": 4,
+ "tiebreak": [
+  "Most points",
+  "Head to head",
+  "Goal percentage GF/(GF+GA)",
+  "Fewest penalty minutes",
+  "Fastest goal in the first game",
+  "Coin flip"
+ ],
+ "advance": "Top 2 in each pool to the quarter-finals (8 teams)",
+ "ot_playoff": "3 on 3, 15 minutes sudden victory",
+ "pools": {
+  "A": [
+   "Elgin Middlesex Canucks",
+   "Florida Surf",
+   "Little Caesars",
+   "Oakville Rangers",
+   "Toronto Red Wings"
+  ],
+  "B": [
+   "Biggby",
+   "Chicago Fury",
+   "London Jr Knights",
+   "Toronto Marlboros",
+   "Whitby Wildcats"
+  ],
+  "C": [
+   "Kitchener Jr Rangers",
+   "Niagara North Stars",
+   "Oakland Jr Grizzlies",
+   "Team Illinois",
+   "Toronto Jr Canadiens"
+  ],
+  "D": [
+   "Buffalo Jr Sabres",
+   "HB Detroit",
+   "Sarnia-Lambton Jr Sting",
+   "Toronto Nationals",
+   "Vaughan Kings"
+  ]
+ },
+ "quarters": "Sat Dec 5: 2A at 1C, 2C at 1A (5:30 PM); 2B at 1D, 2D at 1B (5:45 PM)",
+ "semis": "Sun Dec 6 8:00 and 8:15 AM",
+ "names_as": "printed by the event; map to our names before use"
+}

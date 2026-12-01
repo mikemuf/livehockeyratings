@@ -837,8 +837,10 @@
     "Saturday and Sunday: every team plays the other three teams in its group.",
     "Sunday evening: A1 v B2 and A2 v B1 are the semifinals. A3 v B4 and A4 v B3 start the consolation side.",
     "Monday: each flight plays a championship game, a 3rd place game and two consolation games.",
-    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
-   ]
+    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss.",
+    "Sat Dec 6: every team plays a crossover by seed inside its flight (A1 v B2, A2 v B1, A3 v B4, A4 v B3). Sun Dec 7: championship, 3rd place and consolation games."
+   ],
+   "tiebreak": "not published by the event"
   },
   "2013": {
    "label": "13O",
@@ -1649,13 +1651,15 @@
     "Friday and Saturday: group games.",
     "Saturday night: Connor and Larkin cross over. First in one group plays second in the other; those are the semifinals. The rest play placement games.",
     "Sunday morning: each flight plays a championship game, a 3rd place game and consolation games.",
-    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss.",
+    "Connor and Larkin: crossover games by seed Fri-Sat Dec 5, then championship, 3rd place and consolation games Sun Dec 6. Slavin: one group of 10, placement games Dec 6."
    ],
    "format": {
     "read": "scoring page, Nov 30 2026 11:40 PM",
     "teams": 30,
     "tie_break_order": "NOT FOUND"
-   }
+   },
+   "tiebreak": "not published by the event"
   }
  },
  "rules": {
