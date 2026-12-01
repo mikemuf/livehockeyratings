@@ -60,3 +60,5 @@ json.dump(old+out,open(P,'w'),separators=(',',':'))
 for k in sorted(rep):print(k,rep[k])
 print('conflicts',len(conf));[print('  ',c) for c in conf[:15]]
 json.dump(conf,open('data/mhr_fill_conflicts.json','w'),indent=0)
+
+# one game once (Dec 1 2026): after any rebuild of the fill, run  python3 build/build.py && python3 tools/fill_dedupe.py && python3 build/build.py

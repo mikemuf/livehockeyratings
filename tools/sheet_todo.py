@@ -25,7 +25,10 @@ for fn in sorted(glob.glob('data/sheetlinks_*.txt')):
     if not c:
         dd=datetime.date.fromisoformat(d)
         for k in (-1,1): c+=[x for x in idx[(y,str(dd+datetime.timedelta(days=k)))] if m(x)]
-    if len(c)!=1: st['no single page game']+=1; miss[(y,t)]+=1; continue
+    if len(c)>1:   # same two teams twice in a day (or on back-to-back days): the score tells the games apart
+        c2=[x for x in c if (same(t,x[2]) and (str(x[3]),str(x[5]))==(ts,os_)) or (same(t,x[4]) and (str(x[5]),str(x[3]))==(ts,os_))]
+        if len(c2)==1: c=c2; st['told apart by score']+=1
+    if len(c)!=1: st['two page games fit, same score' if c else 'no page game']+=1; miss[(y,t)]+=1; continue
     x=c[0]
     if (x[0],x[1],frozenset((x[2],x[4]))) in have: st['page game has a box']+=1; continue
     st['to read']+=1; bys[y]+=1; need.append([season,gid,y,x[1],x[2],x[3],x[4],x[5]])
