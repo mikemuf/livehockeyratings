@@ -545,7 +545,7 @@ function renderTeamWk(S,team){ssLocal();
   /* owner Nov 28 2026 10:29 AM: "make the team pages have the drop-down menus... the same exact way that our Silver Stick coverage... for every team"; "a lot of redundant information".
      Same content, filed under big triangles; a Silver Stick game is listed once (not again under the weekend schedule); the plain line of what the team needs sits on top. */
   const __rest=h.slice(__i2);h=h.slice(0,__i2);
-  const fold=(t,b,open)=>b?`<details class="wkgrp"${open?' open':''}><summary>${t}</summary><div class="wkin">${b}</div></details>`:'';
+  /* owner Nov 30 2026 6:27 PM: every team page opens the same way - all sections closed, like a team with no event; the data stays inside the drop-downs */const fold=(t,b,open)=>b?`<details class="wkgrp"><summary>${t}</summary><div class="wkin">${b}</div></details>`:'';
   const sub=(t,b)=>`<details class="wksub"><summary>${t}</summary>${b}</details>`;
   let out='';
   if(__bl){const k=h.indexOf('</div>');h=h.slice(0,k)+`<p style="margin:8px 0 0"><b>Silver Stick · Pool ${ssP}:</b> ${__bl}</p>`+h.slice(k)}
