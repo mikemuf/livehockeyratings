@@ -2,6 +2,7 @@
 # tools/live_pub.sh "commit message"  : after gs_import + edits; stamps the update time, builds, checks, publishes. Stops at the first failure.
 set -e
 cd /home/claude/livehockeyratings
+python3 tools/design_check.py
 python3 tools/gs_fix.py
 python3 tools/dh_mark.py
 python3 - <<'P'
