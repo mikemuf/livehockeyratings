@@ -10,8 +10,12 @@ have=set()
 for v in vb: have.add((v[0],v[1],frozenset((v[2],v[4]))))
 for v in gb.values(): have.add((v['div'],v['date'],frozenset((v['v'],v['h']))))
 MON={'Aug':'08','Sep':'09','Oct':'10','Nov':'11','Dec':'12','Jan':'01'}
-STOP={'aaa','hockey','club','elite','the','jr','junior','team','academy','selects'}
-def w(x): return set(t for t in re.sub(r'[^a-z0-9 ]',' ',x.lower().replace('st.','st').replace('new jersey','nj').replace('north jersey','northjersey')).split() if t not in STOP and len(t)>1)
+STOP={'aaa','hockey','club','elite','the','jr','junior','team','academy','selects','tier','tier1','boys','live','bantam','minor','major','15o','15u','14u','13o','13u','12u','11u','10u','ojg','i','1'}
+REP=[('st.','st'),('nj avalanche','north jersey avalanche'),('carolina jr hurricanes','carolina canes'),('carolina junior canes','carolina canes'),('se blades','southeast blades'),('little caps','little capitols'),('ohio aaa blue jackets','ohio blue jackets'),('bluejackets','blue jackets'),('indy elite','indiana elite'),('aaa carshield','carshield'),('aaa soo','soo'),('new jersey','nj'),('north jersey','northjersey'),('detroit compuware','compuware'),('ojg','oakland grizzlies ojg'),('elgin-middlesex','elgin middlesex'),('mad caps','madison capitols'),('capitals','capitols'),('pens elite','pittsburgh penguins elite'),('st louis aaa blues','st louis blues'),('carshield','carshield'),('hc of st louis','st louis')]
+def w(x):
+    x=x.lower()
+    for a,b in REP: x=x.replace(a,b)
+    return set(t for t in re.sub(r'[^a-z0-9 ]',' ',x).split() if t not in STOP and len(t)>1 or t in ('hb','nj','ti'))
 def same(a,b):
     A,Bw=w(a),w(b); return bool(A and Bw and (A<=Bw or Bw<=A or len(A&Bw)/len(A|Bw)>=0.5))
 G=[];L={}
