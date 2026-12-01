@@ -1,0 +1,82 @@
+{
+ "_about": "DIRECTORY OF SCORING ACCOUNTS (owner, Dec 1 2026 12:26 AM: 'every game sheet account, whether it's a tournament account or a regular season account or an exhibition game account, the more accounts we have, the easier it will be for us to look up games'). One row per season id. kind: league | club home games | tournament | showcase. 'holds' says in plain words which games live there, so a missing box is looked up by LOGIC: whose home game or which event was it -> open that account. Add a row the moment a new season id is seen (a link from the ranking site's game row, a search, a league page). Never published.",
+ "seasons": {
+  "15464": {
+   "name": "Chicago Mission Exhibition Games 2026-2027",
+   "kind": "club home games",
+   "holds": "every Chicago Mission HOME exhibition game, all ages (2012, 2013, 2014, 2015, 2016, 15O, U16, U18, girls); 120 games listed Dec 1",
+   "found": "sweep Nov 21; confirmed Dec 1 (Shattuck at Mission Sep 19, Oct 23, Oct 24)"
+  },
+  "15659": {
+   "name": "Shattuck-St Mary's Exhibition Season 2026-2027",
+   "kind": "club home games",
+   "holds": "games AT Shattuck (Boys U14 = 2012, 15O = 2011, U16, U18, Prep, girls); Mission plays there Jan 30-31 2027"
+  },
+  "15483": {
+   "name": "Northeast Pack Hockey League 2026/2027",
+   "kind": "league",
+   "holds": "league and showcase games, 14U = 2012 and 15O = 2011 (also 13O, 16U, 18U); Mission 2012 rows found: Nov 20-22 and Dec 11-13"
+  },
+  "15008": {
+   "name": "Eastern Hockey Federation",
+   "kind": "league",
+   "holds": "New England Elite, 2012-2016; players' names hidden for 2015 and younger"
+  },
+  "15477": {
+   "name": "MAHA Youth Tier 1 (Michigan)",
+   "kind": "league",
+   "holds": "Michigan Tier 1 league games; visitors listed under 'Non-MAHA Teams' (Shattuck at Little Caesars, Elgin Middlesex at Little Caesars)"
+  },
+  "15478": {
+   "name": "Little Caesars Amateur Hockey League 2026/2027",
+   "kind": "league",
+   "holds": "a Michigan league, not the AAA club"
+  },
+  "16444": {
+   "name": "Team Illinois 2012 thru B18U Showcase Nov 20-22 2026",
+   "kind": "showcase",
+   "holds": "Team Illinois showcase, divisions 2010, 2011, 2012, Boys 18U"
+  },
+  "16542": {
+   "name": "Whitby International Silver Stick Finals Nov 26-29 2026",
+   "kind": "tournament",
+   "holds": "2011, 2013, 2015 Silver Stick"
+  },
+  "16077": {
+   "name": "Tier 1 Elite 2026-2027",
+   "kind": "league and its events",
+   "holds": "Tier 1 Elite league: Youth Championships Detroit Dec 2026 (12U = 2014, 13O = 2013), showcases, all ages"
+  },
+  "16410": {
+   "name": "TO NAME (45 boxes on file under this id, Nov 13 weekend, Belfor Training Center)",
+   "kind": "showcase",
+   "holds": "to confirm"
+  },
+  "16484": {
+   "name": "TO NAME (20 boxes on file)",
+   "kind": "?",
+   "holds": "to confirm"
+  },
+  "16677": {
+   "name": "TO NAME (3 boxes on file)",
+   "kind": "?",
+   "holds": "to confirm"
+  },
+  "15356": {
+   "name": "TO NAME (3 boxes on file)",
+   "kind": "?",
+   "holds": "to confirm"
+  }
+ },
+ "to_find": [
+  "Illinois Jamboree (AHAI), September 2026: owner says Mission 2012 v Chicago Fury (Sep 24) and v Chicago Phantoms (Sep 26) were on its sheet",
+  "Reapers Hockey Club 2026/2027 (home games)",
+  "Windy City Storm 2026/27",
+  "Madison Capitols AAA 2026/2027",
+  "Cleveland Barons 14U/16U and Showcase Series",
+  "Central States Developmental Hockey League",
+  "OMHA AAA 2026-2027",
+  "Prep Hockey Conference",
+  "the account holding Mission 2012 v Mid-Fairfield Oct 16 2026 (owner: a Northeast Pack game; not among the league season's Mission rows)"
+ ]
+}

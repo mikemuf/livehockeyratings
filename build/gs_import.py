@@ -8,7 +8,7 @@ NAME={'2012 LITTLE CAESARS AAA':'Little Caesars','HURON-PERTH LAKERS':'Huron Per
  'SEACOAST PERFORMANCE ACADEMY':'Seacoast Performance Academy','CHICAGO FURY':'Chicago Fury','CLEVELAND BARONS':'Cleveland Barons','FOX MOTORS':'Fox Motors',
  'MASTERS ACADEMY':'Masters Academy','OHIO BLUE JACKETS':'Ohio Blue Jackets','HILL ACADEMY':'Hill Academy','TEAM ILLINOIS':'Team Illinois',
  'PITTSBURGH PENGUINS ELITE':'Pittsburgh Penguins Elite','BISHOP KEARNEY SELECTS':'Bishop Kearney Selects',"SHATTUCKS ST MARY'S":"Shattuck St Mary's","LITTLE CAESAR'S":'Little Caesars'}
-MON={'Nov':'11','Oct':'10','Dec':'12'}
+MON={'Jan':'01','Feb':'02','Mar':'03','Apr':'04','May':'05','Jun':'06','Jul':'07','Aug':'08','Sep':'09','Oct':'10','Nov':'11','Dec':'12'}
 def nm(s):
     s=re.sub(r'\s+(20\d\d|2011 WEEKEND SERIES)$','',s.strip().upper())
     return NAME.get(s,s.title())
