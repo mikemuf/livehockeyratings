@@ -459,7 +459,7 @@ if(typeof window!=='undefined'&&typeof document!=='undefined'&&window.document==
    the top-30 card or a team name on a game page; "← Live Scores" goes back to the full tab. */
 function renderTeamWk(S,team){ssLocal();
   const W=WEEKEND,D=(W.divs||{})[div]||{};
-  const back=`<p style="margin:0 0 8px"><a href="#wk=${div}">← Live Scores (all teams)</a></p>`;
+  const back=`<p style="margin:0 0 8px"><a href="#wk=${div}" onclick="if(history.length>1){history.back();return false}">← Back</a> <span class="small">·</span> <a class="small" href="#wk=${div}">Live Scores (all teams)</a></p>`; /* owner Dec 1 2026 5:44 PM: back goes to the page you came from, not to the start */
   const rk={},rkc={},rkn={},rt={};S.rows.filter(x=>!canada.has(x.t)&&x.mhr).forEach((x,i)=>rk[x.t]=i+1);S.rows.filter(x=>canada.has(x.t)&&x.mhr).forEach((x,i)=>rkc[x.t]=i+1);S.rows.filter(x=>x.mhr).forEach((x,i)=>rkn[x.t]=i+1);S.rows.forEach(x=>rt[x.t]=x.r);
   const cty=t=>rk[t]?'USA #'+rk[t]:rkc[t]?'CAN #'+rkc[t]:'';
   const pre=t=>rt[t]===undefined?'':`<span class="small"><b>${rkn[t]?'#'+rkn[t]:'NR'}</b> </span>`;
