@@ -1,0 +1,22 @@
+{
+ "_about": "Event file, same idea as silverstick_2026.json. Everything that differs from one tournament to the next is DATA here: divisions, who advances, tie-break order, overtime. Filled from the tournament's own pages. Fields marked TODO wait for the research report REPORT-EVENT-T1EHL-<year>.txt (JOB 10).",
+ "name": "Tier 1 Elite Youth Championships",
+ "short": "Tier 1 Elite Championships",
+ "place": "Detroit, Michigan",
+ "tz": "Eastern",
+ "url": "https://t1ehl.com/",
+ "group_word": "Division",
+ "ages": {
+  "2014": {"label": "12U", "from": "2026-12-05", "to": "2026-12-07", "page": "https://t1ehl.com/teams/12u/", "season": 16077, "division_ids": [92056,92057,92058,92083,92086,92087], "divisions": "TODO", "games": "TODO"},
+  "2013": {"label": "13O", "from": "2026-12-04", "to": "2026-12-06", "page": "https://t1ehl.com/teams/13o/", "season": 16077, "division_ids": "TODO", "divisions": "TODO", "games": "TODO"}
+ },
+ "rules": {
+  "read_from": "league youth game rules (policy 10.0), read Nov 30 2026",
+  "period_minutes": 15,
+  "stop_time": true,
+  "running_clock": "7-goal lead at any time in the third period",
+  "overtime": "only for a Sunday 1 v 2 game; no overtime in division games (ties stand)",
+  "standings": "USA Hockey rules (2 points a win, 1 a tie) - tie-break order TODO: not printed in the league document",
+  "advance": "TODO: the rules name a Sunday 1 v 2 game; how many per division and any crossover not confirmed"
+ }
+}
