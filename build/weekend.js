@@ -73,7 +73,6 @@ const HELP_TOPICS=[
  ['Follow live scores on game day',['When games are on, <b>Live Scores</b> shows them at the top, with the score and period.','Tap a live game to see each goal as it is entered: who scored, who assisted and when.','The time beside "updated" tells you how fresh the page is. Use the round refresh button to pull the newest scores.'],'','','howto_live_scores'],
  ['What the ratings mean',['A rating is measured in <b>goals</b>. A team rated 95.0 is about two goals better than a team rated 93.0.','So the gap between two ratings is the score the ratings expect. Open any game to see how the result compared.','Ratings move during the weekend as scores come in. <b>North America</b>, <b>USA</b> and <b>Canada</b> at the top show the full lists.'],'','','howto_ratings_mean'],
  ['Follow a tournament',['In a tournament week, Live Scores opens with the event: the schedule, every pool and the standings.','Once a day or two of pool games are played, each pool shows what every team needs to move on.','Players and goalies for the event are in their own drop-downs on the same page.'],'','','howto_tournament'],
- ['Get an email when your team plays',['Open your team\'s page and scroll to <b>Follow</b>.','Type your email and tap <b>Follow</b>. It is free and you can stop any time.'],'','','howto_follow'],
  ['Put it on your phone like an app',['<b>iPhone:</b> open the site in Safari, tap the <b>Share</b> button, then <b>Add to Home Screen</b>.','<b>Android:</b> open the site in Chrome, tap the three dots, then <b>Add to Home screen</b>.','It opens full screen from the icon, straight to the scores.'],'','','howto_phone'],
  ['What Premium adds',['Every stat in Premium is <b>verified on video</b>. If it did not happen on the ice, it is not on your player\'s record.','For every player: ice time, plus/minus, power play and penalty kill time, points per 60 minutes, and numbers adjusted for the strength of the opponent.','Sort and filter any way you like: one birth year, one team, or one event such as a tournament weekend.'],'players/','Open the player database ›','howto_premium']
 ];
@@ -603,7 +602,7 @@ function renderTeamWk(S,team){ssLocal();
   }catch(e){}
   /* owner Dec 1 2026 11:12 AM (a member's idea): "favorite your own team". One team per birth year, saved on this device (localStorage mpd.myteam = {year: team}); Game Day then opens with a MY TEAM card (wkMine). */
   {const mine=(ls('mpd.myteam',{})||{})[div]===team;out+=`<div style="margin:14px 0 4px;text-align:center"><span class="wkbtn" data-myteam="${div}|${encodeURIComponent(team)}" style="cursor:pointer;padding:9px 16px;font-size:14px">${mine?'\u2713 This is my team · tap to remove':'\u2605 Make this my team'}</span><div class="small" style="margin-top:6px">Your team then shows first every time you open Game Day.</div></div>`}
-  out+=wkFollow(team);
+  /* owner Dec 1 2026 11:52 AM: the Follow-by-email box is REMOVED from team pages ("people don't want email notifications"; My team replaces it). wkFollow stays in the file unused; followers already saved are kept, nothing is deleted. */
   return h+out+back;
 }
 
