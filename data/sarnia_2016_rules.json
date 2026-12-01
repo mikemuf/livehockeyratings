@@ -51,5 +51,25 @@
  },
  "quarters": "Sat Dec 5: 2A at 1C, 2C at 1A (5:30 PM); 2B at 1D, 2D at 1B (5:45 PM)",
  "semis": "Sun Dec 6 8:00 and 8:15 AM",
- "names_as": "printed by the event; map to our names before use"
+ "names_as": "printed by the event; map to our names before use",
+ "rinks": {
+  "Clearwater Blue": "1400 Wellington St, Sarnia, ON",
+  "Clearwater Red": "1400 Wellington St, Sarnia, ON",
+  "Pat Stapleton Arena": "134 Brock St S, Sarnia, ON",
+  "Progressive Auto Sales Arena": "1455 London Rd, Sarnia, ON",
+  "Progressive Auto Sales Arena 2": "1455 London Rd, Sarnia, ON"
+ },
+ "games": {
+  "pool": 40,
+  "quarters": 4,
+  "semis": 2,
+  "final": "not posted yet (re-check Sat Dec 5 evening)",
+  "by_day": {
+   "Dec 3": 8,
+   "Dec 4": 20,
+   "Dec 5": 12
+  }
+ },
+ "stream": "LiveBarn (all five rinks)",
+ "times": "local (Eastern)"
 }
