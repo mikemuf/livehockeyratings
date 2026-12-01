@@ -76,8 +76,9 @@ for ef in sorted(glob.glob('data/event_*.json')):
         for k0 in [k for k in K[y] if re.search(E.get('replaces', r'$^'), k[1])]: del K[y][k0]
         SLOT = {'Championship': ('Semifinal winner', 'Semifinal winner'), '3rd place': ('Semifinal loser', 'Semifinal loser'), 'Consolation': ('Consolation bracket', 'Consolation bracket')}
         for g in a['games']:
-            d = str(int(g['date'][-2:])); ty = g['type']
-            if ty == 'Group game': v, h, lab = nm(g['away']), nm(g['home']), g['group']
+            d = str(int(g['date'][-2:])); ty = g.get('type')
+            if 'label' in g: v, h, lab = g['away'], g['home'], g['label']
+            elif ty == 'Group game': v, h, lab = nm(g['away']), nm(g['home']), g['group']
             elif 'home_slot' in g: v, h, lab = g['away_slot'], g['home_slot'], g['flight'] + ' ' + ty.lower()
             else: (v, h), lab = SLOT[ty], g['flight'] + ' ' + ty.lower()
             K[y][kk][DAY[d]].append((key(g['et']), g['et'], v, h, lab + ' · ' + g['rink']))

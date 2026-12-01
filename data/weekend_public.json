@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Mon Nov 30, 11:27 PM CT",
+ "updated": "Mon Nov 30, 11:36 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1308,7 +1308,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   },
   "2011": {
@@ -3351,7 +3351,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   },
   "2013": {
@@ -4386,6 +4386,524 @@
      },
      {
       "kind": "Tournament",
+      "name": "Tier 1 Elite Youth Championships · Detroit, Michigan",
+      "tz": "Eastern",
+      "n": 74,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "9:30 AM",
+          "Nashville Jr. Predators",
+          "Indiana Elite",
+          "Slavin · DISC - Kilpatrick"
+         ],
+         [
+          "9:30 AM",
+          "Philadelphia Jr Flyers",
+          "Cleveland Barons",
+          "Larkin B · Tittle Brothers Construction"
+         ],
+         [
+          "9:45 AM",
+          "Dallas Stars",
+          "Ohio Jr Bluejackets",
+          "Larkin B · Belle Tire"
+         ],
+         [
+          "9:45 AM",
+          "Westchester Express (Elite)",
+          "Colorado Rampage",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "11:00 AM",
+          "St. Louis Blues",
+          "Anaheim Jr Ducks",
+          "Larkin A · Tittle Brothers Construction"
+         ],
+         [
+          "11:00 AM",
+          "Washington Little Capitals",
+          "North Jersey Avalanche",
+          "Slavin · DISC - Kilpatrick"
+         ],
+         [
+          "11:15 AM",
+          "Colorado Thunderbirds",
+          "Milwaukee Jr Admirals",
+          "Larkin A · Belle Tire"
+         ],
+         [
+          "11:15 AM",
+          "Sioux Falls Power",
+          "Team Dallas",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "12:30 PM",
+          "Carolina Junior Canes",
+          "Pittsburgh Predators",
+          "Connor A · DISC - Kilpatrick"
+         ],
+         [
+          "12:30 PM",
+          "LA Jr Kings",
+          "Buffalo Jr Sabres",
+          "Connor A · Tittle Brothers Construction"
+         ],
+         [
+          "12:45 PM",
+          "Belle Tire",
+          "Florida Alliance",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "12:45 PM",
+          "San Jose Jr Sharks",
+          "Victory Honda",
+          "Connor A · Belle Tire"
+         ],
+         [
+          "2:00 PM",
+          "Chicago Fury",
+          "Cleveland Barons (Eldred)",
+          "Connor B · DISC - Kilpatrick"
+         ],
+         [
+          "2:00 PM",
+          "Fox Motors",
+          "Phoenix Jr Coyotes",
+          "Connor B · Tittle Brothers Construction"
+         ],
+         [
+          "2:15 PM",
+          "Vegas Jr Golden Knights",
+          "Southeast Blades",
+          "Connor B · Belle Tire"
+         ],
+         [
+          "3:30 PM",
+          "Cleveland Barons",
+          "Ohio Jr Bluejackets",
+          "Larkin B · Tittle Brothers Construction"
+         ],
+         [
+          "3:45 PM",
+          "Dallas Stars",
+          "Philadelphia Jr Flyers",
+          "Larkin B · Belle Tire"
+         ],
+         [
+          "3:45 PM",
+          "Westchester Express (Elite)",
+          "Nashville Jr. Predators",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "5:00 PM",
+          "Anaheim Jr Ducks",
+          "Milwaukee Jr Admirals",
+          "Larkin A · Tittle Brothers Construction"
+         ],
+         [
+          "5:00 PM",
+          "Indiana Elite",
+          "Colorado Rampage",
+          "Slavin · DISC - Kilpatrick"
+         ],
+         [
+          "5:15 PM",
+          "Colorado Thunderbirds",
+          "St. Louis Blues",
+          "Larkin A · Belle Tire"
+         ],
+         [
+          "5:15 PM",
+          "North Jersey Avalanche",
+          "Sioux Falls Power",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "6:30 PM",
+          "Florida Alliance",
+          "Washington Little Capitals",
+          "Slavin · DISC - Kilpatrick"
+         ],
+         [
+          "6:30 PM",
+          "San Jose Jr Sharks",
+          "Buffalo Jr Sabres",
+          "Connor A · Tittle Brothers Construction"
+         ],
+         [
+          "6:45 PM",
+          "LA Jr Kings",
+          "Pittsburgh Predators",
+          "Connor A · Belle Tire"
+         ],
+         [
+          "6:45 PM",
+          "Team Dallas",
+          "Belle Tire",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "8:00 PM",
+          "Carolina Junior Canes",
+          "Victory Honda",
+          "Connor A · Tittle Brothers Construction"
+         ],
+         [
+          "8:00 PM",
+          "Phoenix Jr Coyotes",
+          "Chicago Fury",
+          "Connor B · DISC - Kilpatrick"
+         ],
+         [
+          "8:15 PM",
+          "Fox Motors",
+          "Vegas Jr Golden Knights",
+          "Connor B · Belle Tire"
+         ],
+         [
+          "8:15 PM",
+          "Southeast Blades",
+          "Cleveland Barons (Eldred)",
+          "Connor B · DISC - Adray"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:00 AM",
+          "Westchester Express (Elite)",
+          "North Jersey Avalanche",
+          "Slavin · Garden City"
+         ],
+         [
+          "7:15 AM",
+          "Washington Little Capitals",
+          "Colorado Rampage",
+          "Slavin · Victory Ice"
+         ],
+         [
+          "8:30 AM",
+          "Buffalo Jr Sabres",
+          "Carolina Junior Canes",
+          "Connor A · DISC - Kilpatrick"
+         ],
+         [
+          "8:30 AM",
+          "Fox Motors",
+          "Cleveland Barons (Eldred)",
+          "Connor B · DISC - Adray"
+         ],
+         [
+          "8:30 AM",
+          "Sioux Falls Power",
+          "Florida Alliance",
+          "Slavin · Garden City"
+         ],
+         [
+          "8:45 AM",
+          "Nashville Jr. Predators",
+          "Belle Tire",
+          "Slavin · Victory Ice"
+         ],
+         [
+          "10:00 AM",
+          "LA Jr Kings",
+          "Victory Honda",
+          "Connor A · DISC - Kilpatrick"
+         ],
+         [
+          "10:00 AM",
+          "Ohio Jr Bluejackets",
+          "Philadelphia Jr Flyers",
+          "Larkin B · Garden City"
+         ],
+         [
+          "10:00 AM",
+          "San Jose Jr Sharks",
+          "Pittsburgh Predators",
+          "Connor A · DISC - Adray"
+         ],
+         [
+          "10:15 AM",
+          "Indiana Elite",
+          "Team Dallas",
+          "Slavin · Victory Ice"
+         ],
+         [
+          "11:30 AM",
+          "Chicago Fury",
+          "Vegas Jr Golden Knights",
+          "Connor B · DISC - Adray"
+         ],
+         [
+          "11:30 AM",
+          "Phoenix Jr Coyotes",
+          "Southeast Blades",
+          "Connor B · DISC - Kilpatrick"
+         ],
+         [
+          "11:45 AM",
+          "Milwaukee Jr Admirals",
+          "St. Louis Blues",
+          "Larkin A · Victory Ice"
+         ],
+         [
+          "1:00 PM",
+          "Anaheim Jr Ducks",
+          "Colorado Thunderbirds",
+          "Larkin A · DISC - Adray"
+         ],
+         [
+          "1:00 PM",
+          "Cleveland Barons",
+          "Dallas Stars",
+          "Larkin B · DISC - Kilpatrick"
+         ],
+         [
+          "4:00 PM",
+          "North Jersey Avalanche",
+          "Nashville Jr. Predators",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "5:30 PM",
+          "Belle Tire",
+          "Westchester Express (Elite)",
+          "Slavin · DISC - Kilpatrick"
+         ],
+         [
+          "5:30 PM",
+          "Florida Alliance",
+          "Indiana Elite",
+          "Slavin · DISC - Adray"
+         ],
+         [
+          "6:00 PM",
+          "Colorado Rampage",
+          "Sioux Falls Power",
+          "Slavin · Garden City"
+         ],
+         [
+          "6:00 PM",
+          "Washington Little Capitals",
+          "Team Dallas",
+          "Slavin · Victory Ice"
+         ],
+         [
+          "7:00 PM",
+          "Connor A, seed 1",
+          "Connor B, seed 2",
+          "Connor semifinal · DISC - Kilpatrick"
+         ],
+         [
+          "7:00 PM",
+          "Connor B, seed 1",
+          "Connor A, seed 2",
+          "Connor semifinal · DISC - Adray"
+         ],
+         [
+          "7:30 PM",
+          "Connor A, seed 3",
+          "Connor B, seed 4",
+          "Connor placement game · Victory Ice"
+         ],
+         [
+          "8:30 PM",
+          "Larkin A1",
+          "Larkin B2",
+          "Larkin semifinal · Tittle Brothers Construction"
+         ],
+         [
+          "8:30 PM",
+          "Larkin A3",
+          "Larkin B4",
+          "Larkin placement game · DISC - Kilpatrick"
+         ],
+         [
+          "8:30 PM",
+          "Larkin B1",
+          "Larkin A2",
+          "Larkin semifinal · Belle Tire"
+         ],
+         [
+          "8:30 PM",
+          "Larkin B3",
+          "Larkin A4",
+          "Larkin placement game · DISC - Adray"
+         ],
+         [
+          "9:00 PM",
+          "Connor B, seed 3",
+          "Connor A, seed 4",
+          "Connor placement game · Victory Ice"
+         ],
+         [
+          "9:00 PM",
+          "Connor B, seed 5",
+          "Connor A, seed 5",
+          "Connor placement game · Garden City"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "7:00 AM",
+          "To be decided",
+          "To be decided",
+          "Slavin championship · Belle Tire"
+         ],
+         [
+          "7:00 AM",
+          "To be decided",
+          "To be decided",
+          "Slavin consolation · DISC - Kilpatrick"
+         ],
+         [
+          "7:15 AM",
+          "Connor B, seed 6",
+          "Connor A, seed 6",
+          "Connor placement game · DISC - Adray"
+         ],
+         [
+          "7:15 AM",
+          "To be decided",
+          "To be decided",
+          "Slavin 3rd place · Tittle Brothers Construction"
+         ],
+         [
+          "7:45 AM",
+          "To be decided",
+          "To be decided",
+          "Slavin consolation · Garden City"
+         ],
+         [
+          "8:30 AM",
+          "To be decided",
+          "To be decided",
+          "Connor championship · Belle Tire"
+         ],
+         [
+          "8:30 AM",
+          "To be decided",
+          "To be decided",
+          "Connor consolation · DISC - Kilpatrick"
+         ],
+         [
+          "8:45 AM",
+          "To be decided",
+          "To be decided",
+          "Connor consolation · DISC - Adray"
+         ],
+         [
+          "8:45 AM",
+          "To be decided",
+          "To be decided",
+          "Connor placement · Tittle Brothers Construction"
+         ],
+         [
+          "9:15 AM",
+          "To be decided",
+          "To be decided",
+          "Slavin consolation · Garden City"
+         ],
+         [
+          "10:00 AM",
+          "To be decided",
+          "To be decided",
+          "Larkin championship · Belle Tire"
+         ],
+         [
+          "10:00 AM",
+          "To be decided",
+          "To be decided",
+          "Larkin consolation · DISC - Kilpatrick"
+         ],
+         [
+          "10:15 AM",
+          "To be decided",
+          "To be decided",
+          "Larkin 3rd place · Tittle Brothers Construction"
+         ],
+         [
+          "10:15 AM",
+          "To be decided",
+          "To be decided",
+          "Larkin consolation · DISC - Adray"
+         ],
+         [
+          "10:45 AM",
+          "To be decided",
+          "To be decided",
+          "Connor consolation · Garden City"
+         ]
+        ]
+       }
+      ],
+      "groups": {
+       "Connor A": [
+        "Buffalo Jr Sabres",
+        "LA Jr Kings",
+        "Pittsburgh Predators",
+        "Carolina Junior Canes",
+        "Victory Honda",
+        "San Jose Jr Sharks"
+       ],
+       "Connor B": [
+        "Phoenix Jr Coyotes",
+        "Fox Motors",
+        "Cleveland Barons (Eldred)",
+        "Chicago Fury",
+        "Southeast Blades",
+        "Vegas Jr Golden Knights"
+       ],
+       "Larkin A": [
+        "Anaheim Jr Ducks",
+        "St. Louis Blues",
+        "Milwaukee Jr Admirals",
+        "Colorado Thunderbirds"
+       ],
+       "Larkin B": [
+        "Cleveland Barons",
+        "Philadelphia Jr Flyers",
+        "Ohio Jr Bluejackets",
+        "Dallas Stars"
+       ],
+       "Slavin": [
+        "Indiana Elite",
+        "Nashville Jr. Predators",
+        "Colorado Rampage",
+        "Westchester Express (Elite)",
+        "North Jersey Avalanche",
+        "Washington Little Capitals",
+        "Team Dallas",
+        "Sioux Falls Power",
+        "Florida Alliance",
+        "Belle Tire"
+       ]
+      },
+      "gword": "Group",
+      "how": [
+       "25 teams in three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten).",
+       "Friday and Saturday: group games.",
+       "Saturday night: Connor and Larkin cross over. First in one group plays second in the other; those are the semifinals. The rest play placement games.",
+       "Sunday morning: each flight plays a championship game, a 3rd place game and consolation games.",
+       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+      ],
+      "url": "https://t1ehl.com/"
+     },
+     {
+      "kind": "Tournament",
       "name": "USHL American Cup · Rochester, New York",
       "tz": "Eastern",
       "n": 12,
@@ -4469,480 +4987,6 @@
           "PAL Islanders",
           "Rochester Saints",
           "Greater Canandaigua Civic Center Main Rink"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Showcase",
-      "name": "T1EHL Youth Championships · Detroit",
-      "tz": "Central",
-      "n": 24,
-      "days": [
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "8:45 AM",
-          "Colorado Rampage",
-          "Westchester Express (Elite)",
-          "DISC - Adray"
-         ],
-         [
-          "8:45 AM",
-          "Ohio Jr Bluejackets",
-          "Dallas Stars",
-          "Belle Tire"
-         ],
-         [
-          "10:00 AM",
-          "Anaheim Jr Ducks",
-          "St. Louis Blues",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "10:00 AM",
-          "NJ Avalanche",
-          "Washington Little Caps",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "1:00 PM",
-          "Cleveland Barons (Eldred)",
-          "Chicago Fury 13O (2013)",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "1:15 PM",
-          "SE Blades",
-          "Vegas Jr Golden Knights",
-          "Belle Tire"
-         ],
-         [
-          "2:45 PM",
-          "Nashville Jr. Predators",
-          "Westchester Express (Elite)",
-          "DISC - Adray"
-         ],
-         [
-          "2:45 PM",
-          "Philadelphia Jr Flyers",
-          "Dallas Stars",
-          "Belle Tire"
-         ],
-         [
-          "4:15 PM",
-          "Sioux Falls Power",
-          "NJ Avalanche",
-          "DISC - Adray"
-         ],
-         [
-          "4:15 PM",
-          "St. Louis Blues",
-          "Colorado Thunderbirds",
-          "Belle Tire"
-         ],
-         [
-          "5:30 PM",
-          "Washington Little Caps",
-          "Florida Alliance",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "7:00 PM",
-          "Chicago Fury 13O (2013)",
-          "Phoenix Jr Coyotes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "7:15 PM",
-          "Cleveland Barons (Eldred)",
-          "SE Blades",
-          "DISC - Adray"
-         ]
-        ]
-       },
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "6:00 AM",
-          "NJ Avalanche",
-          "Westchester Express (Elite)",
-          "Garden City"
-         ],
-         [
-          "6:15 AM",
-          "Colorado Rampage",
-          "Washington Little Caps",
-          "Victory Ice"
-         ],
-         [
-          "7:30 AM",
-          "Cleveland Barons (Eldred)",
-          "Fox Motors",
-          "DISC - Adray"
-         ],
-         [
-          "10:30 AM",
-          "SE Blades",
-          "Phoenix Jr Coyotes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "10:30 AM",
-          "Vegas Jr Golden Knights",
-          "Chicago Fury 13O (2013)",
-          "DISC - Adray"
-         ],
-         [
-          "10:45 AM",
-          "St. Louis Blues",
-          "Milwaukee Jr Admirals",
-          "Victory Ice"
-         ],
-         [
-          "12:00 PM",
-          "Dallas Stars",
-          "Cleveland Barons",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "3:00 PM",
-          "Nashville Jr. Predators",
-          "NJ Avalanche",
-          "DISC - Adray"
-         ],
-         [
-          "4:30 PM",
-          "Westchester Express (Elite)",
-          "Belle Tire",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "5:00 PM",
-          "Sioux Falls Power",
-          "Colorado Rampage",
-          "Garden City"
-         ],
-         [
-          "5:00 PM",
-          "Team Dallas",
-          "Washington Little Caps",
-          "Victory Ice"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Showcase",
-      "name": "Tier 1 Elite League Showcase · Detroit area",
-      "tz": "Central",
-      "n": 49,
-      "days": [
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "8:30 AM",
-          "Cleveland Barons",
-          "Philadelphia Jr Flyers",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "8:30 AM",
-          "Indiana Elite",
-          "Nashville Jr. Predators",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "8:45 AM",
-          "Colorado Rampage",
-          "Westchester Express (Elite)",
-          "DISC - Adray"
-         ],
-         [
-          "8:45 AM",
-          "Ohio Jr Bluejackets",
-          "Dallas Stars",
-          "Belle Tire"
-         ],
-         [
-          "10:00 AM",
-          "Anaheim Jr Ducks",
-          "St. Louis Blues",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "10:00 AM",
-          "North Jersey Avalanche",
-          "Washington Little Capitals",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "10:15 AM",
-          "Milwaukee Jr Admirals",
-          "Colorado Thunderbirds",
-          "Belle Tire"
-         ],
-         [
-          "10:15 AM",
-          "Team Dallas",
-          "Sioux Falls Power",
-          "DISC - Adray"
-         ],
-         [
-          "11:30 AM",
-          "Buffalo Jr Sabres",
-          "LA Jr Kings",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "11:30 AM",
-          "Pittsburgh Predators",
-          "Carolina Junior Canes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "11:45 AM",
-          "Florida Alliance",
-          "Belle Tire",
-          "DISC - Adray"
-         ],
-         [
-          "11:45 AM",
-          "Victory Honda",
-          "San Jose Jr Sharks",
-          "Belle Tire"
-         ],
-         [
-          "1:00 PM",
-          "Cleveland Barons",
-          "Chicago Fury",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "1:00 PM",
-          "Phoenix Jr Coyotes",
-          "Fox Motors",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "1:15 PM",
-          "Southeast Blades",
-          "Vegas Jr Golden Knights",
-          "Belle Tire"
-         ],
-         [
-          "2:30 PM",
-          "Ohio Jr Bluejackets",
-          "Cleveland Barons",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "2:45 PM",
-          "Nashville Jr. Predators",
-          "Westchester Express (Elite)",
-          "DISC - Adray"
-         ],
-         [
-          "2:45 PM",
-          "Philadelphia Jr Flyers",
-          "Dallas Stars",
-          "Belle Tire"
-         ],
-         [
-          "4:00 PM",
-          "Colorado Rampage",
-          "Indiana Elite",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "4:00 PM",
-          "Milwaukee Jr Admirals",
-          "Anaheim Jr Ducks",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "4:15 PM",
-          "Sioux Falls Power",
-          "North Jersey Avalanche",
-          "DISC - Adray"
-         ],
-         [
-          "4:15 PM",
-          "St. Louis Blues",
-          "Colorado Thunderbirds",
-          "Belle Tire"
-         ],
-         [
-          "5:30 PM",
-          "Buffalo Jr Sabres",
-          "San Jose Jr Sharks",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "5:30 PM",
-          "Washington Little Capitals",
-          "Florida Alliance",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "5:45 PM",
-          "Belle Tire",
-          "Team Dallas",
-          "DISC - Adray"
-         ],
-         [
-          "5:45 PM",
-          "Pittsburgh Predators",
-          "LA Jr Kings",
-          "Belle Tire"
-         ],
-         [
-          "7:00 PM",
-          "Chicago Fury",
-          "Phoenix Jr Coyotes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "7:00 PM",
-          "Victory Honda",
-          "Carolina Junior Canes",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "7:15 PM",
-          "Cleveland Barons",
-          "Southeast Blades",
-          "DISC - Adray"
-         ],
-         [
-          "7:15 PM",
-          "Vegas Jr Golden Knights",
-          "Fox Motors",
-          "Belle Tire"
-         ]
-        ]
-       },
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "6:00 AM",
-          "North Jersey Avalanche",
-          "Westchester Express (Elite)",
-          "Garden City"
-         ],
-         [
-          "6:15 AM",
-          "Colorado Rampage",
-          "Washington Little Capitals",
-          "Victory Ice"
-         ],
-         [
-          "7:30 AM",
-          "Carolina Junior Canes",
-          "Buffalo Jr Sabres",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "7:30 AM",
-          "Cleveland Barons",
-          "Fox Motors",
-          "DISC - Adray"
-         ],
-         [
-          "7:30 AM",
-          "Florida Alliance",
-          "Sioux Falls Power",
-          "Garden City"
-         ],
-         [
-          "7:45 AM",
-          "Belle Tire",
-          "Nashville Jr. Predators",
-          "Victory Ice"
-         ],
-         [
-          "9:00 AM",
-          "Philadelphia Jr Flyers",
-          "Ohio Jr Bluejackets",
-          "Garden City"
-         ],
-         [
-          "9:00 AM",
-          "Pittsburgh Predators",
-          "San Jose Jr Sharks",
-          "DISC - Adray"
-         ],
-         [
-          "9:00 AM",
-          "Victory Honda",
-          "LA Jr Kings",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "9:15 AM",
-          "Team Dallas",
-          "Indiana Elite",
-          "Victory Ice"
-         ],
-         [
-          "10:30 AM",
-          "Southeast Blades",
-          "Phoenix Jr Coyotes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "10:30 AM",
-          "Vegas Jr Golden Knights",
-          "Chicago Fury",
-          "DISC - Adray"
-         ],
-         [
-          "10:45 AM",
-          "St. Louis Blues",
-          "Milwaukee Jr Admirals",
-          "Victory Ice"
-         ],
-         [
-          "12:00 PM",
-          "Colorado Thunderbirds",
-          "Anaheim Jr Ducks",
-          "DISC - Adray"
-         ],
-         [
-          "12:00 PM",
-          "Dallas Stars",
-          "Cleveland Barons",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "3:00 PM",
-          "Nashville Jr. Predators",
-          "North Jersey Avalanche",
-          "DISC - Adray"
-         ],
-         [
-          "4:30 PM",
-          "Indiana Elite",
-          "Florida Alliance",
-          "DISC - Adray"
-         ],
-         [
-          "4:30 PM",
-          "Westchester Express (Elite)",
-          "Belle Tire",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "5:00 PM",
-          "Team Dallas",
-          "Washington Little Capitals",
-          "Victory Ice"
          ]
         ]
        }
@@ -5488,7 +5532,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   },
   "2014": {
@@ -7063,7 +7107,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   },
   "2015": {
@@ -8966,7 +9010,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   },
   "2016": {
@@ -10477,7 +10521,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 23:26"
+    "built": "2026-11-30 23:35"
    }
   }
  },

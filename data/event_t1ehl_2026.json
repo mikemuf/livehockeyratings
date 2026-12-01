@@ -846,9 +846,816 @@
    "to": "2026-12-06",
    "page": "https://t1ehl.com/teams/13o/",
    "season": 16077,
-   "division_ids": "TODO",
-   "divisions": "TODO",
-   "games": "TODO"
+   "division_ids": "91863, 91864, 91865, 92054 on the league page; Connor B was not in that link (found on the full games list)",
+   "games": [
+    {
+     "id": 3199895,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "9:30 AM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin B",
+     "home": "Cleveland Barons",
+     "away": "Philadelphia Jr Flyers"
+    },
+    {
+     "id": 3199896,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "9:30 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin",
+     "home": "Indiana Elite",
+     "away": "Nashville Jr. Predators"
+    },
+    {
+     "id": 3199897,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "9:45 AM",
+     "rink": "Belle Tire",
+     "label": "Larkin B",
+     "home": "Ohio Jr Bluejackets",
+     "away": "Dallas Stars"
+    },
+    {
+     "id": 3199898,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "9:45 AM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Colorado Rampage",
+     "away": "Westchester Express (Elite)"
+    },
+    {
+     "id": 3199899,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "11:00 AM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin A",
+     "home": "Anaheim Jr Ducks",
+     "away": "St. Louis Blues"
+    },
+    {
+     "id": 3199900,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "11:00 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin",
+     "home": "North Jersey Avalanche",
+     "away": "Washington Little Capitals"
+    },
+    {
+     "id": 3199901,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "11:15 AM",
+     "rink": "Belle Tire",
+     "label": "Larkin A",
+     "home": "Milwaukee Jr Admirals",
+     "away": "Colorado Thunderbirds"
+    },
+    {
+     "id": 3199902,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "11:15 AM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Team Dallas",
+     "away": "Sioux Falls Power"
+    },
+    {
+     "id": 3199903,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "12:30 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Connor A",
+     "home": "Buffalo Jr Sabres",
+     "away": "LA Jr Kings"
+    },
+    {
+     "id": 3199904,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "12:30 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor A",
+     "home": "Pittsburgh Predators",
+     "away": "Carolina Junior Canes"
+    },
+    {
+     "id": 3199905,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "12:45 PM",
+     "rink": "Belle Tire",
+     "label": "Connor A",
+     "home": "Victory Honda",
+     "away": "San Jose Jr Sharks"
+    },
+    {
+     "id": 3199906,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "12:45 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Florida Alliance",
+     "away": "Belle Tire"
+    },
+    {
+     "id": 3199907,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "2:00 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Connor B",
+     "home": "Phoenix Jr Coyotes",
+     "away": "Fox Motors"
+    },
+    {
+     "id": 3199908,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "2:00 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor B",
+     "home": "Cleveland Barons (Eldred)",
+     "away": "Chicago Fury"
+    },
+    {
+     "id": 3199909,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "2:15 PM",
+     "rink": "Belle Tire",
+     "label": "Connor B",
+     "home": "Southeast Blades",
+     "away": "Vegas Jr Golden Knights"
+    },
+    {
+     "id": 3199910,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "3:30 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin B",
+     "home": "Ohio Jr Bluejackets",
+     "away": "Cleveland Barons"
+    },
+    {
+     "id": 3199911,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "3:45 PM",
+     "rink": "Belle Tire",
+     "label": "Larkin B",
+     "home": "Philadelphia Jr Flyers",
+     "away": "Dallas Stars"
+    },
+    {
+     "id": 3199912,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "3:45 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Nashville Jr. Predators",
+     "away": "Westchester Express (Elite)"
+    },
+    {
+     "id": 3199913,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "5:00 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin A",
+     "home": "Milwaukee Jr Admirals",
+     "away": "Anaheim Jr Ducks"
+    },
+    {
+     "id": 3199914,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "5:00 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin",
+     "home": "Colorado Rampage",
+     "away": "Indiana Elite"
+    },
+    {
+     "id": 3199915,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "5:15 PM",
+     "rink": "Belle Tire",
+     "label": "Larkin A",
+     "home": "St. Louis Blues",
+     "away": "Colorado Thunderbirds"
+    },
+    {
+     "id": 3199916,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "5:15 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Sioux Falls Power",
+     "away": "North Jersey Avalanche"
+    },
+    {
+     "id": 3199917,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "6:30 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Connor A",
+     "home": "Buffalo Jr Sabres",
+     "away": "San Jose Jr Sharks"
+    },
+    {
+     "id": 3199918,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "6:30 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin",
+     "home": "Washington Little Capitals",
+     "away": "Florida Alliance"
+    },
+    {
+     "id": 3199919,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "6:45 PM",
+     "rink": "Belle Tire",
+     "label": "Connor A",
+     "home": "Pittsburgh Predators",
+     "away": "LA Jr Kings"
+    },
+    {
+     "id": 3199920,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "6:45 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Belle Tire",
+     "away": "Team Dallas"
+    },
+    {
+     "id": 3199921,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "8:00 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Connor A",
+     "home": "Victory Honda",
+     "away": "Carolina Junior Canes"
+    },
+    {
+     "id": 3199922,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "8:00 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor B",
+     "home": "Chicago Fury",
+     "away": "Phoenix Jr Coyotes"
+    },
+    {
+     "id": 3199923,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "8:15 PM",
+     "rink": "Belle Tire",
+     "label": "Connor B",
+     "home": "Vegas Jr Golden Knights",
+     "away": "Fox Motors"
+    },
+    {
+     "id": 3199924,
+     "date": "2026-12-04",
+     "day": "Fri",
+     "et": "8:15 PM",
+     "rink": "DISC - Adray",
+     "label": "Connor B",
+     "home": "Cleveland Barons (Eldred)",
+     "away": "Southeast Blades"
+    },
+    {
+     "id": 3199925,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "7:00 AM",
+     "rink": "Garden City",
+     "label": "Slavin",
+     "home": "North Jersey Avalanche",
+     "away": "Westchester Express (Elite)"
+    },
+    {
+     "id": 3199926,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "7:15 AM",
+     "rink": "Victory Ice",
+     "label": "Slavin",
+     "home": "Colorado Rampage",
+     "away": "Washington Little Capitals"
+    },
+    {
+     "id": 3199927,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor A",
+     "home": "Carolina Junior Canes",
+     "away": "Buffalo Jr Sabres"
+    },
+    {
+     "id": 3199928,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 AM",
+     "rink": "DISC - Adray",
+     "label": "Connor B",
+     "home": "Cleveland Barons (Eldred)",
+     "away": "Fox Motors"
+    },
+    {
+     "id": 3199929,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 AM",
+     "rink": "Garden City",
+     "label": "Slavin",
+     "home": "Florida Alliance",
+     "away": "Sioux Falls Power"
+    },
+    {
+     "id": 3199930,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:45 AM",
+     "rink": "Victory Ice",
+     "label": "Slavin",
+     "home": "Belle Tire",
+     "away": "Nashville Jr. Predators"
+    },
+    {
+     "id": 3199931,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "10:00 AM",
+     "rink": "Garden City",
+     "label": "Larkin B",
+     "home": "Philadelphia Jr Flyers",
+     "away": "Ohio Jr Bluejackets"
+    },
+    {
+     "id": 3199932,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "10:00 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor A",
+     "home": "Victory Honda",
+     "away": "LA Jr Kings"
+    },
+    {
+     "id": 3199933,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "10:00 AM",
+     "rink": "DISC - Adray",
+     "label": "Connor A",
+     "home": "Pittsburgh Predators",
+     "away": "San Jose Jr Sharks"
+    },
+    {
+     "id": 3199934,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "10:15 AM",
+     "rink": "Victory Ice",
+     "label": "Slavin",
+     "home": "Team Dallas",
+     "away": "Indiana Elite"
+    },
+    {
+     "id": 3199935,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "11:30 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor B",
+     "home": "Southeast Blades",
+     "away": "Phoenix Jr Coyotes"
+    },
+    {
+     "id": 3199936,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "11:30 AM",
+     "rink": "DISC - Adray",
+     "label": "Connor B",
+     "home": "Vegas Jr Golden Knights",
+     "away": "Chicago Fury"
+    },
+    {
+     "id": 3199937,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "11:45 AM",
+     "rink": "Victory Ice",
+     "label": "Larkin A",
+     "home": "St. Louis Blues",
+     "away": "Milwaukee Jr Admirals"
+    },
+    {
+     "id": 3199938,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "1:00 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Larkin B",
+     "home": "Dallas Stars",
+     "away": "Cleveland Barons"
+    },
+    {
+     "id": 3199939,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "1:00 PM",
+     "rink": "DISC - Adray",
+     "label": "Larkin A",
+     "home": "Colorado Thunderbirds",
+     "away": "Anaheim Jr Ducks"
+    },
+    {
+     "id": 3199940,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "4:00 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Nashville Jr. Predators",
+     "away": "North Jersey Avalanche"
+    },
+    {
+     "id": 3199941,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "5:30 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin",
+     "home": "Westchester Express (Elite)",
+     "away": "Belle Tire"
+    },
+    {
+     "id": 3199942,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "5:30 PM",
+     "rink": "DISC - Adray",
+     "label": "Slavin",
+     "home": "Indiana Elite",
+     "away": "Florida Alliance"
+    },
+    {
+     "id": 3199943,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "6:00 PM",
+     "rink": "Victory Ice",
+     "label": "Slavin",
+     "home": "Team Dallas",
+     "away": "Washington Little Capitals"
+    },
+    {
+     "id": 3199944,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "6:00 PM",
+     "rink": "Garden City",
+     "label": "Slavin",
+     "home": "Sioux Falls Power",
+     "away": "Colorado Rampage"
+    },
+    {
+     "id": 3199945,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "7:00 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor semifinal",
+     "home": "Connor B, seed 2",
+     "away": "Connor A, seed 1"
+    },
+    {
+     "id": 3199946,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "7:00 PM",
+     "rink": "DISC - Adray",
+     "label": "Connor semifinal",
+     "home": "Connor A, seed 2",
+     "away": "Connor B, seed 1"
+    },
+    {
+     "id": 3199947,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "7:30 PM",
+     "rink": "Victory Ice",
+     "label": "Connor placement game",
+     "home": "Connor B, seed 4",
+     "away": "Connor A, seed 3"
+    },
+    {
+     "id": 3199948,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 PM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin semifinal",
+     "home": "Larkin B2",
+     "away": "Larkin A1"
+    },
+    {
+     "id": 3199949,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 PM",
+     "rink": "Belle Tire",
+     "label": "Larkin semifinal",
+     "home": "Larkin A2",
+     "away": "Larkin B1"
+    },
+    {
+     "id": 3199950,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 PM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Larkin placement game",
+     "home": "Larkin B4",
+     "away": "Larkin A3"
+    },
+    {
+     "id": 3199951,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "8:30 PM",
+     "rink": "DISC - Adray",
+     "label": "Larkin placement game",
+     "home": "Larkin A4",
+     "away": "Larkin B3"
+    },
+    {
+     "id": 3199952,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "9:00 PM",
+     "rink": "Victory Ice",
+     "label": "Connor placement game",
+     "home": "Connor A, seed 4",
+     "away": "Connor B, seed 3"
+    },
+    {
+     "id": 3199953,
+     "date": "2026-12-05",
+     "day": "Sat",
+     "et": "9:00 PM",
+     "rink": "Garden City",
+     "label": "Connor placement game",
+     "home": "Connor A, seed 5",
+     "away": "Connor B, seed 5"
+    },
+    {
+     "id": 3199954,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "7:00 AM",
+     "rink": "Belle Tire",
+     "label": "Slavin championship",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199955,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "7:00 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Slavin consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199956,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "7:15 AM",
+     "rink": "DISC - Adray",
+     "label": "Connor placement game",
+     "home": "Connor A, seed 6",
+     "away": "Connor B, seed 6"
+    },
+    {
+     "id": 3199957,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "7:15 AM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Slavin 3rd place",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199958,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "7:45 AM",
+     "rink": "Garden City",
+     "label": "Slavin consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199959,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "8:30 AM",
+     "rink": "Belle Tire",
+     "label": "Connor championship",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199960,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "8:30 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Connor consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199961,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "8:45 AM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Connor placement",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199962,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "8:45 AM",
+     "rink": "DISC - Adray",
+     "label": "Connor consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199963,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "9:15 AM",
+     "rink": "Garden City",
+     "label": "Slavin consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199964,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "10:00 AM",
+     "rink": "Belle Tire",
+     "label": "Larkin championship",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199965,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "10:00 AM",
+     "rink": "DISC - Kilpatrick",
+     "label": "Larkin consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199966,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "10:15 AM",
+     "rink": "Tittle Brothers Construction",
+     "label": "Larkin 3rd place",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199967,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "10:15 AM",
+     "rink": "DISC - Adray",
+     "label": "Larkin consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    },
+    {
+     "id": 3199968,
+     "date": "2026-12-06",
+     "day": "Sun",
+     "et": "10:45 AM",
+     "rink": "Garden City",
+     "label": "Connor consolation",
+     "home": "To be decided",
+     "away": "To be decided"
+    }
+   ],
+   "flights": [
+    "Connor",
+    "Larkin",
+    "Slavin"
+   ],
+   "groups": {
+    "Connor A": [
+     "Buffalo Jr Sabres",
+     "LA Jr Kings",
+     "Pittsburgh Predators",
+     "Carolina Junior Canes",
+     "Victory Honda",
+     "San Jose Jr Sharks"
+    ],
+    "Connor B": [
+     "Phoenix Jr Coyotes",
+     "Fox Motors",
+     "Cleveland Barons (Eldred)",
+     "Chicago Fury",
+     "Southeast Blades",
+     "Vegas Jr Golden Knights"
+    ],
+    "Larkin A": [
+     "Anaheim Jr Ducks",
+     "St. Louis Blues",
+     "Milwaukee Jr Admirals",
+     "Colorado Thunderbirds"
+    ],
+    "Larkin B": [
+     "Cleveland Barons",
+     "Philadelphia Jr Flyers",
+     "Ohio Jr Bluejackets",
+     "Dallas Stars"
+    ],
+    "Slavin": [
+     "Indiana Elite",
+     "Nashville Jr. Predators",
+     "Colorado Rampage",
+     "Westchester Express (Elite)",
+     "North Jersey Avalanche",
+     "Washington Little Capitals",
+     "Team Dallas",
+     "Sioux Falls Power",
+     "Florida Alliance",
+     "Belle Tire"
+    ]
+   },
+   "rinks": [
+    "Belle Tire",
+    "DISC - Adray",
+    "DISC - Kilpatrick",
+    "Garden City",
+    "Tittle Brothers Construction",
+    "Victory Ice"
+   ],
+   "how": [
+    "25 teams in three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten).",
+    "Friday and Saturday: group games.",
+    "Saturday night: Connor and Larkin cross over. First in one group plays second in the other; those are the semifinals. The rest play placement games.",
+    "Sunday morning: each flight plays a championship game, a 3rd place game and consolation games.",
+    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+   ],
+   "format": {
+    "read": "scoring page, Nov 30 2026 11:40 PM",
+    "teams": 30,
+    "tie_break_order": "NOT FOUND"
+   }
   }
  },
  "rules": {
