@@ -1,1 +1,408 @@
-[]
+[
+[
+"2013",
+"2026-08-29",
+"Great Lakes HC",
+1,
+"Team Illinois",
+9,
+"we hold",
+"2026-08-29",
+{
+"Team Illinois": 8,
+"Great Lakes HC": 1
+}
+],
+[
+"2013",
+"2026-10-23",
+"Carolina Junior Canes",
+6,
+"Nashville Jr. Predators",
+0,
+"we hold",
+"2026-10-24",
+{
+"Carolina Junior Canes": 4,
+"Nashville Jr. Predators": 2
+}
+],
+[
+"2013",
+"2026-10-24",
+"Don Mills Flyers",
+0,
+"Mississauga Senators",
+1,
+"we hold",
+"2026-10-24",
+{
+"Don Mills Flyers": 6,
+"Mississauga Senators": 0
+}
+],
+[
+"2013",
+"2026-10-24",
+"LA Jr Kings",
+9,
+"San Jose Jr Sharks",
+2,
+"we hold",
+"2026-10-25",
+{
+"San Jose Jr Sharks": 6,
+"LA Jr Kings": 3
+}
+],
+[
+"2013",
+"2026-10-24",
+"San Jose Jr Sharks",
+1,
+"Vegas Jr Golden Knights",
+5,
+"we hold",
+"2026-10-24",
+{
+"San Jose Jr Sharks": 3,
+"Vegas Jr Golden Knights": 5
+}
+],
+[
+"2013",
+"2026-10-24",
+"San Jose Jr Sharks",
+3,
+"Vegas Jr Golden Knights",
+5,
+"we hold",
+"2026-10-25",
+{
+"San Jose Jr Sharks": 4,
+"Vegas Jr Golden Knights": 3
+}
+],
+[
+"2013",
+"2026-10-25",
+"Don Mills Flyers",
+0,
+"Mississauga Rebels",
+1,
+"we hold",
+"2026-10-25",
+{
+"Don Mills Flyers": 4,
+"Mississauga Rebels": 2
+}
+],
+[
+"2013",
+"2026-10-31",
+"Florida Jr Panthers",
+2,
+"Florida Surf",
+5,
+"we hold",
+"2026-10-31",
+{
+"Florida Jr Panthers": 3,
+"Florida Surf": 1
+}
+],
+[
+"2013",
+"2026-10-31",
+"Palmyra Black Knights",
+0,
+"Pittsburgh Stars",
+2,
+"we hold",
+"2026-10-31",
+{
+"Palmyra Black Knights": 2,
+"Pittsburgh Stars": 4
+}
+],
+[
+"2013",
+"2026-10-31",
+"Wilkes Barre Scranton Knights",
+3,
+"Yale Junior Bulldogs",
+5,
+"we hold",
+"2026-10-31",
+{
+"Wilkes Barre Scranton Knights": 8,
+"Yale Junior Bulldogs": 2
+}
+],
+[
+"2013",
+"2026-11-01",
+"Chicago Fury",
+2,
+"Madison Capitols",
+1,
+"we hold",
+"2026-11-01",
+{
+"Chicago Fury": 5,
+"Madison Capitols": 0
+}
+],
+[
+"2013",
+"2026-11-07",
+"Music City Marauders",
+9,
+"Rocky Mountain RoughRiders",
+1,
+"we hold",
+"2026-11-07",
+{
+"Music City Marauders": 8,
+"Rocky Mountain RoughRiders": 1
+}
+],
+[
+"2012",
+"2026-08-08",
+"MN Lakers",
+13,
+"MN Polars",
+0,
+"we hold",
+"2026-08-09",
+{
+"MN Lakers": 8,
+"MN Polars": 2
+}
+],
+[
+"2012",
+"2026-08-28",
+"MN Lakers",
+8,
+"MN Loons",
+2,
+"we hold",
+"2026-08-29",
+{
+"MN Lakers": 5,
+"MN Loons": 3
+}
+],
+[
+"2012",
+"2026-08-29",
+"MN Blue Ox",
+2,
+"MN Green Giants",
+3,
+"we hold",
+"2026-08-29",
+{
+"MN Green Giants": 5,
+"MN Blue Ox": 2
+}
+],
+[
+"2012",
+"2026-08-29",
+"MN Lakers",
+4,
+"MN Moose",
+4,
+"we hold",
+"2026-08-30",
+{
+"MN Lakers": 11,
+"MN Moose": 2
+}
+],
+[
+"2012",
+"2026-09-25",
+"MN Lakers",
+5,
+"MN Loons",
+1,
+"we hold",
+"2026-09-25",
+{
+"MN Lakers": 8,
+"MN Loons": 5
+}
+],
+[
+"2012",
+"2026-09-26",
+"Indiana Elite",
+3,
+"Red Bank Generals",
+0,
+"we hold",
+"2026-09-26",
+{
+"Red Bank Generals": 0,
+"Indiana Elite": 2
+}
+],
+[
+"2012",
+"2026-09-26",
+"MN Lakers",
+7,
+"MN Moose",
+4,
+"we hold",
+"2026-09-27",
+{
+"MN Lakers": 6,
+"MN Moose": 2
+}
+],
+[
+"2012",
+"2026-10-04",
+"MN Green Giants",
+4,
+"MN Lakers",
+2,
+"we hold",
+"2026-10-03",
+{
+"MN Green Giants": 7,
+"MN Lakers": 2
+}
+],
+[
+"2012",
+"2026-10-23",
+"Colorado Thunderbirds",
+12,
+"Omaha Mastery",
+1,
+"we hold",
+"2026-10-24",
+{
+"Colorado Thunderbirds": 12,
+"Omaha Mastery": 0
+}
+],
+[
+"2012",
+"2026-10-24",
+"Colorado Thunderbirds",
+12,
+"Omaha Mastery",
+0,
+"we hold",
+"2026-10-25",
+{
+"Colorado Thunderbirds": 10,
+"Omaha Mastery": 2
+}
+],
+[
+"2012",
+"2026-10-31",
+"NY Dynamo",
+1,
+"New York City Hockey Club",
+3,
+"we hold",
+"2026-10-31",
+{
+"NY Dynamo": 4,
+"New York City Hockey Club": 6
+}
+],
+[
+"2012",
+"2026-10-31",
+"Palmyra Black Knights",
+0,
+"Pittsburgh Stars",
+6,
+"we hold",
+"2026-10-31",
+{
+"Palmyra Black Knights": 1,
+"Pittsburgh Stars": 1
+}
+],
+[
+"2012",
+"2026-10-31",
+"Palmyra Black Knights",
+1,
+"Pittsburgh Stars",
+1,
+"we hold",
+"2026-11-01",
+{
+"Palmyra Black Knights": 3,
+"Pittsburgh Stars": 2
+}
+],
+[
+"2012",
+"2026-10-31",
+"Red Bank Generals",
+0,
+"Team Maryland",
+6,
+"we hold",
+"2026-10-31",
+{
+"Red Bank Generals": 2,
+"Team Maryland": 7
+}
+],
+[
+"2012",
+"2026-11-07",
+"Masters Academy",
+1,
+"PAL Jr Islanders",
+4,
+"we hold",
+"2026-11-07",
+{
+"PAL Jr Islanders": 4,
+"Masters Academy": 0
+}
+],
+[
+"2012",
+"2026-11-14",
+"Cleveland Barons",
+0,
+"NJ Colonials",
+8,
+"we hold",
+"2026-11-14",
+{
+"NJ Colonials": 6,
+"Cleveland Barons": 0
+}
+],
+[
+"2012",
+"2026-11-20",
+"Philadelphia Jr Flyers",
+1,
+"Southeast Blades",
+3,
+"we hold",
+"2026-11-21",
+{
+"Southeast Blades": 2,
+"Philadelphia Jr Flyers": 1
+}
+]
+]
