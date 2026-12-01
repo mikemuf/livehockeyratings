@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Mon Nov 30, 10:22 PM CT",
+ "updated": "Mon Nov 30, 11:27 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -313,7 +313,7 @@
     }
    ],
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -1308,7 +1308,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   },
   "2011": {
@@ -2176,7 +2176,7 @@
     "next": ""
    },
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -3351,7 +3351,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   },
   "2013": {
@@ -4207,7 +4207,7 @@
     "next": "Final: Sunday 4:40 PM Eastern, Rink 1, Iroquois Park, Whitby."
    },
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -5488,7 +5488,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   },
   "2014": {
@@ -5625,7 +5625,7 @@
     }
    ],
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -5935,61 +5935,157 @@
       ]
      },
      {
-      "kind": "Showcase",
-      "name": "T1EHL Youth Championships · Detroit",
-      "tz": "Central",
-      "n": 14,
+      "kind": "Tournament",
+      "name": "Tier 1 Elite Youth Championships · Detroit, Michigan",
+      "tz": "Eastern",
+      "n": 60,
       "days": [
        {
         "d": "Sat Dec 5",
         "g": [
          [
-          "6:00 AM",
-          "San Jose Jr Sharks",
-          "SE Blades",
-          "DISC - Adray"
-         ],
-         [
-          "9:00 AM",
-          "Ohio Blue Jackets",
-          "LA Jr Kings",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "10:30 AM",
-          "Victory Honda",
-          "St Louis Blues",
-          "Belle Tire"
-         ],
-         [
-          "12:00 PM",
-          "NJ Avalanche",
-          "Buffalo Jr Sabres",
-          "Belle Tire"
-         ],
-         [
-          "3:00 PM",
-          "Belle Tire",
-          "Ohio Blue Jackets",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "4:30 PM",
-          "Dallas Stars Elite",
-          "St Louis Blues",
-          "Belle Tire"
-         ],
-         [
-          "6:00 PM",
-          "NJ Avalanche",
-          "Chicago Fury",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "6:30 PM",
+          "7:00 AM",
           "Carolina Junior Canes",
-          "SE Blades",
-          "Garden City"
+          "Philadelphia Jr Flyers",
+          "Jones A · DISC - Kilpatrick"
+         ],
+         [
+          "7:00 AM",
+          "Nashville Jr Predators",
+          "Madison Capitols",
+          "Jones B · Tittle Brothers Construction"
+         ],
+         [
+          "7:00 AM",
+          "Phoenix Jr Coyotes",
+          "Washington Little Capitals",
+          "Jones B · Belle Tire"
+         ],
+         [
+          "7:00 AM",
+          "Southeast Blades",
+          "San Jose Jr Sharks",
+          "Jones A · DISC - Adray"
+         ],
+         [
+          "8:30 AM",
+          "Fox Motors",
+          "Milwaukee Jr Admirals",
+          "DeBrincat B · Belle Tire"
+         ],
+         [
+          "8:30 AM",
+          "Pittsburgh Predators",
+          "Cleveland Barons",
+          "DeBrincat B · Tittle Brothers Construction"
+         ],
+         [
+          "10:00 AM",
+          "Indiana Elite",
+          "Belle Tire",
+          "DeBrincat A · Belle Tire"
+         ],
+         [
+          "10:00 AM",
+          "LA Jr Kings",
+          "Ohio Blue Jackets",
+          "DeBrincat A · Tittle Brothers Construction"
+         ],
+         [
+          "11:30 AM",
+          "Dallas Stars Elite",
+          "Florida Alliance",
+          "Tkachuk A · Tittle Brothers Construction"
+         ],
+         [
+          "11:30 AM",
+          "St Louis Blues",
+          "Victory Honda",
+          "Tkachuk A · Belle Tire"
+         ],
+         [
+          "1:00 PM",
+          "Anaheim Jr Ducks",
+          "Chicago Fury",
+          "Tkachuk B · Tittle Brothers Construction"
+         ],
+         [
+          "1:00 PM",
+          "Buffalo Jr Sabres",
+          "North Jersey Avalanche",
+          "Tkachuk B · Belle Tire"
+         ],
+         [
+          "2:30 PM",
+          "Cleveland Barons",
+          "Milwaukee Jr Admirals",
+          "DeBrincat B · Tittle Brothers Construction"
+         ],
+         [
+          "2:30 PM",
+          "Fox Motors",
+          "Pittsburgh Predators",
+          "DeBrincat B · Belle Tire"
+         ],
+         [
+          "2:30 PM",
+          "Madison Capitols",
+          "Washington Little Capitals",
+          "Jones B · DISC - Kilpatrick"
+         ],
+         [
+          "2:30 PM",
+          "Phoenix Jr Coyotes",
+          "Nashville Jr Predators",
+          "Jones B · DISC - Adray"
+         ],
+         [
+          "4:00 PM",
+          "Indiana Elite",
+          "LA Jr Kings",
+          "DeBrincat A · Belle Tire"
+         ],
+         [
+          "4:00 PM",
+          "Ohio Blue Jackets",
+          "Belle Tire",
+          "DeBrincat A · Tittle Brothers Construction"
+         ],
+         [
+          "4:00 PM",
+          "Philadelphia Jr Flyers",
+          "San Jose Jr Sharks",
+          "Jones A · DISC - Kilpatrick"
+         ],
+         [
+          "5:30 PM",
+          "Florida Alliance",
+          "Victory Honda",
+          "Tkachuk A · Tittle Brothers Construction"
+         ],
+         [
+          "5:30 PM",
+          "St Louis Blues",
+          "Dallas Stars Elite",
+          "Tkachuk A · Belle Tire"
+         ],
+         [
+          "7:00 PM",
+          "Buffalo Jr Sabres",
+          "Anaheim Jr Ducks",
+          "Tkachuk B · Belle Tire"
+         ],
+         [
+          "7:00 PM",
+          "Chicago Fury",
+          "North Jersey Avalanche",
+          "Tkachuk B · Tittle Brothers Construction"
+         ],
+         [
+          "7:30 PM",
+          "Southeast Blades",
+          "Carolina Junior Canes",
+          "Jones A · Garden City"
          ]
         ]
        },
@@ -5997,266 +6093,276 @@
         "d": "Sun Dec 6",
         "g": [
          [
-          "10:30 AM",
-          "Indiana Elite",
+          "11:30 AM",
+          "Milwaukee Jr Admirals",
+          "Pittsburgh Predators",
+          "DeBrincat B · Belle Tire"
+         ],
+         [
+          "11:30 AM",
           "Ohio Blue Jackets",
-          "DISC - Kilpatrick"
+          "Indiana Elite",
+          "DeBrincat A · DISC - Kilpatrick"
          ],
          [
-          "12:15 PM",
-          "Anaheim Jr Ducks",
-          "NJ Avalanche",
-          "DISC - Adray"
+          "11:45 AM",
+          "Belle Tire",
+          "LA Jr Kings",
+          "DeBrincat A · DISC - Adray"
          ],
          [
-          "12:15 PM",
-          "St Louis Blues",
+          "11:45 AM",
+          "Cleveland Barons",
+          "Fox Motors",
+          "DeBrincat B · Tittle Brothers Construction"
+         ],
+         [
+          "1:00 PM",
+          "Chicago Fury",
+          "Buffalo Jr Sabres",
+          "Tkachuk B · DISC - Kilpatrick"
+         ],
+         [
+          "1:00 PM",
+          "Victory Honda",
+          "Dallas Stars Elite",
+          "Tkachuk A · Belle Tire"
+         ],
+         [
+          "1:15 PM",
           "Florida Alliance",
-          "Tittle Brothers Construction"
+          "St Louis Blues",
+          "Tkachuk A · Tittle Brothers Construction"
          ],
          [
-          "1:30 PM",
-          "Carolina Junior Canes",
-          "San Jose Jr Sharks",
-          "DISC - Kilpatrick"
+          "1:15 PM",
+          "North Jersey Avalanche",
+          "Anaheim Jr Ducks",
+          "Tkachuk B · DISC - Adray"
          ],
          [
-          "1:45 PM",
-          "Nashville Jr Predators",
-          "Washington Little Capitals",
-          "DISC - Adray"
-         ],
-         [
-          "1:45 PM",
-          "SE Blades",
-          "Philadelphia Jr Flyers",
-          "Tittle Brothers Construction"
-         ]
-        ]
-       }
-      ]
-     },
-     {
-      "kind": "Showcase",
-      "name": "Tier 1 Elite League Showcase · Detroit area",
-      "tz": "Central",
-      "n": 34,
-      "days": [
-       {
-        "d": "Sat Dec 5",
-        "g": [
-         [
-          "6:00 AM",
+          "2:30 PM",
           "Madison Capitols",
-          "Nashville Jr Predators",
-          "Tittle Brothers Construction"
+          "Phoenix Jr Coyotes",
+          "Jones B · Belle Tire"
          ],
          [
-          "6:00 AM",
-          "Philadelphia Jr Flyers",
-          "Carolina Junior Canes",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "6:00 AM",
+          "2:30 PM",
           "San Jose Jr Sharks",
+          "Carolina Junior Canes",
+          "Jones A · DISC - Kilpatrick"
+         ],
+         [
+          "2:45 PM",
+          "Philadelphia Jr Flyers",
           "Southeast Blades",
-          "DISC - Adray"
+          "Jones A · Tittle Brothers Construction"
          ],
          [
-          "6:00 AM",
+          "2:45 PM",
           "Washington Little Capitals",
-          "Phoenix Jr Coyotes",
-          "Belle Tire"
-         ],
-         [
-          "7:30 AM",
-          "Cleveland Barons",
-          "Pittsburgh Predators",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "7:30 AM",
-          "Milwaukee Jr Admirals",
-          "Fox Motors",
-          "Belle Tire"
-         ],
-         [
-          "9:00 AM",
-          "Belle Tire",
-          "Indiana Elite",
-          "Belle Tire"
-         ],
-         [
-          "9:00 AM",
-          "Ohio Blue Jackets",
-          "LA Jr Kings",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "10:30 AM",
-          "Florida Alliance",
-          "Dallas Stars Elite",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "10:30 AM",
-          "Victory Honda",
-          "St Louis Blues",
-          "Belle Tire"
-         ],
-         [
-          "12:00 PM",
-          "Chicago Fury",
-          "Anaheim Jr Ducks",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "12:00 PM",
-          "North Jersey Avalanche",
-          "Buffalo Jr Sabres",
-          "Belle Tire"
-         ],
-         [
-          "1:30 PM",
-          "Milwaukee Jr Admirals",
-          "Cleveland Barons",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "1:30 PM",
           "Nashville Jr Predators",
-          "Phoenix Jr Coyotes",
-          "DISC - Adray"
+          "Jones B · DISC - Adray"
          ],
          [
-          "1:30 PM",
-          "Pittsburgh Predators",
-          "Fox Motors",
-          "Belle Tire"
+          "5:00 PM",
+          "DeBrincat A1",
+          "DeBrincat B2",
+          "DeBrincat semifinal · Tittle Brothers Construction"
          ],
          [
-          "1:30 PM",
-          "Washington Little Capitals",
-          "Madison Capitols",
-          "DISC - Kilpatrick"
+          "5:00 PM",
+          "DeBrincat A3",
+          "DeBrincat B4",
+          "DeBrincat consolation semifinal · DISC - Kilpatrick"
          ],
          [
-          "3:00 PM",
-          "Belle Tire",
-          "Ohio Blue Jackets",
-          "Tittle Brothers Construction"
+          "5:15 PM",
+          "DeBrincat B1",
+          "DeBrincat A2",
+          "DeBrincat semifinal · Belle Tire"
          ],
          [
-          "3:00 PM",
-          "LA Jr Kings",
-          "Indiana Elite",
-          "Belle Tire"
-         ],
-         [
-          "3:00 PM",
-          "San Jose Jr Sharks",
-          "Philadelphia Jr Flyers",
-          "DISC - Kilpatrick"
-         ],
-         [
-          "4:30 PM",
-          "Dallas Stars Elite",
-          "St Louis Blues",
-          "Belle Tire"
-         ],
-         [
-          "4:30 PM",
-          "Victory Honda",
-          "Florida Alliance",
-          "Tittle Brothers Construction"
-         ],
-         [
-          "6:00 PM",
-          "Anaheim Jr Ducks",
-          "Buffalo Jr Sabres",
-          "Belle Tire"
-         ],
-         [
-          "6:00 PM",
-          "North Jersey Avalanche",
-          "Chicago Fury",
-          "Tittle Brothers Construction"
+          "5:15 PM",
+          "DeBrincat B3",
+          "DeBrincat A4",
+          "DeBrincat consolation semifinal · DISC - Adray"
          ],
          [
           "6:30 PM",
-          "Carolina Junior Canes",
-          "Southeast Blades",
-          "Garden City"
+          "Tkachuk A1",
+          "Tkachuk B2",
+          "Tkachuk semifinal · Tittle Brothers Construction"
+         ],
+         [
+          "6:30 PM",
+          "Tkachuk A3",
+          "Tkachuk B4",
+          "Tkachuk consolation semifinal · DISC - Kilpatrick"
+         ],
+         [
+          "6:45 PM",
+          "Tkachuk B1",
+          "Tkachuk A2",
+          "Tkachuk semifinal · Belle Tire"
+         ],
+         [
+          "6:45 PM",
+          "Tkachuk B3",
+          "Tkachuk A4",
+          "Tkachuk consolation semifinal · DISC - Adray"
+         ],
+         [
+          "8:00 PM",
+          "Jones A1",
+          "Jones B2",
+          "Jones semifinal · Tittle Brothers Construction"
+         ],
+         [
+          "8:00 PM",
+          "Jones A3",
+          "Jones B4",
+          "Jones consolation semifinal · DISC - Kilpatrick"
+         ],
+         [
+          "8:15 PM",
+          "Jones B1",
+          "Jones A2",
+          "Jones semifinal · Belle Tire"
+         ],
+         [
+          "8:15 PM",
+          "Jones B3",
+          "Jones A4",
+          "Jones consolation semifinal · DISC - Adray"
          ]
         ]
        },
        {
-        "d": "Sun Dec 6",
+        "d": "Mon Dec 7",
         "g": [
          [
-          "10:30 AM",
-          "Indiana Elite",
-          "Ohio Blue Jackets",
-          "DISC - Kilpatrick"
+          "8:00 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "DeBrincat consolation · DISC - Kilpatrick"
          ],
          [
-          "10:30 AM",
-          "Pittsburgh Predators",
-          "Milwaukee Jr Admirals",
-          "Belle Tire"
+          "8:00 AM",
+          "Semifinal loser",
+          "Semifinal loser",
+          "DeBrincat 3rd place · Tittle Brothers Construction"
          ],
          [
-          "10:45 AM",
-          "Fox Motors",
-          "Cleveland Barons",
-          "Tittle Brothers Construction"
+          "8:15 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "DeBrincat consolation · DISC - Adray"
          ],
          [
-          "10:45 AM",
-          "LA Jr Kings",
-          "Belle Tire",
-          "DISC - Adray"
+          "8:15 AM",
+          "Semifinal winner",
+          "Semifinal winner",
+          "DeBrincat championship · Belle Tire"
          ],
          [
-          "12:00 PM",
-          "Buffalo Jr Sabres",
-          "Chicago Fury",
-          "DISC - Kilpatrick"
+          "9:30 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "Tkachuk consolation · DISC - Kilpatrick"
          ],
          [
-          "12:00 PM",
-          "Dallas Stars Elite",
-          "Victory Honda",
-          "Belle Tire"
+          "9:30 AM",
+          "Semifinal loser",
+          "Semifinal loser",
+          "Tkachuk 3rd place · Tittle Brothers Construction"
          ],
          [
-          "12:15 PM",
-          "Anaheim Jr Ducks",
-          "North Jersey Avalanche",
-          "DISC - Adray"
+          "9:45 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "Tkachuk consolation · DISC - Adray"
          ],
          [
-          "12:15 PM",
-          "St Louis Blues",
-          "Florida Alliance",
-          "Tittle Brothers Construction"
+          "9:45 AM",
+          "Semifinal winner",
+          "Semifinal winner",
+          "Tkachuk championship · Belle Tire"
          ],
          [
-          "1:30 PM",
-          "Phoenix Jr Coyotes",
-          "Madison Capitols",
-          "Belle Tire"
+          "11:00 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "Jones consolation · DISC - Kilpatrick"
          ],
          [
-          "1:45 PM",
-          "Southeast Blades",
-          "Philadelphia Jr Flyers",
-          "Tittle Brothers Construction"
+          "11:00 AM",
+          "Semifinal loser",
+          "Semifinal loser",
+          "Jones 3rd place · Tittle Brothers Construction"
+         ],
+         [
+          "11:15 AM",
+          "Consolation bracket",
+          "Consolation bracket",
+          "Jones consolation · DISC - Adray"
+         ],
+         [
+          "11:15 AM",
+          "Semifinal winner",
+          "Semifinal winner",
+          "Jones championship · Belle Tire"
          ]
         ]
        }
-      ]
+      ],
+      "groups": {
+       "DeBrincat A": [
+        "Ohio Blue Jackets",
+        "Belle Tire",
+        "Indiana Elite",
+        "LA Jr Kings"
+       ],
+       "DeBrincat B": [
+        "Cleveland Barons",
+        "Fox Motors",
+        "Milwaukee Jr Admirals",
+        "Pittsburgh Predators"
+       ],
+       "Jones A": [
+        "Carolina Junior Canes",
+        "San Jose Jr Sharks",
+        "Philadelphia Jr Flyers",
+        "Southeast Blades"
+       ],
+       "Jones B": [
+        "Washington Little Capitals",
+        "Madison Capitols",
+        "Nashville Jr Predators",
+        "Phoenix Jr Coyotes"
+       ],
+       "Tkachuk A": [
+        "Victory Honda",
+        "Dallas Stars Elite",
+        "Florida Alliance",
+        "St Louis Blues"
+       ],
+       "Tkachuk B": [
+        "North Jersey Avalanche",
+        "Buffalo Jr Sabres",
+        "Chicago Fury",
+        "Anaheim Jr Ducks"
+       ]
+      },
+      "gword": "Group",
+      "how": [
+       "24 teams in three flights of eight: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four.",
+       "Saturday and Sunday: every team plays the other three teams in its group.",
+       "Sunday evening: A1 v B2 and A2 v B1 are the semifinals. A3 v B4 and A4 v B3 start the consolation side.",
+       "Monday: each flight plays a championship game, a 3rd place game and two consolation games.",
+       "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+      ],
+      "url": "https://t1ehl.com/"
      },
      {
       "kind": "League games",
@@ -6957,7 +7063,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   },
   "2015": {
@@ -7850,7 +7956,7 @@
     "next": "Final: Sunday 3:25 PM Eastern, Rink 2, Iroquois Park, Whitby."
    },
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -8860,7 +8966,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   },
   "2016": {
@@ -9027,7 +9133,7 @@
     }
    ],
    "nextwk": {
-    "title": "Dec 3–6 · preview",
+    "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
      {
@@ -10371,7 +10477,7 @@
       ]
      }
     ],
-    "built": "2026-11-30 20:23"
+    "built": "2026-11-30 23:26"
    }
   }
  },

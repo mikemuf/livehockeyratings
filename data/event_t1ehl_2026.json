@@ -5,7 +5,7 @@
  "place": "Detroit, Michigan",
  "tz": "Eastern",
  "url": "https://t1ehl.com/",
- "group_word": "Division",
+ "group_word": "Group",
  "ages": {
   "2014": {
    "label": "12U",
@@ -814,7 +814,7 @@
     "Tittle Brothers Construction"
    ],
    "format": {
-    "read": "scoring page, Nov 30 2026 11:25 PM",
+    "read": "scoring page, Nov 30 2026 11:19 PM",
     "teams": 24,
     "shape": "3 flights of 8; each flight = group A and group B of 4",
     "group_games": "3 each (every team in its group), Sat and Sun",
@@ -831,7 +831,14 @@
     },
     "tie_break_order": "NOT FOUND (not printed on the league pages read)",
     "note": "the league's 2021 game-rules document says overtime only in a Sunday 1 v 2 game; the scoring page's points table (3-2-1) says otherwise. The scoring page is the newer source; confirm on the first tied game."
-   }
+   },
+   "how": [
+    "24 teams in three flights of eight: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four.",
+    "Saturday and Sunday: every team plays the other three teams in its group.",
+    "Sunday evening: A1 v B2 and A2 v B1 are the semifinals. A3 v B4 and A4 v B3 start the consolation side.",
+    "Monday: each flight plays a championship game, a 3rd place game and two consolation games.",
+    "Points: 3 for a regulation win, 2 for an overtime or shootout win, 1 for an overtime or shootout loss."
+   ]
   },
   "2013": {
    "label": "13O",
@@ -852,5 +859,6 @@
   "overtime": "only for a Sunday 1 v 2 game; no overtime in division games (ties stand)",
   "standings": "scoring page: 3 points regulation win, 2 overtime/shootout win, 1 overtime/shootout loss. Tie-break order NOT FOUND.",
   "advance": "group top 2 cross over to the other group's top 2 on Sunday evening (A1 v B2, A2 v B1); winners play Monday for the flight championship, losers for 3rd; groups' 3rd and 4th cross over into consolation games."
- }
+ },
+ "replaces": "T1EHL|Tier 1 Elite"
 }

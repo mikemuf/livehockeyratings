@@ -12,7 +12,7 @@ import sys, json, os, re, datetime, collections
 F = sys.argv[1]; P = 'data/weekend_public.json'; D = json.load(open(P))
 AGE = {'U16': '2011', 'U15': '2012', 'U14': '2013', 'U13': '2014', 'U12': '2015', 'U11': '2016'}
 MI = {'15 Only': '2011', '14U Major': '2012', '13 Only': '2013', '12U Major': '2014', '12U Minor': '2015', '10U Major': '2016'}
-DAY = {'3': 'Thu Dec 3', '4': 'Fri Dec 4', '5': 'Sat Dec 5', '6': 'Sun Dec 6'}
+DAY = {'3': 'Thu Dec 3', '4': 'Fri Dec 4', '5': 'Sat Dec 5', '6': 'Sun Dec 6', '7': 'Mon Dec 7'}
 def ct(t):
     x = datetime.datetime.strptime(t.replace(' ET', ''), '%I:%M %p') - datetime.timedelta(hours=1); return x.strftime('%-I:%M %p')
 def key(t): return datetime.datetime.strptime(t.replace(' ET', ''), '%I:%M %p')
@@ -63,14 +63,39 @@ for row in rd('sarnia.txt')[1:]:
     if named: pools[pool].update([nm(v), nm(h)])
     CUR[0] = '2016'
     K['2016'][('Tournament', 'International Silver Stick · Sarnia, Ontario', 'Eastern')][DAY[d]].append((key(t), t.replace(' ET', ''), nm(v), nm(h), (pool if named else 'Playoff') + ' · ' + rink))
+# EVENT FILES (owner Nov 30 2026 11:10 PM: every tournament follows the same process; its differences are data). Any data/event_*.json whose
+# ages carry 'groups' and 'games' becomes ONE Tournament entry for that birth year, with its groups, a plain "how it works" list, and every game
+# (playoff slots included). It replaces the partial lists of the same event that came from the slate (matched by the event's 'replaces' pattern).
+import glob
+EVX = collections.defaultdict(dict)   # year -> (kind,name,tz) -> extras
+for ef in sorted(glob.glob('data/event_*.json')):
+    E = json.load(open(ef))
+    for y, a in E.get('ages', {}).items():
+        if not isinstance(a.get('games'), list) or not isinstance(a.get('groups'), dict): continue
+        kk = ('Tournament', E['name'] + ' · ' + E['place'], E.get('tz', 'Eastern')); CUR[0] = y
+        for k0 in [k for k in K[y] if re.search(E.get('replaces', r'$^'), k[1])]: del K[y][k0]
+        SLOT = {'Championship': ('Semifinal winner', 'Semifinal winner'), '3rd place': ('Semifinal loser', 'Semifinal loser'), 'Consolation': ('Consolation bracket', 'Consolation bracket')}
+        for g in a['games']:
+            d = str(int(g['date'][-2:])); ty = g['type']
+            if ty == 'Group game': v, h, lab = nm(g['away']), nm(g['home']), g['group']
+            elif 'home_slot' in g: v, h, lab = g['away_slot'], g['home_slot'], g['flight'] + ' ' + ty.lower()
+            else: (v, h), lab = SLOT[ty], g['flight'] + ' ' + ty.lower()
+            K[y][kk][DAY[d]].append((key(g['et']), g['et'], v, h, lab + ' · ' + g['rink']))
+        f = a.get('format', {}); pts = f.get('points', {})
+        how = [x for x in [f.get('shape') and (str(f.get('teams', '')) + ' teams: ' + f['shape']).strip(), f.get('group_games') and 'Group games: ' + f['group_games'],
+               f.get('crossover_sunday_evening') and 'Sunday evening: ' + '; '.join(f['crossover_sunday_evening']), f.get('monday') and 'Monday: ' + f['monday'],
+               pts and 'Points: ' + ', '.join('%s %s' % (v, k) for k, v in pts.items() if v)] if x]
+        how = a.get('how') or how
+        EVX[y][kk] = {'groups': {g: [nm(t) for t in ts] for g, ts in a['groups'].items()}, 'gword': E.get('group_word', 'Group'), 'how': how, 'url': E.get('url', '')}
 ORDER = {'Tournament': 0, 'Showcase': 1, 'League games': 2, 'Exhibition and home games': 3}
 for y in D['divs']:
     kinds = []
     for (kind, name, tz), days in sorted(K.get(y, {}).items(), key=lambda kv: (ORDER[kv[0][0]], kv[0][1])):
         o = {'kind': kind, 'name': name, 'tz': tz, 'n': sum(len(v) for v in days.values()), 'days': [{'d': d, 'g': [list(x[1:]) for x in sorted(days[d])]} for d in DAY.values() if d in days]}
         if name.startswith('International Silver Stick') and pools: o['pools'] = {p.replace('Pool ', ''): sorted(t) for p, t in sorted(pools.items()) if p != 'Pool ?'}
+        if (kind, name, tz) in EVX.get(y, {}): o.update(EVX[y][(kind, name, tz)])
         kinds.append(o)
-    D['divs'][y]['nextwk'] = {'title': 'Dec 3–6 · preview', 'note': 'Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.', 'kinds': kinds, 'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}
+    D['divs'][y]['nextwk'] = {'title': 'Dec 3–7 · preview', 'note': 'Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.', 'kinds': kinds, 'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}
     print(y, [(k['kind'], k['name'], k['n']) for k in kinds])
 json.dump(D, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(UNM, open('data/nextwk_unmatched.json', 'w'), indent=1, ensure_ascii=False); print('UNMATCHED team names:', {y: len(v) for y, v in UNM.items()}, '-> data/nextwk_unmatched.json')
