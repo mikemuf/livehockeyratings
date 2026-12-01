@@ -66,10 +66,45 @@
    "name": "TO NAME (3 boxes on file)",
    "kind": "?",
    "holds": "to confirm"
+  },
+  "15908": {
+   "name": "IL Jamboree 2026",
+   "kind": "tournament",
+   "holds": "Illinois Tier 1 Jamboree, Sep 24-27 2026: Mission, Reapers, Fury, Team Illinois, Windy City Storm, Phantoms; U13 = 2013, U14 = 2012, U15 = 2011, also U16 and U18; 75 games",
+   "found": "owner's clue Dec 1; search word 'Jamboree 2026' (it is filed under the Chicago Mission organization)"
+  },
+  "15418": {
+   "name": "Chicago Phantoms AAA - 2026/2027",
+   "kind": "club home games",
+   "holds": "Phantoms home games (to read)"
+  },
+  "16110": {
+   "name": "Chicago Mission - Columbus Day Showcase - Oct 8-11, 2026",
+   "kind": "showcase",
+   "holds": "to read"
+  },
+  "16171": {
+   "name": "Chicago Mission - U12 No Excuses Invitational - Oct 23-25, 2026",
+   "kind": "tournament",
+   "holds": "to read (2015s)"
+  },
+  "15623": {
+   "name": "Chicago Mission Labor Day Showcase - 2026",
+   "kind": "showcase",
+   "holds": "to read"
+  },
+  "16961": {
+   "name": "Chicago Mission - Girls Showcase - Dec 11-13, 2026",
+   "kind": "showcase",
+   "holds": "girls; not ours"
+  },
+  "16438": {
+   "name": "Chicago Fury 9U - 2026/27",
+   "kind": "club home games",
+   "holds": "9U only; not ours"
   }
  },
  "to_find": [
-  "Illinois Jamboree (AHAI), September 2026: owner says Mission 2012 v Chicago Fury (Sep 24) and v Chicago Phantoms (Sep 26) were on its sheet",
   "Reapers Hockey Club 2026/2027 (home games)",
   "Windy City Storm 2026/27",
   "Madison Capitols AAA 2026/2027",
@@ -78,5 +113,6 @@
   "OMHA AAA 2026-2027",
   "Prep Hockey Conference",
   "the account holding Mission 2012 v Mid-Fairfield Oct 16 2026 (owner: a Northeast Pack game; not among the league season's Mission rows)"
- ]
+ ],
+ "how_to_find": "gamesheetinc.com/stats search box: each result's link carries seasonId=<id>-<slug>, so one search word lists every account of a club or event WITH its id (no clicking). Words that work: club name, event name, city, a date string like 'Sep 24-27, 2026', and a year after the event word ('Jamboree 2026'). An event can be filed under the HOST club's organization (IL Jamboree 2026 sits under Chicago Mission)."
 }
