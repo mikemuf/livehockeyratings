@@ -27,3 +27,4 @@ git push -q
 /home/claude/player/build/ratings_to_site.sh | tail -1
 python3 tools/live_gaps.py || true
 python3 tools/drift_check.py || true
+(nohup bash tools/howto_check.sh > data/howto_check.log 2>&1 &)   # how-to videos follow the site (Nov 30 2026); runs only when the page code changed; result in data/howto_check.log, alarm in data/howto_alarm.json
