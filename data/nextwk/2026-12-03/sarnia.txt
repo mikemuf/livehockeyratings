@@ -44,4 +44,5 @@ date|time ET|away|home|pool|game|rink|silverstick game id
 2026-12-05|8:15 AM ET|Toronto Jr. Canadiens|Oakland Jr Grizzlies|Pool C|game 45|Progressive Auto Sales Arena 2|114219
 2026-12-05|8:15 AM ET|Toronto Marlboros|2016 Biggby AAA|Pool B|game 57|Clearwater Red|114225
 2026-12-06|8:00 AM ET|Lower Seed A/C QF winners|Highest Ranked Seed A/C QF winners|Pool ?|game 63|Progressive Auto Sales Arena|114232
-2026-12-06|8:15 AM ET|Lower Seed B/D QF winners|Highest Ranked Seed B/D QF winners|Pool ?|game 65|Progressive Auto Sales Arena 2|114233
+2026-12-06|7:45 AM ET|Lower Seed B/D QF winners|Highest Ranked Seed B/D QF winners|Pool ?|game 65|Progressive Auto Sales Arena 2|114233
+2026-12-06|1:00 PM ET|Semifinal winner|Semifinal winner|Pool ?|Championship|Progressive Auto Sales Arena|

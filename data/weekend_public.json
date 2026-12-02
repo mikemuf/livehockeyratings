@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 2:37 PM CT",
+ "updated": "Wed Dec 2, 3:10 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   },
   "2011": {
@@ -3251,7 +3251,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   },
   "2013": {
@@ -5414,7 +5414,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   },
   "2014": {
@@ -6971,7 +6971,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   },
   "2015": {
@@ -8832,7 +8832,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   },
   "2016": {
@@ -9299,7 +9299,7 @@
       "kind": "Tournament",
       "name": "International Silver Stick · Sarnia, Ontario",
       "tz": "Eastern",
-      "n": 46,
+      "n": 47,
       "days": [
        {
         "d": "Thu Dec 3",
@@ -9584,16 +9584,22 @@
         "d": "Sun Dec 6",
         "g": [
          [
+          "7:45 AM",
+          "Lower Seed B/D QF winners",
+          "Highest Ranked Seed B/D QF winners",
+          "Playoff · Progressive Auto Sales Arena 2"
+         ],
+         [
           "8:00 AM",
           "Lower Seed A/C QF winners",
           "Highest Ranked Seed A/C QF winners",
           "Playoff · Progressive Auto Sales Arena"
          ],
          [
-          "8:15 AM",
-          "Lower Seed B/D QF winners",
-          "Highest Ranked Seed B/D QF winners",
-          "Playoff · Progressive Auto Sales Arena 2"
+          "1:00 PM",
+          "Semifinal winner",
+          "Semifinal winner",
+          "Pool ? · Progressive Auto Sales Arena"
          ]
         ]
        }
@@ -10311,7 +10317,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 06:05"
+    "built": "2026-12-02 15:10"
    }
   }
  },
