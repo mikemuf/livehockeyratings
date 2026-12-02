@@ -15,7 +15,7 @@ for g in BASE:
     if g[0]=='2013' and g[1]=='2026-10-05' and 'Woodbridge Wolfpack' in (g[2],g[4]): g[1]='2026-10-04'
 teams={dv:{x for g in BASE if g[0]==dv for x in (g[2],g[4])} for dv in ('2012','2013')}
 # new teams first seen this weekend (Mike: all games count, MHR records them)
-for dv,ns in {'2012':['Edina','OMGHA','Rochester Mustangs','Hill Academy','Prairie Storm U15 AA','Calgary CNHA Northstars','St Albert Sabres','Yale Hockey Academy','Delta Hockey Academy','Burnaby Winter Club Academy','Pacific Coast Academy'],'2013':['HKMK Bled','Lafayette Locomotive (14U AA)']}.items(): teams[dv].update(ns)
+for dv,ns in {'2012':['Edina','OMGHA','Rochester Mustangs','Hill Academy','Prairie Storm U15 AA','Calgary CNHA Northstars','St Albert Sabres','Yale Hockey Academy','Delta Hockey Academy','Burnaby Winter Club Academy','Pacific Coast Academy'],'2013':['HKMK Bled','Lafayette Locomotive (14U AA)','Team Alaska']}.items(): teams[dv].update(ns)
 have={(g[0],g[1],frozenset((g[2],g[4]))) for g in BASE}
 def add(g,report):
     if g[0] in ('2011','2014','2015','2016'):
