@@ -333,4 +333,12 @@ h=h.replace('</style>','.rd{display:inline-block;margin-right:6px;font-size:12px
 _l="= spots moved in the North American order since the last published ratings ('+MHR_PUBLISHED+'), from games applied live.</p>"
 assert h.count(_l)==1
 h=h.replace(_l,_l.replace("from games applied live.","from games applied live. The green or red number beside a rating is the points gained or lost since then."))
+# NEVER NAME A SOURCE ON THE PAGE (owner rule Nov 26 2026; found Dec 2 2026 that the Ratings and math views still did): wording a visitor can read is rewritten here.
+for _a,_b in [(" teams ranked by MHR"," ranked teams"),("Not in MHR's rankings (estimated","Not yet ranked (estimated"),("rating not published by MHR","rating not published yet"),
+  ("MHR keeps a rating for these teams but doesn\u2019t publish it until 5 games.","These teams get a published rating once they reach 5 games."),("MHR\u2019s formula (average","The rating formula (average"),
+  ("provisional until MHR posts it","provisional until confirmed"),("how many goals MHR's math says","how many goals the ratings say"),("Before = MHR\u2019s last published rating","Before = the last published rating"),
+  ("Anchored to MHR ratings published ","Anchored to the ratings published "),("which MHR rates inside the","which is rated inside the"),(">MHR adjustment ${fs(x.adj)}: MHR's ",">Adjustment ${fs(x.adj)}: the "),
+  ("from #${prev} in MHR ${MHR_PUBLISHED}","from #${prev} in the ${MHR_PUBLISHED} ratings"),("games MHR counts. The rating already matches MHR;","games counted. The rating is already complete;"),
+  ("published MHR numbers","published numbers"),("with MHR's formula","with the rating formula"),("its own MHR pool","its own pool"),("one MHR pool","one pool"),(" MHR pools"," pools")]:
+    h=h.replace(_a,_b)
 open('index.html','w').write(h);print('ok',len(h))
