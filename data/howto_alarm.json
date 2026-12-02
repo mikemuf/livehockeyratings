@@ -1,1 +1,7 @@
-FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
+FAIL commercial2 Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8766/members/ratings/index.html?stay=1#wkteam=2011|Toronto%20Marlboros
+FAIL commercial Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8766/members/ratings/index.html?stay=1#wk=2011
+FAIL find_team Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8765/members/ratings/index.html?stay=1#wk=2011
+FAIL team_page Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8765/members/ratings/index.html?stay=1#wkteam=2013|Little%20Caesars
+FAIL season_log Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8765/members/ratings/index.html?stay=1#wkteam=2011|Little%20Caesars
+FAIL ratings_mean Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8765/members/ratings/index.html?stay=1#wk=2013
+FAIL follow Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8765/members/ratings/index.html?stay=1#wkteam=2013|Team%20Illinois
