@@ -1,0 +1,150 @@
+Little Caesars|31-5-0|94.4|4.0|90.3|32862
+Mid-Fairfield Hockey Club (Elite)|34-4-2|92.5|3.3|89.2|3569
+Middlesex Islanders East (Elite)|25-3-0|92.3|4.7|87.6|6437
+Cleveland Barons|22-7-1|91.6|2.4|89.2|6406
+Dallas Stars Elite|30-6-0|91.5|3.9|87.6|6464
+Chicago Reapers|30-9-0|91.5|2.8|88.6|32324
+Florida Alliance|3-6-0|90.4|0.2|90.2|4877
+Boston Jr Terriers (Elite)|22-10-2|90.1|1.5|88.5|6462
+Pittsburgh Penguins Elite (Karbler)|14-10-3|89.9|0.3|89.5|37822
+Bay State Breakers (Elite)|17-11-1|89.5|1.2|88.3|6435
+Chicago Fury|20-10-2|89.4|1.6|87.8|32323
+Oakland Jr Grizzlies|22-11-3|89.3|1.4|87.9|6576
+Chicago Mission|22-17-0|89.0|-0.1|89.1|32322
+HB Detroit|9-14-4|88.7|0.0|88.7|21828
+Woodbridge Wolfpack|21-10-0|88.7|2.2|86.5|19991
+Boston Americans|22-2-1|88.6|3.9|84.7|24210
+Buffalo Jr Sabres (OConnell)|17-18-1|88.6|0.3|88.2|17995
+Team Illinois|19-16-1|88.5|-0.2|88.8|32325
+Carshield|21-14-2|88.4|1.4|87.0|2049
+Fox Motors|13-12-2|88.3|0.1|88.2|6473
+New Jersey Rockets|22-3-2|88.2|3.5|84.6|9596
+North Jersey Avalanche|26-12-0|88.1|2.7|85.3|6428
+Belle Tire|16-14-1|87.7|0.4|87.3|16837
+Philadelphia Hockey Club|21-7-0|87.7|2.7|85.0|27430
+Piney Pirates 9U AA|23-3-1|87.7|3.8|83.8|2717
+Top Gun (Elite)|11-11-1|87.7|0.1|87.5|6440
+Buffalo Regals (Leber)|26-8-2|87.5|2.6|84.9|9475
+Victory Honda|15-17-0|87.5|0.5|87.0|32564
+Tampa Bulls 9U AA|12-12-2|87.3|0.2|87.1|3339
+Boston Advantage (Elite)|11-9-1|87.2|1.1|86.1|3464
+Windy City Storm|16-20-0|87.2|0.1|87.1|39692
+Boston Jr Eagles (Elite)|15-12-3|87.1|0.3|86.7|6436
+Jersey Hitmen|18-11-0|86.9|0.8|86.0|24279
+Florida Surf|12-15-1|86.6|-1.2|87.8|37381
+St Louis Blues|8-22-0|86.5|-1.4|88.0|2010
+Wilmette Jr Trevians (CSDHL) 9U AA|22-6-0|86.1|3.0|83.1|15175
+Providence Capitals (Elite)|10-14-1|86.1|-0.4|86.5|6433
+Battery Elite|14-14-1|85.9|0.1|85.8|28572
+Winnetka Warriors (CSDHL) 9U AA|26-7-2|85.8|3.3|82.5|27595
+Orchard Lake 9U A|14-7-3|85.8|1.7|84.0|11255
+Pittsburgh Penguins Elite (Plocki)|15-14-2|85.8|1.0|84.7|13986
+Pittsburgh Predators (#2) 9U AA|13-19-3|85.6|-0.1|85.7|6522
+Great Lakes HC 9U AA|6-5-0|85.5|-0.1|85.7|37829
+Rochester Saints|16-11-0|85.5|0.1|85.4|37317
+Chicago Stallions (CSDHL) 9U AA|25-5-0|85.3|2.4|82.9|15162
+Top Gun (T1-Platinum)|15-5-1|84.9|2.8|82.1|34152
+Lake County Vipers (CSDHL) 9U AA|27-10-0|84.8|2.4|82.4|18758
+Tampa Bay Jr Lightning|6-1-0|84.8|5.7|79.0|39770
+Saginaw Jr Spirit 9U A|19-7-1|84.7|1.8|82.9|29144
+PAL Jr Islanders|13-13-1|84.7|0.5|84.1|32611
+Mid-Fairfield Hockey Club (T1)|18-10-2|84.6|2.0|82.6|6424
+Macomb Mavericks 9U A|21-8-1|84.5|2.5|81.9|24231
+St Louis Eagles 9U AA|29-10-0|84.4|2.1|82.3|6560
+Glenview Stars (CSDHL) 9U AA|19-9-0|84.4|1.5|82.9|2803
+Long Island Royals|18-10-0|84.3|0.8|83.5|6425
+East Coast Wizards (Elite)|13-10-1|84.3|1.0|83.3|3117
+Northern Express (CSDHL) 9U AA|18-9-0|84.2|1.8|82.4|39775
+Philadelphia Little Flyers|15-16-0|84.1|-0.3|84.5|24176
+Worcester Jr Railers (Elite)|12-8-3|83.9|0.4|83.4|2076
+Lovell Winter Club (Elite)|9-12-3|83.7|-0.4|84.1|6452
+Rochester Rattlers (Black) 9U A|15-13-3|83.7|0.7|82.9|6542
+South Shore Kings (Elite)|1-15-0|83.5|-5.3|88.9|6439
+Sylvania North Stars 9U AA|19-13-1|83.5|0.1|83.4|6564
+Vegas Jr Golden Knights|8-11-1|83.5|-0.1|83.6|16915
+Chicago Phantoms|6-23-1|83.4|-3.0|86.5|37388
+MassConn United (Elite)|8-16-1|83.4|-2.5|86.0|6451
+Boston Jr Eagles (T1)|20-3-2|83.4|2.2|81.2|4548
+Compuware 9U A|9-13-1|83.2|-0.6|83.9|6401
+Lehigh Valley Phantoms|11-16-0|83.1|-0.5|83.7|1411
+Philadelphia Revolution|9-9-3|83.1|-0.0|83.1|17885
+Naperville Sabres (CSDHL) 9U AA|16-15-0|83.0|0.3|82.7|2004
+Rochester Jr Americans|5-8-0|82.9|-1.4|84.4|25529
+New York City Hockey Club|13-10-1|82.9|1.0|81.9|13951
+Northern CT Nor'Easter|18-13-0|82.7|1.5|81.2|40232
+Palmyra Black Knights|11-9-1|82.7|0.1|82.5|13969
+South Shore Kings (T1)|10-8-4|82.7|0.7|81.9|4276
+Middlesex Islanders West (T1-Platinum)|13-5-2|82.5|1.0|81.5|6466
+Southtowns Stars (Gold) 9U AA|17-9-5|82.4|1.8|80.6|15426
+Downriver Otters 9U A|7-11-1|82.4|-0.2|82.6|40115
+Crystal Lake Yellowjackets (CSDHL) 9U AA|14-10-1|82.3|0.8|81.5|2736
+Yale Bulldogs|15-7-4|82.2|2.0|80.2|23004
+Bay State Breakers (T1-Platinum)|6-8-6|82.2|-0.1|82.3|24157
+Boston Jr Terriers (Seaver)|17-3-1|82.1|4.0|78.1|2804
+Providence Capitals North (Lheureux)|10-8-3|82.1|-0.6|82.7|25250
+Red Bank Generals|11-17-2|82.0|-0.9|83.0|24557
+Ashburn Xtreme 9U A|19-4-2|82.0|2.3|79.7|3577
+West Seneca Wings (Gold) 9U AA|16-6-1|82.0|1.7|80.2|6448
+Ann Arbor Bombers 9U A|14-6-2|81.9|2.0|79.8|6533
+Amherst Knights|16-13-1|81.8|0.7|81.1|16807
+NY Dynamo|14-16-3|81.8|-0.5|82.3|14365
+Rochester Rattlers (Purple) 9U A|9-14-3|81.7|-1.0|82.7|7377
+New England Bulldogs|6-11-1|81.7|-0.6|82.3|16883
+Cleveland Barons 9U AA|14-8-0|81.6|1.1|80.5|6326
+Cape Cod TA Seahawks|16-3-3|81.5|2.3|79.2|7375
+Phoenix Jr Coyotes|6-13-2|81.4|-1.2|82.7|5762
+Chicago Jets (CSDHL) 9U AA|9-17-0|81.4|-0.8|82.3|19974
+Boston Jr Terriers (T1-Platinum-Red)|9-6-2|81.4|0.7|80.7|6431
+Philadelphia Jr Flyers|6-16-1|81.4|-2.9|84.3|6447
+Madison Capitols|4-9-1|81.3|-2.5|83.8|37785
+St Louis Knights 9U AA|11-13-0|81.3|-0.6|81.9|5832
+Westchester Express 9U AA|15-11-3|81.1|0.7|80.4|6432
+Assabet Valley Patriots (Elite)|17-7-1|81.1|1.0|80.1|6442
+Troy Sting (Gold) 9U A|5-15-2|81.1|-1.4|82.6|40138
+Boston Jr Falcons|3-10-4|81.1|-2.7|83.9|37484
+Casco Bay Mariners|11-5-2|81.1|1.3|79.7|3073
+Syracuse Nationals|6-11-4|81.1|-1.0|82.2|6434
+Carolina Junior Canes (Black) 9U AA|9-19-1|81.0|-1.9|83.0|14843
+Canton Steel 9U AA|8-10-0|81.0|0.1|80.9|3667
+Seacoast Spartans (T1-Platinum)|2-10-3|80.9|-1.5|82.5|6454
+Philadelphia Flyers Elite|7-17-1|80.9|-2.6|83.5|34131
+Valley Jr Warriors (Elite)|14-5-5|80.9|1.1|79.7|6453
+Long Island Gulls|9-12-0|80.8|-1.4|82.3|32767
+Montgomery Ice Devils (Upper-Gold) 9U A|19-13-1|80.7|0.6|80.0|16058
+Belle Tire (Lesko) 9U A|14-3-2|80.7|2.0|78.7|39815
+South Shore Dynamos|14-11-0|80.6|1.0|79.6|2738
+Providence Capitals South (Ciresi)|12-5-0|80.6|2.3|78.2|39787
+Minuteman Flames (T1-Platinum)|7-12-3|80.5|-1.2|81.8|6438
+Greater Boston Vipers (T1-Upper)|12-6-3|80.5|2.0|78.5|2867
+Arizona Hockey Union 9U AA|5-13-3|80.4|-1.5|81.9|13561
+Mercer Chiefs|0-20-2|80.2|-3.7|84.0|9594
+St Louis Sting 9U AA|5-22-0|80.0|-2.5|82.6|6445
+Plymouth Flyers 9U A|12-8-1|80.0|1.7|78.3|2094
+Darien Youth 9U AA|14-12-2|80.0|0.8|79.2|18689
+Grand River Cougars 9U A|10-9-4|79.9|0.1|79.8|27949
+Middlesex Icemen|8-8-2|79.9|0.0|79.8|37481
+Philadelphia Genesis Hockey Club 9U AA|25-10-1|79.8|2.6|77.2|14802
+Bay State Breakers (T1-Upper)|14-4-0|79.8|2.3|77.4|24156
+Columbus Cannons (Corll) 9U AA|8-9-2|79.8|0.5|79.3|5124
+Hamburg Hawks 9U AA|18-10-1|79.6|1.7|77.9|6414
+Long Island Arrows|9-15-0|79.6|-1.5|81.2|15293
+Chicago Hawks (CSDHL) 9U AA|6-16-1|79.6|-2.0|81.6|15173
+Utica Jr Comets|9-11-1|79.5|-0.6|80.1|13934
+St Clair Shores Saints 9U A|11-9-2|79.5|0.5|79.0|24492
+Milwaukee Jr Admirals|1-23-0|79.5|-5.4|84.9|32671
+Northwest Chargers (CSDHL) 9U AA|9-16-1|79.4|-2.1|81.5|20032
+New Jersey Colonials|9-16-0|79.3|-2.2|81.6|25894
+HB Detroit 9U A|13-7-0|79.3|0.6|78.7|27855
+Pittsburgh (PHA) Icemen 9U AA|15-11-1|79.3|1.2|78.1|34077
+Greater Boston Jr Bruins|13-21-4|79.2|-1.3|80.5|6470
+Boston Junior Rangers|1-10-4|79.0|-3.2|82.2|28761
+Livonia Knights (Blue) 9U A|14-9-0|78.9|0.6|78.3|24680
+New York City Cyclones 9U A|15-6-1|78.9|2.1|76.7|15299
+New England Knights|3-14-0|78.9|-1.2|80.2|21637
+Allen Park Huskies 9U A|10-7-3|78.5|0.6|77.9|37982
+Valley Forge Minutemen|2-18-0|78.5|-3.8|82.3|6467
+Connecticut Jr Rangers (Elite)|4-26-1|78.4|-3.5|81.9|6456
+Hartland Huskies (Silver) 9U A|9-6-0|78.4|0.6|77.7|34042
+Orland Park Vikings (CSDHL) 9U AA|6-18-0|78.3|-3.2|81.5|19966
+Vermont Jr Catamounts|4-15-1|78.2|-2.1|80.3|25109
+Fort Wayne Force 9U A|6-9-3|78.2|0.5|77.7|15262

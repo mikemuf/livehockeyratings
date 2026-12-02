@@ -18,7 +18,7 @@ teams={dv:{x for g in BASE if g[0]==dv for x in (g[2],g[4])} for dv in ('2012','
 for dv,ns in {'2012':['Edina','OMGHA','Rochester Mustangs','Hill Academy','Prairie Storm U15 AA','Calgary CNHA Northstars','St Albert Sabres','Yale Hockey Academy','Delta Hockey Academy','Burnaby Winter Club Academy','Pacific Coast Academy'],'2013':['HKMK Bled','Lafayette Locomotive (14U AA)','Team Alaska']}.items(): teams[dv].update(ns)
 have={(g[0],g[1],frozenset((g[2],g[4]))) for g in BASE}
 def add(g,report):
-    if g[0] in ('2011','2014','2015','2016'):
+    if g[0] in ('2011','2014','2015','2016','2017'):
         if g not in BASE: BASE.append(g)
         return
     k=(g[0],g[1],frozenset((g[2],g[4])))
@@ -127,6 +127,9 @@ LITE_ON16=liteload('data/'+ON16,'\x00');LITE['2011'].update(LITE_ON16)
 # Anchored like 2011: published rating, record, AGD and schedule from the rank pages; newer games fold in. Refresh both files with the weekly MHR update.
 F10='dec02_usa10.txt';ON11='dec02_on11.txt'
 LITE['2016']=liteload('data/'+F10,'\x00');LITE_ON11=liteload('data/'+ON11,'\x00');LITE['2016'].update(LITE_ON11)
+# 2017 (Squirt Minor), added Dec 2 2026 (owner 10:13 AM: 'roll out a 2017 birth year'): USA 9U - All (rank.php?y=2026&v=121, top 150) and Ontario U10 AAA (v=131), its own pool (top 9U = 94.4). Same anchoring as 2016.
+F09='dec02_usa09.txt';ON17='dec02_on17.txt'
+LITE['2017']=liteload('data/'+F09,'\x00');LITE_ON17=liteload('data/'+ON17,'\x00');LITE['2017'].update(LITE_ON17)
 h=h.replace("(MHR_REC[div]||{})[x.t]||x.rec.join('-')","(((MHR_REC[div]||{})[x.t]||'0-0-0')!=='0-0-0'?MHR_REC[div][x.t]:x.rec.join('-'))")
 # Live record/GP: MHR's published record + games played since MHR_THROUGH (weekend games), so Rec/GP move live with the rating.
 h=h.replace("(((MHR_REC[div]||{})[x.t]||'0-0-0')!=='0-0-0'?MHR_REC[div][x.t]:x.rec.join('-'))","recL(x.t,x)")
@@ -178,7 +181,7 @@ function renderNA(S){
 }
 """+_e,1)
 
-P2CA=list(P2CA)+[n for n in LITE_ON16 if n not in P2CA];P2CA+=[n for n in LITE_ON11 if n not in P2CA];P2CA+=[n for n in WCAN if n not in P2CA]
+P2CA=list(P2CA)+[n for n in LITE_ON16 if n not in P2CA];P2CA+=[n for n in LITE_ON11 if n not in P2CA];P2CA+=[n for n in LITE_ON17 if n not in P2CA];P2CA+=[n for n in WCAN if n not in P2CA]
 h=h.replace('CANADA_BASE = [','CANADA_BASE = ['+','.join(json.dumps(x) for x in P2CA)+(',' if P2CA else ''),1)
 h=h.replace('const BASE = ','const LITE='+json.dumps(LITE)+';\nconst BASE = ',1)
 i=h.index('const MHR=');j=h.index('\n',i);mh=json.loads(h[i+len('const MHR='):j].rstrip(';'))
@@ -190,9 +193,11 @@ rep('<option value="2012">','<option value="2011">2011 Midget Minor (15U)</optio
 rep('<option value="2013">2013 Bantam Minor</option>','<option value="2013">2013 Bantam Minor</option><option value="2014">2014 Peewee Major (12U)</option><option value="2015">2015 Peewee Minor (11U)</option>')
 rep('<button data-div="2015">2015 Minor</button>','<button data-div="2015">2015 Minor</button><button data-div="2016">2016 Squirt</button>')
 rep('<option value="2015">2015 Peewee Minor (11U)</option>','<option value="2015">2015 Peewee Minor (11U)</option><option value="2016">2016 Squirt Major (10U)</option>')
+rep('<button data-div="2016">2016 Squirt</button>','<button data-div="2016">2016 Squirt</button><button data-div="2017">2017 Squirt</button>')
+rep('<option value="2016">2016 Squirt Major (10U)</option>','<option value="2016">2016 Squirt Major (10U)</option><option value="2017">2017 Squirt Minor (9U)</option>')
 rep('<small>2026-27 Bantam</small>','<small>2026-27 15U, Bantam, Peewee &amp; Squirt</small>')
 rep('<style>','<style>.bar{flex-wrap:wrap;row-gap:6px}@media (max-width:560px){.seg{margin-left:0;width:100%}.seg button{flex:1;padding:6px 4px}}')
-h=h.replace("div==='2012'?'2012 Bantam Major':'2013 Bantam Minor'","({'2011':'2011 Midget Minor (15U)','2012':'2012 Bantam Major','2013':'2013 Bantam Minor','2014':'2014 Peewee Major (12U)','2015':'2015 Peewee Minor (11U)','2016':'2016 Squirt Major (10U)'})[div]")
+h=h.replace("div==='2012'?'2012 Bantam Major':'2013 Bantam Minor'","({'2011':'2011 Midget Minor (15U)','2012':'2012 Bantam Major','2013':'2013 Bantam Minor','2014':'2014 Peewee Major (12U)','2015':'2015 Peewee Minor (11U)','2016':'2016 Squirt Major (10U)','2017':'2017 Squirt Minor (9U)'})[div]")
 # --- public site: Weekend tab; hide internal tabs (Schedule, Add scores, Handoff)
 WK=json.load(open('data/weekend_public.json'))
 # bracket games carry a game id: live score and status are filled in at build time (Nov 28 2026), so the bracket updates with every live check
