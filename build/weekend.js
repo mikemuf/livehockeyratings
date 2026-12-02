@@ -600,7 +600,7 @@ function renderTeamWk(S,team){ssLocal();
   {const mine=(ls('mpd.myteam',{})||{})[div]===team;out+=`<div style="margin:14px 0 4px;text-align:center"><span class="wkbtn" data-myteam="${div}|${encodeURIComponent(team)}" style="cursor:pointer;padding:9px 16px;font-size:14px">${mine?'\u2713 This is my team · tap to remove':'\u2605 Make this my team'}</span><div class="small" style="margin-top:6px">Your team then shows first every time you open Game Day.</div></div>`}
   /* owner Dec 1 2026 11:52 AM: the Follow-by-email box is REMOVED from team pages ("people don't want email notifications"; My team replaces it). wkFollow stays in the file unused; followers already saved are kept, nothing is deleted. */
   /* owner Dec 2 2026 1:09 AM: a team opened from the rankings shows its season log open, and Back returns to that rankings list (no reliance on browser history). */
-  if(typeof WK_FROMRANK!=='undefined'&&WK_FROMRANK&&WK_FROMRANK.t===team){const bk=`<p style="margin:0 0 8px"><a class="back" data-view="${WK_FROMRANK.v}" style="cursor:pointer" onclick="try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}">← Back to Ratings</a> <span class="small">·</span> <a class="small" href="#wk=${div}">Live Scores (all teams)</a></p>`;return (h+out+back).split(back).join(bk)}
+  if(typeof WK_FROMRANK!=='undefined'&&WK_FROMRANK&&WK_FROMRANK.t===team){const bk=`<p style="margin:0 0 8px"><a class="back" data-view="${WK_FROMRANK.v}" style="cursor:pointer" onclick="try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}">← Back to Ratings</a> <span class="small">·</span> <a class="small" href="#wk=${div}">Live Scores (all teams)</a></p>`;return (h+out+back).split(back).join(bk)}
   return h+out+back;
 }
 
