@@ -278,7 +278,8 @@ import hashlib as _hl
 _VBV=_hl.md5(open('vbox.json','rb').read()).hexdigest()[:8] if os.path.exists('vbox.json') else ''
 _OWN=[d_['game'] for d_ in (json.load(open('data/own_games.json')) if os.path.exists('data/own_games.json') else [])]
 _OWNK=[g_[0]+'|'+g_[1]+'|'+'|'.join(sorted([g_[2]+':'+str(g_[3]),g_[4]+':'+str(g_[5])])) for g_ in _OWN]
-rep("let cache={};","const OWN_GAMES="+json.dumps(_OWNK,ensure_ascii=False)+";\n"+("const VBV='"+_VBV+"';\n" if _VBV else "")+"const PDB="+json.dumps(PDB)+";\nconst SS_POS="+json.dumps(SS_POS,separators=(',',':'))+";\nlet cache={};")
+_OT={k:v for k,v in (json.load(open("data/ot_games.json")) if os.path.exists("data/ot_games.json") else {}).items() if not k.startswith("_")}  # owner Dec 1 2026 7:50 PM: "Mark it overtime"
+rep("let cache={};","const OT_GAMES="+json.dumps(_OT,ensure_ascii=False)+";\nconst OWN_GAMES="+json.dumps(_OWNK,ensure_ascii=False)+";\n"+("const VBV='"+_VBV+"';\n" if _VBV else "")+"const PDB="+json.dumps(PDB)+";\nconst SS_POS="+json.dumps(SS_POS,separators=(',',':'))+";\nlet cache={};")
 # Dec 1 2026: opening a team from the rankings puts it in the Back history (so Back from a box score returns to the Ratings team page).
 rep("const tr=e.target.closest('[data-t]');if(tr){selTeam=tr.dataset.t;view='team';render();window.scrollTo(0,0);return}","const tr=e.target.closest('[data-t]');if(tr){location.hash='#team='+div+'|'+encodeURIComponent(tr.dataset.t);return}")
 # owner Dec 1 2026 7:07 PM: the Ratings team page and the Game Day season log are the same table (wkLogTable in weekend.js).

@@ -1,0 +1,4 @@
+{
+ "_why": "Games the owner (or a source) confirmed ended in overtime or a shootout, where our box does not carry it. key = birth year|date|team:goals pair sorted (same as vbKey in weekend.js). value = OT or SO.",
+ "2012|2026-10-11|Chicago Mission:3|Little Caesars:2": "OT"
+}
