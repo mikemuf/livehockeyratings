@@ -279,6 +279,8 @@ _VBV=_hl.md5(open('vbox.json','rb').read()).hexdigest()[:8] if os.path.exists('v
 _OWN=[d_['game'] for d_ in (json.load(open('data/own_games.json')) if os.path.exists('data/own_games.json') else [])]
 _OWNK=[g_[0]+'|'+g_[1]+'|'+'|'.join(sorted([g_[2]+':'+str(g_[3]),g_[4]+':'+str(g_[5])])) for g_ in _OWN]
 rep("let cache={};","const OWN_GAMES="+json.dumps(_OWNK,ensure_ascii=False)+";\n"+("const VBV='"+_VBV+"';\n" if _VBV else "")+"const PDB="+json.dumps(PDB)+";\nconst SS_POS="+json.dumps(SS_POS,separators=(',',':'))+";\nlet cache={};")
+# Dec 1 2026: opening a team from the rankings puts it in the Back history (so Back from a box score returns to the Ratings team page).
+rep("const tr=e.target.closest('[data-t]');if(tr){selTeam=tr.dataset.t;view='team';render();window.scrollTo(0,0);return}","const tr=e.target.closest('[data-t]');if(tr){location.hash='#team='+div+'|'+encodeURIComponent(tr.dataset.t);return}")
 # owner Dec 1 2026 7:07 PM: the Ratings team page and the Game Day season log are the same table (wkLogTable in weekend.js).
 _a=h.index("  h+='<div class=\"wrap\"><table><thead><tr><th class=\"t\">Date</th><th class=\"t\">Opponent</th><th>Score</th><th>Opp rating</th>");_b=h.index("  return h;\n}\nfunction renderLog(S){",_a)
 h=h[:_a]+"  h+=wkLogTable(S,x.t,[...games].reverse(),'team');\n"+h[_b:]
