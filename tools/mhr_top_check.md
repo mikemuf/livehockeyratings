@@ -50,3 +50,7 @@ The Nov 24 Tuesday run (145 games) is live but only stands until the 1:15 AM Wed
 - MISTAKE CAUGHT BY HAND: 4 lines for "Northern CT Nor'Easter (Showcase)" were the Silver Stick games we already hold under "Nor'easters" (the in-tab matcher chose the wrong one of two similar names). PREVENTION: before adding, for every addition look for a held game the same day with the same score and the same OPPONENT under any name; if found, it is a duplicate under another spelling. To build into tools/mhr_top_diff.py.
 - It also closed three open gaps: 2012 Jr Eagles 1 Minuteman 1, 2012 Hamilton 5 UCC 4, 2014 Buffalo Jr Sabres 13 Rochester 3.
 - From Nov 30 the research helper delivers this as a file (JOB 5 WEEKLY GAME CHECK, format in the helper folder); this browser run becomes the back-up.
+
+GUARD, RUN FIRST ON EVERY RANK PAGE (added Dec 2 2026 after two list pages 8 seconds apart brought up the human check in the owner's browser):
+`(()=>{const k='mpd_rank_last',t=+localStorage.getItem(k)||0,d=Date.now()-t;if(location.pathname.includes('rank')&&d<60000&&d>3000)throw new Error('STOP: last ranking page was '+Math.round(d/1000)+' s ago; wait until 60 s');localStorage.setItem(k,Date.now());return 'ok'})()`
+If it throws, do nothing on the page and wait. One list page per minute at most; if a "Just a moment..." page shows, stop for the day and tell the owner (he ticks it himself).
