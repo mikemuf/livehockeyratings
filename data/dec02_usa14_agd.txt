@@ -1,0 +1,124 @@
+Shattuck St Mary's|4.25|95.73
+Mid-Fairfield Hockey Club (Elite)|4.51|95.32
+Chicago Mission|1.11|95.98
+Team Illinois|3.02|93.97
+Little Caesars|2.21|94.78
+MN Green Giants|2.91|93.76
+Woodbridge Wolfpack|1.89|94.70
+Bishop Kearney Selects|2.58|93.85
+MN Lakers|2.72|93.64
+Mount St Charles Hockey Academy|1.33|94.86
+Nashville Jr Predators|1.34|94.82
+Top Gun (Elite)|1.57|94.49
+LA Jr Kings|1.86|93.94
+HB Detroit|2.25|93.52
+Pittsburgh Penguins Elite|0.66|95.10
+Chicago Reapers|0.69|94.93
+New Jersey Rockets (Premier)|-0.08|95.64
+Boston Jr Eagles (Elite)|0.67|93.89
+New Jersey Colonials|0.58|93.98
+Biggby Coffee|1.23|93.25
+PAL Jr Islanders|1.41|93.04
+Philadelphia Hockey Club|1.00|93.15
+Seacoast Performance Academy|0.06|93.99
+Dallas Stars Elite|2.28|91.66
+Neponset Valley River Rats|-0.46|94.35
+MN Grey Ducks|0.22|93.65
+Fox Motors|1.20|92.63
+Team North Dakota|0.68|93.12
+Masters Academy|0.44|93.21
+St Louis Blues|-1.06|94.66
+MN Moose|-0.31|93.87
+Atlantic Coast Academy|-0.28|93.83
+Minuteman Flames (Elite)|0.34|93.10
+Ohio Blue Jackets|0.68|92.71
+Windy City Storm|0.44|92.83
+Okanagan Hockey Colorado|-0.12|93.37
+North Jersey Avalanche|-0.80|94.02
+Victory Honda|0.27|92.91
+Washington Little Capitals|0.57|92.59
+MN Blue Ox|-0.16|93.17
+Connecticut Jr Rangers (Elite)|1.03|91.84
+Chicago Fury|-0.83|93.67
+South Shore Kings (Elite)|0.48|92.25
+Pittsburgh Stars|1.06|91.53
+Milwaukee Jr Admirals|1.22|91.30
+Phoenix Jr Coyotes|2.00|90.35
+MN Polars|-1.05|93.32
+CDA Hockey Academy U15 Prep|-1.09|93.36
+MN Voyageurs|-1.15|93.39
+Buffalo Jr Sabres|-0.25|92.44
+Team Wisconsin|-0.03|92.12
+Florida Alliance|2.11|89.93
+Sylvania North Stars|0.27|91.76
+Jersey Hitmen|-0.39|92.38
+MN Loons|-2.00|93.98
+Indiana Elite|0.57|91.28
+East Coast Militia (National)|-0.29|92.10
+Colorado Thunderbirds|2.00|89.78
+MN Walleye|-2.35|93.94
+Middlesex Islanders East (Elite)|-0.25|91.84
+Florida Surf|-0.35|91.85
+Team Maryland|-1.18|92.62
+Tampa Bay Jr Lightning|0.37|90.99
+Syracuse Nationals|0.24|91.10
+Tri-Valley Bulls (#1) 14U AA|2.42|88.91
+Oakland Jr Grizzlies|-1.55|92.69
+Yale Junior Bulldogs|0.87|90.20
+Team Dallas|1.25|89.78
+Boston Advantage (Elite #1)|1.35|89.65
+Belle Tire|-1.96|92.86
+Compuware|-1.64|92.46
+Team Alaska|0.73|90.06
+Fairmont Prep (Green) 14U|0.04|90.67
+CarShield|-1.50|92.18
+Pittsburgh Predators|-1.33|91.99
+Cleveland Barons|-3.20|93.84
+Midwest Warriors|-0.78|91.37
+Buffalo Regals|-0.52|91.09
+Rochester Coalition|-0.61|91.09
+New York City Hockey Club|1.61|88.67
+Palmyra Black Knights|-0.19|90.47
+Hartland Huskies (Black) 14U AA|1.25|88.97
+Madison Capitols|-1.02|91.22
+Cape Cod Whalers|-1.28|91.48
+Valley Jr Warriors (Elite)|0.92|89.25
+Red Bank Generals|-0.34|90.38
+West Seneca Wings 14U AA|2.94|86.97
+Southeast Blades|1.00|88.58
+Sioux Falls Power|-0.89|90.35
+Vegas Jr Golden Knights|1.63|87.81
+Mercer Chiefs|1.07|88.33
+Anaheim Jr Ducks|0.00|89.19
+Rocky Mountain RoughRiders|-0.51|89.66
+Seattle Jr Kraken|2.10|86.87
+Providence Capitals (Elite)|-1.41|90.38
+Springfield Jr Thunderbirds (Elite #1)|0.70|88.13
+Middlesex Islanders East (Half)|0.00|88.78
+San Jose Jr Sharks|-0.89|89.59
+Plymouth Flyers (Black) 14U AA|0.41|88.28
+Boston Jr Terriers (Elite)|-1.11|89.79
+Canton Steel 14U AA|-0.37|89.04
+St Louis Knights 14U AA|0.96|87.57
+Great Lakes HC 14U AA|-0.10|88.63
+Valley Forge Minutemen|0.80|87.71
+Long Island Royals|-0.79|89.27
+New Hampshire Mountain Kings Academy|0.75|87.55
+California Bears 14U AA|1.62|86.65
+NY Dynamo|-1.85|90.13
+New York Saints|-0.51|88.77
+Chicago Phantoms|-2.45|90.54
+Ohio Prospects|-0.70|88.71
+Carolina Junior Canes|-1.26|88.94
+Mid-Fairfield Hockey Club (T1)|-0.45|88.07
+Hartford Jr Wolfpack|-0.16|87.70
+Amherst Knights|-1.86|89.39
+California Jr Reign (#1) 14U AA|0.52|86.64
+Westchester Express (South)|-0.75|87.79
+East Coast Wizards (Elite)|-1.84|88.88
+95 Giants (Elite)|0.40|86.49
+Rochester Jr Americans|-0.52|87.25
+Boston Hockey Academy|-0.42|87.01
+East Coast Militia (Heap)|-0.60|86.98
+Philadelphia Jr Flyers|-1.57|87.58
+Queen City Royals|-3.65|89.08

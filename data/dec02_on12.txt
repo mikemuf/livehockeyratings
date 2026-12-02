@@ -1,0 +1,49 @@
+Toronto Jr Canadiens|33-2-1|95.25|4.30|90.94
+Don Mills Flyers|24-3-0|94.55|3.25|91.29
+Toronto Marlboros|18-7-0|93.25|1.92|91.33
+Whitby Wildcats|24-4-2|92.32|2.26|90.05
+Elgin Middlesex Canucks|21-4-5|91.96|2.13|89.82
+Kitchener Jr Rangers|21-6-3|91.85|2.03|89.82
+Toronto Titans|25-8-1|91.72|1.38|90.33
+London Jr Knights|17-7-3|91.41|1.51|89.89
+Grey Bruce Highlanders|20-6-2|91.32|1.82|89.50
+Vaughan Kings|16-7-2|91.11|1.04|90.07
+Guelph Gryphons|21-7-0|90.68|2.07|88.61
+Barrie Colts|16-10-3|90.45|1.13|89.32
+Toronto Nationals|17-16-3|90.43|-0.08|90.52
+Toronto Reps|14-12-5|90.39|0.51|89.88
+Niagara North Stars|18-11-2|90.19|0.22|89.96
+Burlington Eagles|19-11-2|90.07|0.93|89.14
+Central Ontario Wolves|16-12-3|89.97|0.22|89.75
+Oakville Rangers|12-13-2|89.90|-0.48|90.38
+Mississauga Senators|10-15-2|89.84|-0.29|90.13
+Halton Hurricanes|12-13-1|89.82|-0.03|89.85
+Kingston Jr Gaels|15-11-1|89.74|0.62|89.11
+Southern Tier Admirals|12-16-1|89.65|-0.17|89.82
+Quinte Red Devils|12-12-1|89.64|-0.24|89.88
+Peterborough Jr Petes|20-10-3|89.61|0.84|88.76
+Soo Jr Greyhounds|12-14-1|89.27|0.40|88.86
+Eastern Ontario Wild|8-11-10|89.18|-0.10|89.28
+Toronto Red Wings|8-11-4|89.14|-1.65|90.79
+Upper Canada Cyclones|14-17-3|89.12|-0.58|89.71
+York Simcoe Express|9-15-3|89.12|-0.74|89.86
+Ottawa Myers Automotive|11-9-5|89.10|0.16|88.94
+Mississauga Rebels|7-18-3|89.02|-1.50|90.52
+Waterloo Wolves|11-14-4|89.00|-0.42|89.42
+Windsor Jr Spitfires|10-15-1|88.95|-0.88|89.83
+North Shore Whitecaps|10-12-4|88.90|-0.07|88.98
+Sarnia-Lambton Jr Sting|7-18-1|88.85|-0.73|89.58
+Markham Waxers|14-13-0|88.79|-0.62|89.42
+Ottawa Jr 67's|9-14-6|88.67|-0.82|89.50
+Huron-Perth Lakers|9-18-2|88.51|-1.31|89.82
+Ottawa Valley Titans|6-17-6|88.45|-0.93|89.38
+Hamilton Steel|5-19-2|88.36|-1.53|89.90
+Sudbury Wolves|9-14-3|88.23|-0.88|89.12
+North Bay Trappers|4-15-1|87.95|-1.15|89.10
+North York Rangers|1-14-1|87.62|-3.56|91.18
+Markham Majors|7-18-4|87.57|-2.07|89.64
+Credit River Capitals|2-19-0|87.43|-2.23|89.66
+North Central Predators|4-21-1|87.08|-2.19|89.27
+Brantford 99ers|6-19-4|87.05|-2.21|89.27
+Ajax Pickering Raiders|4-18-3|87.02|-2.64|89.66
+Sun County Panthers|4-20-0|85.01|-3.16|88.17

@@ -1,0 +1,115 @@
+Pittsburgh Penguins Elite|24-6-0|96.60|3.63|92.96|16866
+Mount St Charles Hockey Academy|27-1-1|95.65|4.00|91.65|25878
+Bishop Kearney Selects|22-6-2|95.59|2.80|92.79|27445
+Shattuck St Mary's|27-5-1|95.18|3.63|91.54|5488
+Little Caesars|27-9-1|94.31|1.81|92.50|9950
+Chicago Reapers|23-7-0|94.29|2.40|91.89|3805
+Oakland Jr Grizzlies|25-6-0|94.15|2.06|92.09|4320
+Chicago Mission|27-14-0|94.00|1.78|92.22|21827
+Woodbridge Wolfpack|24-12-0|93.42|1.27|92.15|37594
+Masters Academy|20-7-1|93.17|2.21|90.96|25015
+Middlesex Islanders East (Prep)|19-4-3|93.04|2.03|91.00|26067
+St Louis Blues|19-7-0|92.88|1.30|91.58|21817
+Philadelphia Jr Flyers|21-12-2|92.49|0.80|91.69|4007
+Boston Jr Eagles|19-10-1|92.36|0.80|91.56|24478
+Palmyra Black Knights|18-14-1|92.29|-0.09|92.38|25923
+Seacoast Performance Academy|16-9-1|92.23|1.03|91.19|25917
+Pittsburgh Vengeance|15-11-0|92.13|1.07|91.06|4740
+Team Wisconsin|19-9-1|92.12|1.89|90.23|13417
+Notre Dame Hockey Academy|22-9-3|91.94|1.88|90.06|37322
+Buffalo Jr Sabres|14-11-2|91.74|0.48|91.26|19959
+North Jersey Avalanche|18-10-1|91.57|1.34|90.23|16788
+Victory Honda|21-12-0|91.36|0.72|90.63|19716
+Cape Cod Whalers|14-13-2|91.30|-0.06|91.37|4269
+HB Detroit|20-21-1|91.22|-0.19|91.41|3946
+Northeast Generals|12-14-6|91.08|-0.21|91.30|32618
+Neponset Valley River Rats|8-14-4|91.01|-0.46|91.47|4479
+Indiana Elite|12-18-0|90.99|-0.20|91.19|37424
+New Jersey Rockets (Premier)|12-18-2|90.98|-0.75|91.73|4529
+Okanagan Hockey Colorado|11-13-0|90.90|-0.16|91.07|21798
+Mid-Fairfield Hockey Club (National)|16-19-1|90.85|-0.47|91.32|4369
+Omaha Mastery|18-9-0|90.79|1.40|89.39|37567
+MN Blue Ox|19-4-2|90.60|2.40|88.20|11229
+Milwaukee Jr Admirals|18-13-0|90.56|0.93|89.63|17178
+Sioux Falls Power|15-10-0|90.56|0.68|89.88|24195
+Fox Motors|16-18-0|90.48|0.11|90.36|17458
+CarShield|26-7-0|90.26|1.81|88.44|3931
+Dallas Stars Elite|14-16-1|90.09|0.41|89.67|4466
+Windy City Storm|18-14-2|89.77|-0.08|89.86|21826
+Northern CT Nor'Easter|8-14-3|89.72|-0.32|90.04|34035
+New Jersey Colonials|17-8-3|89.67|0.60|89.06|30100
+Pittsburgh Predators|12-14-1|89.64|0.37|89.27|4009
+Team North Dakota|13-12-1|89.53|0.53|88.99|19986
+Colorado Thunderbirds|11-16-2|89.53|0.34|89.19|3928
+Long Island Arrows|12-10-1|89.51|1.13|88.38|4642
+Pittsburgh Stars|24-6-0|89.51|2.73|86.78|30063
+San Jose Jr Sharks|16-8-0|89.33|2.08|87.25|3774
+Philadelphia Hockey Club|13-13-1|89.30|0.14|89.15|24284
+Ohio Blue Jackets|14-12-0|89.27|-0.69|89.97|15096
+Anaheim Jr Ducks|8-11-1|89.24|-1.05|90.29|4279
+LA Jr Kings|7-15-0|89.16|-0.72|89.89|4004
+MN Lakers|16-8-2|89.13|0.80|88.32|15648
+PAL Jr Islanders|13-19-1|89.12|-0.90|90.03|32506
+Tampa Bay Jr Lightning|12-14-2|89.09|-0.25|89.34|39766
+MN Moose|14-9-2|89.02|0.00|89.02|12920
+Team Illinois|14-19-1|89.01|-0.97|89.98|21825
+East Coast Militia (National)|10-11-1|88.92|-0.59|89.51|14421
+Boston Americans|16-4-2|88.89|2.68|86.20|37496
+MN Walleye|12-10-3|88.76|0.20|88.56|16206
+Rochester Coalition|15-9-7|88.64|0.67|87.96|30365
+Phoenix Jr Coyotes|12-10-0|88.57|-0.61|89.19|4246
+Queen City Royals|15-8-1|88.43|1.20|87.22|34776
+Rocky Mountain RoughRiders|16-12-0|88.26|-0.10|88.37|4281
+New Jersey Devils|8-15-3|88.25|-0.84|89.09|24186
+Belle Tire|12-23-1|88.04|-1.05|89.10|16865
+MN Polars|7-11-5|87.98|-0.52|88.51|16205
+Nashville Jr Predators|9-15-2|87.87|-0.57|88.45|4302
+Red Bank Generals|17-9-3|87.85|1.31|86.54|32678
+Compuware|14-17-0|87.85|0.09|87.75|19715
+Madison Capitols|14-28-1|87.74|-1.62|89.36|27599
+Yale Junior Bulldogs (National)|10-15-2|87.61|-0.40|88.02|4037
+Long Island Gulls|19-12-1|87.44|0.96|86.47|28484
+Washington Little Capitals|8-18-2|87.43|-1.67|89.11|3752
+NY Dynamo|13-13-4|87.31|-0.56|87.87|34267
+East Coast Wizards|18-9-1|87.27|0.96|86.30|21875
+Providence Capitals|11-15-2|87.18|-1.17|88.36|24479
+MN Loons|6-16-2|87.03|-1.33|88.36|15550
+Greater Boston Jr Bruins|19-4-1|87.02|3.37|83.64|26397
+MN Green Giants|6-15-1|86.94|-1.50|88.44|12723
+Black Bear Academy|13-11-2|86.90|0.23|86.67|32682
+Bay State Breakers|16-2-2|86.67|2.45|84.22|28678
+American Hockey Academy|22-7-1|86.66|1.60|85.06|30291
+Westchester Express|17-16-3|86.60|0.33|86.27|21803
+Top Gun (National)|14-10-1|86.56|1.28|85.28|38323
+New York Saints|16-10-5|86.50|-0.03|86.53|25888
+Jersey Hitmen|20-15-0|86.42|-0.02|86.45|3825
+Chicago Fury|7-24-0|86.39|-1.70|88.10|21823
+MN Voyageurs|3-17-2|86.33|-2.13|88.46|34251
+Philadelphia Revolution|18-7-1|86.30|0.73|85.57|27444
+Mercer Chiefs|13-13-0|86.29|0.30|85.98|4015
+Cleveland Barons|7-13-0|86.25|-1.75|88.00|19847
+Colorado Rampage|11-22-0|86.04|-1.21|87.25|3982
+Philadelphia Little Flyers|15-13-2|85.98|0.33|85.64|25928
+Boston Jr Terriers|7-12-2|85.82|0.19|85.63|5106
+Biggby Coffee|5-22-1|85.77|-3.14|88.91|18522
+Midwest Warriors|13-24-0|85.58|-1.48|87.06|32864
+Florida Surf|10-17-1|85.49|-1.85|87.34|39718
+Syracuse Nationals|9-20-0|85.38|-2.03|87.41|37360
+Chicago Phantoms|6-27-1|85.35|-2.26|87.62|37390
+South Shore Kings|9-10-2|85.20|0.42|84.77|3861
+Assabet Valley Patriots|8-14-3|85.09|-0.28|85.37|5756
+Tri-State Spartans|10-10-2|85.04|-0.09|85.13|26028
+Vermont Jr Catamounts|8-16-0|84.94|0.09|84.85|32276
+Boston Hockey Academy|18-14-1|84.87|0.09|84.78|27436
+New York City Hockey Club|11-17-0|84.61|-0.42|85.03|13097
+New Hampshire Avalanche (Gold)|11-6-0|84.55|1.88|82.67|34987
+Carolina Junior Canes|4-18-1|84.47|-2.17|86.64|3960
+New England Bulldogs|12-8-2|84.35|0.50|83.85|16861
+Vegas Jr Golden Knights|8-15-0|84.33|-1.13|85.46|28934
+New Jersey Jr Titans|5-24-0|83.77|-2.62|86.39|24189
+Florida Alliance|1-17-0|83.73|-3.33|87.06|19825
+Team Maryland|3-22-1|83.40|-3.46|86.86|25889
+North Suburban Wings (National)|4-13-0|83.36|-1.88|85.24|20004
+Mass Vikings (Militia)|6-8-1|82.63|0.00|82.63|5710
+Northern Cyclones Academy (National)|5-15-0|81.67|-3.40|85.07|4231
+Ohio Prospects|1-24-1|81.41|-3.57|84.99|32519

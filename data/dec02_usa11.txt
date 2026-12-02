@@ -1,0 +1,97 @@
+Little Caesars|24-9-1|95.15|2.82|92.33
+Pittsburgh Penguins Elite (Mueller)|26-9-1|94.22|2.05|92.17
+Worcester Shamrocks|29-10-2|94.15|1.68|92.46
+Mid-Fairfield Hockey Club (Elite)|27-11-3|93.73|1.29|92.44
+Lovell Winter Club (Elite)|16-9-3|93.54|1.25|92.29
+Boston Jr Eagles (Elite)|23-8-6|93.45|1.70|91.75
+Dallas Stars Elite|26-10-0|93.03|2.05|90.98
+Top Gun (Elite)|16-8-3|92.85|1.59|91.25
+St Louis Blues|27-15-0|92.73|1.92|90.81
+Chicago Mission|18-12-0|92.66|1.36|91.29
+South Shore Kings (Elite)|24-9-1|92.64|1.58|91.05
+Biggby Coffee|22-6-0|92.41|2.37|90.04
+Providence Capitals (Elite)|18-13-2|92.33|0.72|91.60
+Florida Surf|22-10-1|92.18|1.33|90.85
+Cleveland Barons|15-11-5|91.98|0.29|91.69
+Chicago Fury|14-19-1|91.87|-0.02|91.90
+Bay State Breakers (Elite)|16-15-1|91.76|0.46|91.29
+PAL Jr Islanders (Blue)|21-18-2|91.01|0.04|90.96
+Victory Honda|19-12-2|90.95|0.78|90.17
+Chicago Reapers|14-15-1|90.72|0.41|90.31
+Philadelphia Little Flyers|19-17-2|90.72|0.76|89.96
+North Jersey Avalanche|18-13-6|90.68|1.08|89.60
+Philadelphia Hockey Club|21-2-0|90.65|4.21|86.43
+Vegas Jr Golden Knights|25-10-0|90.61|2.31|88.30
+Oakland Jr Grizzlies|14-13-4|90.56|-0.16|90.72
+Buffalo Jr Sabres|13-12-5|90.55|0.34|90.21
+Florida Alliance|12-12-0|90.54|0.21|90.33
+Phoenix Jr Coyotes|18-7-2|90.37|2.51|87.86
+Rochester Saints|23-9-0|90.32|1.12|89.19
+Mid-Fairfield Hockey Club (T1)|21-14-3|90.31|1.15|89.15
+Indiana Elite|21-7-0|90.16|2.32|87.84
+Boston Jr Terriers (Elite)|13-12-1|89.94|-0.30|90.25
+Washington Little Capitals|20-8-1|89.85|2.41|87.43
+Ohio Blue Jackets|22-10-0|89.78|2.21|87.57
+Philadelphia Flyers Elite|20-15-0|89.64|0.37|89.27
+Anaheim Jr Ducks (#2) 11U AA|17-16-0|89.61|0.27|89.34
+Madison Capitols|19-7-1|89.35|2.03|87.32
+Middlesex Islanders East (Elite)|9-20-2|89.35|-1.20|90.55
+Valley Jr Warriors (Elite)|18-6-0|89.25|2.83|86.42
+Connecticut Jr Rangers|24-6-0|89.25|2.53|86.71
+West Seneca Wings (Gold) 11U AA|17-13-2|89.14|0.90|88.24
+Battle Creek Bombers 11U A|28-8-0|89.03|2.31|86.72
+Team Illinois|23-19-0|89.01|0.30|88.70
+East Coast Wizards (Elite)|15-12-1|88.79|1.07|87.72
+Mount St Charles Jr Mounties|20-8-1|88.54|1.55|86.98
+HB Detroit|16-16-2|88.45|0.29|88.15
+Toledo Cherokee 11U A|20-8-5|88.11|1.57|86.53
+Woodbridge Wolfpack|19-11-2|88.10|0.46|87.63
+Buffalo Regals|14-15-3|87.91|0.09|87.82
+Utica Jr Comets|14-19-2|87.71|-1.00|88.71
+Windy City Storm|10-14-1|87.69|-0.92|88.61
+Crystal Lake Yellowjackets (CSDHL) 11U AA|23-6-0|87.68|3.48|84.20
+Texas Tigers 11U AA|19-9-0|87.59|2.08|85.51
+NY Dynamo|17-14-1|87.40|0.64|86.76
+Jersey Hitmen|16-12-2|87.29|1.03|86.26
+Syracuse Nationals|5-17-2|87.28|-1.52|88.80
+Long Island Royals|17-13-1|87.15|1.12|86.02
+Valley Forge Minutemen|13-16-1|87.09|-0.93|88.02
+Minuteman Flames (Elite)|2-17-0|87.05|-3.68|90.74
+New England Bulldogs|16-3-3|87.03|2.27|84.75
+Philadelphia Jr Flyers|10-17-1|87.01|-1.00|88.01
+New York City Hockey Club|20-9-3|86.95|1.48|85.46
+New Jersey Devils|19-12-1|86.91|0.37|86.54
+CarShield|13-24-1|86.90|-0.57|87.48
+Bay State Breakers (T1-Platinum)|14-5-3|86.88|1.86|85.02
+Carolina Junior Canes|10-15-0|86.77|-1.44|88.21
+Boston Jr Terriers (T1-Platinum-Red)|10-5-3|86.54|1.50|85.04
+Queen City Royals|12-14-1|86.51|-0.88|87.39
+Compuware|8-29-2|86.40|-1.61|88.02
+Mercer Chiefs|14-11-2|86.33|0.55|85.78
+Boston Advantage (Elite)|13-11-0|86.30|0.75|85.55
+Amherst Knights|14-11-3|86.24|0.21|86.03
+Boston Junior Rangers|15-9-1|86.18|0.88|85.30
+Casco Bay Mariners|9-13-4|86.06|0.03|86.02
+Pittsburgh Penguins Elite (Anderson)|15-18-2|86.03|-0.97|87.00
+Tampa Bay Jr Lightning|6-16-0|85.99|-2.04|88.04
+Middlesex Islanders West (T1-Platinum)|13-9-2|85.75|0.91|84.83
+Nashville Jr Predators|15-13-4|85.71|-0.19|85.91
+Seacoast Spartans (T1-Platinum)|18-3-0|85.71|2.57|83.14
+New Jersey Rockets|13-8-2|85.67|0.21|85.45
+Connecticut Elite Hockey Academy|23-14-3|85.66|1.20|84.46
+Connecticut Chiefs|8-17-0|85.57|-1.32|86.89
+Lehigh Valley Phantoms|11-15-2|85.53|-0.64|86.17
+New Jersey Colonials|9-15-0|85.51|-1.20|86.72
+Pittsburgh Predators|10-18-1|85.46|-0.55|86.01
+PAL Jr Islanders (Orange)|10-11-2|85.44|0.00|85.44
+Belle Tire|8-19-1|85.43|-2.14|87.58
+Team Maryland|8-18-0|85.42|-0.38|85.80
+Boston Jr Terriers (T1-Platinum-White)|8-11-2|85.38|0.26|85.12
+Minuteman Flames (T1-Platinum)|11-6-3|85.37|0.55|84.82
+Milwaukee Jr Admirals|11-23-2|85.35|-1.94|87.29
+Boston Jr Eagles (T1)|11-8-5|85.14|0.25|84.89
+Greater Boston Jr Bruins|11-13-3|85.08|0.00|85.08
+Palmyra Black Knights|8-19-1|85.03|-1.21|86.24
+Top Gun (McGuirk)|17-5-1|84.66|1.69|82.96
+Fox Motors|6-23-0|84.50|-3.24|87.74
+Northern CT Nor'Easter|11-13-4|84.32|-0.32|84.64

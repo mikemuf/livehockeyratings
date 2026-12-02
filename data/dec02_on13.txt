@@ -1,0 +1,53 @@
+Huron-Perth Lakers|36-2-3|98.96|3.43|95.52
+Toronto Marlboros|22-1-1|98.75|4.45|94.29
+Toronto Jr Canadiens|28-6-2|98.50|3.69|94.81
+Don Mills Flyers|20-6-2|96.88|2.17|94.70
+Eastern Ontario Wild|16-10-5|96.07|1.12|94.94
+Upper Canada Cyclones|21-8-6|95.99|1.54|94.45
+Vaughan Kings|12-8-0|95.95|1.10|94.85
+Ottawa Jr 67's|23-7-4|95.90|1.50|94.40
+Toronto Nationals|15-4-7|95.88|1.46|94.42
+Sun County Panthers|16-5-3|95.84|2.41|93.42
+Quinte Red Devils|22-10-0|95.46|1.37|94.09
+York Simcoe Express|18-7-1|95.15|1.57|93.57
+London Jr Knights|19-8-3|94.63|0.96|93.67
+Brantford 99ers|18-8-4|94.62|1.13|93.48
+Whitby Wildcats|12-12-3|94.56|0.48|94.08
+Windsor Jr Spitfires|15-10-2|94.33|1.29|93.03
+Barrie Colts|19-7-3|94.32|1.20|93.11
+Hamilton Steel|11-8-6|94.26|0.56|93.70
+Guelph Gryphons|20-10-3|94.17|1.00|93.17
+Ottawa Valley Titans|11-12-6|94.17|-0.51|94.68
+Toronto Titans|15-11-4|93.99|-0.16|94.15
+Sarnia-Lambton Jr Sting|16-9-6|93.79|0.87|92.92
+Toronto Red Wings|15-14-4|93.54|-0.09|93.63
+Central Ontario Wolves|16-9-1|93.34|0.26|93.07
+Ottawa Myers Automotive|6-19-3|93.30|-1.32|94.62
+Niagara North Stars|13-11-5|93.08|0.10|92.98
+Burlington Eagles|10-12-3|93.08|-0.56|93.64
+Markham Majors|6-14-6|93.03|-1.15|94.19
+Mississauga Senators|6-13-5|92.98|-0.83|93.81
+Kitchener Jr Rangers|15-14-3|92.88|0.25|92.63
+Oakville Rangers|6-14-2|92.83|-0.90|93.74
+Ajax Pickering Raiders|13-12-2|92.73|-0.81|93.54
+Waterloo Wolves|13-11-2|92.63|-0.69|93.32
+Sudbury Wolves|12-6-1|92.62|1.11|91.51
+Peterborough Jr Petes|9-17-3|92.52|-0.72|93.24
+Credit River Capitals|13-10-3|92.43|0.03|92.40
+Halton Hurricanes|10-11-3|92.34|-0.87|93.22
+Grey Bruce Highlanders|6-16-5|92.21|-0.85|93.06
+Southern Tier Admirals|9-19-1|92.05|-1.10|93.15
+Toronto Reps|11-18-2|92.03|-1.06|93.09
+Elgin Middlesex Canucks|5-19-5|92.00|-1.51|93.52
+North Shore Whitecaps|7-17-2|91.83|-1.42|93.26
+Kingston Jr Gaels|7-15-3|91.70|-1.20|92.90
+Mississauga Rebels|3-20-3|91.68|-2.96|94.64
+Cambridge Hawks|7-18-5|91.64|-1.23|92.88
+Markham Waxers|3-24-2|91.30|-2.48|93.79
+North Central Predators|6-20-2|91.06|-1.78|92.84
+North York Rangers|6-16-1|91.02|-3.17|94.20
+Thunder Bay Kings|8-18-5|90.74|-1.80|92.55
+Soo Jr Greyhounds|7-20-3|90.61|-1.93|92.55
+Fort Frances Canadians|6-12-2|90.22|-1.10|91.33
+Chatham-Kent Cyclones|4-21-3|90.10|-3.00|93.10
+North Bay Trappers|3-19-1|89.91|-2.56|92.48
