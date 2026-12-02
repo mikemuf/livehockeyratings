@@ -41,9 +41,11 @@ for g in json.load(open('data/pending_games.json')): add(g,rep)
 # SEASON FILL (owner Nov 30 2026 2:00 PM: every team page shows the whole season). data/games_mhr_fill.json is written by tools/mhr_fill_build.py,
 # which has ALREADY removed every game we hold (same teams, same score, within a day), so these are appended as they are: two equal lines = a real doubleheader.
 # Lite years only for now (2011, 2014, 2015, 2016): their ratings do not depend on games before the Wednesday anchor. 2012/2013 need the name map checked first.
-if os.path.exists('data/games_mhr_fill.json'):
+assert os.path.exists('data/games_mhr_fill.json')
+if True:
     # Dec 2 2026: a member reported Team Alaska (2013) missing; it had no games on the pages, so its four held games are switched on ahead of the full 2013 fill
     _mf=[g for g in json.load(open('data/games_mhr_fill.json')) if g[0] in ('2011','2014','2015','2016') or (g[0]=='2013' and 'Team Alaska' in (g[2],g[4]))];BASE.extend(_mf);print('season fill games',len(_mf))
+    assert len(_mf)>=5000,'season fill games fell to %d (was 5390 on Dec 2 2026): do not publish'%len(_mf)  # enforced check added Dec 2 2026 after a comment placed mid-line cut the fill out of two publishes
 P2games,P2X,P2M,P2G,P2R,P2CA=pool2.build()
 BASE.extend(P2games);print('pool2 games',len(P2games))
 # cross-age opponents in 2014/2015 pending games: 'Name (12U)' in a 2015 game / 'Name (11U)' in a 2014 game
