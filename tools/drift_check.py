@@ -11,6 +11,7 @@ J = '/home/claude/player/build/ratings_from_site.js'
 subprocess.run(['node', J, '/tmp/nar/dc_wed.html', '/tmp/nar/dc_wed.json'], stdout=subprocess.DEVNULL); subprocess.run(['node', J, R + '/index.html', '/tmp/nar/dc_now.json'], stdout=subprocess.DEVNULL)
 a = json.load(open('/tmp/nar/dc_now.json')); b = json.load(open('/tmp/nar/dc_wed.json')); P = json.load(open(R + '/data/pending_games.json')); alarm = {}
 for y in sorted(a):
+    if y not in b: print('drift skip ', y, 'new birth year, not in the Wednesday baseline yet'); continue   # Dec 2 2026: 2017 added mid-week
     played = set()
     for g in P:
         if g[0] == y and g[1] >= wed[1]: played.update([g[2], g[4]])
