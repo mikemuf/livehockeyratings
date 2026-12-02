@@ -277,7 +277,7 @@
 2015|5|12:10 PM|Mississauga Rebels|Vaughan Kings|Westwood 2 (city not shown on page)|League games|Ontario: Toronto|Central
 2015|5|1:45 PM|Tampa Bay Jr Lightning|New Jersey Colonials|Clearwater - Lightning|Tournament|Florida Premier Invite · Clearwater, Florida|Eastern
 2015|5|1:00 PM|Bay State Breakers (T1-Platinum)|Minuteman Flames (T1-Platinum)|New England Sports Center 6|League games|New England|Central
-2015|5|1:00 PM|Pens Elite Black|Ohio Blue Jackets|OhioHealth Chiller North|Exhibition and home games|US clubs|Central
+2016|5|1:00 PM|10U Pens Elite|Ohio Blue Jackets|OhioHealth Chiller North, Lewis Center, Ohio|Exhibition and home games|US clubs|Central
 2015|5|1:20 PM|Providence Capitals (Elite)|Bay State Breakers (Elite)|Bog 1|League games|New England|Central
 2015|5|1:30 PM|Long Island Gulls|Lehigh Valley Phantoms|Ice Works Syosset|League games|Atlantic league|Central
 2015|5|2:20 PM|Windy City Storm|Chicago Phantoms 11U|Downers Grove Ice Arena|Exhibition and home games|Chicago|Central
@@ -285,7 +285,7 @@
 2015|5|3:15 PM|Valley Forge Minutemen|New Jersey Devils|South Mountain|League games|Atlantic league|Central
 2015|5|4:00 PM|Washington Little Capitals|Philadelphia Hockey Club|Ion International Training Center|League games|Atlantic league|Central
 2015|5|4:40 PM|Middlesex Islanders West (T1-Platinum)|Boston Jr Eagles|Boston Sports Institute Dana Hall Rink|League games|New England|Central
-2015|5|5:40 PM|Pens Elite Black|Ohio Blue Jackets|OhioHealth Chiller North|Exhibition and home games|US clubs|Central
+2016|5|5:10 PM|10U Pens Elite|Ohio Blue Jackets|OhioHealth Chiller North, Lewis Center, Ohio|Exhibition and home games|US clubs|Central
 2015|5|6:30 PM|Ottawa Jr 67's|Upper Canada Cyclones|Cardinal (Cardinal) (city not shown on page)|League games|Ontario: Ottawa area|Central
 2015|6|7:00 AM|IHC 15 - Dilly|Boston Jr Terriers (T1-Platinum-Red)|Canton Sportsplex Rink #1|League games|New England|Central
 2015|6|7:50 AM|Central Mass Outlaws 2015 Elite Outlaws 2015 Elite|Connecticut Chiefs|Trinity College: Koeppel Sports Center|League games|New England|Central
@@ -345,7 +345,7 @@
 2016|6|9:00 AM|Top Gun (Elite)|Mid-Fairfield Hockey Club (Elite)|Chelsea Piers CT North Rink|League games|New England|Central
 2016|6|9:15 AM|Eastern Ontario Cobras AA|St. Lawrence Steel|Canton (Canton) (city not shown on page)|League games|Ontario: Ottawa area AA|Central
 2016|6|9:15 AM|Long Island Royals|Long Island Gulls|Ice Works Syosset|League games|Atlantic league|Central
-2016|6|9:30 AM|10U Pens Elite|Ohio Blue Jackets|OhioHealth Chiller North, Lewis Center, Ohio|Exhibition and home games|US clubs|Central
+2015|6|9:30 AM|Pens Elite Black|Ohio Blue Jackets|OhioHealth Chiller North|Exhibition and home games|US clubs|Central
 2016|6|10:10 AM|Lake County Vipers (CSDHL) 10U AA|Crystal Lake Yellowjackets (CSDHL) 10U AA|Crystal Ice House East Rink|League games|Chicago area league|Central
 2016|6|10:20 AM|Boston Jr Eagles (Elite)|South Shore Kings (Elite)|Foxboro Sports Center Rink #1|League games|New England|Central
 2016|6|10:25 AM|Mississauga Rebels|Markham Majors|Thornhill Centre West (city not shown on page)|League games|Ontario: Toronto|Central
@@ -356,7 +356,7 @@
 2016|6|2:00 PM|Upper Ottawa Valley Aces AA|Gloucester Rangers AA|Earl Armstrong (Earl Armstrong) (city not shown on page)|League games|Ontario: Ottawa area AA|Central
 2016|6|2:00 PM|Philadelphia Hockey Club|New Jersey Colonials|Mennen Sports Arena|League games|Atlantic league|Central
 2016|6|2:00 PM|Chicago Hawks (CSDHL) 10U AA|Sting|Mills Ice Zone|League games|Chicago area league|Central
-2016|6|2:00 PM|10U Pens Elite|Ohio Blue Jackets|OhioHealth Chiller North, Lewis Center, Ohio|Exhibition and home games|US clubs|Central
+2015|6|2:00 PM|Pens Elite Black|Ohio Blue Jackets|OhioHealth Chiller North|Exhibition and home games|US clubs|Central
 2016|6|2:10 PM|South Shore Kings (T1-Platinum)|IHC West 2016|Skate 3 Red|League games|New England|Central
 2016|6|2:20 PM|Providence Capitals (Elite)|Minuteman Flames (Elite)|New England Sports Center 6|League games|New England|Central
 2016|6|2:20 PM|Lake County Vipers (CSDHL) 10U AA|West Dundee Leafs (CSDHL) 10U AA|West Dundee - South Rink|League games|Chicago area league|Central
