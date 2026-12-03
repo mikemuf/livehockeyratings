@@ -15,6 +15,7 @@ P
 node --check build/weekend.js   # a broken page script stops the publish (enforced Dec 2 2026: a quote slip left the whole Game Day page blank on the test build)
 python3 build/build.py >/dev/null
 python3 tools/video_box.py >/dev/null   # scorers for every game on the pages that we hold on video (Nov 30 2026)
+python3 tools/width_check.py   # stops the publish if a page is wider than a phone screen at 320/375/390/430 (brand standards, enforced Dec 3 2026)
 python3 tools/check_no_source_words.py   # stops the publish if any view a visitor can open names a source (enforced Dec 2 2026)
 python3 /home/claude/player/build/check_event_kinds.py   # stops the publish if the site sends an event name the database rule would refuse (enforced Dec 2 2026)
 python3 -c "import json,sys;d=json.load(open('data/nextwk_double.json'));sys.exit('STOP: one team has two games at the same time in the weekend preview: %s'%d[:3]) if d else None"   # enforced Dec 2 2026 (owner recording: Mission v Reapers listed twice)
