@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Thu Dec 3, 6:49 AM CT",
+ "updated": "Thu Dec 3, 7:18 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -15328,3336 +15328,6322 @@
    }
   }
  },
- "ssx": {
-  "2016": {
-   "pools": {
-    "A": [
-     "Elgin Middlesex Canucks",
-     "Florida Surf",
-     "Little Caesars",
-     "Oakville Rangers",
-     "Toronto Red Wings"
-    ],
-    "B": [
-     "Biggby Coffee",
-     "Chicago Fury",
-     "London Jr Knights",
-     "Toronto Marlboros",
-     "Whitby Wildcats"
-    ],
-    "C": [
-     "Kitchener Jr Rangers",
-     "Niagara North Stars",
-     "Oakland Jr Grizzlies",
-     "Team Illinois",
-     "Toronto Jr Canadiens"
-    ],
-    "D": [
-     "Buffalo Jr Sabres",
-     "HB Detroit",
-     "Sarnia-Lambton Jr Sting",
-     "Toronto Nationals",
-     "Vaughan Kings"
-    ]
-   },
-   "games": [
-    {
-     "p": "A",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "4:15 PM",
-     "sort": 975,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Little Caesars",
-     "b": "Toronto Red Wings"
-    },
-    {
-     "p": "C",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "4:15 PM",
-     "sort": 975,
-     "rink": "Clearwater Blue",
-     "a": "Team Illinois",
-     "b": "Niagara North Stars"
-    },
-    {
-     "p": "D",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "4:30 PM",
-     "sort": 990,
-     "rink": "Clearwater Red",
-     "a": "Buffalo Jr Sabres",
-     "b": "Vaughan Kings"
-    },
-    {
-     "p": "B",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "4:30 PM",
-     "sort": 990,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Whitby Wildcats",
-     "b": "London Jr Knights"
-    },
-    {
-     "p": "A",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "5:45 PM",
-     "sort": 1065,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Oakville Rangers"
-    },
-    {
-     "p": "C",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "5:45 PM",
-     "sort": 1065,
-     "rink": "Clearwater Blue",
-     "a": "Toronto Jr Canadiens",
-     "b": "Kitchener Jr Rangers"
-    },
-    {
-     "p": "D",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "6:00 PM",
-     "sort": 1080,
-     "rink": "Clearwater Red",
-     "a": "HB Detroit",
-     "b": "Toronto Nationals"
-    },
-    {
-     "p": "B",
-     "day": "Thu",
-     "date": "2026-12-03",
-     "ct": "6:00 PM",
-     "sort": 1080,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Toronto Marlboros",
-     "b": "Chicago Fury"
-    },
-    {
-     "p": "B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "9:00 AM",
-     "sort": 10540,
-     "rink": "Pat Stapleton Arena",
-     "a": "London Jr Knights",
-     "b": "Toronto Marlboros"
-    },
-    {
-     "p": "A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "9:00 AM",
-     "sort": 10540,
-     "rink": "Clearwater Blue",
-     "a": "Toronto Red Wings",
-     "b": "Elgin Middlesex Canucks"
-    },
-    {
-     "p": "C",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "9:15 AM",
-     "sort": 10555,
-     "rink": "Clearwater Red",
-     "a": "Niagara North Stars",
-     "b": "Toronto Jr Canadiens"
-    },
-    {
-     "p": "D",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "9:15 AM",
-     "sort": 10555,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Vaughan Kings",
-     "b": "HB Detroit"
-    },
-    {
-     "p": "B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Chicago Fury",
-     "b": "Biggby Coffee"
-    },
-    {
-     "p": "A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "Clearwater Blue",
-     "a": "Oakville Rangers",
-     "b": "Florida Surf"
-    },
-    {
-     "p": "C",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:45 AM",
-     "sort": 10645,
-     "rink": "Clearwater Red",
-     "a": "Kitchener Jr Rangers",
-     "b": "Oakland Jr Grizzlies"
-    },
-    {
-     "p": "D",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:45 AM",
-     "sort": 10645,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Toronto Nationals",
-     "b": "Sarnia-Lambton Jr Sting"
-    },
-    {
-     "p": "D",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:00 PM",
-     "sort": 10840,
-     "rink": "Clearwater Blue",
-     "a": "HB Detroit",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "C",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:00 PM",
-     "sort": 10840,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Toronto Jr Canadiens",
-     "b": "Team Illinois"
-    },
-    {
-     "p": "A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:15 PM",
-     "sort": 10855,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Little Caesars"
-    },
-    {
-     "p": "B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:15 PM",
-     "sort": 10855,
-     "rink": "Clearwater Red",
-     "a": "Toronto Marlboros",
-     "b": "Whitby Wildcats"
-    },
-    {
-     "p": "C",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:00 PM",
-     "sort": 10960,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Kitchener Jr Rangers",
-     "b": "Niagara North Stars"
-    },
-    {
-     "p": "D",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:00 PM",
-     "sort": 10960,
-     "rink": "Clearwater Blue",
-     "a": "Toronto Nationals",
-     "b": "Vaughan Kings"
-    },
-    {
-     "p": "B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:15 PM",
-     "sort": 10975,
-     "rink": "Clearwater Red",
-     "a": "Chicago Fury",
-     "b": "London Jr Knights"
-    },
-    {
-     "p": "A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:15 PM",
-     "sort": 10975,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Oakville Rangers",
-     "b": "Toronto Red Wings"
-    },
-    {
-     "p": "B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:30 PM",
-     "sort": 11050,
-     "rink": "Clearwater Blue",
-     "a": "Biggby Coffee",
-     "b": "Whitby Wildcats"
-    },
-    {
-     "p": "D",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:30 PM",
-     "sort": 11050,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Sarnia-Lambton Jr Sting",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:45 PM",
-     "sort": 11065,
-     "rink": "Clearwater Red",
-     "a": "Florida Surf",
-     "b": "Little Caesars"
-    },
-    {
-     "p": "C",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:45 PM",
-     "sort": 11065,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Team Illinois"
-    },
-    {
-     "p": "A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:00 AM",
-     "sort": 20420,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Florida Surf"
-    },
-    {
-     "p": "D",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:00 AM",
-     "sort": 20420,
-     "rink": "Clearwater Blue",
-     "a": "HB Detroit",
-     "b": "Sarnia-Lambton Jr Sting"
-    },
-    {
-     "p": "C",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:15 AM",
-     "sort": 20435,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Toronto Jr Canadiens",
-     "b": "Oakland Jr Grizzlies"
-    },
-    {
-     "p": "B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:15 AM",
-     "sort": 20435,
-     "rink": "Clearwater Red",
-     "a": "Toronto Marlboros",
-     "b": "Biggby Coffee"
-    },
-    {
-     "p": "B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 20630,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "Chicago Fury",
-     "b": "Whitby Wildcats"
-    },
-    {
-     "p": "C",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 20630,
-     "rink": "Clearwater Blue",
-     "a": "Kitchener Jr Rangers",
-     "b": "Team Illinois"
-    },
-    {
-     "p": "A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:45 AM",
-     "sort": 20645,
-     "rink": "Clearwater Red",
-     "a": "Little Caesars",
-     "b": "Oakville Rangers"
-    },
-    {
-     "p": "D",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "11:45 AM",
-     "sort": 20705,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Toronto Nationals",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 20720,
-     "rink": "Progressive Auto Sales Arena",
-     "a": "London Jr Knights",
-     "b": "Biggby Coffee"
-    },
-    {
-     "p": "D",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 20720,
-     "rink": "Clearwater Blue",
-     "a": "Vaughan Kings",
-     "b": "Sarnia-Lambton Jr Sting"
-    },
-    {
-     "p": "A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:15 PM",
-     "sort": 20735,
-     "rink": "Clearwater Red",
-     "a": "Toronto Red Wings",
-     "b": "Florida Surf"
-    },
-    {
-     "p": "C",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "1:15 PM",
-     "sort": 20795,
-     "rink": "Progressive Auto Sales Arena 2",
-     "a": "Niagara North Stars",
-     "b": "Oakland Jr Grizzlies"
-    }
-   ],
-   "ptw": {
-    "Elgin Middlesex Canucks": [
-     [
-      "Brett Boom",
-      16,
-      17,
-      23
-     ],
-     [
-      "Vincent Heleniak",
-      10,
-      20,
-      22
-     ],
-     [
-      "Cooper Sweitzer",
-      8,
-      13,
-      23
-     ]
-    ],
-    "Little Caesars": [
-     [
-      "Lennox Gerbe",
-      42,
-      25,
-      16
-     ],
-     [
-      "Owen Traynor",
-      5,
-      29,
-      16
-     ],
-     [
-      "Luca Wiseler",
-      24,
-      5,
-      16
-     ]
-    ],
-    "Biggby Coffee": [
-     [
-      "Easton George",
-      25,
-      16,
-      25
-     ],
-     [
-      "Constantino Koberski",
-      26,
-      12,
-      25
-     ],
-     [
-      "Brinleigh Muldoon",
-      14,
-      17,
-      25
-     ]
-    ],
-    "Chicago Fury": [
-     [
-      "Ege Sarica",
-      13,
-      2,
-      8
-     ],
-     [
-      "Cade Birchmeier",
-      5,
-      7,
-      8
-     ],
-     [
-      "Simon Hvizdos",
-      4,
-      7,
-      8
-     ]
-    ],
-    "London Jr Knights": [
-     [
-      "Dominik Szabo",
-      4,
-      2,
-      5
-     ],
-     [
-      "Adam Melnyk",
-      3,
-      2,
-      5
-     ],
-     [
-      "Chandler Daye",
-      2,
-      3,
-      5
-     ]
-    ],
-    "Toronto Marlboros": [
-     [
-      "Jackson Janoscik",
-      18,
-      15,
-      21
-     ],
-     [
-      "Cohen Lougheed",
-      14,
-      18,
-      21
-     ],
-     [
-      "Ethan Wang",
-      12,
-      18,
-      21
-     ]
-    ],
-    "Kitchener Jr Rangers": [
-     [
-      "Dalton Eagle",
-      13,
-      15,
-      21
-     ],
-     [
-      "Cullen McMahon",
-      9,
-      15,
-      21
-     ],
-     [
-      "Callum Massicotte",
-      12,
-      10,
-      21
-     ]
-    ],
-    "Oakland Jr Grizzlies": [
-     [
-      "Levi Moore",
-      12,
-      21,
-      25
-     ],
-     [
-      "Michal Tichy",
-      18,
-      4,
-      18
-     ],
-     [
-      "Colten Hagerman",
-      12,
-      16,
-      25
-     ]
-    ],
-    "Toronto Jr Canadiens": [
-     [
-      "Tommy Macodrum",
-      8,
-      16,
-      15
-     ],
-     [
-      "Keegan Hanna",
-      12,
-      8,
-      15
-     ],
-     [
-      "Otis Alderson",
-      9,
-      11,
-      15
-     ]
-    ],
-    "HB Detroit": [
-     [
-      "Rowen Matamoros",
-      16,
-      12,
-      17
-     ],
-     [
-      "Bode Fardig",
-      10,
-      17,
-      17
-     ],
-     [
-      "Landon Renner",
-      10,
-      9,
-      14
-     ]
-    ],
-    "Toronto Nationals": [
-     [
-      "Walker McGrath",
-      2,
-      2,
-      5
-     ],
-     [
-      "Gabriel Martino",
-      1,
-      3,
-      5
-     ],
-     [
-      "Jake Lindzon",
-      2,
-      2,
-      5
-     ]
-    ]
-   },
-   "circle": [
-    [
-     "Toronto Marlboros",
-     "Whitby Wildcats"
-    ],
-    [
-     "Buffalo Jr Sabres",
-     "Vaughan Kings"
-    ],
-    [
-     "Elgin Middlesex Canucks",
-     "Little Caesars"
-    ],
-    [
-     "Toronto Jr Canadiens",
-     "Team Illinois"
-    ],
-    [
-     "Florida Surf",
-     "Little Caesars"
-    ]
-   ],
-   "watch": {
-    "A": [
-     [
-      "Lennox Gerbe",
-      "Little Caesars",
-      42,
-      25,
-      16
-     ],
-     [
-      "Owen Traynor",
-      "Little Caesars",
-      5,
-      29,
-      16
-     ],
-     [
-      "Brett Boom",
+ "evs": {
+  "2016": [
+   {
+    "pools": {
+     "A": [
       "Elgin Middlesex Canucks",
-      16,
-      17,
-      23
-     ]
-    ],
-    "B": [
-     [
-      "Ege Sarica",
-      "Chicago Fury",
-      13,
-      2,
-      8
+      "Florida Surf",
+      "Little Caesars",
+      "Oakville Rangers",
+      "Toronto Red Wings"
      ],
-     [
-      "Easton George",
+     "B": [
       "Biggby Coffee",
-      25,
-      16,
-      25
-     ],
-     [
-      "Jackson Janoscik",
+      "Chicago Fury",
+      "London Jr Knights",
       "Toronto Marlboros",
-      18,
-      15,
-      21
-     ]
-    ],
-    "C": [
-     [
-      "Tommy Macodrum",
-      "Toronto Jr Canadiens",
-      8,
-      16,
-      15
+      "Whitby Wildcats"
      ],
-     [
-      "Dalton Eagle",
+     "C": [
       "Kitchener Jr Rangers",
-      13,
-      15,
-      21
+      "Niagara North Stars",
+      "Oakland Jr Grizzlies",
+      "Team Illinois",
+      "Toronto Jr Canadiens"
      ],
-     [
-      "Keegan Hanna",
-      "Toronto Jr Canadiens",
-      12,
-      8,
-      15
-     ]
-    ],
-    "D": [
-     [
-      "Rowen Matamoros",
-      "HB Detroit",
-      16,
-      12,
-      17
-     ],
-     [
-      "Bode Fardig",
-      "HB Detroit",
-      10,
-      17,
-      17
-     ]
-    ]
-   },
-   "fmt": {
-    "name": "International Silver Stick",
-    "place": "Sarnia, Ontario",
-    "dates": "Thu–Sun, Dec 3–6",
-    "url": "https://silverstick.org/Tournaments/31385/Divisions/31386/",
-    "gp": 4,
-    "wc": 4,
-    "tb": "share",
-    "qf": [
-     [
-      "A1",
-      "C2"
-     ],
-     [
-      "C1",
-      "A2"
-     ],
-     [
-      "B1",
-      "D2"
-     ],
-     [
-      "D1",
-      "B2"
-     ]
-    ],
-    "qfnote": "First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.",
-    "rules": [
-     [
-      "Pool play",
-      "4 games each, Thu to Sat"
-     ],
-     [
-      "Points",
-      "Win 2 · Tie 1 · no overtime in pool play"
-     ],
-     [
-      "Who advances",
-      "The top two teams in each pool: 8 of the 20"
-     ],
-     [
-      "Teams level on points",
-      "1 Head-to-head · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes · 4 Fastest goal in the first game"
-     ],
-     [
-      "Quarterfinals",
-      "Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2"
-     ],
-     [
-      "Semifinals",
-      "Sun morning · the A/C winners meet, the B/D winners meet"
-     ],
-     [
-      "Playoff overtime",
-      "3 on 3, 15 minutes, next goal wins"
-     ],
-     [
-      "Final",
-      "Sun 1:00 PM"
-     ]
-    ],
-    "playoffs": [
-     [
-      "Sat",
-      "5:30 PM",
-      "First in Pool C",
-      "Second in Pool A",
-      "Clearwater Blue"
-     ],
-     [
-      "Sat",
-      "5:30 PM",
-      "First in Pool A",
-      "Second in Pool C",
-      "Progressive Auto Sales Arena"
-     ],
-     [
-      "Sat",
-      "5:45 PM",
-      "First in Pool D",
-      "Second in Pool B",
-      "Clearwater Red"
-     ],
-     [
-      "Sat",
-      "5:45 PM",
-      "First in Pool B",
-      "Second in Pool D",
-      "Progressive Auto Sales Arena 2"
-     ],
-     [
-      "Sun",
-      "7:45 AM",
-      "Semifinal",
-      "the two B/D quarterfinal winners",
-      "Progressive Auto Sales Arena 2"
-     ],
-     [
-      "Sun",
-      "8:00 AM",
-      "Semifinal",
-      "the two A/C quarterfinal winners",
-      "Progressive Auto Sales Arena"
-     ],
-     [
-      "Sun",
-      "1:00 PM",
-      "Championship",
-      "the two semifinal winners",
-      "Progressive Auto Sales Arena"
-     ]
-    ]
-   }
-  },
-  "2014": {
-   "pools": {
-    "DeBrincat A": [
-     "Ohio Blue Jackets",
-     "Belle Tire",
-     "Indiana Elite",
-     "LA Jr Kings"
-    ],
-    "DeBrincat B": [
-     "Cleveland Barons",
-     "Fox Motors",
-     "Milwaukee Jr Admirals",
-     "Pittsburgh Predators"
-    ],
-    "Jones A": [
-     "Carolina Junior Canes",
-     "San Jose Jr Sharks",
-     "Philadelphia Jr Flyers",
-     "Southeast Blades"
-    ],
-    "Jones B": [
-     "Washington Little Capitals",
-     "Madison Capitols",
-     "Nashville Jr Predators",
-     "Phoenix Jr Coyotes"
-    ],
-    "Tkachuk A": [
-     "Victory Honda",
-     "Dallas Stars Elite",
-     "Florida Alliance",
-     "St Louis Blues"
-    ],
-    "Tkachuk B": [
-     "North Jersey Avalanche",
-     "Buffalo Jr Sabres",
-     "Chicago Fury",
-     "Anaheim Jr Ducks"
-    ]
-   },
-   "games": [
-    {
-     "p": "Jones A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 AM",
-     "sort": 360,
-     "rink": "DISC - Kilpatrick",
-     "a": "Carolina Junior Canes",
-     "b": "Philadelphia Jr Flyers"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 AM",
-     "sort": 360,
-     "rink": "Tittle Brothers Construction",
-     "a": "Nashville Jr Predators",
-     "b": "Madison Capitols"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 AM",
-     "sort": 360,
-     "rink": "Belle Tire",
-     "a": "Phoenix Jr Coyotes",
-     "b": "Washington Little Capitals"
-    },
-    {
-     "p": "Jones A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 AM",
-     "sort": 360,
-     "rink": "DISC - Adray",
-     "a": "Southeast Blades",
-     "b": "San Jose Jr Sharks"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:30 AM",
-     "sort": 450,
-     "rink": "Belle Tire",
-     "a": "Fox Motors",
-     "b": "Milwaukee Jr Admirals"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:30 AM",
-     "sort": 450,
-     "rink": "Tittle Brothers Construction",
-     "a": "Pittsburgh Predators",
-     "b": "Cleveland Barons"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:00 AM",
-     "sort": 540,
-     "rink": "Belle Tire",
-     "a": "Indiana Elite",
-     "b": "Belle Tire"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:00 AM",
-     "sort": 540,
-     "rink": "Tittle Brothers Construction",
-     "a": "LA Jr Kings",
-     "b": "Ohio Blue Jackets"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 630,
-     "rink": "Tittle Brothers Construction",
-     "a": "Dallas Stars Elite",
-     "b": "Florida Alliance"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 630,
-     "rink": "Belle Tire",
-     "a": "St Louis Blues",
-     "b": "Victory Honda"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 720,
-     "rink": "Tittle Brothers Construction",
-     "a": "Anaheim Jr Ducks",
-     "b": "Chicago Fury"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 720,
-     "rink": "Belle Tire",
-     "a": "Buffalo Jr Sabres",
-     "b": "North Jersey Avalanche"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "1:30 PM",
-     "sort": 810,
-     "rink": "Tittle Brothers Construction",
-     "a": "Cleveland Barons",
-     "b": "Milwaukee Jr Admirals"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "1:30 PM",
-     "sort": 810,
-     "rink": "Belle Tire",
-     "a": "Fox Motors",
-     "b": "Pittsburgh Predators"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "1:30 PM",
-     "sort": 810,
-     "rink": "DISC - Kilpatrick",
-     "a": "Madison Capitols",
-     "b": "Washington Little Capitals"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "1:30 PM",
-     "sort": 810,
-     "rink": "DISC - Adray",
-     "a": "Phoenix Jr Coyotes",
-     "b": "Nashville Jr Predators"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "3:00 PM",
-     "sort": 900,
-     "rink": "Belle Tire",
-     "a": "Indiana Elite",
-     "b": "LA Jr Kings"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "3:00 PM",
-     "sort": 900,
-     "rink": "Tittle Brothers Construction",
-     "a": "Ohio Blue Jackets",
-     "b": "Belle Tire"
-    },
-    {
-     "p": "Jones A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "3:00 PM",
-     "sort": 900,
-     "rink": "DISC - Kilpatrick",
-     "a": "Philadelphia Jr Flyers",
-     "b": "San Jose Jr Sharks"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "4:30 PM",
-     "sort": 990,
-     "rink": "Tittle Brothers Construction",
-     "a": "Florida Alliance",
-     "b": "Victory Honda"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "4:30 PM",
-     "sort": 990,
-     "rink": "Belle Tire",
-     "a": "St Louis Blues",
-     "b": "Dallas Stars Elite"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 PM",
-     "sort": 1080,
-     "rink": "Belle Tire",
-     "a": "Buffalo Jr Sabres",
-     "b": "Anaheim Jr Ducks"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 PM",
-     "sort": 1080,
-     "rink": "Tittle Brothers Construction",
-     "a": "Chicago Fury",
-     "b": "North Jersey Avalanche"
-    },
-    {
-     "p": "Jones A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:30 PM",
-     "sort": 1110,
-     "rink": "Garden City",
-     "a": "Southeast Blades",
-     "b": "Carolina Junior Canes"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "Belle Tire",
-     "a": "Milwaukee Jr Admirals",
-     "b": "Pittsburgh Predators"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "DISC - Kilpatrick",
-     "a": "Ohio Blue Jackets",
-     "b": "Indiana Elite"
-    },
-    {
-     "p": "DeBrincat A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "10:45 AM",
-     "sort": 10645,
-     "rink": "DISC - Adray",
-     "a": "Belle Tire",
-     "b": "LA Jr Kings"
-    },
-    {
-     "p": "DeBrincat B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "10:45 AM",
-     "sort": 10645,
-     "rink": "Tittle Brothers Construction",
-     "a": "Cleveland Barons",
-     "b": "Fox Motors"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "12:00 PM",
-     "sort": 10720,
-     "rink": "DISC - Kilpatrick",
-     "a": "Chicago Fury",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "12:00 PM",
-     "sort": 10720,
-     "rink": "Belle Tire",
-     "a": "Victory Honda",
-     "b": "Dallas Stars Elite"
-    },
-    {
-     "p": "Tkachuk A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "12:15 PM",
-     "sort": 10735,
-     "rink": "Tittle Brothers Construction",
-     "a": "Florida Alliance",
-     "b": "St Louis Blues"
-    },
-    {
-     "p": "Tkachuk B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "12:15 PM",
-     "sort": 10735,
-     "rink": "DISC - Adray",
-     "a": "North Jersey Avalanche",
-     "b": "Anaheim Jr Ducks"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "1:30 PM",
-     "sort": 10810,
-     "rink": "Belle Tire",
-     "a": "Madison Capitols",
-     "b": "Phoenix Jr Coyotes"
-    },
-    {
-     "p": "Jones A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "1:30 PM",
-     "sort": 10810,
-     "rink": "DISC - Kilpatrick",
-     "a": "San Jose Jr Sharks",
-     "b": "Carolina Junior Canes"
-    },
-    {
-     "p": "Jones A",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "1:45 PM",
-     "sort": 10825,
-     "rink": "Tittle Brothers Construction",
-     "a": "Philadelphia Jr Flyers",
-     "b": "Southeast Blades"
-    },
-    {
-     "p": "Jones B",
-     "day": "Sun",
-     "date": "2026-12-06",
-     "ct": "1:45 PM",
-     "sort": 10825,
-     "rink": "DISC - Adray",
-     "a": "Washington Little Capitals",
-     "b": "Nashville Jr Predators"
-    }
-   ],
-   "ptw": {
-    "Ohio Blue Jackets": [
-     [
-      "Luke Yuhas",
-      12,
-      4,
-      7
-     ],
-     [
-      "James Nash",
-      4,
-      5,
-      7
-     ],
-     [
-      "Charlie Priefer",
-      1,
-      6,
-      7
-     ]
-    ],
-    "Belle Tire": [
-     [
-      "Jase Haddix",
-      10,
-      5,
-      8
-     ],
-     [
-      "Easton Galloway",
-      7,
-      6,
-      8
-     ],
-     [
-      "James Blake",
-      4,
-      8,
-      8
-     ]
-    ],
-    "Indiana Elite": [
-     [
-      "Desmond Garrett",
-      10,
-      10,
-      10
-     ],
-     [
-      "Barrett Ravensberg",
-      8,
-      11,
-      10
-     ],
-     [
-      "Wes Dunkin",
-      5,
-      5,
-      7
-     ]
-    ],
-    "LA Jr Kings": [
-     [
-      "Henry Gathercole",
-      2,
-      8,
-      8
-     ],
-     [
-      "Benjamin Adoumie",
-      4,
-      6,
-      10
-     ],
-     [
-      "Nixon Tebo",
-      3,
-      3,
-      10
-     ]
-    ],
-    "Cleveland Barons": [
-     [
-      "Callaway Costin",
-      22,
-      18,
-      38
-     ],
-     [
-      "Connor Walicki",
-      8,
-      28,
-      38
-     ],
-     [
-      "Calvin Gornall",
-      23,
-      10,
-      38
-     ]
-    ],
-    "Fox Motors": [
-     [
-      "Austin Krochalk",
-      10,
-      7,
-      13
-     ],
-     [
-      "Levi Schmittling",
-      8,
-      6,
-      13
-     ],
-     [
-      "Michael Lowery",
-      4,
-      4,
-      8
-     ]
-    ],
-    "Milwaukee Jr Admirals": [
-     [
-      "James Pilachowski",
-      7,
-      5,
-      9
-     ],
-     [
-      "Oliver Quinn",
-      6,
-      5,
-      10
-     ],
-     [
-      "Bryce Rademann",
-      7,
-      4,
-      10
-     ]
-    ],
-    "Pittsburgh Predators": [
-     [
-      "J.R. Ladisic",
-      24,
-      20,
-      31
-     ],
-     [
-      "Michael Kosanovich",
-      15,
-      28,
-      31
-     ],
-     [
-      "Hudson Behrens",
-      17,
-      21,
-      31
-     ]
-    ],
-    "Madison Capitols": [
-     [
-      "Maverick Haubenschild",
-      13,
-      17,
-      27
-     ],
-     [
-      "Jase Bottcher",
-      18,
-      5,
-      27
-     ],
-     [
-      "Bill Nicholson",
-      1,
-      13,
-      23
-     ]
-    ],
-    "Phoenix Jr Coyotes": [
-     [
-      "Isaac Slepak",
-      13,
-      9,
-      24
-     ],
-     [
-      "Maximo Mancuso",
-      6,
-      11,
-      24
-     ],
-     [
-      "Daxton Demas",
-      9,
-      7,
-      23
-     ]
-    ],
-    "Victory Honda": [
-     [
-      "Treyson Pauley",
-      22,
-      24,
-      31
-     ],
-     [
-      "Ricky Brogan",
-      15,
-      28,
-      31
-     ],
-     [
-      "Jack Collins",
-      15,
-      25,
-      31
-     ]
-    ],
-    "Dallas Stars Elite": [
-     [
-      "Grant Hickey",
-      12,
-      17,
-      25
-     ],
-     [
-      "Beckett Lampman",
-      14,
-      15,
-      25
-     ],
-     [
-      "Jack Sneed",
-      15,
-      13,
-      25
-     ]
-    ],
-    "Florida Alliance": [
-     [
-      "Tyson Steckel",
-      15,
-      23,
-      17
-     ],
-     [
-      "Colton Steckel",
-      19,
-      15,
-      17
-     ],
-     [
-      "Benjamin Bianco",
-      14,
-      18,
-      17
-     ]
-    ],
-    "St Louis Blues": [
-     [
-      "Jacob Prest",
-      41,
-      24,
-      36
-     ],
-     [
-      "Jack Ormson",
-      15,
-      26,
-      35
-     ],
-     [
-      "Augustus Lake",
-      14,
-      24,
-      36
-     ]
-    ],
-    "North Jersey Avalanche": [
-     [
-      "Liam Heron",
-      6,
-      9,
-      7
-     ],
-     [
-      "Damien Rubinstein",
-      4,
-      9,
-      7
-     ],
-     [
-      "Jake Holmborg",
-      4,
-      5,
-      7
-     ]
-    ],
-    "Buffalo Jr Sabres": [
-     [
-      "Reece Janosz",
-      72,
-      44,
-      39
-     ],
-     [
-      "Robert MacKellar",
-      36,
-      23,
-      39
-     ],
-     [
-      "Cole Smith",
-      7,
-      40,
-      38
-     ]
-    ],
-    "Chicago Fury": [
-     [
-      "MJ Rubino",
-      24,
-      25,
-      32
-     ],
-     [
-      "Dominic Sopha",
-      19,
-      28,
-      32
-     ],
-     [
-      "Benson Procter",
-      21,
-      23,
-      32
-     ]
-    ],
-    "Anaheim Jr Ducks": [
-     [
-      "Hunter Smith",
-      16,
-      34,
-      23
-     ],
-     [
-      "Malcolm Glover",
-      17,
-      17,
-      16
-     ],
-     [
-      "Michael Aslanyan",
-      12,
-      30,
-      23
-     ]
-    ]
-   },
-   "circle": [
-    [
-     "Chicago Fury",
-     "Buffalo Jr Sabres"
-    ],
-    [
-     "Florida Alliance",
-     "St Louis Blues"
-    ],
-    [
-     "Florida Alliance",
-     "Victory Honda"
-    ],
-    [
-     "Chicago Fury",
-     "North Jersey Avalanche"
-    ],
-    [
-     "Buffalo Jr Sabres",
-     "North Jersey Avalanche"
-    ]
-   ],
-   "watch": {
-    "DeBrincat A": [
-     [
-      "Desmond Garrett",
-      "Indiana Elite",
-      10,
-      10,
-      10
-     ],
-     [
-      "Barrett Ravensberg",
-      "Indiana Elite",
-      8,
-      11,
-      10
-     ],
-     [
-      "Jase Haddix",
-      "Belle Tire",
-      10,
-      5,
-      8
-     ]
-    ],
-    "DeBrincat B": [
-     [
-      "J.R. Ladisic",
-      "Pittsburgh Predators",
-      24,
-      20,
-      31
-     ],
-     [
-      "Michael Kosanovich",
-      "Pittsburgh Predators",
-      15,
-      28,
-      31
-     ],
-     [
-      "James Pilachowski",
-      "Milwaukee Jr Admirals",
-      7,
-      5,
-      9
-     ]
-    ],
-    "Jones A": [],
-    "Jones B": [
-     [
-      "Maverick Haubenschild",
-      "Madison Capitols",
-      13,
-      17,
-      27
-     ],
-     [
-      "Isaac Slepak",
-      "Phoenix Jr Coyotes",
-      13,
-      9,
-      24
-     ],
-     [
-      "Jase Bottcher",
-      "Madison Capitols",
-      18,
-      5,
-      27
-     ]
-    ],
-    "Tkachuk A": [
-     [
-      "Tyson Steckel",
-      "Florida Alliance",
-      15,
-      23,
-      17
-     ],
-     [
-      "Colton Steckel",
-      "Florida Alliance",
-      19,
-      15,
-      17
-     ],
-     [
-      "Jacob Prest",
-      "St Louis Blues",
-      41,
-      24,
-      36
-     ]
-    ],
-    "Tkachuk B": [
-     [
-      "Reece Janosz",
+     "D": [
       "Buffalo Jr Sabres",
-      72,
-      44,
-      39
-     ],
-     [
-      "Hunter Smith",
-      "Anaheim Jr Ducks",
-      16,
-      34,
-      23
-     ],
-     [
-      "Malcolm Glover",
-      "Anaheim Jr Ducks",
-      17,
-      17,
-      16
+      "HB Detroit",
+      "Sarnia-Lambton Jr Sting",
+      "Toronto Nationals",
+      "Vaughan Kings"
      ]
-    ]
-   },
-   "fmt": {
-    "name": "Tier 1 Elite Youth Championships",
-    "place": "Detroit, Michigan",
-    "dates": "Sat–Mon, Dec 5–7",
-    "url": "https://t1ehl.com/",
-    "gword": "Group",
-    "gp": 3,
-    "wc": 99,
-    "nosim": 1,
-    "pts3": 1,
-    "next": "flight semifinals",
-    "chips": [
-     "24 teams",
-     "3 flights",
-     "6 groups of 4",
-     "Top 2 in each group advance"
+    },
+    "games": [
+     {
+      "p": "A",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Little Caesars",
+      "b": "Toronto Red Wings"
+     },
+     {
+      "p": "C",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Clearwater Blue",
+      "a": "Team Illinois",
+      "b": "Niagara North Stars"
+     },
+     {
+      "p": "D",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Clearwater Red",
+      "a": "Buffalo Jr Sabres",
+      "b": "Vaughan Kings"
+     },
+     {
+      "p": "B",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Whitby Wildcats",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "A",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "5:45 PM",
+      "sort": 1065,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Elgin Middlesex Canucks",
+      "b": "Oakville Rangers"
+     },
+     {
+      "p": "C",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "5:45 PM",
+      "sort": 1065,
+      "rink": "Clearwater Blue",
+      "a": "Toronto Jr Canadiens",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "D",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Clearwater Red",
+      "a": "HB Detroit",
+      "b": "Toronto Nationals"
+     },
+     {
+      "p": "B",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Toronto Marlboros",
+      "b": "Chicago Fury"
+     },
+     {
+      "p": "B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "Pat Stapleton Arena",
+      "a": "London Jr Knights",
+      "b": "Toronto Marlboros"
+     },
+     {
+      "p": "A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "Clearwater Blue",
+      "a": "Toronto Red Wings",
+      "b": "Elgin Middlesex Canucks"
+     },
+     {
+      "p": "C",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Clearwater Red",
+      "a": "Niagara North Stars",
+      "b": "Toronto Jr Canadiens"
+     },
+     {
+      "p": "D",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Vaughan Kings",
+      "b": "HB Detroit"
+     },
+     {
+      "p": "B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Chicago Fury",
+      "b": "Biggby Coffee"
+     },
+     {
+      "p": "A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "Clearwater Blue",
+      "a": "Oakville Rangers",
+      "b": "Florida Surf"
+     },
+     {
+      "p": "C",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Clearwater Red",
+      "a": "Kitchener Jr Rangers",
+      "b": "Oakland Jr Grizzlies"
+     },
+     {
+      "p": "D",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Toronto Nationals",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "D",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 10840,
+      "rink": "Clearwater Blue",
+      "a": "HB Detroit",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "C",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 10840,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Toronto Jr Canadiens",
+      "b": "Team Illinois"
+     },
+     {
+      "p": "A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:15 PM",
+      "sort": 10855,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Elgin Middlesex Canucks",
+      "b": "Little Caesars"
+     },
+     {
+      "p": "B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:15 PM",
+      "sort": 10855,
+      "rink": "Clearwater Red",
+      "a": "Toronto Marlboros",
+      "b": "Whitby Wildcats"
+     },
+     {
+      "p": "C",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:00 PM",
+      "sort": 10960,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Kitchener Jr Rangers",
+      "b": "Niagara North Stars"
+     },
+     {
+      "p": "D",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:00 PM",
+      "sort": 10960,
+      "rink": "Clearwater Blue",
+      "a": "Toronto Nationals",
+      "b": "Vaughan Kings"
+     },
+     {
+      "p": "B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 10975,
+      "rink": "Clearwater Red",
+      "a": "Chicago Fury",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 10975,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Oakville Rangers",
+      "b": "Toronto Red Wings"
+     },
+     {
+      "p": "B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:30 PM",
+      "sort": 11050,
+      "rink": "Clearwater Blue",
+      "a": "Biggby Coffee",
+      "b": "Whitby Wildcats"
+     },
+     {
+      "p": "D",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:30 PM",
+      "sort": 11050,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Sarnia-Lambton Jr Sting",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:45 PM",
+      "sort": 11065,
+      "rink": "Clearwater Red",
+      "a": "Florida Surf",
+      "b": "Little Caesars"
+     },
+     {
+      "p": "C",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:45 PM",
+      "sort": 11065,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Oakland Jr Grizzlies",
+      "b": "Team Illinois"
+     },
+     {
+      "p": "A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 20420,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Elgin Middlesex Canucks",
+      "b": "Florida Surf"
+     },
+     {
+      "p": "D",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 20420,
+      "rink": "Clearwater Blue",
+      "a": "HB Detroit",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "C",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 20435,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Toronto Jr Canadiens",
+      "b": "Oakland Jr Grizzlies"
+     },
+     {
+      "p": "B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 20435,
+      "rink": "Clearwater Red",
+      "a": "Toronto Marlboros",
+      "b": "Biggby Coffee"
+     },
+     {
+      "p": "B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 20630,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "Chicago Fury",
+      "b": "Whitby Wildcats"
+     },
+     {
+      "p": "C",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 20630,
+      "rink": "Clearwater Blue",
+      "a": "Kitchener Jr Rangers",
+      "b": "Team Illinois"
+     },
+     {
+      "p": "A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 20645,
+      "rink": "Clearwater Red",
+      "a": "Little Caesars",
+      "b": "Oakville Rangers"
+     },
+     {
+      "p": "D",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:45 AM",
+      "sort": 20705,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Toronto Nationals",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 20720,
+      "rink": "Progressive Auto Sales Arena",
+      "a": "London Jr Knights",
+      "b": "Biggby Coffee"
+     },
+     {
+      "p": "D",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 20720,
+      "rink": "Clearwater Blue",
+      "a": "Vaughan Kings",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:15 PM",
+      "sort": 20735,
+      "rink": "Clearwater Red",
+      "a": "Toronto Red Wings",
+      "b": "Florida Surf"
+     },
+     {
+      "p": "C",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:15 PM",
+      "sort": 20795,
+      "rink": "Progressive Auto Sales Arena 2",
+      "a": "Niagara North Stars",
+      "b": "Oakland Jr Grizzlies"
+     }
     ],
-    "rules": [
+    "ptw": {
+     "Elgin Middlesex Canucks": [
+      [
+       "Brett Boom",
+       16,
+       17,
+       23
+      ],
+      [
+       "Vincent Heleniak",
+       10,
+       20,
+       22
+      ],
+      [
+       "Cooper Sweitzer",
+       8,
+       13,
+       23
+      ]
+     ],
+     "Little Caesars": [
+      [
+       "Lennox Gerbe",
+       42,
+       25,
+       16
+      ],
+      [
+       "Owen Traynor",
+       5,
+       29,
+       16
+      ],
+      [
+       "Luca Wiseler",
+       24,
+       5,
+       16
+      ]
+     ],
+     "Biggby Coffee": [
+      [
+       "Easton George",
+       25,
+       16,
+       25
+      ],
+      [
+       "Constantino Koberski",
+       26,
+       12,
+       25
+      ],
+      [
+       "Brinleigh Muldoon",
+       14,
+       17,
+       25
+      ]
+     ],
+     "Chicago Fury": [
+      [
+       "Ege Sarica",
+       13,
+       2,
+       8
+      ],
+      [
+       "Cade Birchmeier",
+       5,
+       7,
+       8
+      ],
+      [
+       "Simon Hvizdos",
+       4,
+       7,
+       8
+      ]
+     ],
+     "London Jr Knights": [
+      [
+       "Dominik Szabo",
+       4,
+       2,
+       5
+      ],
+      [
+       "Adam Melnyk",
+       3,
+       2,
+       5
+      ],
+      [
+       "Chandler Daye",
+       2,
+       3,
+       5
+      ]
+     ],
+     "Toronto Marlboros": [
+      [
+       "Jackson Janoscik",
+       18,
+       15,
+       21
+      ],
+      [
+       "Cohen Lougheed",
+       14,
+       18,
+       21
+      ],
+      [
+       "Ethan Wang",
+       12,
+       18,
+       21
+      ]
+     ],
+     "Kitchener Jr Rangers": [
+      [
+       "Dalton Eagle",
+       13,
+       15,
+       21
+      ],
+      [
+       "Cullen McMahon",
+       9,
+       15,
+       21
+      ],
+      [
+       "Callum Massicotte",
+       12,
+       10,
+       21
+      ]
+     ],
+     "Oakland Jr Grizzlies": [
+      [
+       "Levi Moore",
+       12,
+       21,
+       25
+      ],
+      [
+       "Michal Tichy",
+       18,
+       4,
+       18
+      ],
+      [
+       "Colten Hagerman",
+       12,
+       16,
+       25
+      ]
+     ],
+     "Toronto Jr Canadiens": [
+      [
+       "Tommy Macodrum",
+       8,
+       16,
+       15
+      ],
+      [
+       "Keegan Hanna",
+       12,
+       8,
+       15
+      ],
+      [
+       "Otis Alderson",
+       9,
+       11,
+       15
+      ]
+     ],
+     "HB Detroit": [
+      [
+       "Rowen Matamoros",
+       16,
+       12,
+       17
+      ],
+      [
+       "Bode Fardig",
+       10,
+       17,
+       17
+      ],
+      [
+       "Landon Renner",
+       10,
+       9,
+       14
+      ]
+     ],
+     "Toronto Nationals": [
+      [
+       "Walker McGrath",
+       2,
+       2,
+       5
+      ],
+      [
+       "Gabriel Martino",
+       1,
+       3,
+       5
+      ],
+      [
+       "Jake Lindzon",
+       2,
+       2,
+       5
+      ]
+     ]
+    },
+    "circle": [
      [
-      "Format",
-      "Three flights of eight teams: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four."
+      "Toronto Marlboros",
+      "Whitby Wildcats"
      ],
      [
-      "Group games",
-      "3 each: every team in your group, Sat and Sun"
+      "Buffalo Jr Sabres",
+      "Vaughan Kings"
      ],
      [
-      "Points",
-      "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
+      "Elgin Middlesex Canucks",
+      "Little Caesars"
      ],
      [
-      "Who advances",
-      "The top two in each group go to their flight's semifinals Sun evening: A1 v B2 and A2 v B1"
+      "Toronto Jr Canadiens",
+      "Team Illinois"
      ],
      [
-      "Everyone else",
-      "A3 v B4 and A4 v B3 start the consolation side"
-     ],
-     [
-      "Monday",
-      "Each flight plays a championship game, a 3rd place game and two consolation games"
+      "Florida Surf",
+      "Little Caesars"
      ]
     ],
-    "playoffs": [
-     [
-      "Sun",
-      "5:00 PM",
-      "DeBrincat semifinal",
-      "DeBrincat A1 v DeBrincat B2",
-      "Tittle Brothers Construction"
+    "watch": {
+     "A": [
+      [
+       "Lennox Gerbe",
+       "Little Caesars",
+       42,
+       25,
+       16
+      ],
+      [
+       "Owen Traynor",
+       "Little Caesars",
+       5,
+       29,
+       16
+      ],
+      [
+       "Brett Boom",
+       "Elgin Middlesex Canucks",
+       16,
+       17,
+       23
+      ]
      ],
-     [
-      "Sun",
-      "5:00 PM",
-      "DeBrincat consolation semifinal",
-      "DeBrincat A3 v DeBrincat B4",
-      "DISC - Kilpatrick"
+     "B": [
+      [
+       "Ege Sarica",
+       "Chicago Fury",
+       13,
+       2,
+       8
+      ],
+      [
+       "Easton George",
+       "Biggby Coffee",
+       25,
+       16,
+       25
+      ],
+      [
+       "Jackson Janoscik",
+       "Toronto Marlboros",
+       18,
+       15,
+       21
+      ]
      ],
-     [
-      "Sun",
-      "5:15 PM",
-      "DeBrincat semifinal",
-      "DeBrincat B1 v DeBrincat A2",
-      "Belle Tire"
+     "C": [
+      [
+       "Tommy Macodrum",
+       "Toronto Jr Canadiens",
+       8,
+       16,
+       15
+      ],
+      [
+       "Dalton Eagle",
+       "Kitchener Jr Rangers",
+       13,
+       15,
+       21
+      ],
+      [
+       "Keegan Hanna",
+       "Toronto Jr Canadiens",
+       12,
+       8,
+       15
+      ]
      ],
-     [
-      "Sun",
-      "5:15 PM",
-      "DeBrincat consolation semifinal",
-      "DeBrincat B3 v DeBrincat A4",
-      "DISC - Adray"
-     ],
-     [
-      "Sun",
-      "6:30 PM",
-      "Tkachuk semifinal",
-      "Tkachuk A1 v Tkachuk B2",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sun",
-      "6:30 PM",
-      "Tkachuk consolation semifinal",
-      "Tkachuk A3 v Tkachuk B4",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sun",
-      "6:45 PM",
-      "Tkachuk semifinal",
-      "Tkachuk B1 v Tkachuk A2",
-      "Belle Tire"
-     ],
-     [
-      "Sun",
-      "6:45 PM",
-      "Tkachuk consolation semifinal",
-      "Tkachuk B3 v Tkachuk A4",
-      "DISC - Adray"
-     ],
-     [
-      "Sun",
-      "8:00 PM",
-      "Jones semifinal",
-      "Jones A1 v Jones B2",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sun",
-      "8:00 PM",
-      "Jones consolation semifinal",
-      "Jones A3 v Jones B4",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sun",
-      "8:15 PM",
-      "Jones semifinal",
-      "Jones B1 v Jones A2",
-      "Belle Tire"
-     ],
-     [
-      "Sun",
-      "8:15 PM",
-      "Jones consolation semifinal",
-      "Jones B3 v Jones A4",
-      "DISC - Adray"
-     ],
-     [
-      "Mon",
-      "8:00 AM",
-      "DeBrincat consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Mon",
-      "8:00 AM",
-      "DeBrincat 3rd place",
-      "the two semifinal losers",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Mon",
-      "8:15 AM",
-      "DeBrincat consolation",
-      "",
-      "DISC - Adray"
-     ],
-     [
-      "Mon",
-      "8:15 AM",
-      "DeBrincat championship",
-      "the two semifinal winners",
-      "Belle Tire"
-     ],
-     [
-      "Mon",
-      "9:30 AM",
-      "Tkachuk consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Mon",
-      "9:30 AM",
-      "Tkachuk 3rd place",
-      "the two semifinal losers",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Mon",
-      "9:45 AM",
-      "Tkachuk consolation",
-      "",
-      "DISC - Adray"
-     ],
-     [
-      "Mon",
-      "9:45 AM",
-      "Tkachuk championship",
-      "the two semifinal winners",
-      "Belle Tire"
-     ],
-     [
-      "Mon",
-      "11:00 AM",
-      "Jones consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Mon",
-      "11:00 AM",
-      "Jones 3rd place",
-      "the two semifinal losers",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Mon",
-      "11:15 AM",
-      "Jones consolation",
-      "",
-      "DISC - Adray"
-     ],
-     [
-      "Mon",
-      "11:15 AM",
-      "Jones championship",
-      "the two semifinal winners",
-      "Belle Tire"
+     "D": [
+      [
+       "Rowen Matamoros",
+       "HB Detroit",
+       16,
+       12,
+       17
+      ],
+      [
+       "Bode Fardig",
+       "HB Detroit",
+       10,
+       17,
+       17
+      ]
      ]
-    ]
-   }
-  },
-  "2013": {
-   "pools": {
-    "Connor A": [
-     "Buffalo Jr Sabres",
-     "LA Jr Kings",
-     "Pittsburgh Predators",
-     "Carolina Junior Canes",
-     "Victory Honda",
-     "San Jose Jr Sharks"
-    ],
-    "Connor B": [
-     "Phoenix Jr Coyotes",
-     "Fox Motors",
-     "Cleveland Barons (Eldred)",
-     "Chicago Fury",
-     "Southeast Blades",
-     "Vegas Jr Golden Knights"
-    ],
-    "Larkin A": [
-     "Anaheim Jr Ducks",
-     "St. Louis Blues",
-     "Milwaukee Jr Admirals",
-     "Colorado Thunderbirds"
-    ],
-    "Larkin B": [
-     "Cleveland Barons",
-     "Philadelphia Jr Flyers",
-     "Ohio Jr Bluejackets",
-     "Dallas Stars"
-    ],
-    "Slavin": [
-     "Indiana Elite",
-     "Nashville Jr. Predators",
-     "Colorado Rampage",
-     "Westchester Express (Elite)",
-     "North Jersey Avalanche",
-     "Washington Little Capitals",
-     "Team Dallas",
-     "Sioux Falls Power",
-     "Florida Alliance",
-     "Belle Tire"
-    ]
-   },
-   "games": [
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "8:30 AM",
-     "sort": 510,
-     "rink": "DISC - Kilpatrick",
-     "a": "Nashville Jr. Predators",
-     "b": "Indiana Elite"
     },
-    {
-     "p": "Larkin B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "8:30 AM",
-     "sort": 510,
-     "rink": "Tittle Brothers Construction",
-     "a": "Philadelphia Jr Flyers",
-     "b": "Cleveland Barons"
-    },
-    {
-     "p": "Larkin B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "8:45 AM",
-     "sort": 525,
-     "rink": "Belle Tire",
-     "a": "Dallas Stars",
-     "b": "Ohio Jr Bluejackets"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "8:45 AM",
-     "sort": 525,
-     "rink": "DISC - Adray",
-     "a": "Westchester Express (Elite)",
-     "b": "Colorado Rampage"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:00 AM",
-     "sort": 600,
-     "rink": "Tittle Brothers Construction",
-     "a": "St. Louis Blues",
-     "b": "Anaheim Jr Ducks"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:00 AM",
-     "sort": 600,
-     "rink": "DISC - Kilpatrick",
-     "a": "Washington Little Capitals",
-     "b": "North Jersey Avalanche"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:15 AM",
-     "sort": 615,
-     "rink": "Belle Tire",
-     "a": "Colorado Thunderbirds",
-     "b": "Milwaukee Jr Admirals"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "10:15 AM",
-     "sort": 615,
-     "rink": "DISC - Adray",
-     "a": "Sioux Falls Power",
-     "b": "Team Dallas"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "11:30 AM",
-     "sort": 690,
-     "rink": "DISC - Kilpatrick",
-     "a": "Carolina Junior Canes",
-     "b": "Pittsburgh Predators"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "11:30 AM",
-     "sort": 690,
-     "rink": "Tittle Brothers Construction",
-     "a": "LA Jr Kings",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "11:45 AM",
-     "sort": 705,
-     "rink": "DISC - Adray",
-     "a": "Belle Tire",
-     "b": "Florida Alliance"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "11:45 AM",
-     "sort": 705,
-     "rink": "Belle Tire",
-     "a": "San Jose Jr Sharks",
-     "b": "Victory Honda"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "1:00 PM",
-     "sort": 780,
-     "rink": "DISC - Kilpatrick",
-     "a": "Chicago Fury",
-     "b": "Cleveland Barons (Eldred)"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "1:00 PM",
-     "sort": 780,
-     "rink": "Tittle Brothers Construction",
-     "a": "Fox Motors",
-     "b": "Phoenix Jr Coyotes"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "1:15 PM",
-     "sort": 795,
-     "rink": "Belle Tire",
-     "a": "Vegas Jr Golden Knights",
-     "b": "Southeast Blades"
-    },
-    {
-     "p": "Larkin B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:30 PM",
-     "sort": 870,
-     "rink": "Tittle Brothers Construction",
-     "a": "Cleveland Barons",
-     "b": "Ohio Jr Bluejackets"
-    },
-    {
-     "p": "Larkin B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:45 PM",
-     "sort": 885,
-     "rink": "Belle Tire",
-     "a": "Dallas Stars",
-     "b": "Philadelphia Jr Flyers"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "2:45 PM",
-     "sort": 885,
-     "rink": "DISC - Adray",
-     "a": "Westchester Express (Elite)",
-     "b": "Nashville Jr. Predators"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:00 PM",
-     "sort": 960,
-     "rink": "Tittle Brothers Construction",
-     "a": "Anaheim Jr Ducks",
-     "b": "Milwaukee Jr Admirals"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:00 PM",
-     "sort": 960,
-     "rink": "DISC - Kilpatrick",
-     "a": "Indiana Elite",
-     "b": "Colorado Rampage"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:15 PM",
-     "sort": 975,
-     "rink": "Belle Tire",
-     "a": "Colorado Thunderbirds",
-     "b": "St. Louis Blues"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "4:15 PM",
-     "sort": 975,
-     "rink": "DISC - Adray",
-     "a": "North Jersey Avalanche",
-     "b": "Sioux Falls Power"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:30 PM",
-     "sort": 1050,
-     "rink": "DISC - Kilpatrick",
-     "a": "Florida Alliance",
-     "b": "Washington Little Capitals"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:30 PM",
-     "sort": 1050,
-     "rink": "Tittle Brothers Construction",
-     "a": "San Jose Jr Sharks",
-     "b": "Buffalo Jr Sabres"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:45 PM",
-     "sort": 1065,
-     "rink": "Belle Tire",
-     "a": "LA Jr Kings",
-     "b": "Pittsburgh Predators"
-    },
-    {
-     "p": "Slavin",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "5:45 PM",
-     "sort": 1065,
-     "rink": "DISC - Adray",
-     "a": "Team Dallas",
-     "b": "Belle Tire"
-    },
-    {
-     "p": "Connor A",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "7:00 PM",
-     "sort": 1140,
-     "rink": "Tittle Brothers Construction",
-     "a": "Carolina Junior Canes",
-     "b": "Victory Honda"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "7:00 PM",
-     "sort": 1140,
-     "rink": "DISC - Kilpatrick",
-     "a": "Phoenix Jr Coyotes",
-     "b": "Chicago Fury"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "7:15 PM",
-     "sort": 1155,
-     "rink": "Belle Tire",
-     "a": "Fox Motors",
-     "b": "Vegas Jr Golden Knights"
-    },
-    {
-     "p": "Connor B",
-     "day": "Fri",
-     "date": "2026-12-04",
-     "ct": "7:15 PM",
-     "sort": 1155,
-     "rink": "DISC - Adray",
-     "a": "Southeast Blades",
-     "b": "Cleveland Barons (Eldred)"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:00 AM",
-     "sort": 10360,
-     "rink": "Garden City",
-     "a": "Westchester Express (Elite)",
-     "b": "North Jersey Avalanche"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "6:15 AM",
-     "sort": 10375,
-     "rink": "Victory Ice",
-     "a": "Washington Little Capitals",
-     "b": "Colorado Rampage"
-    },
-    {
-     "p": "Connor A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:30 AM",
-     "sort": 10450,
-     "rink": "DISC - Kilpatrick",
-     "a": "Buffalo Jr Sabres",
-     "b": "Carolina Junior Canes"
-    },
-    {
-     "p": "Connor B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:30 AM",
-     "sort": 10450,
-     "rink": "DISC - Adray",
-     "a": "Fox Motors",
-     "b": "Cleveland Barons (Eldred)"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:30 AM",
-     "sort": 10450,
-     "rink": "Garden City",
-     "a": "Sioux Falls Power",
-     "b": "Florida Alliance"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "7:45 AM",
-     "sort": 10465,
-     "rink": "Victory Ice",
-     "a": "Nashville Jr. Predators",
-     "b": "Belle Tire"
-    },
-    {
-     "p": "Connor A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:00 AM",
-     "sort": 10540,
-     "rink": "DISC - Kilpatrick",
-     "a": "LA Jr Kings",
-     "b": "Victory Honda"
-    },
-    {
-     "p": "Larkin B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:00 AM",
-     "sort": 10540,
-     "rink": "Garden City",
-     "a": "Ohio Jr Bluejackets",
-     "b": "Philadelphia Jr Flyers"
-    },
-    {
-     "p": "Connor A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:00 AM",
-     "sort": 10540,
-     "rink": "DISC - Adray",
-     "a": "San Jose Jr Sharks",
-     "b": "Pittsburgh Predators"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "9:15 AM",
-     "sort": 10555,
-     "rink": "Victory Ice",
-     "a": "Indiana Elite",
-     "b": "Team Dallas"
-    },
-    {
-     "p": "Connor B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "DISC - Adray",
-     "a": "Chicago Fury",
-     "b": "Vegas Jr Golden Knights"
-    },
-    {
-     "p": "Connor B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:30 AM",
-     "sort": 10630,
-     "rink": "DISC - Kilpatrick",
-     "a": "Phoenix Jr Coyotes",
-     "b": "Southeast Blades"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "10:45 AM",
-     "sort": 10645,
-     "rink": "Victory Ice",
-     "a": "Milwaukee Jr Admirals",
-     "b": "St. Louis Blues"
-    },
-    {
-     "p": "Larkin A",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 10720,
-     "rink": "DISC - Adray",
-     "a": "Anaheim Jr Ducks",
-     "b": "Colorado Thunderbirds"
-    },
-    {
-     "p": "Larkin B",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "12:00 PM",
-     "sort": 10720,
-     "rink": "DISC - Kilpatrick",
-     "a": "Cleveland Barons",
-     "b": "Dallas Stars"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "3:00 PM",
-     "sort": 10900,
-     "rink": "DISC - Adray",
-     "a": "North Jersey Avalanche",
-     "b": "Nashville Jr. Predators"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "4:30 PM",
-     "sort": 10990,
-     "rink": "DISC - Kilpatrick",
-     "a": "Belle Tire",
-     "b": "Westchester Express (Elite)"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "4:30 PM",
-     "sort": 10990,
-     "rink": "DISC - Adray",
-     "a": "Florida Alliance",
-     "b": "Indiana Elite"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "5:00 PM",
-     "sort": 11020,
-     "rink": "Garden City",
-     "a": "Colorado Rampage",
-     "b": "Sioux Falls Power"
-    },
-    {
-     "p": "Slavin",
-     "day": "Sat",
-     "date": "2026-12-05",
-     "ct": "5:00 PM",
-     "sort": 11020,
-     "rink": "Victory Ice",
-     "a": "Washington Little Capitals",
-     "b": "Team Dallas"
+    "fmt": {
+     "name": "International Silver Stick",
+     "place": "Sarnia, Ontario",
+     "dates": "Thu–Sun, Dec 3–6",
+     "url": "https://silverstick.org/Tournaments/31385/Divisions/31386/",
+     "gp": 4,
+     "wc": 4,
+     "tb": "share",
+     "qf": [
+      [
+       "A1",
+       "C2"
+      ],
+      [
+       "C1",
+       "A2"
+      ],
+      [
+       "B1",
+       "D2"
+      ],
+      [
+       "D1",
+       "B2"
+      ]
+     ],
+     "qfnote": "First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.",
+     "rules": [
+      [
+       "Pool play",
+       "4 games each, Thu to Sat"
+      ],
+      [
+       "Points",
+       "Win 2 · Tie 1 · no overtime in pool play"
+      ],
+      [
+       "Who advances",
+       "The top two teams in each pool: 8 of the 20"
+      ],
+      [
+       "Teams level on points",
+       "1 Head-to-head · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes · 4 Fastest goal in the first game"
+      ],
+      [
+       "Quarterfinals",
+       "Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2"
+      ],
+      [
+       "Semifinals",
+       "Sun morning · the A/C winners meet, the B/D winners meet"
+      ],
+      [
+       "Playoff overtime",
+       "3 on 3, 15 minutes, next goal wins"
+      ],
+      [
+       "Final",
+       "Sun 1:00 PM"
+      ]
+     ],
+     "playoffs": [
+      [
+       "Sat",
+       "5:30 PM",
+       "First in Pool C",
+       "Second in Pool A",
+       "Clearwater Blue"
+      ],
+      [
+       "Sat",
+       "5:30 PM",
+       "First in Pool A",
+       "Second in Pool C",
+       "Progressive Auto Sales Arena"
+      ],
+      [
+       "Sat",
+       "5:45 PM",
+       "First in Pool D",
+       "Second in Pool B",
+       "Clearwater Red"
+      ],
+      [
+       "Sat",
+       "5:45 PM",
+       "First in Pool B",
+       "Second in Pool D",
+       "Progressive Auto Sales Arena 2"
+      ],
+      [
+       "Sun",
+       "7:45 AM",
+       "Semifinal",
+       "the two B/D quarterfinal winners",
+       "Progressive Auto Sales Arena 2"
+      ],
+      [
+       "Sun",
+       "8:00 AM",
+       "Semifinal",
+       "the two A/C quarterfinal winners",
+       "Progressive Auto Sales Arena"
+      ],
+      [
+       "Sun",
+       "1:00 PM",
+       "Championship",
+       "the two semifinal winners",
+       "Progressive Auto Sales Arena"
+      ]
+     ],
+     "slug": "international-silver-stick-sarnia"
     }
-   ],
-   "ptw": {
-    "Buffalo Jr Sabres": [
-     [
-      "Cal Brogan",
-      11,
-      6,
-      14
-     ],
-     [
-      "Jonathan Corto",
-      4,
-      6,
-      14
-     ],
-     [
-      "Rowan Wallington",
-      6,
-      4,
-      14
-     ]
-    ],
-    "LA Jr Kings": [
-     [
-      "Gunnar Stolfi",
-      21,
-      18,
-      37
-     ],
-     [
-      "Gunnar Skogstad",
-      18,
-      18,
-      36
-     ],
-     [
-      "Nolan Thompson",
-      17,
-      16,
-      35
-     ]
-    ],
-    "Pittsburgh Predators": [
-     [
-      "Bradley Mazza",
-      22,
-      24,
-      32
-     ],
-     [
-      "Logan Chmiel",
-      23,
-      19,
-      32
-     ],
-     [
-      "Camden Sanders",
-      13,
-      22,
-      32
-     ]
-    ],
-    "Victory Honda": [
-     [
-      "Donny Cronan",
-      3,
-      3,
-      12
-     ],
-     [
-      "Jagger Yancer",
-      2,
-      3,
-      11
-     ],
-     [
-      "Tyler Korndorfer",
-      3,
-      2,
-      12
-     ]
-    ],
-    "San Jose Jr Sharks": [
-     [
-      "River Thornton",
-      25,
-      33,
-      30
-     ],
-     [
-      "Lucas Laroche",
-      29,
-      18,
-      30
-     ],
-     [
-      "Jackson Bunker",
-      21,
-      18,
-      30
-     ]
-    ],
-    "Phoenix Jr Coyotes": [
-     [
-      "Hunter Haake",
-      16,
-      15,
-      20
-     ],
-     [
-      "Brooks Cameron",
-      12,
-      9,
-      21
-     ],
-     [
-      "Price Harrington",
-      12,
-      9,
-      21
-     ]
-    ],
-    "Fox Motors": [
-     [
-      "Louis Martin",
-      5,
-      8,
-      8
-     ],
-     [
-      "Everett Vance",
-      6,
-      1,
-      9
-     ],
-     [
-      "Graydon Tomlinson",
-      2,
-      4,
-      11
-     ]
-    ],
-    "Chicago Fury": [
-     [
-      "Jackson Donkin",
-      19,
-      7,
-      35
-     ],
-     [
-      "Lucas Acker",
-      21,
-      7,
-      38
-     ],
-     [
-      "Brayden Weaver",
-      9,
-      11,
-      38
-     ]
-    ],
-    "Southeast Blades": [
-     [
-      "Tristan Spencer",
-      3,
-      2,
-      5
-     ],
-     [
-      "Ronan Dickmann",
-      3,
-      4,
-      10
-     ],
-     [
-      "Breckan Connelly",
-      5,
-      2,
-      10
-     ]
-    ],
-    "Vegas Jr Golden Knights": [
-     [
-      "Dodge Huggins",
-      28,
-      12,
-      31
-     ],
-     [
-      "Thomas Sticha",
-      9,
-      25,
-      31
-     ],
-     [
-      "Kai Palluck",
-      18,
-      15,
-      32
-     ]
-    ],
-    "Anaheim Jr Ducks": [
-     [
-      "Zachary Rappleyea",
-      16,
-      35,
-      26
-     ],
-     [
-      "Jonathan Ma",
-      21,
-      28,
-      26
-     ],
-     [
-      "Kyan Tosczak",
-      16,
-      21,
-      26
-     ]
-    ],
-    "St. Louis Blues": [
-     [
-      "Beckam Rohr",
-      32,
-      35,
-      27
-     ],
-     [
-      "Cowan Collins",
-      22,
-      17,
-      26
-     ],
-     [
-      "Michael Rottler",
-      9,
-      24,
-      27
-     ]
-    ],
-    "Milwaukee Jr Admirals": [
-     [
-      "Tristan Hingtgen",
-      19,
-      25,
-      33
-     ],
-     [
-      "Mason Torbeck",
-      22,
-      18,
-      33
-     ],
-     [
-      "Patrick Lee",
-      9,
-      17,
-      33
-     ]
-    ],
-    "Colorado Thunderbirds": [
-     [
-      "Micah Brown",
-      11,
-      7,
-      16
-     ],
-     [
-      "Jackson Tejchma",
-      7,
-      5,
-      17
-     ],
-     [
-      "Liam Walters",
-      5,
-      6,
-      17
-     ]
-    ],
-    "Cleveland Barons": [
-     [
-      "Tate Dunn",
-      12,
-      8,
-      27
-     ],
-     [
-      "Chase Reinhard",
-      12,
-      7,
-      26
-     ],
-     [
-      "Thomas Goebel",
-      13,
-      6,
-      27
-     ]
-    ],
-    "Philadelphia Jr Flyers": [
-     [
-      "Anthony Noti",
-      12,
-      5,
-      14
-     ],
-     [
-      "Austin Davis",
-      6,
-      9,
-      14
-     ],
-     [
-      "Sean Loftus",
-      4,
-      9,
-      14
-     ]
-    ],
-    "Ohio Jr Bluejackets": [
-     [
-      "Cooper Hackett",
-      7,
-      5,
-      11
-     ],
-     [
-      "Hudson Lindstrom",
-      8,
-      3,
-      11
-     ],
-     [
-      "Vincent Machi",
-      5,
-      6,
-      11
-     ]
-    ],
-    "Dallas Stars": [
-     [
-      "Daniel Murphy",
-      24,
-      19,
-      25
-     ],
-     [
-      "Ryan Williams",
-      17,
-      21,
-      26
-     ],
-     [
-      "Carson Paule",
-      14,
-      16,
-      26
-     ]
-    ],
-    "Indiana Elite": [
-     [
-      "Nicholas Pedersen",
-      8,
-      0,
-      6
-     ],
-     [
-      "Niklas Hansen",
-      0,
-      5,
-      6
-     ],
-     [
-      "Jack Roach",
-      1,
-      3,
-      6
-     ]
-    ],
-    "North Jersey Avalanche": [
-     [
-      "Tate Berkowitz",
-      9,
-      9,
-      23
-     ],
-     [
-      "Ryan Addeo",
-      5,
-      11,
-      24
-     ],
-     [
-      "Peyton Ahrens",
-      6,
-      8,
-      24
-     ]
-    ],
-    "Team Dallas": [
-     [
-      "Logan Anstiss",
-      18,
-      13,
-      37
-     ],
-     [
-      "Kayden Brown",
-      17,
-      13,
-      37
-     ],
-     [
-      "Ryker Feragen",
-      12,
-      16,
-      36
-     ]
-    ],
-    "Florida Alliance": [
-     [
-      "Sava Baryshev",
-      3,
-      1,
-      5
-     ],
-     [
-      "Dominic Tracy",
-      1,
-      3,
-      5
-     ],
-     [
-      "Bauer Rahn",
-      2,
-      1,
-      5
-     ]
-    ]
    },
-   "circle": [
-    [
-     "Cleveland Barons",
-     "Dallas Stars"
-    ],
-    [
-     "Anaheim Jr Ducks",
-     "Colorado Thunderbirds"
-    ],
-    [
-     "Anaheim Jr Ducks",
-     "Milwaukee Jr Admirals"
-    ],
-    [
-     "St. Louis Blues",
-     "Anaheim Jr Ducks"
-    ],
-    [
-     "Cleveland Barons",
-     "Ohio Jr Bluejackets"
-    ]
-   ],
-   "watch": {
-    "Connor A": [
-     [
-      "River Thornton",
-      "San Jose Jr Sharks",
-      25,
-      33,
-      30
+   {
+    "pools": {
+     "Group 1": [
+      "Windsor Jr Spitfires",
+      "Waterloo Wolves",
+      "Hamilton Steel",
+      "Peterborough Jr Petes",
+      "Pittsburgh Penguins Elite (Laschon)",
+      "Amherst Knights",
+      "Markham Waxers",
+      "Soo Jr Greyhounds"
      ],
-     [
-      "Lucas Laroche",
-      "San Jose Jr Sharks",
-      29,
-      18,
-      30
-     ],
-     [
-      "Bradley Mazza",
-      "Pittsburgh Predators",
-      22,
-      24,
-      32
+     "Group 2": [
+      "Huron-Perth Lakers",
+      "Quinte Red Devils",
+      "Central Ontario Wolves",
+      "Halton Hurricanes",
+      "Cambridge Hawks",
+      "Nepean Raiders AA",
+      "Buffalo Regals (Lines)",
+      "Saints Hockey Club"
      ]
+    },
+    "games": [
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:00 AM",
+      "sort": 600,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Amherst Knights",
+      "b": "Markham Waxers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:15 AM",
+      "sort": 615,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Waterloo Wolves"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 645,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Peterborough Jr Petes",
+      "b": "Soo Jr Greyhounds"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:00 AM",
+      "sort": 660,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Windsor Jr Spitfires",
+      "b": "Pittsburgh Penguins Elite (Laschon)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:15 AM",
+      "sort": 675,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:30 AM",
+      "sort": 690,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Halton Hurricanes",
+      "b": "Huron-Perth Lakers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:30 PM",
+      "sort": 750,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Central Ontario Wolves",
+      "b": "Quinte Red Devils"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:45 PM",
+      "sort": 765,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Buffalo Regals (Lines)",
+      "b": "Nepean Raiders AA"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:45 PM",
+      "sort": 1005,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Pittsburgh Penguins Elite (Laschon)",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:00 PM",
+      "sort": 1020,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Windsor Jr Spitfires"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:15 PM",
+      "sort": 1035,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Soo Jr Greyhounds",
+      "b": "Amherst Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:30 PM",
+      "sort": 1050,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Markham Waxers",
+      "b": "Peterborough Jr Petes"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Quinte Red Devils",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:15 PM",
+      "sort": 1095,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Saints Hockey Club",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:30 PM",
+      "sort": 1110,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Nepean Raiders AA",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:45 PM",
+      "sort": 1125,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Huron-Perth Lakers",
+      "b": "Buffalo Regals (Lines)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:00 AM",
+      "sort": 10600,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Nepean Raiders AA"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:15 AM",
+      "sort": 10615,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Halton Hurricanes",
+      "b": "Quinte Red Devils"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Buffalo Regals (Lines)",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:00 AM",
+      "sort": 10660,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Central Ontario Wolves",
+      "b": "Huron-Perth Lakers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:15 AM",
+      "sort": 10675,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Pittsburgh Penguins Elite (Laschon)",
+      "b": "Peterborough Jr Petes"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:30 AM",
+      "sort": 10690,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Soo Jr Greyhounds",
+      "b": "Windsor Jr Spitfires"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:30 PM",
+      "sort": 10750,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Amherst Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:45 PM",
+      "sort": 10765,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Markham Waxers",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:45 PM",
+      "sort": 11005,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Nepean Raiders AA",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:00 PM",
+      "sort": 11020,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Huron-Perth Lakers",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:15 PM",
+      "sort": 11035,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Quinte Red Devils",
+      "b": "Buffalo Regals (Lines)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:15 PM",
+      "sort": 11035,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Saints Hockey Club",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 11080,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Amherst Knights",
+      "b": "Pittsburgh Penguins Elite (Laschon)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:15 PM",
+      "sort": 11095,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Windsor Jr Spitfires",
+      "b": "Markham Waxers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:30 PM",
+      "sort": 11110,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Soo Jr Greyhounds"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:30 PM",
+      "sort": 11110,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Peterborough Jr Petes",
+      "b": "Waterloo Wolves"
+     }
     ],
-    "Connor B": [
-     [
-      "Louis Martin",
-      "Fox Motors",
-      5,
-      8,
-      8
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "16 teams",
+      "32 games listed",
+      "2 groups"
      ],
-     [
-      "Hunter Haake",
-      "Phoenix Jr Coyotes",
-      16,
-      15,
-      20
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
      ],
-     [
-      "Dodge Huggins",
-      "Vegas Jr Golden Knights",
-      28,
-      12,
-      31
-     ]
-    ],
-    "Larkin A": [
-     [
-      "Beckam Rohr",
-      "St. Louis Blues",
-      32,
-      35,
-      27
-     ],
-     [
-      "Zachary Rappleyea",
-      "Anaheim Jr Ducks",
-      16,
-      35,
-      26
-     ],
-     [
-      "Jonathan Ma",
-      "Anaheim Jr Ducks",
-      21,
-      28,
-      26
-     ]
-    ],
-    "Larkin B": [
-     [
-      "Daniel Murphy",
-      "Dallas Stars",
-      24,
-      19,
-      25
-     ],
-     [
-      "Ryan Williams",
-      "Dallas Stars",
-      17,
-      21,
-      26
-     ],
-     [
-      "Anthony Noti",
-      "Philadelphia Jr Flyers",
-      12,
-      5,
-      14
-     ]
-    ],
-    "Slavin": [
-     [
-      "Logan Anstiss",
-      "Team Dallas",
-      18,
-      13,
-      37
-     ],
-     [
-      "Kayden Brown",
-      "Team Dallas",
-      17,
-      13,
-      37
-     ],
-     [
-      "Tate Berkowitz",
-      "North Jersey Avalanche",
-      9,
-      9,
-      23
-     ]
-    ]
-   },
-   "fmt": {
-    "name": "Tier 1 Elite Youth Championships",
-    "place": "Detroit, Michigan",
-    "dates": "Fri–Sun, Dec 4–6",
-    "url": "https://t1ehl.com/",
-    "gword": "Group",
-    "wc": 99,
-    "nosim": 1,
-    "pts3": 1,
-    "chips": [
-     "3 flights",
-     "5 groups",
-     "Group games Fri and Sat"
-    ],
-    "rules": [
-     [
-      "Format",
-      "Three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten)."
-     ],
-     [
-      "Group games",
-      "Fri and Sat"
-     ],
-     [
-      "Points",
-      "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
-     ],
-     [
-      "Connor and Larkin",
-      "Sat night: first in one group plays second in the other. Those are the semifinals. The rest play placement games."
-     ],
-     [
-      "Sunday",
-      "Each flight plays a championship game, a 3rd place game and consolation games"
-     ]
-    ],
-    "playoffs": [
-     [
-      "Sat",
-      "7:00 PM",
-      "Connor semifinal",
-      "Connor A, seed 1 v Connor B, seed 2",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sat",
-      "7:00 PM",
-      "Connor semifinal",
-      "Connor B, seed 1 v Connor A, seed 2",
-      "DISC - Adray"
-     ],
-     [
-      "Sat",
-      "7:30 PM",
-      "Connor placement game",
-      "Connor A, seed 3 v Connor B, seed 4",
-      "Victory Ice"
-     ],
-     [
-      "Sat",
-      "8:30 PM",
-      "Larkin semifinal",
-      "Larkin A1 v Larkin B2",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sat",
-      "8:30 PM",
-      "Larkin placement game",
-      "Larkin A3 v Larkin B4",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sat",
-      "8:30 PM",
-      "Larkin semifinal",
-      "Larkin B1 v Larkin A2",
-      "Belle Tire"
-     ],
-     [
-      "Sat",
-      "8:30 PM",
-      "Larkin placement game",
-      "Larkin B3 v Larkin A4",
-      "DISC - Adray"
-     ],
-     [
-      "Sat",
-      "9:00 PM",
-      "Connor placement game",
-      "Connor B, seed 3 v Connor A, seed 4",
-      "Victory Ice"
-     ],
-     [
-      "Sat",
-      "9:00 PM",
-      "Connor placement game",
-      "Connor B, seed 5 v Connor A, seed 5",
-      "Garden City"
-     ],
-     [
-      "Sun",
-      "7:00 AM",
-      "Slavin championship",
-      "",
-      "Belle Tire"
-     ],
-     [
-      "Sun",
-      "7:00 AM",
-      "Slavin consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sun",
-      "7:15 AM",
-      "Connor placement game",
-      "Connor B, seed 6 v Connor A, seed 6",
-      "DISC - Adray"
-     ],
-     [
-      "Sun",
-      "7:15 AM",
-      "Slavin 3rd place",
-      "",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sun",
-      "7:45 AM",
-      "Slavin consolation",
-      "",
-      "Garden City"
-     ],
-     [
-      "Sun",
-      "8:30 AM",
-      "Connor championship",
-      "",
-      "Belle Tire"
-     ],
-     [
-      "Sun",
-      "8:30 AM",
-      "Connor consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sun",
-      "8:45 AM",
-      "Connor consolation",
-      "",
-      "DISC - Adray"
-     ],
-     [
-      "Sun",
-      "8:45 AM",
-      "Connor placement",
-      "",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sun",
-      "9:15 AM",
-      "Slavin consolation",
-      "",
-      "Garden City"
-     ],
-     [
-      "Sun",
-      "10:00 AM",
-      "Larkin championship",
-      "",
-      "Belle Tire"
-     ],
-     [
-      "Sun",
-      "10:00 AM",
-      "Larkin consolation",
-      "",
-      "DISC - Kilpatrick"
-     ],
-     [
-      "Sun",
-      "10:15 AM",
-      "Larkin 3rd place",
-      "",
-      "Tittle Brothers Construction"
-     ],
-     [
-      "Sun",
-      "10:15 AM",
-      "Larkin consolation",
-      "",
-      "DISC - Adray"
-     ],
-     [
-      "Sun",
-      "10:45 AM",
-      "Connor consolation",
-      "",
-      "Garden City"
-     ]
-    ]
+     "slug": "hamilton-steel-classic-hamilton"
+    }
    }
-  }
+  ],
+  "2014": [
+   {
+    "pools": {
+     "DeBrincat A": [
+      "Ohio Blue Jackets",
+      "Belle Tire",
+      "Indiana Elite",
+      "LA Jr Kings"
+     ],
+     "DeBrincat B": [
+      "Cleveland Barons",
+      "Fox Motors",
+      "Milwaukee Jr Admirals",
+      "Pittsburgh Predators"
+     ],
+     "Jones A": [
+      "Carolina Junior Canes",
+      "San Jose Jr Sharks",
+      "Philadelphia Jr Flyers",
+      "Southeast Blades"
+     ],
+     "Jones B": [
+      "Washington Little Capitals",
+      "Madison Capitols",
+      "Nashville Jr Predators",
+      "Phoenix Jr Coyotes"
+     ],
+     "Tkachuk A": [
+      "Victory Honda",
+      "Dallas Stars Elite",
+      "Florida Alliance",
+      "St Louis Blues"
+     ],
+     "Tkachuk B": [
+      "North Jersey Avalanche",
+      "Buffalo Jr Sabres",
+      "Chicago Fury",
+      "Anaheim Jr Ducks"
+     ]
+    },
+    "games": [
+     {
+      "p": "Jones A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 AM",
+      "sort": 360,
+      "rink": "DISC - Kilpatrick",
+      "a": "Carolina Junior Canes",
+      "b": "Philadelphia Jr Flyers"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 AM",
+      "sort": 360,
+      "rink": "Tittle Brothers Construction",
+      "a": "Nashville Jr Predators",
+      "b": "Madison Capitols"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 AM",
+      "sort": 360,
+      "rink": "Belle Tire",
+      "a": "Phoenix Jr Coyotes",
+      "b": "Washington Little Capitals"
+     },
+     {
+      "p": "Jones A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 AM",
+      "sort": 360,
+      "rink": "DISC - Adray",
+      "a": "Southeast Blades",
+      "b": "San Jose Jr Sharks"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 450,
+      "rink": "Belle Tire",
+      "a": "Fox Motors",
+      "b": "Milwaukee Jr Admirals"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 450,
+      "rink": "Tittle Brothers Construction",
+      "a": "Pittsburgh Predators",
+      "b": "Cleveland Barons"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Belle Tire",
+      "a": "Indiana Elite",
+      "b": "Belle Tire"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Tittle Brothers Construction",
+      "a": "LA Jr Kings",
+      "b": "Ohio Blue Jackets"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 630,
+      "rink": "Tittle Brothers Construction",
+      "a": "Dallas Stars Elite",
+      "b": "Florida Alliance"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 630,
+      "rink": "Belle Tire",
+      "a": "St Louis Blues",
+      "b": "Victory Honda"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 720,
+      "rink": "Tittle Brothers Construction",
+      "a": "Anaheim Jr Ducks",
+      "b": "Chicago Fury"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 720,
+      "rink": "Belle Tire",
+      "a": "Buffalo Jr Sabres",
+      "b": "North Jersey Avalanche"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:30 PM",
+      "sort": 810,
+      "rink": "Tittle Brothers Construction",
+      "a": "Cleveland Barons",
+      "b": "Milwaukee Jr Admirals"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:30 PM",
+      "sort": 810,
+      "rink": "Belle Tire",
+      "a": "Fox Motors",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:30 PM",
+      "sort": 810,
+      "rink": "DISC - Kilpatrick",
+      "a": "Madison Capitols",
+      "b": "Washington Little Capitals"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:30 PM",
+      "sort": 810,
+      "rink": "DISC - Adray",
+      "a": "Phoenix Jr Coyotes",
+      "b": "Nashville Jr Predators"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Belle Tire",
+      "a": "Indiana Elite",
+      "b": "LA Jr Kings"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Tittle Brothers Construction",
+      "a": "Ohio Blue Jackets",
+      "b": "Belle Tire"
+     },
+     {
+      "p": "Jones A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "DISC - Kilpatrick",
+      "a": "Philadelphia Jr Flyers",
+      "b": "San Jose Jr Sharks"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Tittle Brothers Construction",
+      "a": "Florida Alliance",
+      "b": "Victory Honda"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Belle Tire",
+      "a": "St Louis Blues",
+      "b": "Dallas Stars Elite"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Belle Tire",
+      "a": "Buffalo Jr Sabres",
+      "b": "Anaheim Jr Ducks"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Tittle Brothers Construction",
+      "a": "Chicago Fury",
+      "b": "North Jersey Avalanche"
+     },
+     {
+      "p": "Jones A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:30 PM",
+      "sort": 1110,
+      "rink": "Garden City",
+      "a": "Southeast Blades",
+      "b": "Carolina Junior Canes"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "Belle Tire",
+      "a": "Milwaukee Jr Admirals",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "DISC - Kilpatrick",
+      "a": "Ohio Blue Jackets",
+      "b": "Indiana Elite"
+     },
+     {
+      "p": "DeBrincat A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "DISC - Adray",
+      "a": "Belle Tire",
+      "b": "LA Jr Kings"
+     },
+     {
+      "p": "DeBrincat B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Tittle Brothers Construction",
+      "a": "Cleveland Barons",
+      "b": "Fox Motors"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "12:00 PM",
+      "sort": 10720,
+      "rink": "DISC - Kilpatrick",
+      "a": "Chicago Fury",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "12:00 PM",
+      "sort": 10720,
+      "rink": "Belle Tire",
+      "a": "Victory Honda",
+      "b": "Dallas Stars Elite"
+     },
+     {
+      "p": "Tkachuk A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "12:15 PM",
+      "sort": 10735,
+      "rink": "Tittle Brothers Construction",
+      "a": "Florida Alliance",
+      "b": "St Louis Blues"
+     },
+     {
+      "p": "Tkachuk B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "12:15 PM",
+      "sort": 10735,
+      "rink": "DISC - Adray",
+      "a": "North Jersey Avalanche",
+      "b": "Anaheim Jr Ducks"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "1:30 PM",
+      "sort": 10810,
+      "rink": "Belle Tire",
+      "a": "Madison Capitols",
+      "b": "Phoenix Jr Coyotes"
+     },
+     {
+      "p": "Jones A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "1:30 PM",
+      "sort": 10810,
+      "rink": "DISC - Kilpatrick",
+      "a": "San Jose Jr Sharks",
+      "b": "Carolina Junior Canes"
+     },
+     {
+      "p": "Jones A",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "Tittle Brothers Construction",
+      "a": "Philadelphia Jr Flyers",
+      "b": "Southeast Blades"
+     },
+     {
+      "p": "Jones B",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "DISC - Adray",
+      "a": "Washington Little Capitals",
+      "b": "Nashville Jr Predators"
+     }
+    ],
+    "ptw": {
+     "Ohio Blue Jackets": [
+      [
+       "Luke Yuhas",
+       12,
+       4,
+       7
+      ],
+      [
+       "James Nash",
+       4,
+       5,
+       7
+      ],
+      [
+       "Charlie Priefer",
+       1,
+       6,
+       7
+      ]
+     ],
+     "Belle Tire": [
+      [
+       "Jase Haddix",
+       10,
+       5,
+       8
+      ],
+      [
+       "Easton Galloway",
+       7,
+       6,
+       8
+      ],
+      [
+       "James Blake",
+       4,
+       8,
+       8
+      ]
+     ],
+     "Indiana Elite": [
+      [
+       "Desmond Garrett",
+       10,
+       10,
+       10
+      ],
+      [
+       "Barrett Ravensberg",
+       8,
+       11,
+       10
+      ],
+      [
+       "Wes Dunkin",
+       5,
+       5,
+       7
+      ]
+     ],
+     "LA Jr Kings": [
+      [
+       "Henry Gathercole",
+       2,
+       8,
+       8
+      ],
+      [
+       "Benjamin Adoumie",
+       4,
+       6,
+       10
+      ],
+      [
+       "Nixon Tebo",
+       3,
+       3,
+       10
+      ]
+     ],
+     "Cleveland Barons": [
+      [
+       "Callaway Costin",
+       22,
+       18,
+       38
+      ],
+      [
+       "Connor Walicki",
+       8,
+       28,
+       38
+      ],
+      [
+       "Calvin Gornall",
+       23,
+       10,
+       38
+      ]
+     ],
+     "Fox Motors": [
+      [
+       "Austin Krochalk",
+       10,
+       7,
+       13
+      ],
+      [
+       "Levi Schmittling",
+       8,
+       6,
+       13
+      ],
+      [
+       "Michael Lowery",
+       4,
+       4,
+       8
+      ]
+     ],
+     "Milwaukee Jr Admirals": [
+      [
+       "James Pilachowski",
+       7,
+       5,
+       9
+      ],
+      [
+       "Oliver Quinn",
+       6,
+       5,
+       10
+      ],
+      [
+       "Bryce Rademann",
+       7,
+       4,
+       10
+      ]
+     ],
+     "Pittsburgh Predators": [
+      [
+       "J.R. Ladisic",
+       24,
+       20,
+       31
+      ],
+      [
+       "Michael Kosanovich",
+       15,
+       28,
+       31
+      ],
+      [
+       "Hudson Behrens",
+       17,
+       21,
+       31
+      ]
+     ],
+     "Madison Capitols": [
+      [
+       "Maverick Haubenschild",
+       13,
+       17,
+       27
+      ],
+      [
+       "Jase Bottcher",
+       18,
+       5,
+       27
+      ],
+      [
+       "Bill Nicholson",
+       1,
+       13,
+       23
+      ]
+     ],
+     "Phoenix Jr Coyotes": [
+      [
+       "Isaac Slepak",
+       13,
+       9,
+       24
+      ],
+      [
+       "Maximo Mancuso",
+       6,
+       11,
+       24
+      ],
+      [
+       "Daxton Demas",
+       9,
+       7,
+       23
+      ]
+     ],
+     "Victory Honda": [
+      [
+       "Treyson Pauley",
+       22,
+       24,
+       31
+      ],
+      [
+       "Ricky Brogan",
+       15,
+       28,
+       31
+      ],
+      [
+       "Jack Collins",
+       15,
+       25,
+       31
+      ]
+     ],
+     "Dallas Stars Elite": [
+      [
+       "Grant Hickey",
+       12,
+       17,
+       25
+      ],
+      [
+       "Beckett Lampman",
+       14,
+       15,
+       25
+      ],
+      [
+       "Jack Sneed",
+       15,
+       13,
+       25
+      ]
+     ],
+     "Florida Alliance": [
+      [
+       "Tyson Steckel",
+       15,
+       23,
+       17
+      ],
+      [
+       "Colton Steckel",
+       19,
+       15,
+       17
+      ],
+      [
+       "Benjamin Bianco",
+       14,
+       18,
+       17
+      ]
+     ],
+     "St Louis Blues": [
+      [
+       "Jacob Prest",
+       41,
+       24,
+       36
+      ],
+      [
+       "Jack Ormson",
+       15,
+       26,
+       35
+      ],
+      [
+       "Augustus Lake",
+       14,
+       24,
+       36
+      ]
+     ],
+     "North Jersey Avalanche": [
+      [
+       "Liam Heron",
+       6,
+       9,
+       7
+      ],
+      [
+       "Damien Rubinstein",
+       4,
+       9,
+       7
+      ],
+      [
+       "Jake Holmborg",
+       4,
+       5,
+       7
+      ]
+     ],
+     "Buffalo Jr Sabres": [
+      [
+       "Reece Janosz",
+       72,
+       44,
+       39
+      ],
+      [
+       "Robert MacKellar",
+       36,
+       23,
+       39
+      ],
+      [
+       "Cole Smith",
+       7,
+       40,
+       38
+      ]
+     ],
+     "Chicago Fury": [
+      [
+       "MJ Rubino",
+       24,
+       25,
+       32
+      ],
+      [
+       "Dominic Sopha",
+       19,
+       28,
+       32
+      ],
+      [
+       "Benson Procter",
+       21,
+       23,
+       32
+      ]
+     ],
+     "Anaheim Jr Ducks": [
+      [
+       "Hunter Smith",
+       16,
+       34,
+       23
+      ],
+      [
+       "Malcolm Glover",
+       17,
+       17,
+       16
+      ],
+      [
+       "Michael Aslanyan",
+       12,
+       30,
+       23
+      ]
+     ]
+    },
+    "circle": [
+     [
+      "Chicago Fury",
+      "Buffalo Jr Sabres"
+     ],
+     [
+      "Florida Alliance",
+      "St Louis Blues"
+     ],
+     [
+      "Florida Alliance",
+      "Victory Honda"
+     ],
+     [
+      "Chicago Fury",
+      "North Jersey Avalanche"
+     ],
+     [
+      "Buffalo Jr Sabres",
+      "North Jersey Avalanche"
+     ]
+    ],
+    "watch": {
+     "DeBrincat A": [
+      [
+       "Desmond Garrett",
+       "Indiana Elite",
+       10,
+       10,
+       10
+      ],
+      [
+       "Barrett Ravensberg",
+       "Indiana Elite",
+       8,
+       11,
+       10
+      ],
+      [
+       "Jase Haddix",
+       "Belle Tire",
+       10,
+       5,
+       8
+      ]
+     ],
+     "DeBrincat B": [
+      [
+       "J.R. Ladisic",
+       "Pittsburgh Predators",
+       24,
+       20,
+       31
+      ],
+      [
+       "Michael Kosanovich",
+       "Pittsburgh Predators",
+       15,
+       28,
+       31
+      ],
+      [
+       "James Pilachowski",
+       "Milwaukee Jr Admirals",
+       7,
+       5,
+       9
+      ]
+     ],
+     "Jones A": [],
+     "Jones B": [
+      [
+       "Maverick Haubenschild",
+       "Madison Capitols",
+       13,
+       17,
+       27
+      ],
+      [
+       "Isaac Slepak",
+       "Phoenix Jr Coyotes",
+       13,
+       9,
+       24
+      ],
+      [
+       "Jase Bottcher",
+       "Madison Capitols",
+       18,
+       5,
+       27
+      ]
+     ],
+     "Tkachuk A": [
+      [
+       "Tyson Steckel",
+       "Florida Alliance",
+       15,
+       23,
+       17
+      ],
+      [
+       "Colton Steckel",
+       "Florida Alliance",
+       19,
+       15,
+       17
+      ],
+      [
+       "Jacob Prest",
+       "St Louis Blues",
+       41,
+       24,
+       36
+      ]
+     ],
+     "Tkachuk B": [
+      [
+       "Reece Janosz",
+       "Buffalo Jr Sabres",
+       72,
+       44,
+       39
+      ],
+      [
+       "Hunter Smith",
+       "Anaheim Jr Ducks",
+       16,
+       34,
+       23
+      ],
+      [
+       "Malcolm Glover",
+       "Anaheim Jr Ducks",
+       17,
+       17,
+       16
+      ]
+     ]
+    },
+    "fmt": {
+     "name": "Tier 1 Elite Youth Championships",
+     "place": "Detroit, Michigan",
+     "dates": "Sat–Mon, Dec 5–7",
+     "url": "https://t1ehl.com/",
+     "gword": "Group",
+     "gp": 3,
+     "wc": 99,
+     "nosim": 1,
+     "pts3": 1,
+     "next": "flight semifinals",
+     "chips": [
+      "24 teams",
+      "3 flights",
+      "6 groups of 4",
+      "Top 2 in each group advance"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Three flights of eight teams: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four."
+      ],
+      [
+       "Group games",
+       "3 each: every team in your group, Sat and Sun"
+      ],
+      [
+       "Points",
+       "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
+      ],
+      [
+       "Who advances",
+       "The top two in each group go to their flight's semifinals Sun evening: A1 v B2 and A2 v B1"
+      ],
+      [
+       "Everyone else",
+       "A3 v B4 and A4 v B3 start the consolation side"
+      ],
+      [
+       "Monday",
+       "Each flight plays a championship game, a 3rd place game and two consolation games"
+      ]
+     ],
+     "playoffs": [
+      [
+       "Sun",
+       "5:00 PM",
+       "DeBrincat semifinal",
+       "DeBrincat A1 v DeBrincat B2",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "5:00 PM",
+       "DeBrincat consolation semifinal",
+       "DeBrincat A3 v DeBrincat B4",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "5:15 PM",
+       "DeBrincat semifinal",
+       "DeBrincat B1 v DeBrincat A2",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "5:15 PM",
+       "DeBrincat consolation semifinal",
+       "DeBrincat B3 v DeBrincat A4",
+       "DISC - Adray"
+      ],
+      [
+       "Sun",
+       "6:30 PM",
+       "Tkachuk semifinal",
+       "Tkachuk A1 v Tkachuk B2",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "6:30 PM",
+       "Tkachuk consolation semifinal",
+       "Tkachuk A3 v Tkachuk B4",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "6:45 PM",
+       "Tkachuk semifinal",
+       "Tkachuk B1 v Tkachuk A2",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "6:45 PM",
+       "Tkachuk consolation semifinal",
+       "Tkachuk B3 v Tkachuk A4",
+       "DISC - Adray"
+      ],
+      [
+       "Sun",
+       "8:00 PM",
+       "Jones semifinal",
+       "Jones A1 v Jones B2",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "8:00 PM",
+       "Jones consolation semifinal",
+       "Jones A3 v Jones B4",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "8:15 PM",
+       "Jones semifinal",
+       "Jones B1 v Jones A2",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "8:15 PM",
+       "Jones consolation semifinal",
+       "Jones B3 v Jones A4",
+       "DISC - Adray"
+      ],
+      [
+       "Mon",
+       "8:00 AM",
+       "DeBrincat consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Mon",
+       "8:00 AM",
+       "DeBrincat 3rd place",
+       "the two semifinal losers",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Mon",
+       "8:15 AM",
+       "DeBrincat consolation",
+       "",
+       "DISC - Adray"
+      ],
+      [
+       "Mon",
+       "8:15 AM",
+       "DeBrincat championship",
+       "the two semifinal winners",
+       "Belle Tire"
+      ],
+      [
+       "Mon",
+       "9:30 AM",
+       "Tkachuk consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Mon",
+       "9:30 AM",
+       "Tkachuk 3rd place",
+       "the two semifinal losers",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Mon",
+       "9:45 AM",
+       "Tkachuk consolation",
+       "",
+       "DISC - Adray"
+      ],
+      [
+       "Mon",
+       "9:45 AM",
+       "Tkachuk championship",
+       "the two semifinal winners",
+       "Belle Tire"
+      ],
+      [
+       "Mon",
+       "11:00 AM",
+       "Jones consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Mon",
+       "11:00 AM",
+       "Jones 3rd place",
+       "the two semifinal losers",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Mon",
+       "11:15 AM",
+       "Jones consolation",
+       "",
+       "DISC - Adray"
+      ],
+      [
+       "Mon",
+       "11:15 AM",
+       "Jones championship",
+       "the two semifinal winners",
+       "Belle Tire"
+      ]
+     ],
+     "slug": "tier-1-elite-youth-championships-detroit"
+    }
+   },
+   {
+    "pools": {
+     "Group 1": [
+      "Kuper Academy M13 D1",
+      "Central Ontario Wolves",
+      "Oakville Rangers",
+      "Waterloo Wolves",
+      "Buffalo Regals (Rainey)"
+     ],
+     "Group 2": [
+      "Upper Canada Cyclones",
+      "Brantford 99ers",
+      "Markham Majors",
+      "Credit River Capitals",
+      "Cambridge Hawks"
+     ],
+     "Group 3": [
+      "Toronto Nationals",
+      "London Jr Knights",
+      "Ajax Pickering Raiders",
+      "Halton Hurricanes",
+      "North Bay Trappers"
+     ],
+     "Group 4": [
+      "York Simcoe Express",
+      "Hamilton Steel",
+      "Oakland Jr Grizzlies",
+      "Kitchener Jr Rangers",
+      "Chatham-Kent Cyclones"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Chatham-Kent Cyclones",
+      "b": "York Simcoe Express"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Bill Friday Arena, Hamilton, ON",
+      "a": "London Jr Knights",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Kuper Academy M13 D1"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 435,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Oakland Jr Grizzlies",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 495,
+      "rink": "Bill Friday Arena, Hamilton, ON",
+      "a": "Ajax Pickering Raiders",
+      "b": "Toronto Nationals"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 495,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Oakville Rangers",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:30 AM",
+      "sort": 570,
+      "rink": "Bill Friday Arena, Hamilton, ON",
+      "a": "Credit River Capitals",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 645,
+      "rink": "Bill Friday Arena, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Markham Majors"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:30 PM",
+      "sort": 750,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Kuper Academy M13 D1",
+      "b": "Buffalo Regals (Rainey)"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:45 PM",
+      "sort": 765,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Halton Hurricanes",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Kitchener Jr Rangers",
+      "b": "Chatham-Kent Cyclones"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:15 PM",
+      "sort": 795,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "York Simcoe Express",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 840,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Toronto Nationals",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Central Ontario Wolves",
+      "b": "Waterloo Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Brantford 99ers",
+      "b": "Upper Canada Cyclones"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Markham Majors",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:15 PM",
+      "sort": 1095,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "North Bay Trappers",
+      "b": "Ajax Pickering Raiders"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 PM",
+      "sort": 1155,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Buffalo Regals (Rainey)",
+      "b": "Oakville Rangers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:30 PM",
+      "sort": 1170,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Upper Canada Cyclones",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:45 PM",
+      "sort": 1185,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Oakland Jr Grizzlies"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Central Ontario Wolves",
+      "b": "Kuper Academy M13 D1"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Brantford 99ers",
+      "b": "Markham Majors"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 10450,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Kitchener Jr Rangers",
+      "b": "York Simcoe Express"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:45 AM",
+      "sort": 10465,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Chatham-Kent Cyclones",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Oakville Rangers",
+      "b": "Waterloo Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:30 AM",
+      "sort": 10510,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Credit River Capitals",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:45 AM",
+      "sort": 10585,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Toronto Nationals",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:00 AM",
+      "sort": 10660,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Ajax Pickering Raiders",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:30 PM",
+      "sort": 10750,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Buffalo Regals (Rainey)",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:45 PM",
+      "sort": 10765,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Markham Majors",
+      "b": "Upper Canada Cyclones"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Kuper Academy M13 D1",
+      "b": "Oakville Rangers"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "2:00 PM",
+      "sort": 10840,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "York Simcoe Express",
+      "b": "Oakland Jr Grizzlies"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Halton Hurricanes",
+      "b": "Ajax Pickering Raiders"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 10990,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Cambridge Hawks",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 11080,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Buffalo Regals (Rainey)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:15 PM",
+      "sort": 11095,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "Upper Canada Cyclones",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 PM",
+      "sort": 11170,
+      "rink": "Morgan Firestone-2, Ancaster, ON",
+      "a": "London Jr Knights",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:45 PM",
+      "sort": 11185,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Oakland Jr Grizzlies",
+      "b": "Chatham-Kent Cyclones"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "20 teams",
+      "39 games listed",
+      "4 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "hamilton-steel-classic-hamilton"
+    }
+   }
+  ],
+  "2013": [
+   {
+    "pools": {
+     "Connor A": [
+      "Buffalo Jr Sabres",
+      "LA Jr Kings",
+      "Pittsburgh Predators",
+      "Carolina Junior Canes",
+      "Victory Honda",
+      "San Jose Jr Sharks"
+     ],
+     "Connor B": [
+      "Phoenix Jr Coyotes",
+      "Fox Motors",
+      "Cleveland Barons (Eldred)",
+      "Chicago Fury",
+      "Southeast Blades",
+      "Vegas Jr Golden Knights"
+     ],
+     "Larkin A": [
+      "Anaheim Jr Ducks",
+      "St. Louis Blues",
+      "Milwaukee Jr Admirals",
+      "Colorado Thunderbirds"
+     ],
+     "Larkin B": [
+      "Cleveland Barons",
+      "Philadelphia Jr Flyers",
+      "Ohio Jr Bluejackets",
+      "Dallas Stars"
+     ],
+     "Slavin": [
+      "Indiana Elite",
+      "Nashville Jr. Predators",
+      "Colorado Rampage",
+      "Westchester Express (Elite)",
+      "North Jersey Avalanche",
+      "Washington Little Capitals",
+      "Team Dallas",
+      "Sioux Falls Power",
+      "Florida Alliance",
+      "Belle Tire"
+     ]
+    },
+    "games": [
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 510,
+      "rink": "DISC - Kilpatrick",
+      "a": "Nashville Jr. Predators",
+      "b": "Indiana Elite"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 510,
+      "rink": "Tittle Brothers Construction",
+      "a": "Philadelphia Jr Flyers",
+      "b": "Cleveland Barons"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:45 AM",
+      "sort": 525,
+      "rink": "Belle Tire",
+      "a": "Dallas Stars",
+      "b": "Ohio Jr Bluejackets"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:45 AM",
+      "sort": 525,
+      "rink": "DISC - Adray",
+      "a": "Westchester Express (Elite)",
+      "b": "Colorado Rampage"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:00 AM",
+      "sort": 600,
+      "rink": "Tittle Brothers Construction",
+      "a": "St. Louis Blues",
+      "b": "Anaheim Jr Ducks"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:00 AM",
+      "sort": 600,
+      "rink": "DISC - Kilpatrick",
+      "a": "Washington Little Capitals",
+      "b": "North Jersey Avalanche"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:15 AM",
+      "sort": 615,
+      "rink": "Belle Tire",
+      "a": "Colorado Thunderbirds",
+      "b": "Milwaukee Jr Admirals"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:15 AM",
+      "sort": 615,
+      "rink": "DISC - Adray",
+      "a": "Sioux Falls Power",
+      "b": "Team Dallas"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:30 AM",
+      "sort": 690,
+      "rink": "DISC - Kilpatrick",
+      "a": "Carolina Junior Canes",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:30 AM",
+      "sort": 690,
+      "rink": "Tittle Brothers Construction",
+      "a": "LA Jr Kings",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:45 AM",
+      "sort": 705,
+      "rink": "DISC - Adray",
+      "a": "Belle Tire",
+      "b": "Florida Alliance"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:45 AM",
+      "sort": 705,
+      "rink": "Belle Tire",
+      "a": "San Jose Jr Sharks",
+      "b": "Victory Honda"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "DISC - Kilpatrick",
+      "a": "Chicago Fury",
+      "b": "Cleveland Barons (Eldred)"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "Tittle Brothers Construction",
+      "a": "Fox Motors",
+      "b": "Phoenix Jr Coyotes"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:15 PM",
+      "sort": 795,
+      "rink": "Belle Tire",
+      "a": "Vegas Jr Golden Knights",
+      "b": "Southeast Blades"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:30 PM",
+      "sort": 870,
+      "rink": "Tittle Brothers Construction",
+      "a": "Cleveland Barons",
+      "b": "Ohio Jr Bluejackets"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:45 PM",
+      "sort": 885,
+      "rink": "Belle Tire",
+      "a": "Dallas Stars",
+      "b": "Philadelphia Jr Flyers"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:45 PM",
+      "sort": 885,
+      "rink": "DISC - Adray",
+      "a": "Westchester Express (Elite)",
+      "b": "Nashville Jr. Predators"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:00 PM",
+      "sort": 960,
+      "rink": "Tittle Brothers Construction",
+      "a": "Anaheim Jr Ducks",
+      "b": "Milwaukee Jr Admirals"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:00 PM",
+      "sort": 960,
+      "rink": "DISC - Kilpatrick",
+      "a": "Indiana Elite",
+      "b": "Colorado Rampage"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Belle Tire",
+      "a": "Colorado Thunderbirds",
+      "b": "St. Louis Blues"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "DISC - Adray",
+      "a": "North Jersey Avalanche",
+      "b": "Sioux Falls Power"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:30 PM",
+      "sort": 1050,
+      "rink": "DISC - Kilpatrick",
+      "a": "Florida Alliance",
+      "b": "Washington Little Capitals"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:30 PM",
+      "sort": 1050,
+      "rink": "Tittle Brothers Construction",
+      "a": "San Jose Jr Sharks",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:45 PM",
+      "sort": 1065,
+      "rink": "Belle Tire",
+      "a": "LA Jr Kings",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Slavin",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "5:45 PM",
+      "sort": 1065,
+      "rink": "DISC - Adray",
+      "a": "Team Dallas",
+      "b": "Belle Tire"
+     },
+     {
+      "p": "Connor A",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 PM",
+      "sort": 1140,
+      "rink": "Tittle Brothers Construction",
+      "a": "Carolina Junior Canes",
+      "b": "Victory Honda"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 PM",
+      "sort": 1140,
+      "rink": "DISC - Kilpatrick",
+      "a": "Phoenix Jr Coyotes",
+      "b": "Chicago Fury"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 PM",
+      "sort": 1155,
+      "rink": "Belle Tire",
+      "a": "Fox Motors",
+      "b": "Vegas Jr Golden Knights"
+     },
+     {
+      "p": "Connor B",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 PM",
+      "sort": 1155,
+      "rink": "DISC - Adray",
+      "a": "Southeast Blades",
+      "b": "Cleveland Barons (Eldred)"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 AM",
+      "sort": 10360,
+      "rink": "Garden City",
+      "a": "Westchester Express (Elite)",
+      "b": "North Jersey Avalanche"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:15 AM",
+      "sort": 10375,
+      "rink": "Victory Ice",
+      "a": "Washington Little Capitals",
+      "b": "Colorado Rampage"
+     },
+     {
+      "p": "Connor A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 10450,
+      "rink": "DISC - Kilpatrick",
+      "a": "Buffalo Jr Sabres",
+      "b": "Carolina Junior Canes"
+     },
+     {
+      "p": "Connor B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 10450,
+      "rink": "DISC - Adray",
+      "a": "Fox Motors",
+      "b": "Cleveland Barons (Eldred)"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 10450,
+      "rink": "Garden City",
+      "a": "Sioux Falls Power",
+      "b": "Florida Alliance"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:45 AM",
+      "sort": 10465,
+      "rink": "Victory Ice",
+      "a": "Nashville Jr. Predators",
+      "b": "Belle Tire"
+     },
+     {
+      "p": "Connor A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "DISC - Kilpatrick",
+      "a": "LA Jr Kings",
+      "b": "Victory Honda"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "Garden City",
+      "a": "Ohio Jr Bluejackets",
+      "b": "Philadelphia Jr Flyers"
+     },
+     {
+      "p": "Connor A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "DISC - Adray",
+      "a": "San Jose Jr Sharks",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Victory Ice",
+      "a": "Indiana Elite",
+      "b": "Team Dallas"
+     },
+     {
+      "p": "Connor B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "DISC - Adray",
+      "a": "Chicago Fury",
+      "b": "Vegas Jr Golden Knights"
+     },
+     {
+      "p": "Connor B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:30 AM",
+      "sort": 10630,
+      "rink": "DISC - Kilpatrick",
+      "a": "Phoenix Jr Coyotes",
+      "b": "Southeast Blades"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Victory Ice",
+      "a": "Milwaukee Jr Admirals",
+      "b": "St. Louis Blues"
+     },
+     {
+      "p": "Larkin A",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 10720,
+      "rink": "DISC - Adray",
+      "a": "Anaheim Jr Ducks",
+      "b": "Colorado Thunderbirds"
+     },
+     {
+      "p": "Larkin B",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:00 PM",
+      "sort": 10720,
+      "rink": "DISC - Kilpatrick",
+      "a": "Cleveland Barons",
+      "b": "Dallas Stars"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "DISC - Adray",
+      "a": "North Jersey Avalanche",
+      "b": "Nashville Jr. Predators"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 10990,
+      "rink": "DISC - Kilpatrick",
+      "a": "Belle Tire",
+      "b": "Westchester Express (Elite)"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 10990,
+      "rink": "DISC - Adray",
+      "a": "Florida Alliance",
+      "b": "Indiana Elite"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:00 PM",
+      "sort": 11020,
+      "rink": "Garden City",
+      "a": "Colorado Rampage",
+      "b": "Sioux Falls Power"
+     },
+     {
+      "p": "Slavin",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:00 PM",
+      "sort": 11020,
+      "rink": "Victory Ice",
+      "a": "Washington Little Capitals",
+      "b": "Team Dallas"
+     }
+    ],
+    "ptw": {
+     "Buffalo Jr Sabres": [
+      [
+       "Cal Brogan",
+       11,
+       6,
+       14
+      ],
+      [
+       "Jonathan Corto",
+       4,
+       6,
+       14
+      ],
+      [
+       "Rowan Wallington",
+       6,
+       4,
+       14
+      ]
+     ],
+     "LA Jr Kings": [
+      [
+       "Gunnar Stolfi",
+       21,
+       18,
+       37
+      ],
+      [
+       "Gunnar Skogstad",
+       18,
+       18,
+       36
+      ],
+      [
+       "Nolan Thompson",
+       17,
+       16,
+       35
+      ]
+     ],
+     "Pittsburgh Predators": [
+      [
+       "Bradley Mazza",
+       22,
+       24,
+       32
+      ],
+      [
+       "Logan Chmiel",
+       23,
+       19,
+       32
+      ],
+      [
+       "Camden Sanders",
+       13,
+       22,
+       32
+      ]
+     ],
+     "Victory Honda": [
+      [
+       "Donny Cronan",
+       3,
+       3,
+       12
+      ],
+      [
+       "Jagger Yancer",
+       2,
+       3,
+       11
+      ],
+      [
+       "Tyler Korndorfer",
+       3,
+       2,
+       12
+      ]
+     ],
+     "San Jose Jr Sharks": [
+      [
+       "River Thornton",
+       25,
+       33,
+       30
+      ],
+      [
+       "Lucas Laroche",
+       29,
+       18,
+       30
+      ],
+      [
+       "Jackson Bunker",
+       21,
+       18,
+       30
+      ]
+     ],
+     "Phoenix Jr Coyotes": [
+      [
+       "Hunter Haake",
+       16,
+       15,
+       20
+      ],
+      [
+       "Brooks Cameron",
+       12,
+       9,
+       21
+      ],
+      [
+       "Price Harrington",
+       12,
+       9,
+       21
+      ]
+     ],
+     "Fox Motors": [
+      [
+       "Louis Martin",
+       5,
+       8,
+       8
+      ],
+      [
+       "Everett Vance",
+       6,
+       1,
+       9
+      ],
+      [
+       "Graydon Tomlinson",
+       2,
+       4,
+       11
+      ]
+     ],
+     "Chicago Fury": [
+      [
+       "Jackson Donkin",
+       19,
+       7,
+       35
+      ],
+      [
+       "Lucas Acker",
+       21,
+       7,
+       38
+      ],
+      [
+       "Brayden Weaver",
+       9,
+       11,
+       38
+      ]
+     ],
+     "Southeast Blades": [
+      [
+       "Tristan Spencer",
+       3,
+       2,
+       5
+      ],
+      [
+       "Ronan Dickmann",
+       3,
+       4,
+       10
+      ],
+      [
+       "Breckan Connelly",
+       5,
+       2,
+       10
+      ]
+     ],
+     "Vegas Jr Golden Knights": [
+      [
+       "Dodge Huggins",
+       28,
+       12,
+       31
+      ],
+      [
+       "Thomas Sticha",
+       9,
+       25,
+       31
+      ],
+      [
+       "Kai Palluck",
+       18,
+       15,
+       32
+      ]
+     ],
+     "Anaheim Jr Ducks": [
+      [
+       "Zachary Rappleyea",
+       16,
+       35,
+       26
+      ],
+      [
+       "Jonathan Ma",
+       21,
+       28,
+       26
+      ],
+      [
+       "Kyan Tosczak",
+       16,
+       21,
+       26
+      ]
+     ],
+     "St. Louis Blues": [
+      [
+       "Beckam Rohr",
+       32,
+       35,
+       27
+      ],
+      [
+       "Cowan Collins",
+       22,
+       17,
+       26
+      ],
+      [
+       "Michael Rottler",
+       9,
+       24,
+       27
+      ]
+     ],
+     "Milwaukee Jr Admirals": [
+      [
+       "Tristan Hingtgen",
+       19,
+       25,
+       33
+      ],
+      [
+       "Mason Torbeck",
+       22,
+       18,
+       33
+      ],
+      [
+       "Patrick Lee",
+       9,
+       17,
+       33
+      ]
+     ],
+     "Colorado Thunderbirds": [
+      [
+       "Micah Brown",
+       11,
+       7,
+       16
+      ],
+      [
+       "Jackson Tejchma",
+       7,
+       5,
+       17
+      ],
+      [
+       "Liam Walters",
+       5,
+       6,
+       17
+      ]
+     ],
+     "Cleveland Barons": [
+      [
+       "Tate Dunn",
+       12,
+       8,
+       27
+      ],
+      [
+       "Chase Reinhard",
+       12,
+       7,
+       26
+      ],
+      [
+       "Thomas Goebel",
+       13,
+       6,
+       27
+      ]
+     ],
+     "Philadelphia Jr Flyers": [
+      [
+       "Anthony Noti",
+       12,
+       5,
+       14
+      ],
+      [
+       "Austin Davis",
+       6,
+       9,
+       14
+      ],
+      [
+       "Sean Loftus",
+       4,
+       9,
+       14
+      ]
+     ],
+     "Ohio Jr Bluejackets": [
+      [
+       "Cooper Hackett",
+       7,
+       5,
+       11
+      ],
+      [
+       "Hudson Lindstrom",
+       8,
+       3,
+       11
+      ],
+      [
+       "Vincent Machi",
+       5,
+       6,
+       11
+      ]
+     ],
+     "Dallas Stars": [
+      [
+       "Daniel Murphy",
+       24,
+       19,
+       25
+      ],
+      [
+       "Ryan Williams",
+       17,
+       21,
+       26
+      ],
+      [
+       "Carson Paule",
+       14,
+       16,
+       26
+      ]
+     ],
+     "Indiana Elite": [
+      [
+       "Nicholas Pedersen",
+       8,
+       0,
+       6
+      ],
+      [
+       "Niklas Hansen",
+       0,
+       5,
+       6
+      ],
+      [
+       "Jack Roach",
+       1,
+       3,
+       6
+      ]
+     ],
+     "North Jersey Avalanche": [
+      [
+       "Tate Berkowitz",
+       9,
+       9,
+       23
+      ],
+      [
+       "Ryan Addeo",
+       5,
+       11,
+       24
+      ],
+      [
+       "Peyton Ahrens",
+       6,
+       8,
+       24
+      ]
+     ],
+     "Team Dallas": [
+      [
+       "Logan Anstiss",
+       18,
+       13,
+       37
+      ],
+      [
+       "Kayden Brown",
+       17,
+       13,
+       37
+      ],
+      [
+       "Ryker Feragen",
+       12,
+       16,
+       36
+      ]
+     ],
+     "Florida Alliance": [
+      [
+       "Sava Baryshev",
+       3,
+       1,
+       5
+      ],
+      [
+       "Dominic Tracy",
+       1,
+       3,
+       5
+      ],
+      [
+       "Bauer Rahn",
+       2,
+       1,
+       5
+      ]
+     ]
+    },
+    "circle": [
+     [
+      "Cleveland Barons",
+      "Dallas Stars"
+     ],
+     [
+      "Anaheim Jr Ducks",
+      "Colorado Thunderbirds"
+     ],
+     [
+      "Anaheim Jr Ducks",
+      "Milwaukee Jr Admirals"
+     ],
+     [
+      "St. Louis Blues",
+      "Anaheim Jr Ducks"
+     ],
+     [
+      "Cleveland Barons",
+      "Ohio Jr Bluejackets"
+     ]
+    ],
+    "watch": {
+     "Connor A": [
+      [
+       "River Thornton",
+       "San Jose Jr Sharks",
+       25,
+       33,
+       30
+      ],
+      [
+       "Lucas Laroche",
+       "San Jose Jr Sharks",
+       29,
+       18,
+       30
+      ],
+      [
+       "Bradley Mazza",
+       "Pittsburgh Predators",
+       22,
+       24,
+       32
+      ]
+     ],
+     "Connor B": [
+      [
+       "Louis Martin",
+       "Fox Motors",
+       5,
+       8,
+       8
+      ],
+      [
+       "Hunter Haake",
+       "Phoenix Jr Coyotes",
+       16,
+       15,
+       20
+      ],
+      [
+       "Dodge Huggins",
+       "Vegas Jr Golden Knights",
+       28,
+       12,
+       31
+      ]
+     ],
+     "Larkin A": [
+      [
+       "Beckam Rohr",
+       "St. Louis Blues",
+       32,
+       35,
+       27
+      ],
+      [
+       "Zachary Rappleyea",
+       "Anaheim Jr Ducks",
+       16,
+       35,
+       26
+      ],
+      [
+       "Jonathan Ma",
+       "Anaheim Jr Ducks",
+       21,
+       28,
+       26
+      ]
+     ],
+     "Larkin B": [
+      [
+       "Daniel Murphy",
+       "Dallas Stars",
+       24,
+       19,
+       25
+      ],
+      [
+       "Ryan Williams",
+       "Dallas Stars",
+       17,
+       21,
+       26
+      ],
+      [
+       "Anthony Noti",
+       "Philadelphia Jr Flyers",
+       12,
+       5,
+       14
+      ]
+     ],
+     "Slavin": [
+      [
+       "Logan Anstiss",
+       "Team Dallas",
+       18,
+       13,
+       37
+      ],
+      [
+       "Kayden Brown",
+       "Team Dallas",
+       17,
+       13,
+       37
+      ],
+      [
+       "Tate Berkowitz",
+       "North Jersey Avalanche",
+       9,
+       9,
+       23
+      ]
+     ]
+    },
+    "fmt": {
+     "name": "Tier 1 Elite Youth Championships",
+     "place": "Detroit, Michigan",
+     "dates": "Fri–Sun, Dec 4–6",
+     "url": "https://t1ehl.com/",
+     "gword": "Group",
+     "wc": 99,
+     "nosim": 1,
+     "pts3": 1,
+     "chips": [
+      "3 flights",
+      "5 groups",
+      "Group games Fri and Sat"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten)."
+      ],
+      [
+       "Group games",
+       "Fri and Sat"
+      ],
+      [
+       "Points",
+       "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
+      ],
+      [
+       "Connor and Larkin",
+       "Sat night: first in one group plays second in the other. Those are the semifinals. The rest play placement games."
+      ],
+      [
+       "Sunday",
+       "Each flight plays a championship game, a 3rd place game and consolation games"
+      ]
+     ],
+     "playoffs": [
+      [
+       "Sat",
+       "7:00 PM",
+       "Connor semifinal",
+       "Connor A, seed 1 v Connor B, seed 2",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sat",
+       "7:00 PM",
+       "Connor semifinal",
+       "Connor B, seed 1 v Connor A, seed 2",
+       "DISC - Adray"
+      ],
+      [
+       "Sat",
+       "7:30 PM",
+       "Connor placement game",
+       "Connor A, seed 3 v Connor B, seed 4",
+       "Victory Ice"
+      ],
+      [
+       "Sat",
+       "8:30 PM",
+       "Larkin semifinal",
+       "Larkin A1 v Larkin B2",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sat",
+       "8:30 PM",
+       "Larkin placement game",
+       "Larkin A3 v Larkin B4",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sat",
+       "8:30 PM",
+       "Larkin semifinal",
+       "Larkin B1 v Larkin A2",
+       "Belle Tire"
+      ],
+      [
+       "Sat",
+       "8:30 PM",
+       "Larkin placement game",
+       "Larkin B3 v Larkin A4",
+       "DISC - Adray"
+      ],
+      [
+       "Sat",
+       "9:00 PM",
+       "Connor placement game",
+       "Connor B, seed 3 v Connor A, seed 4",
+       "Victory Ice"
+      ],
+      [
+       "Sat",
+       "9:00 PM",
+       "Connor placement game",
+       "Connor B, seed 5 v Connor A, seed 5",
+       "Garden City"
+      ],
+      [
+       "Sun",
+       "7:00 AM",
+       "Slavin championship",
+       "",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "7:00 AM",
+       "Slavin consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "7:15 AM",
+       "Connor placement game",
+       "Connor B, seed 6 v Connor A, seed 6",
+       "DISC - Adray"
+      ],
+      [
+       "Sun",
+       "7:15 AM",
+       "Slavin 3rd place",
+       "",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "7:45 AM",
+       "Slavin consolation",
+       "",
+       "Garden City"
+      ],
+      [
+       "Sun",
+       "8:30 AM",
+       "Connor championship",
+       "",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "8:30 AM",
+       "Connor consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "8:45 AM",
+       "Connor consolation",
+       "",
+       "DISC - Adray"
+      ],
+      [
+       "Sun",
+       "8:45 AM",
+       "Connor placement",
+       "",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "9:15 AM",
+       "Slavin consolation",
+       "",
+       "Garden City"
+      ],
+      [
+       "Sun",
+       "10:00 AM",
+       "Larkin championship",
+       "",
+       "Belle Tire"
+      ],
+      [
+       "Sun",
+       "10:00 AM",
+       "Larkin consolation",
+       "",
+       "DISC - Kilpatrick"
+      ],
+      [
+       "Sun",
+       "10:15 AM",
+       "Larkin 3rd place",
+       "",
+       "Tittle Brothers Construction"
+      ],
+      [
+       "Sun",
+       "10:15 AM",
+       "Larkin consolation",
+       "",
+       "DISC - Adray"
+      ],
+      [
+       "Sun",
+       "10:45 AM",
+       "Connor consolation",
+       "",
+       "Garden City"
+      ]
+     ],
+     "slug": "tier-1-elite-youth-championships-detroit"
+    }
+   },
+   {
+    "pools": {
+     "Group 1": [
+      "Halton Hurricanes",
+      "Hamilton Steel",
+      "North Bay Trappers",
+      "North Central Predators",
+      "Buffalo Regals (Elliott)",
+      "Cambridge Hawks"
+     ],
+     "Group 2": [
+      "Oakville Rangers",
+      "Kingston Jr Gaels",
+      "Guelph Gryphons",
+      "Brantford 99ers",
+      "North York Rangers",
+      "Southern Tier Admirals",
+      "Kuper Academy (Releve) (M15 D1)"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 495,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Buffalo Regals (Elliott)",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 510,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Halton Hurricanes",
+      "b": "North Central Predators"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:45 AM",
+      "sort": 525,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Guelph Gryphons",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:30 AM",
+      "sort": 570,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Southern Tier Admirals",
+      "b": "Kingston Jr Gaels"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:45 AM",
+      "sort": 585,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Kuper Academy (Releve) (M15 D1)",
+      "b": "Oakville Rangers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:15 PM",
+      "sort": 855,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "North Central Predators",
+      "b": "Buffalo Regals (Elliott)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:30 PM",
+      "sort": 870,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "North Bay Trappers",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "North York Rangers",
+      "b": "Guelph Gryphons"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:30 PM",
+      "sort": 930,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Kingston Jr Gaels",
+      "b": "Kuper Academy (Releve) (M15 D1)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:45 PM",
+      "sort": 945,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Brantford 99ers",
+      "b": "Southern Tier Admirals"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:00 PM",
+      "sort": 1200,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Oakville Rangers",
+      "b": "North York Rangers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Southern Tier Admirals",
+      "b": "Kuper Academy (Releve) (M15 D1)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:45 AM",
+      "sort": 10525,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Brantford 99ers",
+      "b": "North York Rangers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:00 AM",
+      "sort": 10540,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "North Central Predators"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:30 AM",
+      "sort": 10570,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Oakville Rangers",
+      "b": "Kingston Jr Gaels"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:45 AM",
+      "sort": 10585,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Halton Hurricanes",
+      "b": "Buffalo Regals (Elliott)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "2:15 PM",
+      "sort": 10855,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Guelph Gryphons",
+      "b": "Kingston Jr Gaels"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "2:30 PM",
+      "sort": 10870,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "North York Rangers",
+      "b": "Southern Tier Admirals"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Oakville Rangers",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "North Central Predators",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:30 PM",
+      "sort": 10930,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Halton Hurricanes"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:45 PM",
+      "sort": 10945,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Buffalo Regals (Elliott)",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:00 PM",
+      "sort": 11200,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Kuper Academy (Releve) (M15 D1)",
+      "b": "Guelph Gryphons"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "13 teams",
+      "26 games listed",
+      "2 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "hamilton-steel-classic-hamilton"
+    }
+   },
+   {
+    "pools": {
+     "All teams": [
+      "Syracuse Nationals",
+      "Philadelphia Hockey Club",
+      "Tampa Bay Jr Lightning",
+      "PAL Islanders",
+      "Rochester Saints",
+      "Seacoast Performance Academy",
+      "Wilkes Barre Scranton Knights",
+      "Yale Junior Bulldogs"
+     ]
+    },
+    "games": [
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "PAL Islanders",
+      "b": "Syracuse Nationals"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Station 31 Rink #1",
+      "a": "Philadelphia Hockey Club",
+      "b": "Seacoast Performance Academy"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Rochester Ice Center Stellar Rink",
+      "a": "Rochester Saints",
+      "b": "Yale Junior Bulldogs"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Lake Shore - East Rink",
+      "a": "Wilkes Barre Scranton Knights",
+      "b": "Tampa Bay Jr Lightning"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "Station 31 Rink #1",
+      "a": "PAL Islanders",
+      "b": "Yale Junior Bulldogs"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Philadelphia Hockey Club",
+      "b": "Tampa Bay Jr Lightning"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:00 PM",
+      "sort": 780,
+      "rink": "Lake Shore - East Rink",
+      "a": "Rochester Saints",
+      "b": "Wilkes Barre Scranton Knights"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:15 PM",
+      "sort": 795,
+      "rink": "Tim Hortons Iceplex Rink #4",
+      "a": "Seacoast Performance Academy",
+      "b": "Syracuse Nationals"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:00 PM",
+      "sort": 10780,
+      "rink": "Greater Canandaigua Civic Center Main Rink",
+      "a": "Seacoast Performance Academy",
+      "b": "Wilkes Barre Scranton Knights"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:15 PM",
+      "sort": 10795,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "Syracuse Nationals"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "Yale Junior Bulldogs",
+      "b": "Philadelphia Hockey Club"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:00 PM",
+      "sort": 11020,
+      "rink": "Greater Canandaigua Civic Center Main Rink",
+      "a": "PAL Islanders",
+      "b": "Rochester Saints"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "USHL American Cup",
+     "place": "Rochester, New York",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "8 teams",
+      "12 games listed"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "ushl-american-cup-rochester"
+    }
+   }
+  ],
+  "2012": [
+   {
+    "pools": {
+     "Group 1": [
+      "Hamilton Steel",
+      "Thunder Bay Kings",
+      "The Hill Academy",
+      "Syracuse Nationals",
+      "Waterloo Wolves"
+     ],
+     "Group 2": [
+      "Ottawa Jr 67's",
+      "Sarnia-Lambton Jr Sting",
+      "North Bay Trappers",
+      "Grey Bruce Highlanders",
+      "Buffalo Regals"
+     ],
+     "Group 3": [
+      "Kitchener Jr Rangers",
+      "Credit River Capitals",
+      "West Seneca Wings (14U AA)",
+      "Cambridge Hawks",
+      "Sudbury Wolves"
+     ],
+     "Group 4": [
+      "Toronto Nationals",
+      "Sun County Panthers",
+      "North Central Predators",
+      "Timmins Jr Rock",
+      "Amherst Knights"
+     ],
+     "Group 5": [
+      "London Jr Knights",
+      "Quinte Red Devils",
+      "Pittsburgh Predators",
+      "Windsor Jr Spitfires",
+      "Kuper Academy"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 435,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "The Hill Academy",
+      "b": "Syracuse Nationals"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 495,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Sun County Panthers",
+      "b": "North Central Predators"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 510,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:30 AM",
+      "sort": 570,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Credit River Capitals",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:30 AM",
+      "sort": 570,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Sarnia-Lambton Jr Sting",
+      "b": "Buffalo Regals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:45 AM",
+      "sort": 585,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "West Seneca Wings (14U AA)",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 5",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 645,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Kuper Academy",
+      "b": "Windsor Jr Spitfires"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 645,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "North Bay Trappers",
+      "b": "Grey Bruce Highlanders"
+     },
+     {
+      "p": "Group 5",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:00 AM",
+      "sort": 660,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Quinte Red Devils",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:45 PM",
+      "sort": 765,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Thunder Bay Kings"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:45 PM",
+      "sort": 825,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Buffalo Regals",
+      "b": "Ottawa Jr 67's"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:45 PM",
+      "sort": 825,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Kitchener Jr Rangers",
+      "b": "Sudbury Wolves"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 840,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Syracuse Nationals",
+      "b": "Waterloo Wolves"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "North Central Predators",
+      "b": "Toronto Nationals"
+     },
+     {
+      "p": "Group 5",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Windsor Jr Spitfires",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Grey Bruce Highlanders",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "Group 5",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "London Jr Knights",
+      "b": "Kuper Academy"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Thunder Bay Kings",
+      "b": "The Hill Academy"
+     },
+     {
+      "p": "Group 4",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Timmins Jr Rock",
+      "b": "Sun County Panthers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:15 PM",
+      "sort": 1095,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Sudbury Wolves",
+      "b": "West Seneca Wings (14U AA)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 PM",
+      "sort": 1155,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Ottawa Jr 67's",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 5",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:30 PM",
+      "sort": 1170,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Pittsburgh Predators",
+      "b": "Quinte Red Devils"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Buffalo Regals",
+      "b": "Grey Bruce Highlanders"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Kitchener Jr Rangers",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Sarnia-Lambton Jr Sting",
+      "b": "North Bay Trappers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:30 AM",
+      "sort": 10510,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Credit River Capitals",
+      "b": "West Seneca Wings (14U AA)"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:30 AM",
+      "sort": 10570,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Amherst Knights",
+      "b": "North Central Predators"
+     },
+     {
+      "p": "Group 5",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:30 AM",
+      "sort": 10570,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Windsor Jr Spitfires",
+      "b": "London Jr Knights"
+     },
+     {
+      "p": "Group 5",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:45 AM",
+      "sort": 10585,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Kuper Academy",
+      "b": "Quinte Red Devils"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "The Hill Academy",
+      "b": "Waterloo Wolves"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Toronto Nationals",
+      "b": "Sun County Panthers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:00 AM",
+      "sort": 10660,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Syracuse Nationals",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:30 PM",
+      "sort": 10750,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Grey Bruce Highlanders",
+      "b": "Ottawa Jr 67's"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "North Bay Trappers",
+      "b": "Buffalo Regals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "2:00 PM",
+      "sort": 10840,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "West Seneca Wings (14U AA)",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "Group 5",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "London Jr Knights",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "North Central Predators",
+      "b": "Timmins Jr Rock"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Thunder Bay Kings",
+      "b": "Syracuse Nationals"
+     },
+     {
+      "p": "Group 5",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:15 PM",
+      "sort": 10975,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Quinte Red Devils",
+      "b": "Windsor Jr Spitfires"
+     },
+     {
+      "p": "Group 4",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:15 PM",
+      "sort": 10975,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Sun County Panthers",
+      "b": "Amherst Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 10990,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "The Hill Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 11080,
+      "rink": "Morgan Firestone-1, Ancaster, ON",
+      "a": "Ottawa Jr 67's",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:15 PM",
+      "sort": 11095,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Sudbury Wolves",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 5",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 PM",
+      "sort": 11155,
+      "rink": "Chedoke-Red, Hamilton, ON",
+      "a": "Pittsburgh Predators",
+      "b": "Kuper Academy"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 PM",
+      "sort": 11170,
+      "rink": "Chedoke-Green, Hamilton, ON",
+      "a": "Waterloo Wolves",
+      "b": "Thunder Bay Kings"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "25 teams",
+      "46 games listed",
+      "5 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "hamilton-steel-classic-hamilton"
+    }
+   },
+   {
+    "pools": {
+     "All teams": [
+      "PAL Jr Islanders",
+      "Philadelphia Hockey Club",
+      "Seacoast Performance Academy",
+      "Atlantic Coast Academy",
+      "Ohio Blue Jackets",
+      "Buffalo Jr Sabres",
+      "Tampa Bay Jr Lightning",
+      "Yale Jr Bulldogs"
+     ]
+    },
+    "games": [
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Tim Hortons Iceplex Rink #1",
+      "a": "PAL Jr Islanders",
+      "b": "Ohio Blue Jackets"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 435,
+      "rink": "Tim Hortons Iceplex Rink #4",
+      "a": "Seacoast Performance Academy",
+      "b": "Buffalo Jr Sabres"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 435,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "Yale Jr Bulldogs"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Station 31 Rink #1",
+      "a": "Philadelphia Hockey Club",
+      "b": "Atlantic Coast Academy"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:15 PM",
+      "sort": 795,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Buffalo Jr Sabres",
+      "b": "Yale Jr Bulldogs"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Tim Hortons Iceplex Rink #1",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "Ohio Blue Jackets"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Tim Hortons Iceplex Rink #4",
+      "a": "PAL Jr Islanders",
+      "b": "Philadelphia Hockey Club"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Seacoast Performance Academy",
+      "b": "Atlantic Coast Academy"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:00 PM",
+      "sort": 10780,
+      "rink": "Rochester Ice Center Stellar Rink",
+      "a": "Atlantic Coast Academy",
+      "b": "Yale Jr Bulldogs"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:15 PM",
+      "sort": 10795,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Seacoast Performance Academy",
+      "b": "Philadelphia Hockey Club"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Greater Canandaigua Civic Center Main Rink",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "PAL Jr Islanders"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Ohio Blue Jackets",
+      "b": "Buffalo Jr Sabres"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "USHL American Cup",
+     "place": "Rochester, New York",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "8 teams",
+      "12 games listed"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "ushl-american-cup-rochester"
+    }
+   }
+  ],
+  "2011": [
+   {
+    "pools": {
+     "Group 1": [
+      "Bishop Kearney Selects",
+      "Woodbridge Wolfpack",
+      "Masters Academy",
+      "Seacoast Performance Academy",
+      "Pittsburgh Vengeance",
+      "Notre Dame Hockey Academy",
+      "Buffalo Jr Sabres",
+      "North Jersey Avalanche",
+      "Mid-Fairfield Hockey Club (National)",
+      "Atlantic Coast Academy",
+      "South Kent School",
+      "The Hill Academy"
+     ],
+     "Group 2": [
+      "Pittsburgh Predators",
+      "Philadelphia Hockey Club",
+      "Ohio Blue Jackets",
+      "PAL Jr Islanders",
+      "Tampa Bay Jr Lightning",
+      "Team Illinois",
+      "Yale Junior Bulldogs (National)",
+      "Washington Little Capitals",
+      "Black Bear Academy",
+      "TB NYH3053-003 RYH ROCO 15O GARVER"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Rochester Ice Center Rink 3",
+      "a": "Ohio Blue Jackets",
+      "b": "TB NYH3053-003 RYH ROCO 15O GARVER"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Rochester Ice Center Rink 3",
+      "a": "Pittsburgh Vengeance",
+      "b": "Bishop Kearney Selects"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "South Kent School",
+      "b": "Notre Dame Hockey Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:00 AM",
+      "sort": 540,
+      "rink": "Rochester Ice Center Stellar Rink",
+      "a": "Washington Little Capitals",
+      "b": "Yale Junior Bulldogs (National)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:15 AM",
+      "sort": 555,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "Seacoast Performance Academy",
+      "b": "Atlantic Coast Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:30 AM",
+      "sort": 630,
+      "rink": "Lake Shore - West Rink",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "Philadelphia Hockey Club"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:00 AM",
+      "sort": 660,
+      "rink": "Lake Shore - East Rink",
+      "a": "Pittsburgh Predators",
+      "b": "Black Bear Academy"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:00 AM",
+      "sort": 660,
+      "rink": "Tim Hortons Iceplex Rink #1",
+      "a": "The Hill Academy",
+      "b": "Woodbridge Wolfpack"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:15 AM",
+      "sort": 675,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "Buffalo Jr Sabres",
+      "b": "Mid-Fairfield Hockey Club (National)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:15 AM",
+      "sort": 675,
+      "rink": "Tim Hortons Iceplex Rink #4",
+      "a": "North Jersey Avalanche",
+      "b": "Masters Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:15 AM",
+      "sort": 675,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Team Illinois",
+      "b": "PAL Jr Islanders"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Station 31 Rink #1",
+      "a": "Buffalo Jr Sabres",
+      "b": "The Hill Academy"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Tim Hortons Iceplex Rink #1",
+      "a": "Notre Dame Hockey Academy",
+      "b": "Atlantic Coast Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Greater Canandaigua Civic Center Main Rink",
+      "a": "Philadelphia Hockey Club",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Rochester Ice Center Rink 3",
+      "a": "Pittsburgh Vengeance",
+      "b": "Mid-Fairfield Hockey Club (National)"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Rochester Ice Center Stellar Rink",
+      "a": "Seacoast Performance Academy",
+      "b": "Bishop Kearney Selects"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Masters Academy",
+      "b": "Woodbridge Wolfpack"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Ohio Blue Jackets",
+      "b": "Tampa Bay Jr Lightning"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "South Kent School",
+      "b": "North Jersey Avalanche"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Rochester Ice Center East Rink",
+      "a": "Black Bear Academy",
+      "b": "Yale Junior Bulldogs (National)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "TB NYH3053-003 RYH ROCO 15O GARVER",
+      "b": "Team Illinois"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:15 AM",
+      "sort": 10555,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Washington Little Capitals",
+      "b": "PAL Jr Islanders"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:00 PM",
+      "sort": 10780,
+      "rink": "Tim Hortons Iceplex Rink #4",
+      "a": "Seacoast Performance Academy",
+      "b": "Notre Dame Hockey Academy"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Tim Hortons Iceplex Rink #1",
+      "a": "Pittsburgh Vengeance",
+      "b": "Woodbridge Wolfpack"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Lake Shore - West Rink",
+      "a": "Masters Academy",
+      "b": "Mid-Fairfield Hockey Club (National)"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Ohio Blue Jackets",
+      "b": "Black Bear Academy"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:00 PM",
+      "sort": 10960,
+      "rink": "Station 31 Rink #1",
+      "a": "Tampa Bay Jr Lightning",
+      "b": "PAL Jr Islanders"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:00 PM",
+      "sort": 11020,
+      "rink": "Lake Shore - East Rink",
+      "a": "Buffalo Jr Sabres",
+      "b": "South Kent School"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:15 PM",
+      "sort": 11035,
+      "rink": "Tim Hortons Iceplex Rink #3",
+      "a": "Philadelphia Hockey Club",
+      "b": "Team Illinois"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:15 PM",
+      "sort": 11035,
+      "rink": "Tim Hortons Iceplex Rink #2",
+      "a": "Yale Junior Bulldogs (National)",
+      "b": "Pittsburgh Predators"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "5:30 PM",
+      "sort": 11050,
+      "rink": "Rochester Ice Center Rink 3",
+      "a": "North Jersey Avalanche",
+      "b": "Bishop Kearney Selects"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 PM",
+      "sort": 11140,
+      "rink": "Greater Canandaigua Civic Center Main Rink",
+      "a": "TB NYH3053-003 RYH ROCO 15O GARVER",
+      "b": "Washington Little Capitals"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "USHL American Cup",
+     "place": "Rochester, New York",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "22 teams",
+      "32 games listed",
+      "2 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "ushl-american-cup-rochester"
+    }
+   }
+  ],
+  "2015": [
+   {
+    "pools": {
+     "Group 1": [
+      "Guelph Gryphons",
+      "Mississauga Senators",
+      "Kingston Jr Gaels",
+      "West Seneca Wings (Gold) 11U AA",
+      "Sarnia-Lambton Jr Sting"
+     ],
+     "Group 2": [
+      "Niagara North Stars",
+      "Markham Majors",
+      "Credit River Capitals",
+      "Brantford 99ers",
+      "Saints Hockey Club"
+     ],
+     "Group 3": [
+      "Southern Tier Admirals",
+      "Soo Jr Greyhounds",
+      "Connecticut Jr Rangers",
+      "Hamilton Steel",
+      "Ajax Pickering Raiders"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:30 AM",
+      "sort": 450,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Ajax Pickering Raiders",
+      "b": "Southern Tier Admirals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:45 AM",
+      "sort": 465,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Soo Jr Greyhounds",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:30 AM",
+      "sort": 570,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Markham Majors",
+      "b": "Niagara North Stars"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "9:45 AM",
+      "sort": 585,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Brantford 99ers",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "10:45 AM",
+      "sort": 645,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Mississauga Senators",
+      "b": "Guelph Gryphons"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "11:00 AM",
+      "sort": 660,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "West Seneca Wings (Gold) 11U AA",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:45 PM",
+      "sort": 825,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Connecticut Jr Rangers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 840,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Southern Tier Admirals",
+      "b": "Soo Jr Greyhounds"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 900,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Niagara North Stars",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:15 PM",
+      "sort": 915,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Guelph Gryphons",
+      "b": "Kingston Jr Gaels"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:15 PM",
+      "sort": 975,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Credit River Capitals",
+      "b": "Markham Majors"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "4:30 PM",
+      "sort": 990,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Sarnia-Lambton Jr Sting",
+      "b": "Mississauga Senators"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 PM",
+      "sort": 1155,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Saints Hockey Club",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:30 PM",
+      "sort": 1170,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Connecticut Jr Rangers",
+      "b": "Ajax Pickering Raiders"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:30 PM",
+      "sort": 1170,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Kingston Jr Gaels",
+      "b": "West Seneca Wings (Gold) 11U AA"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Liuna - Blue, Hamilton, ON",
+      "a": "Soo Jr Greyhounds",
+      "b": "Connecticut Jr Rangers"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:20 AM",
+      "sort": 10500,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Ajax Pickering Raiders"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:30 AM",
+      "sort": 10570,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Markham Majors",
+      "b": "Brantford 99ers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:45 AM",
+      "sort": 10585,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Credit River Capitals",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "10:45 AM",
+      "sort": 10645,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Mississauga Senators",
+      "b": "Kingston Jr Gaels"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "11:00 AM",
+      "sort": 10660,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Guelph Gryphons",
+      "b": "West Seneca Wings (Gold) 11U AA"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:00 PM",
+      "sort": 10780,
+      "rink": "Liuna - Green, Hamilton, ON",
+      "a": "Connecticut Jr Rangers",
+      "b": "Southern Tier Admirals"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:15 PM",
+      "sort": 10795,
+      "rink": "Liuna - Red, Hamilton, ON",
+      "a": "Ajax Pickering Raiders",
+      "b": "Soo Jr Greyhounds"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Brantford 99ers",
+      "b": "Niagara North Stars"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 10915,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Kingston Jr Gaels",
+      "b": "Sarnia-Lambton Jr Sting"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:15 PM",
+      "sort": 10975,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Saints Hockey Club",
+      "b": "Markham Majors"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:30 PM",
+      "sort": 10990,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "West Seneca Wings (Gold) 11U AA",
+      "b": "Mississauga Senators"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:15 PM",
+      "sort": 11155,
+      "rink": "Dofasco-East, Stoney Creek, ON",
+      "a": "Niagara North Stars",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 PM",
+      "sort": 11170,
+      "rink": "Dofasco-West, Stoney Creek, ON",
+      "a": "Sarnia-Lambton Jr Sting",
+      "b": "Guelph Gryphons"
+     },
+     {
+      "p": "Group 3",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 PM",
+      "sort": 11170,
+      "rink": "Liuna - Yellow, Hamilton, ON",
+      "a": "Southern Tier Admirals",
+      "b": "Hamilton Steel"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "15 teams",
+      "30 games listed",
+      "3 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "hamilton-steel-classic-hamilton"
+    }
+   }
+  ],
+  "2017": [
+   {
+    "pools": {
+     "All teams": [
+      "Orchard Lake 9U A",
+      "Macomb Mavericks 9U A",
+      "Compuware 9U A",
+      "Naperville Sabres (CSDHL) 9U AA",
+      "Ann Arbor Bombers 9U A",
+      "St Clair Shores Saints 9U A",
+      "Belle Tire 9U T2",
+      "Hartland Hockey Club Black",
+      "USA Eagles Blue"
+     ]
+    },
+    "games": [
+     {
+      "p": "All teams",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "5:00 PM",
+      "sort": 1020,
+      "rink": "St Clair Shores Civic, Mark Wells",
+      "a": "Orchard Lake 9U A",
+      "b": "Macomb Mavericks 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "ct": "5:30 PM",
+      "sort": 1050,
+      "rink": "St Clair Shores Civic, Gardens",
+      "a": "Belle Tire 9U T2",
+      "b": "St Clair Shores Saints 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 10435,
+      "rink": "St Clair Shores Civic, Gardens",
+      "a": "St Clair Shores Saints 9U A",
+      "b": "Compuware 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "St Clair Shores Civic, Mark Wells",
+      "a": "Belle Tire 9U T2",
+      "b": "Ann Arbor Bombers 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "Big Boy Rink 3",
+      "a": "Orchard Lake 9U A",
+      "b": "Naperville Sabres (CSDHL) 9U AA"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 10510,
+      "rink": "Big Boy Rink 1",
+      "a": "Hartland Hockey Club Black",
+      "b": "USA Eagles Blue"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "St Clair Shores Civic, Gardens",
+      "a": "St Clair Shores Saints 9U A",
+      "b": "Macomb Mavericks 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:30 PM",
+      "sort": 10870,
+      "rink": "Big Boy Rink 3",
+      "a": "Ann Arbor Bombers 9U A",
+      "b": "Naperville Sabres (CSDHL) 9U AA"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:30 PM",
+      "sort": 10870,
+      "rink": "St Clair Shores Civic, Mark Wells",
+      "a": "Hartland Hockey Club Black",
+      "b": "Belle Tire 9U T2"
+     },
+     {
+      "p": "All teams",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "3:00 PM",
+      "sort": 10900,
+      "rink": "Big Boy Rink 1",
+      "a": "USA Eagles Blue",
+      "b": "Compuware 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 20450,
+      "rink": "St Clair Shores Civic, Gardens",
+      "a": "Compuware 9U A",
+      "b": "Macomb Mavericks 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:30 AM",
+      "sort": 20450,
+      "rink": "Big Boy Rink 3",
+      "a": "Hartland Hockey Club Black",
+      "b": "Naperville Sabres (CSDHL) 9U AA"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:15 AM",
+      "sort": 20495,
+      "rink": "St Clair Shores Civic, Mark Wells",
+      "a": "St Clair Shores Saints 9U A",
+      "b": "USA Eagles Blue"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "9:30 AM",
+      "sort": 20570,
+      "rink": "Big Boy Rink 1",
+      "a": "Ann Arbor Bombers 9U A",
+      "b": "Orchard Lake 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 20915,
+      "rink": "St Clair Shores Civic, Gardens",
+      "a": "Compuware 9U A",
+      "b": "Naperville Sabres (CSDHL) 9U AA"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:15 PM",
+      "sort": 20915,
+      "rink": "Big Boy Rink 3",
+      "a": "USA Eagles Blue",
+      "b": "Ann Arbor Bombers 9U A"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "3:45 PM",
+      "sort": 20945,
+      "rink": "Big Boy Rink 5",
+      "a": "Macomb Mavericks 9U A",
+      "b": "Hartland Hockey Club Black"
+     },
+     {
+      "p": "All teams",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "4:00 PM",
+      "sort": 20960,
+      "rink": "St Clair Shores Civic, Mark Wells",
+      "a": "Orchard Lake 9U A",
+      "b": "Belle Tire 9U T2"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Silver Stick Regional",
+     "place": "St. Clair Shores, Michigan",
+     "dates": "Thu–Sat, Dec 3–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "9 teams",
+      "18 games listed"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "silver-stick-regional-st-clair-shores"
+    }
+   }
+  ]
  }
 }

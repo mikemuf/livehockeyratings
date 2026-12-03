@@ -33,7 +33,7 @@ EVENTS=[{'year':'2016','match':'International Silver Stick · Sarnia','fmt':{
 def ct(t):   # Eastern clock text -> Central clock text + sort minutes (the page adds the event's hour back)
     m=re.match(r'(\d+):(\d+) (AM|PM)',t); h=(int(m.group(1))%12)+(12 if m.group(3)=='PM' else 0)-1
     return '%d:%s %s'%((h+11)%12+1,m.group(2),'PM' if h>=12 else 'AM'),h*60+int(m.group(2))
-W['ssx']={}   # W['ss'] stays as it is (this week's event from the older script); the page reads both (ssAll in build/weekend.js)
+W.pop('ssx',None);W['evs']={}   # W['ss'] stays as it is (this week's event from the older script); the page reads both (ssAll in build/weekend.js)
 if 'fmt' in W.get('ss',{}).get('2016',{}): del W['ss']['2016']
 for E in EVENTS:
     y=E['year']; k=[k for k in W['divs'][y]['nextwk']['kinds'] if E['match'] in k['name']]
@@ -62,6 +62,40 @@ for E in EVENTS:
     rk=lambda t:R[y].get(t,{}).get('rank') or 999
     circ=sorted([g for g in games if rk(g['a'])<=30 and rk(g['b'])<=30],key=lambda g:rk(g['a'])+rk(g['b']))[:5]
     f=dict(E['fmt']); f['playoffs']=play
-    W['ssx'][y]={'pools':pools,'games':games,'ptw':ptw,'circle':[[g['a'],g['b']] for g in circ],'watch':watch,'fmt':f}
+    f['slug']=re.sub(r'[^a-z0-9]+','-',(f['name']+' '+f['place'].split(',')[0]).lower()).strip('-')
+    W['evs'].setdefault(y,[]).append({'pools':pools,'games':games,'ptw':ptw,'circle':[[g['a'],g['b']] for g in circ],'watch':watch,'fmt':f})
     print(y,E['fmt']['name'],E['fmt']['place'],len(games),'pool games',len(play),'playoff games',len(ptw),'teams with players','circle',[(g['a'],g['b']) for g in circ])
+# EVERY OTHER TOURNAMENT gets its own page too (owner Dec 3 2026 7:16 AM: "Every tournament should have its own dedicated page"). Any Tournament entry of the planner
+# with 12 or more games, Eastern time, that is not one of the hand-described EVENTS above: groups are worked out from who plays whom (teams that are linked by games form a group),
+# named Group 1, 2, ... (NOT the event's own pool letters, which we have not read), no chances, rules row says they are not on the page yet. fmt.minor = it never takes over Game Day.
+done={(E['year'],E['match']) for E in EVENTS}
+for y,D in W['divs'].items():
+    for k in (D.get('nextwk') or {}).get('kinds',[]):
+        if k['kind']!='Tournament' or k['n']<12 or not str(k.get('tz','')).startswith('Eastern') or any(yy==y and m in k['name'] for yy,m in done): continue
+        adj=collections.defaultdict(set);rows=[];play=[]
+        for di,d in enumerate(k['days']):
+            for tm,a,b,lab in d['g']:
+                if re.search(r'Place|Seed|winner|loser|TBD|To be decided|bracket',a+b,re.I): play.append([d['d'][:3],tm,lab.split(' · ')[0],a+' v '+b,'']);continue
+                adj[a].add(b);adj[b].add(a);rows.append((di,d['d'],tm,a,b,lab))
+        seen=set();comps=[]
+        for t in sorted(adj):
+            if t in seen: continue
+            st=[t];c=set()
+            while st:
+                x=st.pop()
+                if x in c: continue
+                c.add(x);st+=list(adj[x]-c)
+            seen|=c;comps.append(sorted(c,key=lambda t:(R[y].get(t,{}).get('na') or 999,t)))
+        comps.sort(key=lambda c:(R[y].get(c[0],{}).get('na') or 999))
+        pools={('Group %d'%(i+1) if len(comps)>1 else 'All teams'):c for i,c in enumerate(comps)};pof={t:p for p,ts in pools.items() for t in ts}
+        games=[]
+        for di,dd,tm,a,b,lab in rows:
+            c,srt=ct(tm);games.append({'p':pof[a],'day':dd[:3],'date':DATES[dd],'ct':c,'sort':di*10000+srt,'rink':lab,'a':a,'b':b})
+        name,place=(k['name'].split(' · ')+[''])[:2];days=[d['d'] for d in k['days']]
+        f={'name':name,'place':place,'dates':days[0][:3]+'–'+days[-1][:3]+', '+days[0][4:]+'–'+days[-1].split(' ')[-1],'gword':'Group','gp':9,'wc':99,'nosim':1,'minor':1,'playoffs':play,
+           'chips':[str(len(pof))+' teams',str(len(games))+' games listed']+([str(len(comps))+' groups'] if len(comps)>1 else []),
+           'rules':[['Format','Groups here are the teams that play each other in the first round. The event\'s own pool names and tie-break rules are not on this page yet.'],['Standings','2 points for a win, 1 for a tie, until the event\'s rules are added']],
+           'slug':re.sub(r'[^a-z0-9]+','-',(name+' '+place.split(',')[0]).lower()).strip('-')}
+        W['evs'].setdefault(y,[]).append({'pools':pools,'games':games,'ptw':{},'circle':[],'watch':{},'fmt':f})
+        print(y,'AUTO',name,'|',place,len(pof),'teams',len(games),'games',[len(c) for c in comps],f['slug'])
 json.dump(W,open('data/weekend_public.json','w'),indent=1,ensure_ascii=False)

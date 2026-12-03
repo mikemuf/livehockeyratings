@@ -67,12 +67,17 @@ function ssPoolGames(dv,SSD){const ds=new Set((SSD.games||[]).map(g=>g.date));co
 let WK_SEL=null;
 /* The event of a birth year that belongs on the page being drawn: on its own tournament page (#ev=YEAR) always; inside Game Day only in the week it is played
    (so an event added ahead of time does not take over the current week, and last week's event steps aside by itself at the Thursday change). */
-function ssAll(dv){const W=WEEKEND;return [(W.ssx||{})[dv],(W.ss||{})[dv]].filter(e=>e&&e.pools)}
-function ssCur(dv){const W=WEEKEND,A=ssAll(dv);if(!A.length)return null;if(WK_SEL==='ev')return A[0];const inwk=e=>{const ds=(e.games||[]).map(g=>g.date).sort();if(!ds.length||!W.from||!W.to)return !e.fmt;return ds[0]<=W.to&&ds[ds.length-1]>=W.from};return A.find(inwk)||null}
-function ssEvBtn(dv){const e=ssAll(dv)[0];if(!e||!e.fmt||ssCur(dv)===e)return '';const X=ssF(e);return `<a href="#ev=${dv}" style="display:block;background:#c8102e;color:#fff;border-radius:10px;padding:12px 14px;margin:0 0 10px;font-weight:800;text-decoration:none">${X.name} · ${X.place}<span style="display:block;font-weight:600;font-size:13px;opacity:.95;margin-top:2px">Tournament page: pools, schedule, how teams advance, players to watch ›</span></a>`}
+/* owner Dec 3 2026 7:16 AM: "Every tournament should have its own dedicated page". A birth year can hold SEVERAL events: W.evs[year] = [event, ...] (tools/event_ss.py; each has fmt.slug),
+   address #ev=YEAR|slug (#ev=YEAR = the first one). The first event in the list is the year's main one (the card on Game Day in its week). */
+let WK_EV='';
+function ssAll(dv){const W=WEEKEND;return ((W.evs||{})[dv]||[]).concat([(W.ssx||{})[dv],(W.ss||{})[dv]]).filter(e=>e&&e.pools)}
+function ssSlug(e){return (e&&e.fmt&&e.fmt.slug)||''}
+function ssCur(dv){const W=WEEKEND,A=ssAll(dv);if(!A.length)return null;if(WK_SEL==='ev')return A.find(e=>WK_EV&&ssSlug(e)===WK_EV)||A[0];const inwk=e=>{const ds=(e.games||[]).map(g=>g.date).sort();if(!ds.length||!W.from||!W.to)return !e.fmt;return ds[0]<=W.to&&ds[ds.length-1]>=W.from};const __m=A.find(inwk)||null;return (__m&&__m.fmt&&__m.fmt.minor)?null:__m}
+function ssEvBtn(dv){const cur=ssCur(dv),L=ssAll(dv).filter(e=>e.fmt&&e!==cur);if(!L.length)return '';
+  return L.map((e,k)=>{const X=ssF(e);return `<a href="#ev=${dv}${ssSlug(e)?'|'+encodeURIComponent(ssSlug(e)):''}" style="display:block;background:#c8102e;color:#fff;border-radius:10px;padding:${k?'9px 14px':'12px 14px'};margin:0 0 ${k===L.length-1?10:6}px;font-weight:800;text-decoration:none">${X.name} · ${X.place}<span style="display:block;font-weight:600;font-size:13px;opacity:.95;margin-top:2px">Tournament page: schedule, standings, playoffs ›</span></a>`}).join('')}
 /* owner, Nov 26 2026 8:56 PM: a tournament's game times are shown in the TOURNAMENT'S OWN time zone (Whitby = Eastern), not Central. The data keeps Central (ct); the page adds the event's offset once (WEEKEND.ss_tz = hours ahead of Central, default 1 = Eastern) and labels the times. Games outside the event stay Central and say so. */
 const SS_TZH=()=>(typeof WEEKEND!=='undefined'&&WEEKEND.ss_tz!==undefined)?+WEEKEND.ss_tz:1,SS_TZN=()=>({0:'Central',1:'Eastern',[-1]:'Mountain',[-2]:'Pacific'})[SS_TZH()]||'local';
-function ssLocal(){const W=WEEKEND;if(!W||!(W.ss||W.ssx)||W.__ssL)return;W.__ssL=1;const k=SS_TZH();if(!k)return;[W.ss||{},W.ssx||{}].forEach(SSX=>Object.keys(SSX).forEach(y=>((SSX[y]||{}).games||[]).forEach(g=>{const m=/(\d+):(\d+) (AM|PM)/.exec(g.ct||'');if(!m)return;const h=(+m[1]%12)+(m[3]==='PM'?12:0)+k;g.ct0=g.ct;g.ct=((h+11)%12+1)+':'+m[2]+' '+(((h%24)+24)%24>=12?'PM':'AM')})))}
+function ssLocal(){const W=WEEKEND;if(!W||!(W.ss||W.ssx)||W.__ssL)return;W.__ssL=1;const k=SS_TZH();if(!k)return;const __EVL={};Object.keys(W.evs||{}).forEach(y=>(W.evs[y]||[]).forEach((e,i)=>{__EVL[y+'_'+i]=e}));[W.ss||{},W.ssx||{},__EVL].forEach(SSX=>Object.keys(SSX).forEach(y=>((SSX[y]||{}).games||[]).forEach(g=>{const m=/(\d+):(\d+) (AM|PM)/.exec(g.ct||'');if(!m)return;const h=(+m[1]%12)+(m[3]==='PM'?12:0)+k;g.ct0=g.ct;g.ct=((h+11)%12+1)+':'+m[2]+' '+(((h%24)+24)%24>=12?'PM':'AM')})))}
 /* owner Nov 30 2026 4:12 PM and 6:54 PM: "tutorials... how to use the site" - teach every feature ON the site first; each walk-through is reused as a "Did you know" post.
    One list, HELP_TOPICS: [title, [steps...], try-it link or '', try-it label]. Add a topic here whenever a feature ships. Never name a data source here. */
 const HELP_TOPICS=[
@@ -516,7 +521,7 @@ function renderTeamWk(S,team){ssLocal();
     const gs=(FE.games||[]).filter(g=>g.a===team||g.b===team).sort((x,y)=>x.date<y.date?-1:x.date>y.date?1:x.sort-y.sort);
     h+=`<div class="card" style="border-left:4px solid #c8102e"><p class="small" style="margin:0">${esc(X.place)} · ${esc(X.dates)} · all times ${SS_TZN()} (local)</p><h3 style="margin:4px 0 8px">${esc(X.name)} · ${gw}${esc(fp)}</h3>`+
       `<table style="width:100%;border-collapse:collapse">`+gs.map(g=>{const o=g.a===team?g.b:g.a;return `<tr><td style="padding:6px 8px 6px 0;border-bottom:1px solid rgba(128,128,128,.25);white-space:nowrap;width:1%;font-size:13px">${esc(g.day)} ${esc(g.ct)}</td><td style="padding:6px 0;text-align:left!important;border-bottom:1px solid rgba(128,128,128,.25)">v <a href="#wkteam=${div}|${encodeURIComponent(o)}">${esc(o)}</a></td></tr>`}).join('')+'</table>'+
-      `<a href="#ev=${div}" style="display:block;background:#c8102e;color:#fff!important;border-radius:10px;padding:11px 14px;margin:10px 0 0;font-weight:800;text-decoration:none!important;text-align:center">Tournament page: schedule, standings, playoffs ›</a></div>`}}
+      `<a href="#ev=${div}${ssSlug(FE)?'|'+encodeURIComponent(ssSlug(FE)):''}" style="display:block;background:#c8102e;color:#fff!important;border-radius:10px;padding:11px 14px;margin:10px 0 0;font-weight:800;text-decoration:none!important;text-align:center">Tournament page: schedule, standings, playoffs ›</a></div>`}}
   const past=!!(W.to&&Date.now()>Date.parse(W.to+'T23:59:59-06:00'));
   if(past)h=h.replace('This weekend <b>','Last weekend <b>');
   const ssPG=ssP?ssPoolGames(div,SSD):[];
