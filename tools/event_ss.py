@@ -13,11 +13,11 @@ for s in db['S']: byteam[s[0]].append(s)
 DATES={'Thu Dec 3':'2026-12-03','Fri Dec 4':'2026-12-04','Sat Dec 5':'2026-12-05','Sun Dec 6':'2026-12-06','Mon Dec 7':'2026-12-07'}
 T1='3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss'
 EVENTS=[{'year':'2016','match':'International Silver Stick · Sarnia','fmt':{
-  'name':'International Silver Stick','place':'Sarnia, Ontario','dates':'Thu–Sun, Dec 3–6','url':'https://silverstick.org/','gp':4,'wc':4,'tb':'share',
+  'name':'International Silver Stick','place':'Sarnia, Ontario','dates':'Thu–Sun, Dec 3–6','url':'https://silverstick.org/Tournaments/31385/Divisions/31386/','gp':4,'wc':4,'tb':'share',
   'qf':[['A1','C2'],['C1','A2'],['B1','D2'],['D1','B2']],'qfnote':'First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.',
   'rules':[['Pool play','4 games each, Thu to Sat'],['Points','Win 2 · Tie 1 · no overtime in pool play'],['Who advances','The top two teams in each pool: 8 of the 20'],
-           ['Teams level on points','1 Head-to-head, when only two teams are level · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes'],
-           ['Quarterfinals','Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2'],['Semifinals','Sun morning · the A/C winners meet, the B/D winners meet'],['Final','Sun 1:00 PM']]}},
+           ['Teams level on points','1 Head-to-head · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes · 4 Fastest goal in the first game'],
+           ['Quarterfinals','Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2'],['Semifinals','Sun morning · the A/C winners meet, the B/D winners meet'],['Playoff overtime','3 on 3, 15 minutes, next goal wins'],['Final','Sun 1:00 PM']]}},
  {'year':'2014','match':'Tier 1 Elite Youth Championships','fmt':{
   'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Sat–Mon, Dec 5–7','url':'https://t1ehl.com/','gword':'Group','gp':3,'wc':99,'nosim':1,'pts3':1,'next':'flight semifinals',
   'chips':['24 teams','3 flights','6 groups of 4','Top 2 in each group advance'],
