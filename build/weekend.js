@@ -72,7 +72,7 @@ let WK_SEL=null;
 let WK_EV='';
 function ssAll(dv){const W=WEEKEND;return ((W.evs||{})[dv]||[]).concat([(W.ssx||{})[dv],(W.ss||{})[dv]]).filter(e=>e&&e.pools)}
 function ssSlug(e){return (e&&e.fmt&&e.fmt.slug)||''}
-function ssCur(dv){const W=WEEKEND,A=ssAll(dv);if(!A.length)return null;if(WK_SEL==='ev')return A.find(e=>WK_EV&&ssSlug(e)===WK_EV)||A[0];const inwk=e=>{const ds=(e.games||[]).map(g=>g.date).sort();if(!ds.length||!W.from||!W.to)return !e.fmt;return ds[0]<=W.to&&ds[ds.length-1]>=W.from};const __m=A.find(inwk)||null;return (__m&&__m.fmt&&__m.fmt.minor)?null:__m}
+function ssCur(dv){const W=WEEKEND,A=ssAll(dv);if(!A.length)return null;if(WK_SEL==='ev')return A.find(e=>WK_EV&&ssSlug(e)===WK_EV)||A[0];const inwk=e=>{const ds=(e.games||[]).map(g=>g.date).sort();if(!ds.length||!W.from||!W.to)return !e.fmt;return ds[0]<=W.to&&ds[ds.length-1]>=W.from};const __m=A.find(inwk)||null;/* owner Dec 3 2026 1:16 PM page order: a tournament no longer takes over Game Day; marquee events get a card at the top and their own page. Only an old-style event with no page of its own (no fmt) still draws here. */return (__m&&__m.fmt)?null:__m}
 /* MARQUEE RULE (owner Dec 3 2026 1:16 PM, yes 1:33 PM): a tournament, showcase or league weekend with 4 or more top-30 teams is a marquee event and gets a card at the top of Game Day. Every other tournament lives in the Tournaments fold inside this week's list. Counted by teams entered. */
 const SS_MARQ=4;function ssTopSet(dv){const c=(window.__t30=window.__t30||{});if(c[dv])return c[dv];const o={};try{solve(dv).rows.filter(x=>x.mhr).forEach((x,i)=>{if(i<30)o[x.t]=i+1})}catch(e){}return c[dv]=o}
 function ssMarqN(dv,e){const T=ssTopSet(dv),S={};Object.values(e.pools||{}).forEach(p=>p.forEach(t=>{if(T[t])S[t]=1}));return Object.keys(S).length}
@@ -117,7 +117,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
   // Layout since Nov 19, 2026 (owner): short sections with bullets instead of one long list. D.sections=[{t:title,b:[bullets]}];
   // when a division has no sections the old D.summary list is shown. Order: events, where the top teams are, one card per section, games.
   const SEC=D.sections||[];
-  if(!SEC.length){if((D.summary||[]).length)h+='<ul class="wk">'+D.summary.map(s=>`<li>${esc(s)}</li>`).join('')+'</ul>';else h+='<p class="small">No summary yet for this division.</p>'}
+  if(!SEC.length){if((D.summary||[]).length)h+='<ul class="wk">'+D.summary.map(s=>`<li>${esc(s)}</li>`).join('')+'</ul>';}
   h+='</div>';
   { /* owner, Nov 20 2026 (10:27 AM): one tap to a single team's weekend */
     const TS=new Set();(D.watch||[]).forEach(g=>{if(!Array.isArray(g)){TS.add(g.a);TS.add(g.b)}});WEEKEND_GAMES.filter(g=>g[0]===div).forEach(g=>{TS.add(g[2]);TS.add(g[4])});
@@ -797,7 +797,7 @@ function wkNext(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document
   /* owner Nov 29 2026 8:25 PM: the schedule rows had no rank or rating. Every team that is in the ratings shows #rank, a link to its page, and its rating. */
   const nmk=t=>_rt[t]===undefined?e2(t):`${_rk[t]?'<span class="small"><b>#'+_rk[t]+'</b></span> ':''}${tl(t)} <span class="small" style="white-space:nowrap">(${(+_rt[t]).toFixed(2)})</span>`;
   const D=document.createElement('details');D.className='wkgrp';D.id='wknext';const S=document.createElement('summary');/* owner Dec 3 2026 10:39 AM: the range runs to the last day that has a game (Monday games: Dec 3-7, not 3-6), and once the first day has come it is no longer a 'preview'. The planner's title carries the real days. */
-  const _rng=String(N.title||'').split(' · ')[0]||wkRng(1),_st=(()=>{try{const a=new Date(WEEKEND.from+'T06:00:00Z');a.setUTCDate(a.getUTCDate()-((a.getUTCDay()+3)%7)+7);return a}catch(e){return null}})(),_on=_st&&Date.now()>=_st.getTime();
+  const _rng=String(N.title||'').split(' · ')[0]||wkRng(1),_st=(()=>{try{const a=new Date(WEEKEND.from+'T06:00:00Z');a.setUTCDate(a.getUTCDate()-((a.getUTCDay()+3)%7)+7);return a}catch(e){return null}})(),_on=(_st&&Date.now()>=_st.getTime())||(()=>{try{return Date.now()>=Date.parse(WEEKEND.from+'T00:00:00-06:00')-864e5}catch(e){return false}})(); /* Dec 3 2026: once the week has been rolled (WEEKEND.from is this week's Thursday) the planner IS this week */
   S.textContent=_rng+(_on?' · this week':' · preview');if(_on&&N.note)N.note=String(N.note).replace(/Live scores start Thursday\.?/,'Live scores as games are played.');D.appendChild(S);const I=document.createElement('div');I.className='wkin';D.appendChild(I);
   let h=`<p class="small" style="margin:0 0 8px">${e2(N.note||'')}</p>`;
   /* DESIGN RULE (owner Nov 29 8:59 PM, repeated Dec 1 8:49 AM): EVERY game row on the site is this one table row: rank | team | rating, visitor on top, home under it, NO word "at". Any new list of games calls _ln; tools/design_check.py stops the publish otherwise. */

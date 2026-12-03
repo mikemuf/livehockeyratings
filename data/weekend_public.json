@@ -1,9 +1,9 @@
 {
- "label": "Silver Stick week, Nov 26–29",
+ "label": "Dec 3–7",
  "status": "",
- "updated": "Thu Dec 3, 4:25 PM CT",
- "from": "2026-11-26",
- "to": "2026-11-29",
+ "updated": "Thu Dec 3, 4:34 PM CT",
+ "from": "2026-12-03",
+ "to": "2026-12-06",
  "note": "All times are Central.",
  "next": "",
  "divs": {
@@ -12,306 +12,47 @@
    "events": [],
    "watch": [
     {
-     "day": "Thu",
-     "time": "7:15 PM",
-     "a": "Halton Hurricanes",
-     "b": "Burlington Eagles",
-     "rink": "Sherwood Community Centre & Library",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
      "day": "Fri",
-     "time": "10:45 AM",
-     "a": "Brantford 99ers",
-     "b": "Buffalo Regals",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "12:00 PM",
-     "a": "Mississauga Senators",
-     "b": "Buffalo Jr Sabres",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "12:15 PM",
-     "a": "Mississauga Rebels",
-     "b": "Belle Tire",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "3:45 PM",
-     "a": "Mississauga Rebels",
-     "b": "Sylvania North Stars",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "4:15 PM",
-     "a": "Mississauga Senators",
-     "b": "Buffalo Regals",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "5:15 PM",
-     "a": "Brantford 99ers",
-     "b": "Hill Academy",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Fri",
-     "time": "7:00 PM",
-     "a": "Soo Jr Greyhounds",
-     "b": "Sun County Panthers",
-     "rink": "Essex Centre Sports Complex",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "7:15 AM",
-     "a": "Brantford 99ers",
-     "b": "Mississauga Senators",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "7:30 AM",
-     "a": "Mississauga Rebels",
-     "b": "Hill Academy",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "12:30 PM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Soo Jr Greyhounds",
-     "rink": "Chatham Memorial Arena",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "1:00 PM",
-     "a": "Niagara North Stars",
-     "b": "Grey Bruce Highlanders",
-     "rink": "Durham Community Centre",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "2:15 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Cambridge Hawks",
-     "rink": "Middlesex Wellness Centre",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "2:45 PM",
-     "a": "Mississauga Rebels",
-     "b": "Buffalo Regals",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "3:00 PM",
-     "a": "Mississauga Senators",
-     "b": "Sylvania North Stars",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "4:15 PM",
-     "a": "Brantford 99ers",
-     "b": "Belle Tire",
-     "rink": "Harbor Center",
-     "city": "",
-     "note": "Tournament",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "5:30 PM",
-     "a": "York Simcoe Express",
-     "b": "Markham Waxers",
-     "rink": "La Brier Family Arena",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "5:30 PM",
-     "a": "Halton Hurricanes",
-     "b": "Southern Tier Admirals",
-     "rink": "Welland Arena",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "6:00 PM",
-     "a": "Hamilton Steel",
-     "b": "Credit River Capitals",
-     "rink": "Dave Andreychuk Arena",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "6:00 PM",
-     "a": "Soo Jr Greyhounds",
-     "b": "Windsor Jr Spitfires",
-     "rink": "Central Park Athletics",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "11:25 AM",
-     "a": "Halton Hurricanes",
-     "b": "Credit River Capitals",
-     "rink": "Susan Fennell Sportsplex",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "12:00 PM",
-     "a": "York Simcoe Express",
-     "b": "Quinte Red Devils",
-     "rink": "Campbellford/Seymour Arena",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "12:30 PM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Sarnia-Lambton Jr Sting",
-     "rink": "Blenheim Community and Recreation Centre",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "1:00 PM",
-     "a": "Boston Jr Eagles (Elite)",
-     "b": "Minuteman Flames (Elite)",
-     "rink": "Boston Sports Institute",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "1:00 PM",
-     "a": "Hamilton Steel",
-     "b": "Upper Canada College",
-     "rink": "Wilder Arena & Sports Complex",
+     "time": "6:40 PM",
+     "a": "Vaughan Kings",
+     "b": "Toronto Marlboros",
+     "rink": "",
      "city": "",
      "note": "",
      "tz": "CT"
     },
     {
-     "day": "Sun",
-     "time": "9:30 AM",
-     "a": "Elgin Middlesex Canucks",
+     "day": "Sat",
+     "time": "10:00 AM",
+     "a": "HB Detroit",
      "b": "Little Caesars",
-     "rink": "Mount Clemens Ice Arena",
-     "city": "Mount Clemens, MI",
+     "rink": "",
+     "city": "",
+     "note": "Michigan December Showcase",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "2:30 PM",
+     "a": "Nashville Jr. Predators",
+     "b": "Shattuck St Mary's",
+     "rink": "",
+     "city": "",
      "note": "",
      "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "3:00 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Little Caesars",
-     "rink": "Mount Clemens Ice Arena",
-     "city": "Mount Clemens, MI",
-     "note": "",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "3:00 PM",
-     "a": "Oakville Rangers",
-     "b": "Jersey Hitmen",
-     "rink": "RWJ Barnabas Health Hockey House",
-     "city": "Newark, NJ",
+     "time": "8:00 AM",
+     "a": "Nashville Jr. Predators",
+     "b": "Shattuck St Mary's",
+     "rink": "",
+     "city": "",
      "note": "",
      "tz": "CT"
     }
    ],
-   "sections": [
-    {
-     "t": "This weekend",
-     "b": [
-      "US Thanksgiving weekend: almost every top American team is off.",
-      "25 games on the list below, mostly Ontario league play."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "Shattuck St Mary's (#1, 99.99) swept three games at Little Caesars (#8, 96.99): 5-1, 8-3 and 4-1.",
-      "Mid-Fairfield (#2, 99.84) went 3-0 in Pittsburgh and is 32-0-3. The Chicago Reapers pushed it on Sunday before losing 5-3.",
-      "Upset of the weekend: the Chicago Reapers (#27, 95.62) beat Mount St Charles (#18, 96.19) 5-4 in overtime on Saturday.",
-      "Bishop Kearney (#14, 96.43) won all three at the Northeast Pack, 5-3 over the Chicago Mission, 9-1 over the Rockets and 4-2 over Mount St Charles, and is second in the league.",
-      "Team Illinois (#7, 97.00) won its own showcase at 4-0 and outscored its opponents 33-3.",
-      "Pat Quinn Classic: Yale Hockey Academy won the title, 3-2 over Delta Hockey Academy in the final, and finished 5-0."
-     ]
-    }
-   ],
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -1312,868 +1053,80 @@
   },
   "2011": {
    "summary": [],
-   "events": [
-    {
-     "name": "International Silver Stick",
-     "where": "Thu–Sun, Nov 26–29 · Whitby, Ontario",
-     "result": "30 teams in six pools. Pool play Thursday to Saturday, quarterfinals to the final on Sunday.",
-     "url": "https://silverstick.org/Tournaments/32303/"
-    }
-   ],
+   "events": [],
    "watch": [
     {
-     "day": "Thu",
-     "time": "2:15 PM",
-     "a": "Central Ontario Wolves",
-     "b": "Mississauga Rebels",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183193"
-    },
-    {
-     "day": "Thu",
-     "time": "2:35 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "North Shore Whitecaps",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183194"
-    },
-    {
-     "day": "Thu",
-     "time": "2:45 PM",
-     "a": "Vaughan Kings",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183195"
-    },
-    {
-     "day": "Thu",
-     "time": "4:20 PM",
+     "day": "Fri",
+     "time": "5:00 PM",
      "a": "Little Caesars",
-     "b": "Palmyra Black Knights",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183196"
-    },
-    {
-     "day": "Thu",
-     "time": "5:20 PM",
-     "a": "Hamilton Steel",
-     "b": "Mississauga Senators",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183197"
-    },
-    {
-     "day": "Thu",
-     "time": "5:40 PM",
-     "a": "Toronto Nationals",
-     "b": "Waterloo Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183198"
-    },
-    {
-     "day": "Thu",
-     "time": "5:45 PM",
-     "a": "Chicago Mission",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183200"
-    },
-    {
-     "day": "Thu",
-     "time": "5:45 PM",
-     "a": "Pittsburgh Vengeance",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183199"
-    },
-    {
-     "day": "Thu",
-     "time": "7:05 PM",
-     "a": "Halton Hurricanes",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183201"
-    },
-    {
-     "day": "Thu",
-     "time": "7:25 PM",
-     "a": "Windy City Storm",
-     "b": "Soo Jr Greyhounds",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183202"
-    },
-    {
-     "day": "Thu",
-     "time": "7:30 PM",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Ottawa Jr 67's",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183204"
-    },
-    {
-     "day": "Thu",
-     "time": "7:30 PM",
-     "a": "Bishop Kearney Selects",
-     "b": "Toronto Jr Canadiens",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183203"
-    },
-    {
-     "day": "Fri",
-     "time": "7:00 AM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Pittsburgh Vengeance",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183737"
-    },
-    {
-     "day": "Fri",
-     "time": "7:00 AM",
-     "a": "North Shore Whitecaps",
-     "b": "Thunder Bay Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183738"
-    },
-    {
-     "day": "Fri",
-     "time": "7:15 AM",
-     "a": "Ottawa Valley Titans",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183739"
-    },
-    {
-     "day": "Fri",
-     "time": "7:15 AM",
-     "a": "Kingston Jr Gaels",
-     "b": "Mississauga Rebels",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183740"
-    },
-    {
-     "day": "Fri",
-     "time": "8:20 AM",
-     "a": "Chicago Mission",
-     "b": "Mississauga Senators",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183741"
-    },
-    {
-     "day": "Fri",
-     "time": "8:30 AM",
-     "a": "Ottawa Myers Automotive",
-     "b": "Vaughan Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183742"
-    },
-    {
-     "day": "Fri",
-     "time": "8:45 AM",
-     "a": "Chatham-Kent Cyclones",
      "b": "Oakland Jr Grizzlies",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183743"
+     "note": "Michigan December Showcase",
+     "tz": "CT"
     },
     {
      "day": "Fri",
-     "time": "9:00 AM",
-     "a": "Central Ontario Wolves",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
+     "time": "6:10 PM",
+     "a": "St Louis Blues",
+     "b": "Chicago Reapers",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183745"
+     "note": "",
+     "tz": "CT"
     },
     {
-     "day": "Fri",
-     "time": "9:00 AM",
-     "a": "Little Caesars",
-     "b": "Toronto Nationals",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
+     "day": "Sat",
+     "time": "11:00 AM",
+     "a": "St Louis Blues",
+     "b": "Chicago Reapers",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183744"
+     "note": "",
+     "tz": "CT"
     },
     {
-     "day": "Fri",
-     "time": "10:15 AM",
-     "a": "Palmyra Black Knights",
-     "b": "Upper Canada College",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183746"
-    },
-    {
-     "day": "Fri",
-     "time": "10:45 AM",
-     "a": "Ottawa Jr 67's",
-     "b": "Toronto Jr Canadiens",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183747"
-    },
-    {
-     "day": "Fri",
-     "time": "11:25 AM",
-     "a": "Windy City Storm",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184212"
-    },
-    {
-     "day": "Fri",
-     "time": "11:50 AM",
-     "a": "Hamilton Steel",
-     "b": "Ottawa Valley Titans",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184213"
-    },
-    {
-     "day": "Fri",
-     "time": "12:30 PM",
+     "day": "Sat",
+     "time": "11:30 AM",
      "a": "Halton Hurricanes",
-     "b": "Kingston Jr Gaels",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
+     "b": "Peterborough Jr Petes",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184214"
+     "note": "OMHA 16U Showcase",
+     "tz": "CT"
     },
     {
-     "day": "Fri",
-     "time": "1:10 PM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Bishop Kearney Selects",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184215"
-    },
-    {
-     "day": "Fri",
-     "time": "1:20 PM",
-     "a": "Thunder Bay Kings",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184216"
-    },
-    {
-     "day": "Fri",
-     "time": "1:55 PM",
-     "a": "Soo Jr Greyhounds",
-     "b": "Vaughan Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184217"
-    },
-    {
-     "day": "Fri",
-     "time": "2:40 PM",
-     "a": "Mississauga Senators",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184218"
-    },
-    {
-     "day": "Fri",
-     "time": "2:55 PM",
-     "a": "North Shore Whitecaps",
-     "b": "Pittsburgh Vengeance",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185064"
-    },
-    {
-     "day": "Fri",
-     "time": "3:05 PM",
-     "a": "Little Caesars",
-     "b": "Waterloo Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185065"
-    },
-    {
-     "day": "Fri",
-     "time": "3:40 PM",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Toronto Jr Canadiens",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185066"
-    },
-    {
-     "day": "Fri",
-     "time": "4:25 PM",
-     "a": "Mississauga Rebels",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185067"
-    },
-    {
-     "day": "Fri",
-     "time": "5:25 PM",
-     "a": "Windy City Storm",
-     "b": "Ottawa Myers Automotive",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185068"
-    },
-    {
-     "day": "Fri",
-     "time": "5:55 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185069"
-    },
-    {
-     "day": "Fri",
-     "time": "6:00 PM",
-     "a": "Chicago Mission",
-     "b": "Hamilton Steel",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185070"
-    },
-    {
-     "day": "Fri",
-     "time": "6:40 PM",
+     "day": "Sat",
+     "time": "1:15 PM",
      "a": "Toronto Nationals",
-     "b": "Upper Canada College",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185071"
-    },
-    {
-     "day": "Fri",
-     "time": "7:10 PM",
-     "a": "Ottawa Jr 67's",
-     "b": "Bishop Kearney Selects",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185202"
-    },
-    {
-     "day": "Fri",
-     "time": "7:30 PM",
-     "a": "Central Ontario Wolves",
-     "b": "Halton Hurricanes",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185203"
-    },
-    {
-     "day": "Fri",
-     "time": "7:40 PM",
-     "a": "Palmyra Black Knights",
-     "b": "Waterloo Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185204"
-    },
-    {
-     "day": "Fri",
-     "time": "7:45 PM",
-     "a": "Soo Jr Greyhounds",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185205"
-    },
-    {
-     "day": "Sat",
-     "time": "7:00 AM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Ottawa Jr 67's",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186077"
-    },
-    {
-     "day": "Sat",
-     "time": "7:15 AM",
-     "a": "Central Ontario Wolves",
-     "b": "Kingston Jr Gaels",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186078"
-    },
-    {
-     "day": "Sat",
-     "time": "8:10 AM",
-     "a": "Mississauga Senators",
-     "b": "Ottawa Valley Titans",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186079"
-    },
-    {
-     "day": "Sat",
-     "time": "8:15 AM",
-     "a": "Little Caesars",
-     "b": "Upper Canada College",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186080"
-    },
-    {
-     "day": "Sat",
-     "time": "8:30 AM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Thunder Bay Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186081"
-    },
-    {
-     "day": "Sat",
-     "time": "9:55 AM",
-     "a": "Ottawa Myers Automotive",
-     "b": "Soo Jr Greyhounds",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186082"
-    },
-    {
-     "day": "Sat",
-     "time": "12:05 PM",
-     "a": "Windy City Storm",
      "b": "Vaughan Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186829"
+     "note": "",
+     "tz": "CT"
     },
     {
      "day": "Sat",
-     "time": "12:35 PM",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Bishop Kearney Selects",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186830"
-    },
-    {
-     "day": "Sat",
-     "time": "12:40 PM",
+     "time": "1:30 PM",
      "a": "Hamilton Steel",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+     "b": "Central Ontario Wolves",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186831"
-    },
-    {
-     "day": "Sat",
-     "time": "12:50 PM",
-     "a": "Palmyra Black Knights",
-     "b": "Toronto Nationals",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186832"
-    },
-    {
-     "day": "Sat",
-     "time": "1:00 PM",
-     "a": "Kingston Jr Gaels",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186833"
-    },
-    {
-     "day": "Sat",
-     "time": "1:00 PM",
-     "a": "Upper Canada College",
-     "b": "Waterloo Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186834"
-    },
-    {
-     "day": "Sat",
-     "time": "1:50 PM",
-     "a": "Pittsburgh Vengeance",
-     "b": "Thunder Bay Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186835"
-    },
-    {
-     "day": "Sat",
-     "time": "2:20 PM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Toronto Jr Canadiens",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186836"
-    },
-    {
-     "day": "Sat",
-     "time": "2:25 PM",
-     "a": "Halton Hurricanes",
-     "b": "Mississauga Rebels",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186837"
-    },
-    {
-     "day": "Sat",
-     "time": "2:35 PM",
-     "a": "Ottawa Myers Automotive",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186838"
-    },
-    {
-     "day": "Sat",
-     "time": "2:45 PM",
-     "a": "Chicago Mission",
-     "b": "Ottawa Valley Titans",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186840"
-    },
-    {
-     "day": "Sat",
-     "time": "2:45 PM",
-     "a": "North Shore Whitecaps",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186839"
+     "note": "OMHA 16U Showcase",
+     "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "3:15 PM",
-     "a": "Peterborough Jr Petes",
-     "b": "Quinte Red Devils",
-     "rink": "Healthy Planet (Sign-A-Field)",
+     "time": "11:30 AM",
+     "a": "Central Ontario Wolves",
+     "b": "Halton Hurricanes",
+     "rink": "",
      "city": "",
-     "note": "League",
+     "note": "OMHA 16U Showcase",
      "tz": "CT"
     }
    ],
-   "sections": [
-    {
-     "t": "International Silver Stick preview, Nov 26–29 (Whitby, Ontario)",
-     "b": [
-      "The field: 30 teams in six pools of five. 7 of the top 10 in North America and 19 of the top 30 are entered: #1 Pittsburgh Penguins Elite, #2 Vaughan Kings, #3 Bishop Kearney Selects, #5 Toronto Jr Canadiens, #7 Toronto Marlboros, #8 Halton Hurricanes, #10 Hamilton Steel.",
-      "Not in the field: #4 Mount St Charles Hockey Academy, #6 Shattuck St Mary's, #9 Chicago Reapers.",
-      "Format: Four pool games each from Thursday to Saturday. A win is 2 points and a tie is 1; there is no overtime in pool play. The six pool winners and two wildcards reach the quarterfinals, and the champion is crowned Sunday.",
-      "How teams advance: only 8 of the 30 teams reach the quarterfinals. The six pool winners are seeded 1 to 6 and the two best second-place teams get in as wildcards, seeded 7 and 8.",
-      "Wildcards and ties: points first, then head-to-head where the teams met, then most wins, then share of goals scored (goals for divided by goals for plus goals against), then fewest goals against. There is no overtime in pool play, so a tie is one point each and every goal counts.",
-      "Quarterfinals: the best record plays the worst, and two teams from the same pool cannot meet again until the final.",
-      "Pool A: #10 Hamilton Steel (94.13), #13 Chicago Mission (93.86), #32 Mississauga Senators (91.99), #44 Ottawa Valley Titans (91.08), #89 Whitby Wildcats (89.00).",
-      "Pool B: #1 Pittsburgh Penguins Elite (96.81), #8 Halton Hurricanes (94.29), #15 Mississauga Rebels (93.35), #20 Central Ontario Wolves (93.08), #38 Kingston Jr Gaels (91.65).",
-      "Pool C: #3 Bishop Kearney Selects (95.85), #5 Toronto Jr Canadiens (95.21), #12 Oakland Jr Grizzlies (93.99), #29 Ottawa Jr 67's (92.25), #63 Chatham-Kent Cyclones (90.14).",
-      "Pool D: #7 Toronto Marlboros (94.57), #23 North Shore Whitecaps (92.73), #26 Pittsburgh Vengeance (92.35), #31 Elgin Middlesex Canucks (92.03), #78 Thunder Bay Kings (89.30).",
-      "Pool E: #2 Vaughan Kings (95.95), #16 York Simcoe Express (93.34), #33 Ottawa Myers Automotive (91.99), #57 Soo Jr Greyhounds (90.39), #70 Windy City Storm (89.59).",
-      "Pool F: #11 Little Caesars (94.03), #17 Waterloo Wolves (93.26), #18 Toronto Nationals (93.12), #28 Palmyra Black Knights (92.25), Upper Canada College (not rated).",
-      "Hardest pool: Pool B has 4 of the top 20 in North America (#1 Pittsburgh Penguins Elite, #8 Halton Hurricanes, #15 Mississauga Rebels, #20 Central Ontario Wolves) and one automatic spot.",
-      "Clearest favorite: #7 Toronto Marlboros in Pool D. The next-best team in its pool is #23 North Shore Whitecaps.",
-      "No favorite: Pool F has no top-10 team but 3 of the top 20 (#11 Little Caesars, #17 Waterloo Wolves, #18 Toronto Nationals). They take points off each other, which makes a wildcard from this pool harder to come by.",
-      "Games to circle: #10 Halton Hurricanes against #1 Pittsburgh Penguins Elite, Thu 7:05 PM; #3 Bishop Kearney Selects against #5 Toronto Jr Canadiens, Thu 7:30 PM; #12 Oakland Jr Grizzlies against #5 Toronto Jr Canadiens, Fri 3:40 PM; #15 Mississauga Rebels against #1 Pittsburgh Penguins Elite, Fri 4:25 PM; #12 Oakland Jr Grizzlies against #3 Bishop Kearney Selects, Sat 12:35 PM.",
-      "First game: Thursday at 2:15 PM Central. Scores and the pool tables will be here all weekend."
-     ]
-    },
-    {
-     "t": "Silver Stick: players to watch",
-     "b": [
-      "The top scorers coming to Whitby in each pool, by points a game this season (eight or more games on record).",
-      "Pool A: Hudson Bryan, Hamilton Steel (#9, 94.35): 21 goals and 25 assists in 23 games; Brett Rossetto, Hamilton Steel (#9, 94.35): 22 goals and 20 assists in 23 games; Mason Marek, Chicago Mission (#13, 94.00): 8 goals and 17 assists in 17 games.",
-      "Pool B: Beckham Hunter, Halton Hurricanes (#8, 94.44): 48 goals and 30 assists in 27 games; Isaac Cartier, Halton Hurricanes (#8, 94.44): 24 goals and 36 assists in 27 games; Cameron Cline, Pittsburgh Penguins Elite (#1, 96.60): 25 goals and 23 assists in 25 games.",
-      "Pool C: Shihan Wang, Toronto Jr Canadiens (#4, 95.61): 19 goals and 24 assists in 22 games; Smith Vantine, Bishop Kearney Selects (#5, 95.59): 15 goals and 29 assists in 26 games; Kade O'Rourke, Toronto Jr Canadiens (#4, 95.61): 19 goals and 18 assists in 22 games.",
-      "Pool D: Nicholas Nacevic, North Shore Whitecaps (#19, 93.24): 23 goals and 25 assists in 25 games; Jayden Challenger, Toronto Marlboros (#7, 94.60): 20 goals and 26 assists in 24 games; Jake Mancino, Toronto Marlboros (#7, 94.60): 17 goals and 29 assists in 25 games.",
-      "Pool E: Preston Hebert, Vaughan Kings (#2, 95.95): 18 goals and 25 assists in 26 games; Niko Fegaras, Vaughan Kings (#2, 95.95): 21 goals and 18 assists in 26 games; Joshua Muise, Ottawa Myers Automotive (#31, 92.15): 8 goals and 22 assists in 23 games.",
-      "Pool F: Drystan Thomas, Little Caesars (#10, 94.31): 21 goals and 32 assists in 27 games; Keaton Niereisel, Waterloo Wolves (#17, 93.36): 20 goals and 18 assists in 21 games; Liam Weiss, Waterloo Wolves (#17, 93.36): 17 goals and 21 assists in 23 games.",
-      "Open any team's page for its pool, its four games and its own players to watch."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "Bishop Kearney (#5, 95.59) had the best weekend in the age group: 3-0 in Pittsburgh, including a 4-2 win over Pittsburgh Penguins Elite (#1, 96.60). It leads the Northeast Pack with 25 points.",
-      "Mount St Charles (#3, 95.65) has won eight straight league games and sits two points back.",
-      "Chicago Mission (#13, 94.00) went 1-2: a 5-4 loss to Mount St Charles, a 3-2 win over Mid-Fairfield with three power-play goals, and a 7-3 loss to Penguins Elite.",
-      "In Toronto, Vaughan Kings (#2, 95.95) shut out Toronto Jr Canadiens (#4, 95.61) 2-0 and are still unbeaten at 26-0-1.",
-      "Toronto Jr Canadiens (#4, 95.61) answered Sunday with a 3-1 win over Toronto Marlboros (#7, 94.60).",
-      "Oakland Jr Grizzlies (#12, 94.15) held off Fox Motors 5-4."
-     ]
-    }
-   ],
-   "report": {
-    "title": "Silver Stick report card",
-    "teams": [
-     "Bishop Kearney Selects",
-     "Central Ontario Wolves",
-     "Chatham-Kent Cyclones",
-     "Chicago Mission",
-     "Elgin Middlesex Canucks",
-     "Halton Hurricanes",
-     "Hamilton Steel",
-     "Kingston Jr Gaels",
-     "Little Caesars",
-     "Mississauga Rebels",
-     "Mississauga Senators",
-     "North Shore Whitecaps",
-     "Oakland Jr Grizzlies",
-     "Ottawa Jr 67's",
-     "Ottawa Myers Automotive",
-     "Ottawa Valley Titans",
-     "Palmyra Black Knights",
-     "Pittsburgh Penguins Elite",
-     "Pittsburgh Vengeance",
-     "Soo Jr Greyhounds",
-     "Thunder Bay Kings",
-     "Toronto Jr Canadiens",
-     "Toronto Marlboros",
-     "Toronto Nationals",
-     "Upper Canada College",
-     "Vaughan Kings",
-     "Waterloo Wolves",
-     "Whitby Wildcats",
-     "Windy City Storm",
-     "York Simcoe Express"
-    ],
-    "from": "2026-11-26",
-    "to": "2026-11-29"
-   },
-   "bracket": {
-    "title": "Champions: Toronto Jr Canadiens · beat Chicago Mission 4-0 in the final",
-    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · semifinal and quarterfinal results below",
-    "games": [
-     {
-      "t": "FINAL · Jr Canadiens 4, Mission 0",
-      "a": "Chicago Mission",
-      "sa": 5,
-      "ra": 13,
-      "ta": "94.16",
-      "b": "Toronto Jr Canadiens",
-      "sb": 2,
-      "rb": 5,
-      "tb": "95.56",
-      "id": 3215138
-     },
-     {
-      "t": "SF",
-      "a": "Pittsburgh Penguins Elite",
-      "sa": 8,
-      "b": "Toronto Jr Canadiens",
-      "sb": 2,
-      "ra": 1,
-      "ta": "96.81",
-      "rb": 5,
-      "tb": "95.56",
-      "id": 3214361
-     },
-     {
-      "t": "SF",
-      "a": "Chicago Mission",
-      "sa": 5,
-      "b": "Little Caesars",
-      "sb": 3,
-      "ra": 13,
-      "ta": "94.16",
-      "rb": 10,
-      "tb": "94.41",
-      "id": 3214362
-     },
-     {
-      "t": "QF · 8:25 PM",
-      "a": "Vaughan Kings",
-      "sa": 7,
-      "b": "Toronto Jr Canadiens",
-      "sb": 2,
-      "ra": 2,
-      "ta": "95.98",
-      "rb": 5,
-      "tb": "95.42",
-      "id": 3214034
-     },
-     {
-      "t": "QF · 8:55 PM",
-      "a": "Chicago Mission",
-      "sa": 5,
-      "b": "Ottawa Myers Automotive",
-      "sb": 4,
-      "ra": 13,
-      "ta": "93.98",
-      "rb": 30,
-      "tb": "92.27",
-      "id": 3214035
-     },
-     {
-      "t": "QF · 9:00 PM",
-      "a": "Pittsburgh Penguins Elite",
-      "sa": 8,
-      "b": "North Shore Whitecaps",
-      "sb": 1,
-      "ra": 1,
-      "ta": "96.81",
-      "rb": 22,
-      "tb": "93.06",
-      "id": 3214036
-     },
-     {
-      "t": "QF · 9:20 PM",
-      "a": "Halton Hurricanes",
-      "sa": 6,
-      "b": "Little Caesars",
-      "sb": 3,
-      "ra": 8,
-      "ta": "94.51",
-      "rb": 11,
-      "tb": "94.23",
-      "id": 3214037
-     }
-    ],
-    "seeds": [
-     "#13 Chicago Mission v #5 Jr Canadiens for the 16U title.",
-     "Mission, the 5 seed, beat Little Caesars 4-2: tied 2-2 after two, two goals in the last 6:02.",
-     "Jr Canadiens beat #1 Penguins Elite 4-3 and are unbeaten here at 5-0-1.",
-     "Jr Canadiens are rated 1.4 goals better. Likely, not certain."
-    ],
-    "next": ""
-   },
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -3398,856 +2351,60 @@
   },
   "2013": {
    "summary": [],
-   "events": [
-    {
-     "name": "International Silver Stick",
-     "where": "Thu–Sun, Nov 26–29 · Whitby, Ontario",
-     "result": "30 teams in six pools. Pool play Thursday to Saturday, quarterfinals to the final on Sunday.",
-     "url": "https://silverstick.org/Tournaments/32303/"
-    }
-   ],
+   "events": [],
    "watch": [
     {
-     "day": "Thu",
-     "time": "1:15 PM",
-     "a": "Credit River Capitals",
-     "b": "Toronto Nationals",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183228"
-    },
-    {
-     "day": "Thu",
-     "time": "2:15 PM",
-     "a": "Hamilton Steel",
-     "b": "Sudbury Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183229"
-    },
-    {
-     "day": "Thu",
-     "time": "2:45 PM",
-     "a": "Toronto Jr Canadiens",
-     "b": "Waterloo Wolves",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183230"
-    },
-    {
-     "day": "Thu",
-     "time": "3:00 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Vaughan Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183231"
-    },
-    {
-     "day": "Thu",
-     "time": "4:00 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183232"
-    },
-    {
-     "day": "Thu",
-     "time": "4:20 PM",
-     "a": "Minuteman Flames",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183233"
-    },
-    {
-     "day": "Thu",
-     "time": "4:45 PM",
-     "a": "Little Caesars",
-     "b": "Ottawa Valley Titans",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183234"
-    },
-    {
-     "day": "Thu",
-     "time": "6:05 PM",
-     "a": "Barrie Colts",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183237"
-    },
-    {
-     "day": "Thu",
-     "time": "6:05 PM",
-     "a": "Huron-Perth Lakers",
-     "b": "Ottawa Myers Automotive",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183236"
-    },
-    {
-     "day": "Thu",
-     "time": "6:05 PM",
-     "a": "Chicago Mission",
-     "b": "Quinte Red Devils",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183235"
-    },
-    {
      "day": "Fri",
-     "time": "7:00 AM",
-     "a": "Ottawa Valley Titans",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183423"
-    },
-    {
-     "day": "Fri",
-     "time": "7:15 AM",
-     "a": "Milwaukee Jr Admirals",
-     "b": "Waterloo Wolves",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183764"
-    },
-    {
-     "day": "Fri",
-     "time": "7:30 AM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Niagara North Stars",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183765"
-    },
-    {
-     "day": "Fri",
-     "time": "8:30 AM",
-     "a": "Nor'easters",
-     "b": "Hamilton Steel",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183766"
-    },
-    {
-     "day": "Fri",
-     "time": "8:45 AM",
-     "a": "Mid-Fairfield",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183767"
-    },
-    {
-     "day": "Fri",
-     "time": "9:30 AM",
-     "a": "Rochester Saints",
-     "b": "Vaughan Kings",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183768"
-    },
-    {
-     "day": "Fri",
-     "time": "10:05 AM",
-     "a": "Toronto Jr Canadiens",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183769"
-    },
-    {
-     "day": "Fri",
-     "time": "10:30 AM",
-     "a": "Syracuse Nationals",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183770"
-    },
-    {
-     "day": "Fri",
-     "time": "10:45 AM",
-     "a": "Chicago Reapers",
-     "b": "Ottawa Jr 67's",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183771"
-    },
-    {
-     "day": "Fri",
-     "time": "11:05 AM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Huron-Perth Lakers",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184335"
-    },
-    {
-     "day": "Fri",
-     "time": "11:20 AM",
-     "a": "Chicago Mission",
-     "b": "Toronto Nationals",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184336"
-    },
-    {
-     "day": "Fri",
-     "time": "11:20 AM",
-     "a": "Credit River Capitals",
-     "b": "Middlesex Islanders",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184337"
-    },
-    {
-     "day": "Fri",
-     "time": "12:25 PM",
-     "a": "Little Caesars",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184338"
-    },
-    {
-     "day": "Fri",
-     "time": "1:20 PM",
-     "a": "Barrie Colts",
-     "b": "Mid-Fairfield",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184339"
-    },
-    {
-     "day": "Fri",
-     "time": "1:45 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Ottawa Valley Titans",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184340"
-    },
-    {
-     "day": "Fri",
-     "time": "2:35 PM",
-     "a": "Ottawa Myers Automotive",
-     "b": "Rochester Saints",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184341"
-    },
-    {
-     "day": "Fri",
-     "time": "2:50 PM",
-     "a": "Minuteman Flames",
+     "time": "5:00 PM",
+     "a": "Anaheim Jr Ducks",
      "b": "Milwaukee Jr Admirals",
-     "rink": "McKinney Centre, Rink 1, Whitby",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184343"
-    },
-    {
-     "day": "Fri",
-     "time": "2:50 PM",
-     "a": "Nor'easters",
-     "b": "Syracuse Nationals",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184342"
-    },
-    {
-     "day": "Fri",
-     "time": "3:05 PM",
-     "a": "Sudbury Wolves",
-     "b": "Toronto Marlboros",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185093"
-    },
-    {
-     "day": "Fri",
-     "time": "3:55 PM",
-     "a": "Chicago Reapers",
-     "b": "Whitby Wildcats",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185094"
-    },
-    {
-     "day": "Fri",
-     "time": "4:25 PM",
-     "a": "Middlesex Islanders",
-     "b": "Quinte Red Devils",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185095"
-    },
-    {
-     "day": "Fri",
-     "time": "6:10 PM",
-     "a": "Little Caesars",
-     "b": "Niagara North Stars",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185096"
-    },
-    {
-     "day": "Fri",
-     "time": "7:25 PM",
-     "a": "Barrie Colts",
-     "b": "Ottawa Jr 67's",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185211"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     },
     {
      "day": "Sat",
-     "time": "6:55 AM",
-     "a": "Quinte Red Devils",
-     "b": "Toronto Nationals",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186061"
-    },
-    {
-     "day": "Sat",
-     "time": "7:15 AM",
-     "a": "Nor'easters",
-     "b": "Sudbury Wolves",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186062"
-    },
-    {
-     "day": "Sat",
-     "time": "8:15 AM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Rochester Saints",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186063"
-    },
-    {
-     "day": "Sat",
-     "time": "8:35 AM",
-     "a": "Minuteman Flames",
-     "b": "Waterloo Wolves",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186065"
-    },
-    {
-     "day": "Sat",
-     "time": "8:35 AM",
-     "a": "Hamilton Steel",
-     "b": "Syracuse Nationals",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186064"
-    },
-    {
-     "day": "Sat",
-     "time": "8:45 AM",
-     "a": "Niagara North Stars",
-     "b": "Ottawa Valley Titans",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186066"
-    },
-    {
-     "day": "Sat",
-     "time": "9:30 AM",
-     "a": "Huron-Perth Lakers",
+     "time": "10:30 AM",
+     "a": "Toronto Nationals",
      "b": "Vaughan Kings",
-     "rink": "Fieldgate Sports Complex, Rink 2",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186067"
+     "note": "",
+     "tz": "CT"
     },
     {
      "day": "Sat",
-     "time": "9:55 AM",
-     "a": "Barrie Colts",
-     "b": "Chicago Reapers",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186068"
-    },
-    {
-     "day": "Sat",
-     "time": "10:15 AM",
-     "a": "Milwaukee Jr Admirals",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186070"
-    },
-    {
-     "day": "Sat",
-     "time": "10:15 AM",
-     "a": "Chicago Mission",
-     "b": "Middlesex Islanders",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186069"
-    },
-    {
-     "day": "Sat",
-     "time": "10:50 AM",
-     "a": "Mid-Fairfield",
-     "b": "Ottawa Jr 67's",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186071"
-    },
-    {
-     "day": "Sat",
-     "time": "11:20 AM",
-     "a": "Credit River Capitals",
-     "b": "Quinte Red Devils",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186813"
-    },
-    {
-     "day": "Sat",
-     "time": "12:00 PM",
-     "a": "Nor'easters",
-     "b": "Toronto Marlboros",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186814"
-    },
-    {
-     "day": "Sat",
-     "time": "12:25 PM",
-     "a": "Little Caesars",
-     "b": "Elgin Middlesex Canucks",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186815"
-    },
-    {
-     "day": "Sat",
-     "time": "1:25 PM",
-     "a": "Sudbury Wolves",
-     "b": "Syracuse Nationals",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186816"
-    },
-    {
-     "day": "Sat",
-     "time": "1:45 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Ottawa Myers Automotive",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186817"
-    },
-    {
-     "day": "Sat",
-     "time": "2:35 PM",
-     "a": "Minuteman Flames",
-     "b": "Toronto Jr Canadiens",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186818"
-    },
-    {
-     "day": "Sat",
-     "time": "3:55 PM",
-     "a": "Niagara North Stars",
-     "b": "Pittsburgh Penguins Elite",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187453"
-    },
-    {
-     "day": "Sat",
-     "time": "4:10 PM",
+     "time": "11:30 AM",
      "a": "Waterloo Wolves",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+     "b": "Huron-Perth Lakers",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187454"
+     "note": "",
+     "tz": "CT"
     },
     {
      "day": "Sat",
-     "time": "6:05 PM",
-     "a": "Chicago Reapers",
-     "b": "Mid-Fairfield",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
+     "time": "1:00 PM",
+     "a": "Anaheim Jr Ducks",
+     "b": "Colorado Thunderbirds",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187455"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     },
     {
      "day": "Sat",
-     "time": "6:30 PM",
-     "a": "Ottawa Jr 67's",
-     "b": "Whitby Wildcats",
-     "rink": "McKinney Centre, Rink 1, Whitby",
+     "time": "1:00 PM",
+     "a": "Cleveland Barons",
+     "b": "Dallas Stars",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187457"
-    },
-    {
-     "day": "Sat",
-     "time": "6:30 PM",
-     "a": "Middlesex Islanders",
-     "b": "Toronto Nationals",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187456"
-    },
-    {
-     "day": "Sat",
-     "time": "6:35 PM",
-     "a": "Hamilton Steel",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187458"
-    },
-    {
-     "day": "Sat",
-     "time": "6:50 PM",
-     "a": "Milwaukee Jr Admirals",
-     "b": "Toronto Jr Canadiens",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187459"
-    },
-    {
-     "day": "Sat",
-     "time": "6:50 PM",
-     "a": "Huron-Perth Lakers",
-     "b": "Rochester Saints",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187460"
-    },
-    {
-     "day": "Sat",
-     "time": "7:00 PM",
-     "a": "Ottawa Myers Automotive",
-     "b": "Vaughan Kings",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3188900"
-    },
-    {
-     "day": "Sat",
-     "time": "7:00 PM",
-     "a": "Chicago Mission",
-     "b": "Credit River Capitals",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3188901"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     }
    ],
-   "sections": [
-    {
-     "t": "International Silver Stick preview, Nov 26–29 (Whitby, Ontario)",
-     "b": [
-      "The field: 30 teams in six pools of five. 7 of the top 10 in North America and 18 of the top 30 are entered: #2 Chicago Reapers, #3 Toronto Marlboros, #5 Mid-Fairfield, #6 Little Caesars, #7 Toronto Jr Canadiens, #9 Vaughan Kings, #10 Syracuse Nationals.",
-      "Not in the field: #1 MN Lakers, #4 Anaheim Jr Ducks, #8 Woodbridge Wolfpack.",
-      "Format: Four pool games each from Thursday to Saturday. A win is 2 points and a tie is 1; there is no overtime in pool play. The six pool winners and two wildcards reach the quarterfinals, and the champion is crowned Sunday.",
-      "How teams advance: only 8 of the 30 teams reach the quarterfinals. The six pool winners are seeded 1 to 6 and the two best second-place teams get in as wildcards, seeded 7 and 8.",
-      "Wildcards and ties: points first, then head-to-head where the teams met, then most wins, then share of goals scored (goals for divided by goals for plus goals against), then fewest goals against. There is no overtime in pool play, so a tie is one point each and every goal counts.",
-      "Quarterfinals: the best record plays the worst, and two teams from the same pool cannot meet again until the final.",
-      "Pool A: #7 Toronto Jr Canadiens (93.09), #13 Waterloo Wolves (91.67), #26 Milwaukee Jr Admirals (90.58), #42 York Simcoe Express (89.42), #84 Minuteman Flames (87.42).",
-      "Pool B: #6 Little Caesars (93.41), #21 Pittsburgh Penguins Elite (90.99), #30 Niagara North Stars (90.25), #39 Elgin Middlesex Canucks (89.66), #40 Ottawa Valley Titans (89.54).",
-      "Pool C: #2 Chicago Reapers (94.63), #5 Mid-Fairfield (93.47), #72 Barrie Colts (87.85), #73 Ottawa Jr 67's (87.76), #151 Whitby Wildcats (84.01).",
-      "Pool D: #9 Vaughan Kings (92.75), #22 Huron-Perth Lakers (90.94), #28 Ottawa Myers Automotive (90.40), #49 Buffalo Jr Sabres (88.98), #77 Rochester Saints (87.61).",
-      "Pool E: #3 Toronto Marlboros (94.34), #10 Syracuse Nationals (92.69), #18 Nor'easters (91.20), #76 Hamilton Steel (87.69), #96 Sudbury Wolves (87.01).",
-      "Pool F: #11 Toronto Nationals (92.55), #14 Quinte Red Devils (91.44), #15 Chicago Mission (91.35), #23 Middlesex Islanders (90.84), #65 Credit River Capitals (88.36).",
-      "Hardest pool: Pool E has 3 of the top 20 in North America (#3 Toronto Marlboros, #10 Syracuse Nationals, #18 Nor'easters) and one automatic spot.",
-      "Clearest favorite: #6 Little Caesars in Pool B. The next-best team in its pool is #21 Pittsburgh Penguins Elite.",
-      "Wildcard edge: Pool C has two of the top 10, #2 Chicago Reapers and #5 Mid-Fairfield, and nobody else in the top 71. They meet Sat at 6:05 PM Central. The loser can still stack points against the rest of the pool, and points are what decide the wildcards.",
-      "No favorite: Pool F has no top-10 team but 3 of the top 20 (#11 Toronto Nationals, #14 Quinte Red Devils, #15 Chicago Mission). They take points off each other, which makes a wildcard from this pool harder to come by.",
-      "Games to circle: #8 Toronto Jr Canadiens against #13 Waterloo Wolves, Thu 2:45 PM; #9 Syracuse Nationals against #3 Toronto Marlboros, Fri 10:30 AM; #5 Little Caesars against #19 Pittsburgh Penguins Elite, Fri 12:25 PM; #17 Nor'easters against #3 Toronto Marlboros, Sat 12:00 PM; #2 Chicago Reapers against #6 Mid-Fairfield, Sat 6:05 PM.",
-      "First game: Thursday at 1:15 PM Central. Scores and the pool tables will be here all weekend."
-     ]
-    },
-    {
-     "t": "Silver Stick: players to watch",
-     "b": [
-      "The top scorers coming to Whitby in each pool, by points a game this season (eight or more games on record).",
-      "Pool A: Ralph Su, Toronto Jr Canadiens (#8, 92.95): 12 goals and 23 assists in 23 games; Tristan Hingtgen, Milwaukee Jr Admirals (#29, 90.25): 17 goals and 25 assists in 30 games; James Hao, Toronto Jr Canadiens (#8, 92.95): 18 goals and 19 assists in 27 games.",
-      "Pool B: Julian Wiles, Little Caesars (#6, 93.24): 38 goals and 33 assists in 32 games; Brian Charlebois, Ottawa Valley Titans (#40, 89.62): 25 goals and 20 assists in 21 games; Hayes Kirian, Little Caesars (#6, 93.24): 31 goals and 25 assists in 32 games.",
-      "Pool C: Harley George, Chicago Reapers (#2, 94.30): 40 goals and 45 assists in 39 games; Kellen Cicerchia, Mid-Fairfield (#5, 93.45): 10 goals and 16 assists in 12 games; David Mullen, Mid-Fairfield (#5, 93.45): 14 goals and 12 assists in 12 games.",
-      "Pool D: Preston Ostapyk, Ottawa Myers Automotive (#27, 90.36): 19 goals and 28 assists in 27 games; Nathan O'Sullivan, Vaughan Kings (#9, 92.78): 25 goals and 15 assists in 24 games; Giacomo De Bartolo, Vaughan Kings (#9, 92.78): 14 goals and 13 assists in 21 games.",
-      "Pool E: Zander Millas, Syracuse Nationals (#10, 92.61): 17 goals and 9 assists in 10 games; Walker Trew, Syracuse Nationals (#10, 92.61): 11 goals and 10 assists in 10 games; Deklan Mattern, Nor'easters (#17, 91.25): 11 goals and 9 assists in 10 games.",
-      "Pool F: Kash Nelson, Quinte Red Devils (#14, 91.63): 19 goals and 15 assists in 21 games; Noah Pizzuto, Toronto Nationals (#11, 92.25): 13 goals and 22 assists in 22 games; Jack Schwab, Toronto Nationals (#11, 92.25): 22 goals and 13 assists in 22 games.",
-      "Open any team's page for its pool, its four games and its own players to watch."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "Upset: Milwaukee Jr Admirals (#29, 90.25) beat the Chicago Reapers (#2, 94.30) 5-2 on Sunday afternoon, hours after the Reapers won the first game 8-0.",
-      "Most of the rest of the top 20 were off ahead of the Silver Stick.",
-      "Toronto Marlboros (#4, 94.06) beat Vaughan Kings (#9, 92.78) 3-2 and Don Mills 5-1, and are still unbeaten at 21-0-1.",
-      "Little Caesars (#6, 93.24) beat Compuware 10-1. Mid-Fairfield (#5, 93.45) swept Providence 8-2 and 9-3.",
-      "Middlesex Islanders (#20, 91.00) won twice in New England, 5-3 over South Shore Kings and 5-2 over Providence."
-     ]
-    }
-   ],
-   "report": {
-    "title": "Silver Stick report card",
-    "teams": [
-     "Barrie Colts",
-     "Buffalo Jr Sabres",
-     "Chicago Mission",
-     "Chicago Reapers",
-     "Credit River Capitals",
-     "Elgin Middlesex Canucks",
-     "Hamilton Steel",
-     "Huron-Perth Lakers",
-     "Little Caesars",
-     "Mid-Fairfield",
-     "Middlesex Islanders",
-     "Milwaukee Jr Admirals",
-     "Minuteman Flames",
-     "Niagara North Stars",
-     "Nor'easters",
-     "Ottawa Jr 67's",
-     "Ottawa Myers Automotive",
-     "Ottawa Valley Titans",
-     "Pittsburgh Penguins Elite",
-     "Quinte Red Devils",
-     "Rochester Saints",
-     "Sudbury Wolves",
-     "Syracuse Nationals",
-     "Toronto Jr Canadiens",
-     "Toronto Marlboros",
-     "Toronto Nationals",
-     "Vaughan Kings",
-     "Waterloo Wolves",
-     "Whitby Wildcats",
-     "York Simcoe Express"
-    ],
-    "from": "2026-11-26",
-    "to": "2026-11-29"
-   },
-   "bracket": {
-    "title": "Champions: Toronto Marlboros · beat Huron-Perth Lakers 4-1 in the final",
-    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
-    "games": [
-     {
-      "t": "FINAL · Marlboros 4, Huron-Perth 1",
-      "a": "Toronto Marlboros",
-      "sa": 4,
-      "b": "Huron-Perth Lakers",
-      "sb": 1,
-      "ra": 3,
-      "ta": "94.34",
-      "rb": 22,
-      "tb": "90.94",
-      "id": 3215646
-     },
-     {
-      "t": "SF · Sun 1:05 PM · Rink 1",
-      "a": "Toronto Marlboros",
-      "sa": 4,
-      "b": "Mid-Fairfield",
-      "sb": 2,
-      "ra": 4,
-      "ta": "93.98",
-      "rb": 5,
-      "tb": "93.36",
-      "id": 3214929
-     },
-     {
-      "t": "SF · Sun 1:20 PM · Rink 2",
-      "a": "Niagara North Stars",
-      "sa": 6,
-      "b": "Huron-Perth Lakers",
-      "sb": 1,
-      "ra": 26,
-      "ta": "90.52",
-      "rb": 17,
-      "tb": "91.26",
-      "id": 3214930
-     },
-     {
-      "t": "QF",
-      "a": "Nor'easters",
-      "sa": 8,
-      "b": "Huron-Perth Lakers",
-      "sb": 1,
-      "ra": 16,
-      "ta": "91.27",
-      "rb": 17,
-      "tb": "91.26",
-      "id": 3214306
-     },
-     {
-      "t": "QF",
-      "a": "Toronto Jr Canadiens",
-      "sa": 7,
-      "b": "Mid-Fairfield",
-      "sb": 2,
-      "ra": 8,
-      "ta": "93.03",
-      "rb": 5,
-      "tb": "93.36",
-      "id": 3214307
-     },
-     {
-      "t": "QF",
-      "a": "Niagara North Stars",
-      "sa": 6,
-      "b": "Waterloo Wolves",
-      "sb": 3,
-      "ra": 26,
-      "ta": "90.52",
-      "rb": 13,
-      "tb": "91.77",
-      "id": 3214305
-     },
-     {
-      "t": "QF",
-      "a": "Chicago Mission",
-      "sa": 5,
-      "b": "Toronto Marlboros",
-      "sb": 4,
-      "ra": 15,
-      "ta": "91.39",
-      "rb": 4,
-      "tb": "93.98",
-      "id": 3214308
-     }
-    ],
-    "seeds": [
-     "Final · #3 Marlboros v #22 Huron-Perth: Huron-Perth are the top seed, 6-0 here with 8 goals allowed. Marlboros are 5-0-1.",
-     "Semifinals: Marlboros 4 Mid-Fairfield 3 in FOUR overtimes (Rafael Fata the winner) · Huron-Perth 3 Niagara 1."
-    ],
-    "next": "Final: Sunday 4:40 PM Eastern, Rink 1, Iroquois Park, Whitby."
-   },
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -5629,134 +3786,67 @@
    "events": [],
    "watch": [
     {
-     "day": "Fri",
-     "time": "6:45 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Buffalo Regals (Rainey)",
-     "rink": "Holiday Rinks",
+     "day": "Sat",
+     "time": "12:25 PM",
+     "a": "Top Gun (Elite)",
+     "b": "Boston Jr Eagles (Elite)",
+     "rink": "",
      "city": "",
      "note": "",
      "tz": "CT"
     },
     {
      "day": "Sat",
-     "time": "10:30 AM",
-     "a": "Chatham-Kent Cyclones",
-     "b": "Huron-Perth Lakers",
-     "rink": "Blenheim (Blenheim)",
+     "time": "1:15 PM",
+     "a": "Toronto Marlboros",
+     "b": "Vaughan Kings",
+     "rink": "",
      "city": "",
-     "note": "League",
+     "note": "",
      "tz": "CT"
     },
     {
      "day": "Sat",
-     "time": "2:30 PM",
-     "a": "Sun County Panthers",
-     "b": "Brantford 99ers",
-     "rink": "Essex (Libro)",
+     "time": "5:30 PM",
+     "a": "Florida Alliance",
+     "b": "Victory Honda",
+     "rink": "",
      "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "4:30 PM",
-     "a": "Windsor Jr Spitfires",
-     "b": "Huron-Perth Lakers",
-     "rink": "Central Park (North)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "5:15 PM",
-     "a": "Ottawa Myers Automotive",
-     "b": "Upper Canada Cyclones",
-     "rink": "Sportsplex (2)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     },
     {
      "day": "Sun",
-     "time": "9:30 AM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Rochester Saints",
-     "rink": "Bud Bakewell Ice Rink",
+     "time": "12:55 PM",
+     "a": "Vaughan Kings",
+     "b": "Toronto Jr Canadiens",
+     "rink": "",
      "city": "",
      "note": "",
      "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "2:30 PM",
-     "a": "Sun County Panthers",
-     "b": "Huron-Perth Lakers",
-     "rink": "Essex (Shaheen)",
+     "time": "1:00 PM",
+     "a": "Chicago Fury",
+     "b": "Buffalo Jr Sabres",
+     "rink": "",
      "city": "",
-     "note": "League",
-     "tz": "CT"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     },
     {
      "day": "Sun",
-     "time": "3:30 PM",
-     "a": "Ottawa Valley Titans",
-     "b": "Eastern Ontario Wild",
-     "rink": "Cavanagh Sensplex",
+     "time": "1:15 PM",
+     "a": "Florida Alliance",
+     "b": "St Louis Blues",
+     "rink": "",
      "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "5:00 PM",
-     "a": "Ottawa Jr 67's",
-     "b": "Ottawa Myers Automotive",
-     "rink": "RSP (Canadian Tire)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "9:40 AM",
-     "a": "Syracuse Nationals",
-     "b": "Buffalo Bisons 12U AA",
-     "rink": "North Buffalo Ice Rink",
-     "city": "Buffalo, NY",
-     "note": "",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "4:00 PM",
-     "a": "Syracuse Nationals",
-     "b": "Buffalo Bisons 12U AA",
-     "rink": "Nichols Ice Rink",
-     "city": "Buffalo, NY",
-     "note": "",
-     "tz": "CT"
+     "note": "Tier 1 Elite Youth Championships",
+     "tz": "ET"
     }
    ],
-   "sections": [
-    {
-     "t": "This weekend",
-     "b": [
-      "US Thanksgiving weekend: almost every top American team is off.",
-      "2 games on the list below, mostly Ontario league play."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "Florida Alliance (#6, 98.61) won the St. Louis showcase at 5-0, beating Victory Honda (#18, 96.16) 8-6 in the final.",
-      "Chicago Mission (#45, 94.27) lost its first three, then won twice in overtime: 3-2 over Philadelphia and 4-3 over Vegas (#28, 95.70).",
-      "Chicago Reapers (#29, 95.68) finished fourth after a 4-3 loss to St Louis Blues (#16, 96.45). They trailed 4-0.",
-      "In Toronto, Toronto Marlboros (#5, 98.75) beat Don Mills (#12, 96.88) 4-1. Don Mills then tied Markham 1-1 on Sunday."
-     ]
-    }
-   ],
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -7259,893 +5349,70 @@
   },
   "2015": {
    "summary": [],
-   "events": [
-    {
-     "name": "International Silver Stick",
-     "where": "Thu–Sun, Nov 26–29 · Whitby, Ontario",
-     "result": "30 teams in six pools. Pool play Thursday to Saturday, quarterfinals to the final on Sunday.",
-     "url": "https://silverstick.org/Tournaments/32303/"
-    }
-   ],
+   "events": [],
    "watch": [
     {
-     "day": "Thu",
-     "time": "12:30 PM",
-     "a": "Sudbury Wolves",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183157"
-    },
-    {
-     "day": "Thu",
-     "time": "1:00 PM",
-     "a": "Toronto Jr Canadiens",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183160"
-    },
-    {
-     "day": "Thu",
-     "time": "1:30 PM",
-     "a": "Quinte Red Devils",
-     "b": "Toronto Nationals",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183162"
-    },
-    {
-     "day": "Thu",
-     "time": "1:30 PM",
-     "a": "Kitchener Jr Rangers",
-     "b": "Niagara North Stars",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183161"
-    },
-    {
-     "day": "Thu",
-     "time": "1:45 PM",
-     "a": "Cleveland Barons",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183163"
-    },
-    {
-     "day": "Thu",
-     "time": "3:30 PM",
-     "a": "London Jr Knights",
-     "b": "Oakville Rangers",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183164"
-    },
-    {
-     "day": "Thu",
-     "time": "3:35 PM",
-     "a": "Don Mills Flyers",
-     "b": "Middlesex Islanders East (Elite)",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183165"
-    },
-    {
-     "day": "Thu",
-     "time": "4:05 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Little Caesars",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183166"
-    },
-    {
-     "day": "Thu",
-     "time": "4:30 PM",
+     "day": "Sat",
+     "time": "11:05 AM",
      "a": "Boston Jr Eagles (Elite)",
-     "b": "Oakland Jr Grizzlies",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
+     "b": "South Shore Kings (Elite)",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183167"
-    },
-    {
-     "day": "Thu",
-     "time": "5:15 PM",
-     "a": "Chicago Mission",
-     "b": "Worcester Shamrocks",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183168"
-    },
-    {
-     "day": "Fri",
-     "time": "7:00 AM",
-     "a": "Providence Capitals (Elite)",
-     "b": "Quinte Red Devils",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183693"
-    },
-    {
-     "day": "Fri",
-     "time": "7:15 AM",
-     "a": "Ottawa Jr 67's",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183694"
-    },
-    {
-     "day": "Fri",
-     "time": "8:35 AM",
-     "a": "South Shore Kings (Elite)",
-     "b": "Toronto Jr Canadiens",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183695"
-    },
-    {
-     "day": "Fri",
-     "time": "9:30 AM",
-     "a": "Top Gun (Elite)",
-     "b": "Chicago Fury",
-     "rink": "Thornhill Community Centre (West), Markham",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183696"
-    },
-    {
-     "day": "Fri",
-     "time": "9:50 AM",
-     "a": "Chicago Mission",
-     "b": "Toronto Nationals",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183697"
-    },
-    {
-     "day": "Fri",
-     "time": "9:50 AM",
-     "a": "Don Mills Flyers",
-     "b": "Elgin Middlesex Canucks",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183698"
-    },
-    {
-     "day": "Fri",
-     "time": "10:05 AM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Upper Canada Cyclones",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183700"
-    },
-    {
-     "day": "Fri",
-     "time": "10:05 AM",
-     "a": "Little Caesars",
-     "b": "Niagara North Stars",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3183699"
-    },
-    {
-     "day": "Fri",
-     "time": "12:00 PM",
-     "a": "Florida Surf",
-     "b": "Toronto Marlboros",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184183"
-    },
-    {
-     "day": "Fri",
-     "time": "12:20 PM",
-     "a": "Cleveland Barons",
-     "b": "Pittsburgh Penguins Elite (Mueller)",
-     "rink": "Canlan Ice Sports, Rink 1, Oshawa",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184184"
-    },
-    {
-     "day": "Fri",
-     "time": "12:20 PM",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Sudbury Wolves",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184185"
-    },
-    {
-     "day": "Fri",
-     "time": "12:40 PM",
-     "a": "Providence Capitals (Elite)",
-     "b": "Worcester Shamrocks",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184186"
-    },
-    {
-     "day": "Fri",
-     "time": "1:35 PM",
-     "a": "South Shore Kings (Elite)",
-     "b": "York Simcoe Express",
-     "rink": "Canlan Ice Sports, Rink 1, Oshawa",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184189"
-    },
-    {
-     "day": "Fri",
-     "time": "1:35 PM",
-     "a": "London Jr Knights",
-     "b": "Toronto Jr Canadiens",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184188"
-    },
-    {
-     "day": "Fri",
-     "time": "1:35 PM",
-     "a": "Mid-Fairfield Hockey Club (Elite)",
-     "b": "Ottawa Jr 67's",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3184187"
-    },
-    {
-     "day": "Fri",
-     "time": "3:10 PM",
-     "a": "Top Gun (Elite)",
-     "b": "Middlesex Islanders East (Elite)",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185040"
-    },
-    {
-     "day": "Fri",
-     "time": "3:30 PM",
-     "a": "Chicago Mission",
-     "b": "Quinte Red Devils",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185041"
-    },
-    {
-     "day": "Fri",
-     "time": "4:10 PM",
-     "a": "Boston Jr Eagles (Elite)",
-     "b": "Toronto Marlboros",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185042"
-    },
-    {
-     "day": "Fri",
-     "time": "4:45 PM",
-     "a": "Chicago Fury",
-     "b": "Elgin Middlesex Canucks",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185043"
-    },
-    {
-     "day": "Fri",
-     "time": "4:50 PM",
-     "a": "Kitchener Jr Rangers",
-     "b": "Upper Canada Cyclones",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185044"
-    },
-    {
-     "day": "Fri",
-     "time": "5:25 PM",
-     "a": "Toronto Nationals",
-     "b": "Worcester Shamrocks",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185045"
-    },
-    {
-     "day": "Fri",
-     "time": "6:30 PM",
-     "a": "Mid-Fairfield Hockey Club (Elite)",
-     "b": "Pittsburgh Penguins Elite (Mueller)",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185185"
-    },
-    {
-     "day": "Fri",
-     "time": "6:40 PM",
-     "a": "Florida Surf",
-     "b": "Sudbury Wolves",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185186"
-    },
-    {
-     "day": "Fri",
-     "time": "6:55 PM",
-     "a": "Oakville Rangers",
-     "b": "York Simcoe Express",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3185187"
-    },
-    {
-     "day": "Sat",
-     "time": "7:15 AM",
-     "a": "Mid-Fairfield Hockey Club (Elite)",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186040"
-    },
-    {
-     "day": "Sat",
-     "time": "8:15 AM",
-     "a": "Chicago Fury",
-     "b": "Don Mills Flyers",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186042"
-    },
-    {
-     "day": "Sat",
-     "time": "8:15 AM",
-     "a": "Niagara North Stars",
-     "b": "Upper Canada Cyclones",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186041"
-    },
-    {
-     "day": "Sat",
-     "time": "8:30 AM",
-     "a": "Little Caesars",
-     "b": "Kitchener Jr Rangers",
-     "rink": "Canlan Ice Sports, Rink 1, Oshawa",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186043"
-    },
-    {
-     "day": "Sat",
-     "time": "9:00 AM",
-     "a": "Florida Surf",
-     "b": "Oakland Jr Grizzlies",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186044"
-    },
-    {
-     "day": "Sat",
-     "time": "9:30 AM",
-     "a": "Oakville Rangers",
-     "b": "Toronto Jr Canadiens",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186045"
-    },
-    {
-     "day": "Sat",
-     "time": "9:45 AM",
-     "a": "Chicago Mission",
-     "b": "Providence Capitals (Elite)",
-     "rink": "Canlan Ice Sports, Rink 1, Oshawa",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186046"
-    },
-    {
-     "day": "Sat",
-     "time": "9:55 AM",
-     "a": "Top Gun (Elite)",
-     "b": "Elgin Middlesex Canucks",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186047"
-    },
-    {
-     "day": "Sat",
-     "time": "10:45 AM",
-     "a": "Boston Jr Eagles (Elite)",
-     "b": "Sudbury Wolves",
-     "rink": "McKinney Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186791"
-    },
-    {
-     "day": "Sat",
-     "time": "10:50 AM",
-     "a": "South Shore Kings (Elite)",
-     "b": "London Jr Knights",
-     "rink": "Iroquois Park Sports Centre, Rink 5, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186792"
-    },
-    {
-     "day": "Sat",
-     "time": "11:00 AM",
-     "a": "Grey Bruce Highlanders",
-     "b": "Southern Tier Admirals",
-     "rink": "Chesley (Chesley)",
-     "city": "",
-     "note": "League",
+     "note": "",
      "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "11:15 AM",
-     "a": "Cleveland Barons",
-     "b": "Ottawa Jr 67's",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186793"
-    },
-    {
-     "day": "Sat",
-     "time": "11:15 AM",
-     "a": "Credit River Capitals",
-     "b": "Guelph Gryphons",
-     "rink": "Susan Fennell (2)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "11:20 AM",
-     "a": "Quinte Red Devils",
-     "b": "Worcester Shamrocks",
-     "rink": "Iroquois Park Sports Centre, Rink 3, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186794"
-    },
-    {
-     "day": "Sat",
-     "time": "11:35 AM",
-     "a": "Pittsburgh Penguins Elite (Mueller)",
-     "b": "Whitby Wildcats",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186795"
     },
     {
      "day": "Sat",
      "time": "1:20 PM",
-     "a": "Chicago Fury",
-     "b": "Middlesex Islanders East (Elite)",
-     "rink": "McKinney Centre, Rink 1, Whitby",
+     "a": "Providence Capitals (Elite)",
+     "b": "Bay State Breakers (Elite)",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186796"
-    },
-    {
-     "day": "Sat",
-     "time": "1:30 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Niagara North Stars",
-     "rink": "Canlan Ice Sports, Rink 1, Oshawa",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186797"
-    },
-    {
-     "day": "Sat",
-     "time": "1:45 PM",
-     "a": "Little Caesars",
-     "b": "Upper Canada Cyclones",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3186798"
-    },
-    {
-     "day": "Sat",
-     "time": "2:00 PM",
-     "a": "Grey Bruce Highlanders",
-     "b": "Southern Tier Admirals",
-     "rink": "Chesley (Chesley)",
-     "city": "",
-     "note": "League",
+     "note": "",
      "tz": "CT"
     },
     {
      "day": "Sat",
      "time": "3:00 PM",
-     "a": "Oakland Jr Grizzlies",
-     "b": "Toronto Marlboros",
-     "rink": "Fieldgate Sports Complex, Rink 1",
+     "a": "Kitchener Jr Rangers",
+     "b": "London Jr Knights",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187435"
-    },
-    {
-     "day": "Sat",
-     "time": "4:00 PM",
-     "a": "Providence Capitals (Elite)",
-     "b": "Toronto Nationals",
-     "rink": "Fieldgate Sports Complex, Rink 2",
-     "city": "",
-     "note": "Silver Stick · Pool B",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187436"
-    },
-    {
-     "day": "Sat",
-     "time": "4:15 PM",
-     "a": "Cleveland Barons",
-     "b": "Mid-Fairfield Hockey Club (Elite)",
-     "rink": "Fieldgate Sports Complex, Rink 1",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187437"
-    },
-    {
-     "day": "Sat",
-     "time": "4:20 PM",
-     "a": "South Shore Kings (Elite)",
-     "b": "Oakville Rangers",
-     "rink": "Iroquois Park Sports Centre, Rink 4, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187438"
-    },
-    {
-     "day": "Sat",
-     "time": "4:30 PM",
-     "a": "London Jr Knights",
-     "b": "York Simcoe Express",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool A",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187440"
-    },
-    {
-     "day": "Sat",
-     "time": "4:30 PM",
-     "a": "Top Gun (Elite)",
-     "b": "Don Mills Flyers",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187439"
+     "note": "",
+     "tz": "CT"
     },
     {
      "day": "Sat",
      "time": "5:30 PM",
-     "a": "Boston Jr Eagles (Elite)",
-     "b": "Florida Surf",
-     "rink": "Iroquois Park Sports Centre, Rink 2, Whitby",
+     "a": "Chicago Mission",
+     "b": "Chicago Reapers",
+     "rink": "",
      "city": "",
-     "note": "Silver Stick · Pool F",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187441"
-    },
-    {
-     "day": "Sat",
-     "time": "5:35 PM",
-     "a": "Ottawa Jr 67's",
-     "b": "Pittsburgh Penguins Elite (Mueller)",
-     "rink": "McKinney Centre, Rink 2, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool E",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187442"
-    },
-    {
-     "day": "Sat",
-     "time": "5:45 PM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Middlesex Islanders East (Elite)",
-     "rink": "Iroquois Park Sports Centre, Rink 6, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool C",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187443"
-    },
-    {
-     "day": "Sat",
-     "time": "5:45 PM",
-     "a": "Buffalo Jr Sabres",
-     "b": "Kitchener Jr Rangers",
-     "rink": "Iroquois Park Sports Centre, Rink 1, Whitby",
-     "city": "",
-     "note": "Silver Stick · Pool D",
-     "tz": "CT",
-     "sheet": "https://gamesheetstats.com/seasons/16542/games/3187444"
+     "note": "",
+     "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "4:00 PM",
-     "a": "Guelph Gryphons",
-     "b": "Grey Bruce Highlanders",
-     "rink": "WERC (1) / West End Recreation Centre (1)",
+     "time": "10:45 AM",
+     "a": "Providence Capitals (Elite)",
+     "b": "Top Gun (Elite)",
+     "rink": "",
      "city": "",
-     "note": "League",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "11:15 AM",
+     "a": "London Jr Knights",
+     "b": "Elgin Middlesex Canucks",
+     "rink": "",
+     "city": "",
+     "note": "",
      "tz": "CT"
     }
    ],
-   "sections": [
-    {
-     "t": "International Silver Stick preview, Nov 26–29 (Whitby, Ontario)",
-     "b": [
-      "The field: 30 teams in six pools of five. 8 of the top 10 in North America and 19 of the top 30 are entered: #1 Toronto Jr Canadiens, #2 Little Caesars, #3 Pittsburgh Penguins Elite, #4 Worcester Shamrocks, #5 Don Mills Flyers, #6 Mid-Fairfield, #7 Toronto Marlboros, #9 Boston Jr Eagles.",
-      "Not in the field: #8 Lovell Winter Club, #10 Dallas Stars Elite.",
-      "Format: Four pool games each from Thursday to Saturday. A win is 2 points and a tie is 1; there is no overtime in pool play. The six pool winners and two wildcards reach the quarterfinals, and the champion is crowned Sunday.",
-      "How teams advance: only 8 of the 30 teams reach the quarterfinals. The six pool winners are seeded 1 to 6 and the two best second-place teams get in as wildcards, seeded 7 and 8.",
-      "Wildcards and ties: points first, then head-to-head where the teams met, then most wins, then share of goals scored (goals for divided by goals for plus goals against), then fewest goals against. There is no overtime in pool play, so a tie is one point each and every goal counts.",
-      "Quarterfinals: the best record plays the worst, and two teams from the same pool cannot meet again until the final.",
-      "Pool A: #1 Toronto Jr Canadiens (95.40), #14 South Shore Kings (92.76), #28 London Jr Knights (91.09), #49 Oakville Rangers (90.01), #77 York Simcoe Express (88.97).",
-      "Pool B: #4 Worcester Shamrocks (94.21), #11 Chicago Mission (92.95), #16 Providence Capitals (92.31), #36 Toronto Nationals (90.65), #58 Quinte Red Devils (89.53).",
-      "Pool C: #5 Don Mills Flyers (94.20), #12 Top Gun (92.92), #20 Elgin Middlesex Canucks (91.91), #21 Chicago Fury (91.90), #60 Middlesex Islanders (89.44).",
-      "Pool D: #2 Little Caesars (95.29), #24 Kitchener Jr Rangers (91.41), #35 Buffalo Jr Sabres (90.65), #46 Niagara North Stars (90.26), #72 Upper Canada Cyclones (89.06).",
-      "Pool E: #3 Pittsburgh Penguins Elite (94.32), #6 Mid-Fairfield (94.06), #18 Whitby Wildcats (92.09), #19 Cleveland Barons (91.98), #82 Ottawa Jr 67's (88.56).",
-      "Pool F: #7 Toronto Marlboros (93.82), #9 Boston Jr Eagles (93.46), #17 Florida Surf (92.10), #39 Oakland Jr Grizzlies (90.54), #85 Sudbury Wolves (88.28).",
-      "Hardest pool: Pool E has 4 of the top 20 in North America (#3 Pittsburgh Penguins Elite, #6 Mid-Fairfield, #18 Whitby Wildcats, #19 Cleveland Barons) and one automatic spot.",
-      "Clearest favorite: #2 Little Caesars in Pool D. The next-best team in its pool is #24 Kitchener Jr Rangers.",
-      "Games to circle: #11 Chicago Mission against #5 Worcester Shamrocks, Thu 5:15 PM; #14 South Shore Kings against #1 Toronto Jr Canadiens, Fri 8:35 AM; #9 Boston Jr Eagles against #8 Toronto Marlboros, Fri 4:10 PM; #6 Mid-Fairfield against #4 Pittsburgh Penguins Elite, Fri 6:30 PM; #12 Top Gun against #3 Don Mills Flyers, Sat 4:30 PM.",
-      "First game: Thursday at 12:30 PM Central. Scores and the pool tables will be here all weekend."
-     ]
-    },
-    {
-     "t": "Silver Stick: players to watch",
-     "b": [
-      "The top scorers coming to Whitby in each pool, by points a game this season (eight or more games on record).",
-      "Pool A: Patrick Middlebrook, Toronto Jr Canadiens (#1, 95.25): 33 goals and 17 assists in 21 games; Nolan Barrett, Toronto Jr Canadiens (#1, 95.25): 23 goals and 17 assists in 21 games; Sebastian Zafka, London Jr Knights (#25, 91.41): 18 goals and 11 assists in 21 games.",
-      "Pool B: Chase Ryan, Worcester Shamrocks (#5, 94.15): 11 goals and 6 assists in 10 games; Brayden Martin, Toronto Nationals (#40, 90.43): 15 goals and 9 assists in 15 games; Brayden Purchase, Toronto Nationals (#40, 90.43): 12 goals and 8 assists in 15 games.",
-      "Pool C: Cameron Boll, Elgin Middlesex Canucks (#20, 91.96): 9 goals and 23 assists in 22 games; Luke McShane, Elgin Middlesex Canucks (#20, 91.96): 12 goals and 16 assists in 22 games; Julian Scanlon, Chicago Fury (#21, 91.87): 10 goals and 13 assists in 25 games.",
-      "Pool D: Dylan Kline, Kitchener Jr Rangers (#22, 91.85): 27 goals and 14 assists in 22 games; Landon Martin, Kitchener Jr Rangers (#22, 91.85): 11 goals and 11 assists in 22 games; Greyson Mckenna, Upper Canada Cyclones (#69, 89.12): 12 goals and 7 assists in 28 games.",
-      "Pool E: Ace Lasso, Pittsburgh Penguins Elite (Mueller) (#3, 94.32): 18 goals and 13 assists in 16 games; Connor Wilson, Pittsburgh Penguins Elite (Mueller) (#3, 94.32): 15 goals and 10 assists in 16 games; Ian Wilkosz, Cleveland Barons (#19, 91.98): 10 goals and 8 assists in 21 games.",
-      "Pool F: George Zhang, Toronto Marlboros (#9, 93.25): 21 goals and 24 assists in 20 games; Christian Curciarello, Toronto Marlboros (#9, 93.25): 11 goals and 18 assists in 20 games; Jason Anderson, Oakland Jr Grizzlies (#36, 90.56): 18 goals and 7 assists in 26 games.",
-      "Open any team's page for its pool, its four games and its own players to watch."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "Toronto Jr Canadiens (#1, 95.25) beat Toronto Marlboros (#9, 93.25) 7-1 and moved to #1 in North America.",
-      "Mid-Fairfield (#6, 93.73) went 3-1 on its New England trip: 5-2 and 7-2 at Providence, then a 4-3 loss and a 6-0 win at Bay State Breakers.",
-      "Upset: HB Detroit shut out Oakland Jr Grizzlies (#36, 90.56) 4-0 on Sunday, a day after Oakland tied Victory Honda 4-4.",
-      "Providence Capitals (#16, 92.33) bounced back with a 3-1 win over the Jr Terriers."
-     ]
-    }
-   ],
-   "report": {
-    "title": "Silver Stick report card",
-    "teams": [
-     "Boston Jr Eagles (Elite)",
-     "Buffalo Jr Sabres",
-     "Chicago Fury",
-     "Chicago Mission",
-     "Cleveland Barons",
-     "Don Mills Flyers",
-     "Elgin Middlesex Canucks",
-     "Florida Surf",
-     "Kitchener Jr Rangers",
-     "Little Caesars",
-     "London Jr Knights",
-     "Mid-Fairfield Hockey Club (Elite)",
-     "Middlesex Islanders East (Elite)",
-     "Niagara North Stars",
-     "Oakland Jr Grizzlies",
-     "Oakville Rangers",
-     "Ottawa Jr 67's",
-     "Pittsburgh Penguins Elite (Mueller)",
-     "Providence Capitals (Elite)",
-     "Quinte Red Devils",
-     "South Shore Kings (Elite)",
-     "Sudbury Wolves",
-     "Top Gun (Elite)",
-     "Toronto Jr Canadiens",
-     "Toronto Marlboros",
-     "Toronto Nationals",
-     "Upper Canada Cyclones",
-     "Whitby Wildcats",
-     "Worcester Shamrocks",
-     "York Simcoe Express"
-    ],
-    "from": "2026-11-26",
-    "to": "2026-11-29"
-   },
-   "bracket": {
-    "title": "Champions: Don Mills Flyers · beat Toronto Jr Canadiens 5-1 in the final",
-    "when": "Sun Nov 29 · times Eastern · (seed) #North America rank, rating · quarterfinal results below",
-    "games": [
-     {
-      "t": "FINAL · Don Mills 5, Jr Canadiens 1",
-      "a": "Don Mills Flyers",
-      "sa": 3,
-      "b": "Toronto Jr Canadiens",
-      "sb": 4,
-      "ra": 5,
-      "ta": "94.20",
-      "rb": 1,
-      "tb": "95.40",
-      "id": 3215472
-     },
-     {
-      "t": "SF · Sun 11:50 AM · Rink 1",
-      "a": "Toronto Jr Canadiens",
-      "sa": 4,
-      "b": "Little Caesars",
-      "sb": 2,
-      "ra": 2,
-      "ta": "95.22",
-      "rb": 1,
-      "tb": "95.29",
-      "id": 3214845
-     },
-     {
-      "t": "SF · Sun 12:05 PM · Rink 2",
-      "a": "Kitchener Jr Rangers",
-      "sa": 8,
-      "b": "Don Mills Flyers",
-      "sb": 3,
-      "ra": 23,
-      "ta": "91.67",
-      "rb": 5,
-      "tb": "94.25",
-      "id": 3214846
-     },
-     {
-      "t": "QF",
-      "a": "Kitchener Jr Rangers",
-      "sa": 8,
-      "b": "Pittsburgh Penguins Elite (Mueller)",
-      "sb": 1,
-      "ra": 23,
-      "ta": "91.67",
-      "rb": 3,
-      "tb": "94.40",
-      "id": 3214209
-     },
-     {
-      "t": "QF",
-      "a": "Providence Capitals (Elite)",
-      "sa": 7,
-      "b": "Little Caesars",
-      "sb": 2,
-      "ra": 15,
-      "ta": "92.47",
-      "rb": 1,
-      "tb": "95.29",
-      "id": 3214207
-     },
-     {
-      "t": "QF",
-      "a": "Boston Jr Eagles (Elite)",
-      "sa": 6,
-      "b": "Don Mills Flyers",
-      "sb": 3,
-      "ra": 8,
-      "ta": "93.61",
-      "rb": 5,
-      "tb": "94.25",
-      "id": 3214210
-     },
-     {
-      "t": "QF",
-      "a": "Worcester Shamrocks",
-      "sa": 5,
-      "b": "Toronto Jr Canadiens",
-      "sb": 4,
-      "ra": 4,
-      "ta": "94.30",
-      "rb": 2,
-      "tb": "95.22",
-      "id": 3214208
-     }
-    ],
-    "seeds": [
-     "Final · #1 Jr Canadiens v #5 Don Mills: both 6-0 here. Jr Canadiens have scored 34 goals in 6 games; Don Mills have allowed 6.",
-     "Semifinals: Jr Canadiens 6 Little Caesars 3 · Don Mills 4 Kitchener 1."
-    ],
-    "next": "Final: Sunday 3:25 PM Eastern, Rink 2, Iroquois Park, Whitby."
-   },
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -9170,164 +6437,67 @@
    "events": [],
    "watch": [
     {
-     "day": "Thu",
-     "time": "5:00 PM",
-     "a": "Windsor Jr Spitfires",
-     "b": "Chatham-Kent Cyclones",
-     "rink": "Central Park Athletics",
+     "day": "Fri",
+     "time": "3:00 PM",
+     "a": "Toronto Jr Canadiens",
+     "b": "Team Illinois",
+     "rink": "",
      "city": "",
-     "note": "League",
-     "tz": "CT"
+     "note": "International Silver Stick",
+     "tz": "ET"
     },
     {
      "day": "Fri",
-     "time": "5:45 PM",
-     "a": "North Shore Whitecaps",
-     "b": "Whitby Wildcats",
-     "rink": "Delpark Homes (4)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "9:40 AM",
-     "a": "Chicago Fury",
-     "b": "Team Illinois",
-     "rink": "Arctic Ice Arena, 10700 W 160th St, Orland Park IL",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "10:40 AM",
-     "a": "Boston Jr Eagles (Elite)",
-     "b": "Boston Jr Terriers (Elite)",
-     "rink": "Canton Sportsplex",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "11:15 AM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Sarnia-Lambton Jr Sting",
-     "rink": "Middlesex Wellness Centre",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "1:25 PM",
-     "a": "Oakville Rangers",
-     "b": "Southern Tier Admirals",
-     "rink": "Joshua Creek (Red)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
-     "time": "3:00 PM",
-     "a": "Windsor Jr Spitfires",
-     "b": "Cambridge Hawks",
-     "rink": "Central Park Athletics",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sat",
      "time": "3:15 PM",
-     "a": "Kitchener Jr Rangers",
-     "b": "Huron-Perth Lakers",
-     "rink": "Activa (Tom Graham)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "9:40 AM",
-     "a": "Chicago Fury",
-     "b": "Team Illinois",
-     "rink": "Arctic Ice Arena, Orland Park IL",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "11:15 AM",
-     "a": "Elgin Middlesex Canucks",
-     "b": "Windsor Jr Spitfires",
-     "rink": "Middlesex Wellness Centre",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "1:45 PM",
-     "a": "Kitchener Jr Rangers",
-     "b": "Brantford 99ers",
-     "rink": "Activa (Tom Graham)",
-     "city": "",
-     "note": "League",
-     "tz": "CT"
-    },
-    {
-     "day": "Sun",
-     "time": "1:45 PM",
-     "a": "Peterborough Jr Petes",
+     "a": "Toronto Marlboros",
      "b": "Whitby Wildcats",
-     "rink": "Healthy Planet (Sign-A-Field)",
+     "rink": "",
      "city": "",
-     "note": "League",
+     "note": "International Silver Stick",
+     "tz": "ET"
+    },
+    {
+     "day": "Fri",
+     "time": "6:45 PM",
+     "a": "Florida Surf",
+     "b": "Little Caesars",
+     "rink": "",
+     "city": "",
+     "note": "International Silver Stick",
+     "tz": "ET"
+    },
+    {
+     "day": "Sat",
+     "time": "11:00 AM",
+     "a": "Top Gun (Elite)",
+     "b": "Boston Jr Eagles (Elite)",
+     "rink": "",
+     "city": "",
+     "note": "",
      "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "7:00 PM",
-     "a": "Bay State Breakers (Elite)",
-     "b": "Boston Jr Terriers (Elite)",
-     "rink": "Canton Sportsplex",
+     "time": "9:00 AM",
+     "a": "Top Gun (Elite)",
+     "b": "Mid-Fairfield Hockey Club (Elite)",
+     "rink": "",
      "city": "",
-     "note": "League",
+     "note": "",
      "tz": "CT"
     },
     {
      "day": "Sun",
-     "time": "10:00 AM",
-     "a": "Ottawa Valley Silver Seven AA",
-     "b": "Upper Ottawa Valley Aces",
-     "rink": "Beachburg Arena",
-     "city": "Beachburg, ON",
-     "note": "League",
+     "time": "12:00 PM",
+     "a": "Top Gun (Elite)",
+     "b": "Mid-Fairfield Hockey Club (Elite)",
+     "rink": "",
+     "city": "",
+     "note": "",
      "tz": "CT"
     }
    ],
-   "sections": [
-    {
-     "t": "This weekend",
-     "b": [
-      "US Thanksgiving weekend: almost every top American team is off.",
-      "6 games on the list below, mostly Ontario league play."
-     ]
-    },
-    {
-     "t": "Last weekend: Nov 20–22",
-     "b": [
-      "St Louis Blues (#12, 96.70) won the only top-25 matchup of the weekend, 3-2 at Chicago Mission (#32, 94.90).",
-      "In Toronto, Toronto Marlboros (#3, 98.20) beat Vaughan Kings (#9, 97.40) 4-1. Vaughan answered with a 5-0 win over Markham.",
-      "Markham lost again Sunday, 2-1 to North York Rangers.",
-      "Toronto Jr Canadiens (#5, 98.10) edged Toronto Titans (#31, 95.00) 2-1 on Sunday."
-     ]
-    }
-   ],
+   "sections": [],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -10720,7 +7890,48 @@
   "2017": {
    "summary": [],
    "events": [],
-   "watch": [],
+   "watch": [
+    {
+     "day": "Fri",
+     "time": "5:40 PM",
+     "a": "Toronto Nationals",
+     "b": "Toronto Red Wings",
+     "rink": "",
+     "city": "",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "9:40 AM",
+     "a": "HB Detroit",
+     "b": "Chicago Mission",
+     "rink": "",
+     "city": "",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Sun",
+     "time": "2:45 PM",
+     "a": "Toronto Red Wings",
+     "b": "Toronto Jr Canadiens",
+     "rink": "",
+     "city": "",
+     "note": "",
+     "tz": "CT"
+    },
+    {
+     "day": "Mon",
+     "time": "5:55 PM",
+     "a": "Toronto Jr Canadiens",
+     "b": "Toronto Nationals",
+     "rink": "",
+     "city": "",
+     "note": "",
+     "tz": "CT"
+    }
+   ],
    "nextwk": {
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
@@ -11197,13 +8408,14 @@
       ]
      ]
     }
-   }
+   },
+   "sections": []
   }
  },
  "recaps": {},
  "report": false,
- "live_start": "2026-11-26T12:15:00-06:00",
- "live_end": "2026-11-29T22:30:00-06:00",
+ "live_start": "2026-12-03T16:15:00-06:00",
+ "live_end": "2026-12-07T22:30:00-06:00",
  "ss": {
   "2015": {
    "pools": {
