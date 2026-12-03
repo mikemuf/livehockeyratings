@@ -16,12 +16,20 @@ for y,D in W['divs'].items():
         for d in k['days']:
             for g in d['g']:
                 if na(g[1])<=30 and na(g[2])<=30: G.append((na(g[1])+na(g[2]),d['d'],g[0]+(' ET' if et else ''),g[1],g[2],short if k['kind'] in('Tournament','Showcase') else ''))
-    G.sort();seen=set();per=collections.Counter();out=[]
-    for s,d,t,a,b,wh in G:
+    # owner Dec 3 2026 1:02 PM: Shattuck plays Nashville twice and only one game showed. The six best PAIRS are picked as before, but EVERY meeting of a picked pair is listed, and the list runs in time order.
+    import re as _re
+    def _key(d,t):
+        m=_re.search(r'(\d+)\s*$',d);dd=int(m.group(1)) if m else 0
+        mon=12 if 'Dec' in d else 11 if 'Nov' in d else 1 if 'Jan' in d else 0
+        m2=_re.match(r'(\d+):(\d+)\s*([AP])M',t);mins=((int(m2.group(1))%12)+(12 if m2.group(3)=='P' else 0))*60+int(m2.group(2)) if m2 else 0
+        return ((mon+11)%12,dd,mins)
+    G.sort();pairs=[];per=collections.Counter()
+    for s_,d,t,a,b,wh in G:
         pair=tuple(sorted([a,b]))
-        if pair in seen or (wh and per[wh]>=3): continue
-        seen.add(pair);per[wh]+=1;out.append([d,t,a,b,wh])
-        if len(out)>=6: break
+        if pair in pairs or (wh and per[wh]>=3): continue
+        pairs.append(pair);per[wh]+=1
+        if len(pairs)>=6: break
+    out=sorted([[d,t,a,b,wh] for s_,d,t,a,b,wh in G if tuple(sorted([a,b])) in pairs],key=lambda g:_key(g[0],g[1]))
     ev.sort(key=lambda e:(-len(e[2]),-e[1]))
     N['watch']={'events':ev[:4],'games':out}
     print(y,len(ev),'events',len(out),'games',out[:2])
