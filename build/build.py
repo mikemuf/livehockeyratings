@@ -200,7 +200,7 @@ rep('<option value="2015">2015 Peewee Minor (11U)</option>','<option value="2015
 rep('<button data-div="2016">2016 Squirt</button>','<button data-div="2016">2016 Squirt</button><button data-div="2017">2017 Squirt</button>')
 rep('<option value="2016">2016 Squirt Major (10U)</option>','<option value="2016">2016 Squirt Major (10U)</option><option value="2017">2017 Squirt Minor (9U)</option>')
 rep('<small>2026-27 Bantam</small>','<small>2026-27 15U, Bantam, Peewee &amp; Squirt</small>')
-rep('<style>','<style>.bar{flex-wrap:wrap;row-gap:6px}@media (max-width:560px){.seg{margin-left:0;width:100%}.seg button{flex:1;padding:6px 4px}}')
+rep('<style>','<style>.seg button.on{background:#f4d35e!important;color:#0c1a24!important;font-weight:800}.bar{flex-wrap:wrap;row-gap:6px}@media (max-width:560px){.seg{margin-left:0;width:100%}.seg button{flex:1;padding:6px 4px}}')
 h=h.replace("div==='2012'?'2012 Bantam Major':'2013 Bantam Minor'","({'2011':'2011 Midget Minor (15U)','2012':'2012 Bantam Major','2013':'2013 Bantam Minor','2014':'2014 Peewee Major (12U)','2015':'2015 Peewee Minor (11U)','2016':'2016 Squirt Major (10U)','2017':'2017 Squirt Minor (9U)'})[div]")
 # --- public site: Weekend tab; hide internal tabs (Schedule, Add scores, Handoff)
 WK=json.load(open('data/weekend_public.json'))
