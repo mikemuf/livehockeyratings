@@ -15,6 +15,9 @@ with sync_playwright() as p:
             pg.goto('http://localhost:8791/index.html#ev='+y+'|'+slug);pg.reload();pg.wait_for_timeout(1500);n+=1
             t=pg.evaluate("document.getElementById('v-wk')?document.getElementById('v-wk').innerText:''")
             if 'CHAMPIONS:' in t.upper() and not (e.get('fmt') or {}).get('champ'): bad.append(f'{y} {slug}: a champions block that is not this event\'s')
+            # owner Dec 3 2026 11:27 AM: a matchup still to be played always shows rank and rating beside the team names
+            import re as _re
+            if 'UP NEXT' in t.upper() and not _re.search(r'#\d+|NR', t.upper().split('UP NEXT',1)[1][:600]) : bad.append(f'{y} {slug}: Up next lists teams with no rank or rating')
             if name and name.split(' ')[0].lower() not in t.lower(): bad.append(f'{y} {slug}: page does not show its own event name')
     b.close()
 srv.terminate()
