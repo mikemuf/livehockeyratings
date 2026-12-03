@@ -684,7 +684,14 @@ function wkLogTable(S,team,games,to){const rt={},rkn={};S.rows.forEach(x=>rt[x.t
     h+=`<tr ${gk?`class="wkclick" data-gm="${gk}" style="cursor:pointer"`:`data-vf="${e(vk)}"`}><td class="t">${MONS[+g[1].slice(5,7)-1]} ${+g[1].slice(8)}</td><td class="t">${rkn[o]?'<span class="small"><b>#'+rkn[o]+'</b></span> ':''}${lk}${rt[o]!==undefined?` <span class="small num gls">(${f2(rt[o])})</span>`:''}</td><td><b class="${r==='W'?'pos':r==='L'?'neg':''}">${r}</b> ${me}-${op}${(typeof OT_GAMES!=='undefined'&&OT_GAMES[vk])?' <span class="small">'+OT_GAMES[vk]+'</span>':''}${own?'*':''}</td><td class="glx">${rt[o]!==undefined?f2(rt[o]):''}</td><td class="glx">${dd>0?'+':''}${dd}</td><td class="glx">${kn?f2(pts):''}</td><td class="${kn?(pm>=0?'pos':'neg'):''}">${kn?sg(pm):''}</td><td class="bxb" style="padding-left:2px">${gk?BXPILL:''}</td></tr>`});
   return h+'</tbody></table></div>'+(ownN?'<p class="small" style="margin:8px 0 0">* Verified on video. Not on the national results list.</p>':'')}
 
-function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}try{wkMiss()}catch(e){}try{wkMine()}catch(e){}try{wkDoor()}catch(e){}}
+/* Dec 3 2026 4:45 PM (week roll): ONE fold for this week. Whatever the older "this weekend" fold holds (scores, report) moves inside the week list, after Where the top 30 are;
+   its two preview lists are dropped because What to watch already carries them. Live now moves to the very top (owner 1:16 PM: live scores on top when games are on). */
+function wkMerge(){if(typeof WK_SEL!=='undefined'&&WK_SEL)return;const R=document.getElementById('v-wk');if(!R)return;const N=R.querySelector('#wknext'),T=R.querySelector('#wkthis');
+  if(N&&T){const a=N.querySelector('#wktop30')||N.querySelector('#wkwatch');const box=a?a.parentNode:N;let ref=a?a.nextSibling:null;const inn=T.querySelector(':scope > .wkin')||T;
+    [...inn.children].forEach(c=>{if(c.tagName==='SUMMARY')return;const t=((c.querySelector&&c.querySelector(':scope > summary')||{}).textContent||'').trim();if(/^(Games to watch|. ?Big games)/.test(t))return;box.insertBefore(c,ref)});T.remove()}
+  let L=null;R.querySelectorAll('details.wkgrp').forEach(d=>{if(/^Live now/i.test(((d.querySelector(':scope > summary')||{}).textContent||'').trim()))L=d});
+  if(L){const f=[...R.children].find(c=>c!==L&&!/How to use/.test((c.textContent||'').slice(0,40)));if(f&&f!==L.nextSibling)R.insertBefore(L,f)}}
+function wkNav(){try{wkNav0()}catch(e){}try{wkNext()}catch(e){}try{wkTidy()}catch(e){}try{wkMerge()}catch(e){}try{wkMiss()}catch(e){}try{wkMine()}catch(e){}try{wkDoor()}catch(e){}}
 /* FRONT DOOR (owner Dec 1 2026 11:48 and 11:54 AM): a first visit shows the name, the motto and six birth-year buttons; the choice is remembered (localStorage mpd.year) and later visits open
    straight on that year. Links that already point somewhere (a # address, an ad or story link with utm_ or y=) skip the door. No sign-up wall: guests use everything. */
 function wkDoor(){if(window.__door)return;window.__door=1;const _log=(k,d)=>{try{(parent.mpdLog||window.mpdLog||function(){})(k,d)}catch(_){}};
