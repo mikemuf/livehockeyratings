@@ -12,3 +12,5 @@
 2012|5|8:50 AM|St Louis AAA Blues|Chicago Reapers|Mount Prospect Ice Arena|Chicago
 2011|5|11:00 AM|St Louis AAA Blues|Chicago Reapers|Mount Prospect Ice Arena|Chicago
 2015|5|5:30 PM|Chicago Mission|Chicago Reapers|Mount Prospect Ice Arena|Chicago
+2017|5|10:10 AM|Chicago Phantoms|Chicago Mission|Rosemont Ice Arena, East Rink|Chicago
+2017|6|9:40 AM|HB Detroit|Chicago Mission|Rosemont Ice Arena, East Rink|Chicago

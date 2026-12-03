@@ -27,3 +27,8 @@ U16|6|3:15 PM|Sarnia-Lambton Jr Sting|Huron-Perth Lakers|Rotary Complex
 U12|6|3:30 PM|Huron-Perth Lakers|Sun County Panthers|Essex
 U14|6|4:30 PM|Elgin-Middlesex Canucks|Huron-Perth Lakers|Zurich
 U13|6|5:00 PM|Elgin-Middlesex Canucks|Sun County Panthers|Essex
+U10|4|7:00 PM|Windsor Jr Spitfires|Sun County Panthers|Essex
+U10|5|12:15 PM|Chatham-Kent Cyclones|Elgin-Middlesex Canucks|Komoka
+U10|6|12:00 PM|Sarnia-Lambton Jr Sting|Chatham-Kent Cyclones|Blenheim
+U10|6|12:45 PM|London Jr Knights|Brantford 99ers|Gretzky Center
+U10|7|6:00 PM|Chatham-Kent Cyclones|Windsor Jr Spitfires|Central Park

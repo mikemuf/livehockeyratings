@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 6:04 PM CT",
+ "updated": "Wed Dec 2, 6:14 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
    }
   },
   "2011": {
@@ -3251,7 +3251,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
    }
   },
   "2013": {
@@ -5414,7 +5414,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
    }
   },
   "2014": {
@@ -6971,7 +6971,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
    }
   },
   "2015": {
@@ -8832,7 +8832,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
    }
   },
   "2016": {
@@ -10317,7 +10317,301 @@
       ]
      }
     ],
-    "built": "2026-12-02 15:10"
+    "built": "2026-12-02 18:14"
+   }
+  },
+  "2017": {
+   "summary": [],
+   "events": [],
+   "watch": [],
+   "nextwk": {
+    "title": "Dec 3–7 · preview",
+    "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
+    "kinds": [
+     {
+      "kind": "League games",
+      "name": "Ontario: Alliance",
+      "tz": "Central",
+      "n": 5,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "6:00 PM",
+          "Windsor Jr Spitfires",
+          "Sun County Panthers",
+          "Essex"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "11:15 AM",
+          "Chatham-Kent Cyclones",
+          "Elgin Middlesex Canucks",
+          "Komoka"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "11:00 AM",
+          "Sarnia-Lambton Jr Sting",
+          "Chatham-Kent Cyclones",
+          "Blenheim"
+         ],
+         [
+          "11:45 AM",
+          "London Jr Knights",
+          "Brantford 99ers",
+          "Gretzky Center"
+         ]
+        ]
+       },
+       {
+        "d": "Mon Dec 7",
+        "g": [
+         [
+          "5:00 PM",
+          "Chatham-Kent Cyclones",
+          "Windsor Jr Spitfires",
+          "Central Park"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: OMHA",
+      "tz": "Central",
+      "n": 13,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:00 PM",
+          "Niagara North Stars",
+          "Southern Tier Admirals",
+          "Welland"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "4:15 PM",
+          "Peterborough Jr Petes",
+          "North Shore Whitecaps",
+          "Delpark Homes"
+         ],
+         [
+          "5:30 PM",
+          "York Simcoe Express",
+          "Barrie Colts",
+          "Peggy Hill"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "12:30 PM",
+          "Oakville Rangers",
+          "Southern Tier Admirals",
+          "Vale"
+         ],
+         [
+          "1:00 PM",
+          "Burlington Eagles",
+          "Niagara North Stars",
+          "S-H SEC"
+         ],
+         [
+          "1:30 PM",
+          "Ajax Pickering Raiders",
+          "Kingston Jr Gaels",
+          "Cataraqui"
+         ],
+         [
+          "2:30 PM",
+          "Whitby Wildcats",
+          "North Central Predators",
+          "MASK"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "12:30 PM",
+          "Grey Bruce Highlanders",
+          "Oakville Rangers",
+          "Trafalgar Park"
+         ],
+         [
+          "1:00 PM",
+          "North Central Predators",
+          "Markham Waxers",
+          "Angus Glen"
+         ],
+         [
+          "2:30 PM",
+          "Southern Tier Admirals",
+          "Burlington Eagles",
+          "Appleby"
+         ],
+         [
+          "3:00 PM",
+          "Niagara North Stars",
+          "Halton Hurricanes",
+          "Acton"
+         ],
+         [
+          "4:00 PM",
+          "Grey Bruce Highlanders",
+          "Oakville Rangers",
+          "Glen Abbey"
+         ],
+         [
+          "4:00 PM",
+          "North Shore Whitecaps",
+          "Quinte Red Devils",
+          "Marmora Arena"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "League games",
+      "name": "Ontario: Toronto",
+      "tz": "Central",
+      "n": 10,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "5:15 PM",
+          "Toronto Reps",
+          "Toronto Marlboros",
+          "CWENCH Centre Etobicoke 3"
+         ],
+         [
+          "5:40 PM",
+          "Toronto Nationals",
+          "Toronto Red Wings",
+          "Chesswood 1"
+         ],
+         [
+          "5:55 PM",
+          "Mississauga Senators",
+          "Toronto Jr Canadiens",
+          "Chesswood 4"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "9:25 AM",
+          "Mississauga Rebels",
+          "Vaughan Kings",
+          "Westwood 1"
+         ],
+         [
+          "10:25 AM",
+          "Don Mills Flyers",
+          "North York Rangers",
+          "Herbert Carnegie"
+         ],
+         [
+          "11:15 AM",
+          "Mississauga Senators",
+          "Toronto Marlboros",
+          "CWENCH Centre Etobicoke 1"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:15 AM",
+          "Vaughan Kings",
+          "Markham Majors",
+          "Thornhill Centre West"
+         ],
+         [
+          "2:45 PM",
+          "Toronto Red Wings",
+          "Toronto Jr Canadiens",
+          "Scotiabank Pond 4"
+         ],
+         [
+          "5:40 PM",
+          "Mississauga Rebels",
+          "Don Mills Flyers",
+          "Victoria Village"
+         ]
+        ]
+       },
+       {
+        "d": "Mon Dec 7",
+        "g": [
+         [
+          "5:55 PM",
+          "Toronto Jr Canadiens",
+          "Toronto Nationals",
+          "Westwood 2"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "kind": "Exhibition and home games",
+      "name": "USA club games",
+      "tz": "Central",
+      "n": 2,
+      "days": [
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "10:10 AM",
+          "Chicago Phantoms",
+          "Chicago Mission",
+          "Rosemont Ice Arena, East Rink"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "9:40 AM",
+          "HB Detroit",
+          "Chicago Mission",
+          "Rosemont Ice Arena, East Rink"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "built": "2026-12-02 18:14"
    }
   }
  },

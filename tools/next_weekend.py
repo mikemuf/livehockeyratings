@@ -10,7 +10,7 @@ that weekend's games sorted by KIND (Tournament, Showcase, League games), then b
 League times are shown in Central (Eastern minus one hour); a tournament's games stay in the rink's own time (owner's rule)."""
 import sys, json, os, re, datetime, collections
 F = sys.argv[1]; P = 'data/weekend_public.json'; D = json.load(open(P))
-AGE = {'U16': '2011', 'U15': '2012', 'U14': '2013', 'U13': '2014', 'U12': '2015', 'U11': '2016'}
+AGE = {'U16': '2011', 'U15': '2012', 'U14': '2013', 'U13': '2014', 'U12': '2015', 'U11': '2016', 'U10': '2017'}
 MI = {'15 Only': '2011', '14U Major': '2012', '13 Only': '2013', '12U Major': '2014', '12U Minor': '2015', '10U Major': '2016'}
 DAY = {'3': 'Thu Dec 3', '4': 'Fri Dec 4', '5': 'Sat Dec 5', '6': 'Sun Dec 6', '7': 'Mon Dec 7'}
 def ct(t):

@@ -681,3 +681,13 @@
 2012|4|6:00 PM|Rochester|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central
 2012|5|2:30 PM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central
 2012|6|8:00 AM|Nashville Predators|Shattuck St Mary's|Faribault, MN|League games|USA: club games|Central
+2017|4|5:15 PM|Toronto Reps|Toronto Marlboros|CWENCH Centre Etobicoke 3|League games|Ontario: Toronto|Central
+2017|4|5:40 PM|Toronto Nationals|Toronto Red Wings|Chesswood 1|League games|Ontario: Toronto|Central
+2017|4|5:55 PM|Mississauga Senators|Toronto Jr Canadiens|Chesswood 4|League games|Ontario: Toronto|Central
+2017|5|9:25 AM|Mississauga Rebels|Vaughan Kings|Westwood 1|League games|Ontario: Toronto|Central
+2017|5|10:25 AM|Don Mills Flyers|North York Rangers|Herbert Carnegie|League games|Ontario: Toronto|Central
+2017|5|11:15 AM|Mississauga Senators|Toronto Marlboros|CWENCH Centre Etobicoke 1|League games|Ontario: Toronto|Central
+2017|6|9:15 AM|Vaughan Kings|Markham Majors|Thornhill Centre West|League games|Ontario: Toronto|Central
+2017|6|2:45 PM|Toronto Red Wings|Toronto Jr Canadiens|Scotiabank Pond 4|League games|Ontario: Toronto|Central
+2017|6|5:40 PM|Mississauga Rebels|Don Mills Flyers|Victoria Village|League games|Ontario: Toronto|Central
+2017|7|5:55 PM|Toronto Jr Canadiens|Toronto Nationals|Westwood 2|League games|Ontario: Toronto|Central

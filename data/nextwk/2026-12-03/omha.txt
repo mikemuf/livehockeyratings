@@ -60,3 +60,16 @@ U13|6|5:00 PM|Greater Kingston Jr. Gaels|Markham Waxers|Angus Glen
 U12|6|5:00 PM|Peterborough Petes|Markham Waxers|Milliken Mills
 U14|6|5:15 PM|Peterborough Petes|York-Simcoe Express|St. Andrews College
 U14|6|5:25 PM|Grey-Bruce Highlanders|Credit River Capitals|Susan Fennell
+U10|3|7:00 PM|Niagara North Stars|Southern Tier Admirals|Welland
+U10|4|5:15 PM|Peterborough Petes|North Shore WhiteCaps|Delpark Homes
+U10|4|6:30 PM|York-Simcoe Express|Barrie AAA ZONE|Peggy Hill
+U10|5|1:30 PM|Oakville Rangers|Southern Tier Admirals|Vale
+U10|5|2:00 PM|Burlington Eagles|Niagara North Stars|S-H SEC
+U10|5|2:30 PM|Ajax-Pickering Raiders|Greater Kingston Jr. Gaels|Cataraqui
+U10|5|3:30 PM|Whitby Wildcats|North Central Predators|MASK
+U10|6|1:30 PM|Grey-Bruce Highlanders|Oakville Rangers|Trafalgar Park
+U10|6|2:00 PM|North Central Predators|Markham Waxers|Angus Glen
+U10|6|3:30 PM|Southern Tier Admirals|Burlington Eagles|Appleby
+U10|6|4:00 PM|Niagara North Stars|Halton Hurricanes|Acton
+U10|6|5:00 PM|North Shore WhiteCaps|Quinte Red Devils|Marmora Arena
+U10|6|5:00 PM|Grey-Bruce Highlanders|Oakville Rangers|Glen Abbey
