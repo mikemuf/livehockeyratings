@@ -1,0 +1,1 @@
+HOW-TO VIDEOS BROKEN BY THIS CHANGE (1 of 11): FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect');  -> re-shoot them (see data/howto_alarm.json)

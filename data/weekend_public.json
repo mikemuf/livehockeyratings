@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 6:47 PM CT",
+ "updated": "Wed Dec 2, 7:08 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2011": {
@@ -3251,7 +3251,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2013": {
@@ -5414,7 +5414,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2014": {
@@ -6971,7 +6971,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2015": {
@@ -8832,7 +8832,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2016": {
@@ -10317,7 +10317,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   },
   "2017": {
@@ -10328,6 +10328,137 @@
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
+     {
+      "kind": "Tournament",
+      "name": "Silver Stick Regional · St. Clair Shores, Michigan",
+      "tz": "Eastern",
+      "n": 18,
+      "days": [
+       {
+        "d": "Thu Dec 3",
+        "g": [
+         [
+          "6:00 PM",
+          "Orchard Lake 9U A",
+          "Macomb Mavericks 9U A",
+          "St Clair Shores Civic, Mark Wells"
+         ],
+         [
+          "6:30 PM",
+          "Belle Tire 9U T2",
+          "St Clair Shores Saints 9U A",
+          "St Clair Shores Civic, Gardens"
+         ]
+        ]
+       },
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:15 AM",
+          "St Clair Shores Saints 9U A",
+          "Compuware 9U A",
+          "St Clair Shores Civic, Gardens"
+         ],
+         [
+          "9:15 AM",
+          "Belle Tire 9U T2",
+          "Ann Arbor Bombers 9U A",
+          "St Clair Shores Civic, Mark Wells"
+         ],
+         [
+          "9:15 AM",
+          "Orchard Lake 9U A",
+          "Naperville Sabres (CSDHL) 9U AA",
+          "Big Boy Rink 3"
+         ],
+         [
+          "9:30 AM",
+          "Hartland Hockey Club Black",
+          "USA Eagles Blue",
+          "Big Boy Rink 1"
+         ],
+         [
+          "2:45 PM",
+          "St Clair Shores Saints 9U A",
+          "Macomb Mavericks 9U A",
+          "St Clair Shores Civic, Gardens"
+         ],
+         [
+          "3:30 PM",
+          "Ann Arbor Bombers 9U A",
+          "Naperville Sabres (CSDHL) 9U AA",
+          "Big Boy Rink 3"
+         ],
+         [
+          "3:30 PM",
+          "Hartland Hockey Club Black",
+          "Belle Tire 9U T2",
+          "St Clair Shores Civic, Mark Wells"
+         ],
+         [
+          "4:00 PM",
+          "USA Eagles Blue",
+          "Compuware 9U A",
+          "Big Boy Rink 1"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:30 AM",
+          "Compuware 9U A",
+          "Macomb Mavericks 9U A",
+          "St Clair Shores Civic, Gardens"
+         ],
+         [
+          "8:30 AM",
+          "Hartland Hockey Club Black",
+          "Naperville Sabres (CSDHL) 9U AA",
+          "Big Boy Rink 3"
+         ],
+         [
+          "9:15 AM",
+          "St Clair Shores Saints 9U A",
+          "USA Eagles Blue",
+          "St Clair Shores Civic, Mark Wells"
+         ],
+         [
+          "10:30 AM",
+          "Ann Arbor Bombers 9U A",
+          "Orchard Lake 9U A",
+          "Big Boy Rink 1"
+         ],
+         [
+          "4:15 PM",
+          "Compuware 9U A",
+          "Naperville Sabres (CSDHL) 9U AA",
+          "St Clair Shores Civic, Gardens"
+         ],
+         [
+          "4:15 PM",
+          "USA Eagles Blue",
+          "Ann Arbor Bombers 9U A",
+          "Big Boy Rink 3"
+         ],
+         [
+          "4:45 PM",
+          "Macomb Mavericks 9U A",
+          "Hartland Hockey Club Black",
+          "Big Boy Rink 5"
+         ],
+         [
+          "5:00 PM",
+          "Orchard Lake 9U A",
+          "Belle Tire 9U T2",
+          "St Clair Shores Civic, Mark Wells"
+         ]
+        ]
+       }
+      ]
+     },
      {
       "kind": "League games",
       "name": "Ontario: Alliance",
@@ -10584,7 +10715,7 @@
       "kind": "Exhibition and home games",
       "name": "USA club games",
       "tz": "Central",
-      "n": 2,
+      "n": 5,
       "days": [
        {
         "d": "Sat Dec 5",
@@ -10594,6 +10725,18 @@
           "Chicago Phantoms",
           "Chicago Mission",
           "Rosemont Ice Arena, East Rink"
+         ],
+         [
+          "1:45 PM",
+          "Carshield",
+          "Milwaukee Jr Admirals",
+          "Pettit National Ice Center, West Rink"
+         ],
+         [
+          "5:30 PM",
+          "Carshield",
+          "Milwaukee Jr Admirals",
+          "Pettit National Ice Center, East Rink"
          ]
         ]
        },
@@ -10605,13 +10748,19 @@
           "HB Detroit",
           "Chicago Mission",
           "Rosemont Ice Arena, East Rink"
+         ],
+         [
+          "4:45 PM",
+          "Madison Capitols",
+          "Milwaukee Jr Admirals",
+          "Pettit National Ice Center"
          ]
         ]
        }
       ]
      }
     ],
-    "built": "2026-12-02 18:14"
+    "built": "2026-12-02 19:08"
    }
   }
  },
