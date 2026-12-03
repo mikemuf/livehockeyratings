@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 10:55 PM CT",
+ "updated": "Wed Dec 2, 11:04 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -14895,6 +14895,880 @@
       17,
       21,
       23
+     ]
+    ]
+   }
+  },
+  "2016": {
+   "pools": {
+    "A": [
+     "Elgin Middlesex Canucks",
+     "Florida Surf",
+     "Little Caesars",
+     "Oakville Rangers",
+     "Toronto Red Wings"
+    ],
+    "B": [
+     "Biggby Coffee",
+     "Chicago Fury",
+     "London Jr Knights",
+     "Toronto Marlboros",
+     "Whitby Wildcats"
+    ],
+    "C": [
+     "Kitchener Jr Rangers",
+     "Niagara North Stars",
+     "Oakland Jr Grizzlies",
+     "Team Illinois",
+     "Toronto Jr Canadiens"
+    ],
+    "D": [
+     "Buffalo Jr Sabres",
+     "HB Detroit",
+     "Sarnia-Lambton Jr Sting",
+     "Toronto Nationals",
+     "Vaughan Kings"
+    ]
+   },
+   "games": [
+    {
+     "p": "A",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "4:15 PM",
+     "sort": 975,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Little Caesars",
+     "b": "Toronto Red Wings"
+    },
+    {
+     "p": "C",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "4:15 PM",
+     "sort": 975,
+     "rink": "Clearwater Blue",
+     "a": "Team Illinois",
+     "b": "Niagara North Stars"
+    },
+    {
+     "p": "D",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "4:30 PM",
+     "sort": 990,
+     "rink": "Clearwater Red",
+     "a": "Buffalo Jr Sabres",
+     "b": "Vaughan Kings"
+    },
+    {
+     "p": "B",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "4:30 PM",
+     "sort": 990,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Whitby Wildcats",
+     "b": "London Jr Knights"
+    },
+    {
+     "p": "A",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "5:45 PM",
+     "sort": 1065,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Elgin Middlesex Canucks",
+     "b": "Oakville Rangers"
+    },
+    {
+     "p": "C",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "5:45 PM",
+     "sort": 1065,
+     "rink": "Clearwater Blue",
+     "a": "Toronto Jr Canadiens",
+     "b": "Kitchener Jr Rangers"
+    },
+    {
+     "p": "D",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "6:00 PM",
+     "sort": 1080,
+     "rink": "Clearwater Red",
+     "a": "HB Detroit",
+     "b": "Toronto Nationals"
+    },
+    {
+     "p": "B",
+     "day": "Thu",
+     "date": "2026-12-03",
+     "ct": "6:00 PM",
+     "sort": 1080,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Toronto Marlboros",
+     "b": "Chicago Fury"
+    },
+    {
+     "p": "B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "9:00 AM",
+     "sort": 10540,
+     "rink": "Pat Stapleton Arena",
+     "a": "London Jr Knights",
+     "b": "Toronto Marlboros"
+    },
+    {
+     "p": "A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "9:00 AM",
+     "sort": 10540,
+     "rink": "Clearwater Blue",
+     "a": "Toronto Red Wings",
+     "b": "Elgin Middlesex Canucks"
+    },
+    {
+     "p": "C",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "9:15 AM",
+     "sort": 10555,
+     "rink": "Clearwater Red",
+     "a": "Niagara North Stars",
+     "b": "Toronto Jr Canadiens"
+    },
+    {
+     "p": "D",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "9:15 AM",
+     "sort": 10555,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Vaughan Kings",
+     "b": "HB Detroit"
+    },
+    {
+     "p": "B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Chicago Fury",
+     "b": "Biggby Coffee"
+    },
+    {
+     "p": "A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "Clearwater Blue",
+     "a": "Oakville Rangers",
+     "b": "Florida Surf"
+    },
+    {
+     "p": "C",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:45 AM",
+     "sort": 10645,
+     "rink": "Clearwater Red",
+     "a": "Kitchener Jr Rangers",
+     "b": "Oakland Jr Grizzlies"
+    },
+    {
+     "p": "D",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:45 AM",
+     "sort": 10645,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Toronto Nationals",
+     "b": "Sarnia-Lambton Jr Sting"
+    },
+    {
+     "p": "D",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:00 PM",
+     "sort": 10840,
+     "rink": "Clearwater Blue",
+     "a": "HB Detroit",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "C",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:00 PM",
+     "sort": 10840,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Toronto Jr Canadiens",
+     "b": "Team Illinois"
+    },
+    {
+     "p": "A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:15 PM",
+     "sort": 10855,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Elgin Middlesex Canucks",
+     "b": "Little Caesars"
+    },
+    {
+     "p": "B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:15 PM",
+     "sort": 10855,
+     "rink": "Clearwater Red",
+     "a": "Toronto Marlboros",
+     "b": "Whitby Wildcats"
+    },
+    {
+     "p": "C",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:00 PM",
+     "sort": 10960,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Kitchener Jr Rangers",
+     "b": "Niagara North Stars"
+    },
+    {
+     "p": "D",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:00 PM",
+     "sort": 10960,
+     "rink": "Clearwater Blue",
+     "a": "Toronto Nationals",
+     "b": "Vaughan Kings"
+    },
+    {
+     "p": "B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:15 PM",
+     "sort": 10975,
+     "rink": "Clearwater Red",
+     "a": "Chicago Fury",
+     "b": "London Jr Knights"
+    },
+    {
+     "p": "A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:15 PM",
+     "sort": 10975,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Oakville Rangers",
+     "b": "Toronto Red Wings"
+    },
+    {
+     "p": "B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:30 PM",
+     "sort": 11050,
+     "rink": "Clearwater Blue",
+     "a": "Biggby Coffee",
+     "b": "Whitby Wildcats"
+    },
+    {
+     "p": "D",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:30 PM",
+     "sort": 11050,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Sarnia-Lambton Jr Sting",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:45 PM",
+     "sort": 11065,
+     "rink": "Clearwater Red",
+     "a": "Florida Surf",
+     "b": "Little Caesars"
+    },
+    {
+     "p": "C",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:45 PM",
+     "sort": 11065,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Oakland Jr Grizzlies",
+     "b": "Team Illinois"
+    },
+    {
+     "p": "A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:00 AM",
+     "sort": 20420,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Elgin Middlesex Canucks",
+     "b": "Florida Surf"
+    },
+    {
+     "p": "D",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:00 AM",
+     "sort": 20420,
+     "rink": "Clearwater Blue",
+     "a": "HB Detroit",
+     "b": "Sarnia-Lambton Jr Sting"
+    },
+    {
+     "p": "C",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:15 AM",
+     "sort": 20435,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Toronto Jr Canadiens",
+     "b": "Oakland Jr Grizzlies"
+    },
+    {
+     "p": "B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:15 AM",
+     "sort": 20435,
+     "rink": "Clearwater Red",
+     "a": "Toronto Marlboros",
+     "b": "Biggby Coffee"
+    },
+    {
+     "p": "B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 20630,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "Chicago Fury",
+     "b": "Whitby Wildcats"
+    },
+    {
+     "p": "C",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 20630,
+     "rink": "Clearwater Blue",
+     "a": "Kitchener Jr Rangers",
+     "b": "Team Illinois"
+    },
+    {
+     "p": "A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:45 AM",
+     "sort": 20645,
+     "rink": "Clearwater Red",
+     "a": "Little Caesars",
+     "b": "Oakville Rangers"
+    },
+    {
+     "p": "D",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "11:45 AM",
+     "sort": 20705,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Toronto Nationals",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 20720,
+     "rink": "Progressive Auto Sales Arena",
+     "a": "London Jr Knights",
+     "b": "Biggby Coffee"
+    },
+    {
+     "p": "D",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 20720,
+     "rink": "Clearwater Blue",
+     "a": "Vaughan Kings",
+     "b": "Sarnia-Lambton Jr Sting"
+    },
+    {
+     "p": "A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:15 PM",
+     "sort": 20735,
+     "rink": "Clearwater Red",
+     "a": "Toronto Red Wings",
+     "b": "Florida Surf"
+    },
+    {
+     "p": "C",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "1:15 PM",
+     "sort": 20795,
+     "rink": "Progressive Auto Sales Arena 2",
+     "a": "Niagara North Stars",
+     "b": "Oakland Jr Grizzlies"
+    }
+   ],
+   "ptw": {
+    "Elgin Middlesex Canucks": [
+     [
+      "Brett Boom",
+      16,
+      17,
+      23
+     ],
+     [
+      "Vincent Heleniak",
+      10,
+      20,
+      22
+     ],
+     [
+      "Cooper Sweitzer",
+      8,
+      13,
+      23
+     ]
+    ],
+    "Little Caesars": [
+     [
+      "Lennox Gerbe",
+      42,
+      25,
+      16
+     ],
+     [
+      "Owen Traynor",
+      5,
+      29,
+      16
+     ],
+     [
+      "Luca Wiseler",
+      24,
+      5,
+      16
+     ]
+    ],
+    "Biggby Coffee": [
+     [
+      "Easton George",
+      25,
+      16,
+      25
+     ],
+     [
+      "Constantino Koberski",
+      26,
+      12,
+      25
+     ],
+     [
+      "Brinleigh Muldoon",
+      14,
+      17,
+      25
+     ]
+    ],
+    "Chicago Fury": [
+     [
+      "Ege Sarica",
+      13,
+      2,
+      8
+     ],
+     [
+      "Cade Birchmeier",
+      5,
+      7,
+      8
+     ],
+     [
+      "Simon Hvizdos",
+      4,
+      7,
+      8
+     ]
+    ],
+    "London Jr Knights": [
+     [
+      "Dominik Szabo",
+      4,
+      2,
+      5
+     ],
+     [
+      "Adam Melnyk",
+      3,
+      2,
+      5
+     ],
+     [
+      "Chandler Daye",
+      2,
+      3,
+      5
+     ]
+    ],
+    "Toronto Marlboros": [
+     [
+      "Jackson Janoscik",
+      18,
+      15,
+      21
+     ],
+     [
+      "Cohen Lougheed",
+      14,
+      18,
+      21
+     ],
+     [
+      "Ethan Wang",
+      12,
+      18,
+      21
+     ]
+    ],
+    "Kitchener Jr Rangers": [
+     [
+      "Dalton Eagle",
+      13,
+      15,
+      21
+     ],
+     [
+      "Cullen McMahon",
+      9,
+      15,
+      21
+     ],
+     [
+      "Callum Massicotte",
+      12,
+      10,
+      21
+     ]
+    ],
+    "Oakland Jr Grizzlies": [
+     [
+      "Levi Moore",
+      12,
+      21,
+      25
+     ],
+     [
+      "Michal Tichy",
+      18,
+      4,
+      18
+     ],
+     [
+      "Colten Hagerman",
+      12,
+      16,
+      25
+     ]
+    ],
+    "Toronto Jr Canadiens": [
+     [
+      "Tommy Macodrum",
+      8,
+      16,
+      15
+     ],
+     [
+      "Keegan Hanna",
+      12,
+      8,
+      15
+     ],
+     [
+      "Otis Alderson",
+      9,
+      11,
+      15
+     ]
+    ],
+    "HB Detroit": [
+     [
+      "Rowen Matamoros",
+      16,
+      12,
+      17
+     ],
+     [
+      "Bode Fardig",
+      10,
+      17,
+      17
+     ],
+     [
+      "Landon Renner",
+      10,
+      9,
+      14
+     ]
+    ],
+    "Toronto Nationals": [
+     [
+      "Walker McGrath",
+      2,
+      2,
+      5
+     ],
+     [
+      "Gabriel Martino",
+      1,
+      3,
+      5
+     ],
+     [
+      "Jake Lindzon",
+      2,
+      2,
+      5
+     ]
+    ]
+   },
+   "circle": [
+    [
+     "Toronto Marlboros",
+     "Whitby Wildcats"
+    ],
+    [
+     "Buffalo Jr Sabres",
+     "Vaughan Kings"
+    ],
+    [
+     "Elgin Middlesex Canucks",
+     "Little Caesars"
+    ],
+    [
+     "Toronto Jr Canadiens",
+     "Team Illinois"
+    ],
+    [
+     "Florida Surf",
+     "Little Caesars"
+    ]
+   ],
+   "watch": {
+    "A": [
+     [
+      "Lennox Gerbe",
+      "Little Caesars",
+      42,
+      25,
+      16
+     ],
+     [
+      "Owen Traynor",
+      "Little Caesars",
+      5,
+      29,
+      16
+     ],
+     [
+      "Brett Boom",
+      "Elgin Middlesex Canucks",
+      16,
+      17,
+      23
+     ]
+    ],
+    "B": [
+     [
+      "Ege Sarica",
+      "Chicago Fury",
+      13,
+      2,
+      8
+     ],
+     [
+      "Easton George",
+      "Biggby Coffee",
+      25,
+      16,
+      25
+     ],
+     [
+      "Jackson Janoscik",
+      "Toronto Marlboros",
+      18,
+      15,
+      21
+     ]
+    ],
+    "C": [
+     [
+      "Tommy Macodrum",
+      "Toronto Jr Canadiens",
+      8,
+      16,
+      15
+     ],
+     [
+      "Dalton Eagle",
+      "Kitchener Jr Rangers",
+      13,
+      15,
+      21
+     ],
+     [
+      "Keegan Hanna",
+      "Toronto Jr Canadiens",
+      12,
+      8,
+      15
+     ]
+    ],
+    "D": [
+     [
+      "Rowen Matamoros",
+      "HB Detroit",
+      16,
+      12,
+      17
+     ],
+     [
+      "Bode Fardig",
+      "HB Detroit",
+      10,
+      17,
+      17
+     ]
+    ]
+   },
+   "fmt": {
+    "name": "International Silver Stick",
+    "place": "Sarnia, Ontario",
+    "dates": "Thu–Sun, Dec 3–6",
+    "url": "https://silverstick.org/",
+    "gp": 4,
+    "wc": 4,
+    "tb": "share",
+    "qf": [
+     [
+      "A1",
+      "C2"
+     ],
+     [
+      "C1",
+      "A2"
+     ],
+     [
+      "B1",
+      "D2"
+     ],
+     [
+      "D1",
+      "B2"
+     ]
+    ],
+    "qfnote": "First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.",
+    "rules": [
+     [
+      "Pool play",
+      "4 games each, Thu to Sat"
+     ],
+     [
+      "Points",
+      "Win 2 · Tie 1 · no overtime in pool play"
+     ],
+     [
+      "Who advances",
+      "The top two teams in each pool: 8 of the 20"
+     ],
+     [
+      "Teams level on points",
+      "1 Head-to-head, when only two teams are level · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes"
+     ],
+     [
+      "Quarterfinals",
+      "Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2"
+     ],
+     [
+      "Semifinals",
+      "Sun morning · the A/C winners meet, the B/D winners meet"
+     ],
+     [
+      "Final",
+      "Sun 1:00 PM"
+     ]
+    ],
+    "playoffs": [
+     [
+      "Sat",
+      "5:30 PM",
+      "First in Pool C",
+      "Second in Pool A",
+      "Clearwater Blue"
+     ],
+     [
+      "Sat",
+      "5:30 PM",
+      "First in Pool A",
+      "Second in Pool C",
+      "Progressive Auto Sales Arena"
+     ],
+     [
+      "Sat",
+      "5:45 PM",
+      "First in Pool D",
+      "Second in Pool B",
+      "Clearwater Red"
+     ],
+     [
+      "Sat",
+      "5:45 PM",
+      "First in Pool B",
+      "Second in Pool D",
+      "Progressive Auto Sales Arena 2"
+     ],
+     [
+      "Sun",
+      "7:45 AM",
+      "Semifinal",
+      "the two B/D quarterfinal winners",
+      "Progressive Auto Sales Arena 2"
+     ],
+     [
+      "Sun",
+      "8:00 AM",
+      "Semifinal",
+      "the two A/C quarterfinal winners",
+      "Progressive Auto Sales Arena"
+     ],
+     [
+      "Sun",
+      "1:00 PM",
+      "Championship",
+      "the two semifinal winners",
+      "Progressive Auto Sales Arena"
      ]
     ]
    }

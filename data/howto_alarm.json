@@ -1,3 +1,1 @@
-FAIL commercial2 Page.evaluate: TypeError: Cannot read properties of undefined (reading 'parentElement')
-FAIL commercial Page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8766/members/ratings/index.html?stay=1#wk=2011
 FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
