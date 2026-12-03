@@ -18,6 +18,8 @@ with sync_playwright() as p:
             # owner Dec 3 2026 11:27 AM: a matchup still to be played always shows rank and rating beside the team names
             import re as _re
             if 'UP NEXT' in t.upper() and not _re.search(r'#\d+|NR', t.upper().split('UP NEXT',1)[1][:600]) : bad.append(f'{y} {slug}: Up next lists teams with no rank or rating')
+            # owner Dec 3 2026 2:17 PM: every tournament page carries a report card section
+            if not pg.evaluate("[...document.querySelectorAll('#v-wk details > summary')].some(s=>/report card/i.test(s.textContent))"): bad.append(f'{y} {slug}: no report card section')
             if name and name.split(' ')[0].lower() not in t.lower(): bad.append(f'{y} {slug}: page does not show its own event name')
     b.close()
 srv.terminate()
