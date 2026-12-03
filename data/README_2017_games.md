@@ -15,3 +15,10 @@ The full season (every game of all 204 teams) needs the outside site's team page
 - NAME RULE that mattered: 9U (USA) and U10 (Ontario) are the 2017 teams; "10U" is the 2016 age group. An opponent is our 2017 team only on its full listed name or with the 9U/U10 tag removed; a 10U opponent keeps its full name and shows unranked.
 - Check: records from the games equal the list's records for teams that were read (Chicago Reapers 30-9-0, Whitby 26-3-1).
 - LESSON ON PACE: about 190 team pages in 30 minutes is where the site's check returns. Next time split a run this size over two sittings.
+
+## PAST BOX SCORES, ONTARIO (Dec 2 2026, 6:31 to 6:48 PM)
+- Source: GameSheet OMHA 15488 and Alliance 15447, list filtered with query U10, scrolled UP collecting game ids from the row links; each finished game's box page read in a hidden frame (about 4.5 s a game, 2 s pause, no errors). Player names ARE shown at U10.
+- 153 sheets read (140 OMHA, 13 Alliance). tools/box_2017.py FILE attaches a sheet only to a game already on the pages (same teams, same score, within a day): 150 attached, 3 had no matching game (Nov 12 Halton 7 Southern Tier 1; Dec 2 Whitby 2 North Shore 1, played tonight; Nov 21 Cambridge 4 Huron-Perth 5).
+- 2017 games with a box score: 343 of 3,065 (197 from video, 146 new). Alliance's U10 list is short (20 rows); check whether its U10 division has another name.
+- Toronto league games have no online sheets. US 9U sources: none found with sheets yet (research JOB C).
+- TRANSFER TIP: on the GitHub new-file page the first click after a navigation is refused; paste only after a click that went through, or the paste lands in the file NAME box.
