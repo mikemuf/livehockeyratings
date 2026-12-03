@@ -47,7 +47,7 @@ for E in EVENTS:
                 sl=lambda x:re.sub(r'^(1st|2nd) Place Pool ([A-Z])$',lambda m:('First' if m.group(1)=='1st' else 'Second')+' in Pool '+m.group(2),x)
                 m2=re.search(r'([A-Z]/[A-Z]) QF winners',a)
                 if m2: a,b='Semifinal','the two '+m2.group(1)+' quarterfinal winners'
-                elif a=='Semifinal winner' and l0=='Playoff': a,b='Championship','the two semifinal winners'
+                elif a=='Semifinal winner' and l0 in ('Playoff','Pool ?'): a,b='Championship','the two semifinal winners'
                 elif 'Pool' in a+b: a,b=sl(b),sl(a)   # first-place team named first
                 else: a,b=l0[:1].upper()+l0[1:],('the two semifinal winners' if a=='Semifinal winner' else 'the two semifinal losers' if a=='Semifinal loser' else '' if a in ('To be decided','Consolation bracket') else a+' v '+b)
                 play.append([d['d'][:3],tm,a,b,rink])

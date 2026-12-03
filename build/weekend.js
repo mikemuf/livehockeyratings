@@ -148,8 +148,8 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
     edge.forEach(p=>{const g=gm(P[p][0],P[p][1]);dr.push(['Wildcard edge',`Pool ${p}: ${tl(P[p][0])} and ${tl(P[p][1])}, then nobody inside the top ${R(P[p][2])-1}.${g?' They meet '+g.day+' '+g.ct+'.':''} The loser can still pile up points.`])});
     nof.forEach(p=>dr.push(['No favorite',`Pool ${p}: ${P[p].filter(t=>R(t)<=20).map(tl).join(' · ')}. No top-10 team; they take points off each other.`]));
     if(out.length)dr.push(['Not here',out.map(tl).join(' · ')]);
-    n+=H('The draw')+`<table style="width:100%;border-collapse:collapse">`+dr.map(r=>`<tr><td style="${td};white-space:nowrap!important;width:1%"><b>${r[0]}</b></td><td style="${td}">${r[1]}</td></tr>`).join('')+'</table>';
-    const tagp=p=>p===hard?' · hardest':(p===easy&&gap(easy)>0)?' · clearest favorite':'';
+    if(0)n+=H('The draw')+`<table style="width:100%;border-collapse:collapse">`+dr.map(r=>`<tr><td style="${td};white-space:nowrap!important;width:1%"><b>${r[0]}</b></td><td style="${td}">${r[1]}</td></tr>`).join('')+'</table>';
+    const tagp=p=>'';
     const PG=ssPoolGames(div,SSN),ST={};ps.forEach(p=>ST[p]=ssStand(P[p],PG,F));let __LD='';
     /* owner, Nov 26 2026 8:31 PM: "it would be nice to just have the schedule... forget about which pool... when's the next game coming up?" One schedule of every game in time order, and an Up next table at the top of the card. */
     const __T=g=>{const m=/(\d+):(\d+) (AM|PM)/.exec(g.ct||'');if(!m||!g.date)return 0;const hh=(+m[1]%12)+(m[3]==='PM'?12:0);return Date.parse(g.date+'T'+String(hh).padStart(2,'0')+':'+m[2]+':00-06:00')-SS_TZH()*3600e3};
@@ -166,7 +166,7 @@ function renderWeekend(S){ssLocal();setTimeout(wkNav,0);
     const __od=__nx.length?__nx[0].g.date:(__days.length?__days[__days.length-1].date:'');
     const __SCH=__days.length?`<div id="sssched" style="scroll-margin-top:178px">`+H('Full schedule')+__days.map(d=>`<details${d.date===__od?' open':''} style="margin:0 0 6px"><summary style="cursor:pointer;font-weight:700;font-size:14px;padding:4px 0">${esc(nice(d.date))} · ${d.rows.length} games${d.rows.every(o=>o.st==='fin')?' · all final':''}</summary><table style="width:100%;border-collapse:collapse">`+d.rows.map(o=>__row(o,__isNext(o))).join('')+'</table></details>').join('')+`<p class="small" style="margin:4px 0 0">All times ${SS_TZN()} (local) · ★ = one to circle · last letter = pool · tap a final for the game</p></div>`:'';
     n=n.slice(0,__i0)+__UP+n.slice(__i0);const __i0b=__i0+__UP.length;
-    if(PG.length>0)n=n.slice(0,__i0b)+`<details style="margin:10px 0 2px"><summary style="cursor:pointer;font-weight:700;font-size:14px">Tournament rules and the draw</summary>`+n.slice(__i0b)+'</details>';const started=PG.length>0,nr='text-align:right!important;padding-right:6px;white-space:nowrap';
+    if(PG.length>0)n=n.slice(0,__i0b)+`<details style="margin:10px 0 2px"><summary style="cursor:pointer;font-weight:700;font-size:14px">Tournament rules</summary>`+n.slice(__i0b)+'</details>';const started=PG.length>0,nr='text-align:right!important;padding-right:6px;white-space:nowrap';
     if(started){const done=ps.every(p=>ST[p].every(r=>r.gp>=GPT));const sec=ps.map(p=>Object.assign({p},ST[p][1])).sort((a,b)=>b.pts-a.pts||b.w-a.w||((b.gf+b.ga?b.gf/(b.gf+b.ga):0)-(a.gf+a.ga?a.gf/(a.gf+a.ga):0))||a.ga-b.ga||b.gf-a.gf);
       const __x4=r=>{const c=(v,b)=>`<td class="num" style="${td};text-align:right!important;padding-right:6px;width:1%">${b?'<b>'+v+'</b>':v}</td>`,lf=Math.max(0,GPT-r.gp);return done?c(r.gp)+c(r.pts,1)+c('')+c(''):c(r.gp)+c(r.pts,1)+c(lf)+c(r.pts+2*lf)};
       /* owner Nov 27 2:44 PM: the "back of the napkin" a parent does: points now, games left, most points possible, and who is LIKELY to get in given who each team still plays. Chance = many play-outs of the remaining pool games from the ratings; shown as likely, never certain; how it is worked out is not printed. */
@@ -828,20 +828,29 @@ function wkNav0(){const R=document.getElementById('v-wk');if(!R||!R.querySelecto
   const rep=[...R.querySelectorAll('.card > h3')].find(h=>/report card/i.test(h.textContent||''));let repNodes=[];if(rep){const c=rep.parentNode;rep.remove();repNodes=[...c.childNodes];c.remove()}
   const up=F['Up next'];if(up){up.className='wkgrp';up.open=true;const I=document.createElement('div');I.className='wkin';[...up.childNodes].filter(x=>x.tagName!=='SUMMARY').forEach(x=>I.appendChild(x));up.appendChild(I)}
   const tail=[...card.childNodes].filter(x=>x.nodeType===1&&/^Tap any team/.test((x.textContent||'').trim()));
+  /* owner Dec 2 2026 11:16 PM: "the draw... get rid of that completely... players to watch can go away... we need a schedule and scores tab, a players tab, a goalies tab, the pool play standings tab...
+     the playoff picture, the what-if scenarios, as part of the playoffs... nice and simple". ONE order for every tournament page: Schedule and scores, Standings, Players, Goalies, Playoffs, Tournament rules. */
+  ['The draw','Games to circle','Players to watch'].forEach(k=>{if(F[k]){try{F[k].remove()}catch(e){}}});
+  const note=x=>{const p=document.createElement('p');p.className='small';p.style.cssText='margin:6px 0';p.textContent=x;return p};
+  const plN=(()=>{const x=inner(F['Adjusted scoring leaders']);if(!x.length)return [note('The tournament scoring list starts after the first games.')];const p=document.createElement('p');p.className='small';p.style.cssText='margin:0 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px';p.innerHTML='These are this tournament\'s scorers, free for everyone. Full-season stats for every player (ice time, power play, scoring) are in the members\' <a href="players/#year='+div+'" style="color:var(--blue);font-weight:700">Player Database &rsaquo;</a>';return [p].concat(x)})();
+  const glN=inner(F['Goalies: adjusted goals against average']);
+  const ppx=F['Playoff picture'];if(ppx){const s0=ppx.querySelector('summary');if(s0)s0.textContent='Playoff picture · who is in, who is out, what each team needs'}
+  const poN=(ppx?[ppx]:[]).concat(inner(F['Playoffs']));
   const G=[
-    grp('Playoff picture · who is in, who is out, what decides it',inner(F['Playoff picture']),false),
     grp('Schedule and scores',inner(F['Full schedule'])),
-    grp('Pool play and standings',[F['Standings so far'],F['Who is likely to get in'],allBtn,poolGrid]),
-    grp('Silver Stick players · top 100 scorers',(()=>{const x=inner(F['Adjusted scoring leaders']);if(!x.length)return x;const p=document.createElement('p');p.className='small';p.style.cssText='margin:0 0 8px;padding:8px 10px;border:1px solid rgba(128,128,128,.35);border-radius:8px';p.innerHTML='These are this tournament\'s scorers, free for everyone. Full-season stats for every player (ice time, power play, scoring) are in the members\' <a href="players/#year='+div+'" style="color:var(--blue);font-weight:700">Player Database &rsaquo;</a>';return [p].concat(x)})()),
-    grp('Goalies',inner(F['Goalies: adjusted goals against average'])),
+    grp('Standings',[F['Standings so far'],F['Who is likely to get in'],allBtn,poolGrid]),
+    grp('Players',plN),
+    grp('Goalies',glN.length?glN:[note('Goalies are listed here after the first games.')]),
+    grp('Playoffs',poN),
+    grp('Tournament rules',hiw?inner(hiw):inner(F['Tournament rules']||F['How it works'])),
     grp('Report card · who is over and under their rating',repNodes),
-    grp('More · upsets, how it works',[F['Upsets'],F['Who has had the harder road'],hiw])];
+    grp('More · upsets',[F['Upsets'],F['Who has had the harder road']])];
   try{const BR=((typeof WEEKEND!=='undefined'&&WEEKEND.divs[div])||{}).bracket;if(BR&&BR.games&&BR.games.length){const e2=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),lk=t=>`<a href="#wkteam=${div}|${encodeURIComponent(t)}">${e2(t)}</a>`,d=document.createElement('div');
     /* owner Nov 29 2026 5:35 PM: every bracket game opens its box score (our own game page). The latest meeting of the two teams is the playoff game. */const bxk=g=>{try{const k=[g.a,g.b].sort().join('|'),BX=(typeof WEEKEND_BOX!=='undefined'?WEEKEND_BOX:[]);let bi=-1;BX.forEach((x,i)=>{if(x.div===div&&[x.v,x.h].sort().join('|')===k&&(bi<0||x.date>=BX[bi].date))bi=i});if(bi<0)return '';const dt=BX[bi].date,gi=WEEKEND_GAMES.findIndex(x=>x[0]===div&&x[1]===dt&&[x[2],x[4]].sort().join('|')===k);return gi>=0?'r'+gi:'b'+bi}catch(e){return ''}};
     d.innerHTML=`<div class="small" style="margin:0 0 6px">${e2(BR.when||'')}</div>`+BR.games.map(g=>{const K=bxk(g);return `<div style="padding:7px 0;border-top:1px solid rgba(128,128,128,.25)"><div class="small">${e2(g.t)}${g.st?' · <b>'+e2(g.st)+'</b>':''}</div><div style="display:flex;justify-content:space-between;gap:8px"><span>(${g.sa}) ${g.ra?'#'+g.ra+' ':''}${lk(g.a)}${g.ta?' <span class="small">('+g.ta+')</span>':''}</span><b>${g.as!=null?g.as:''}</b></div><div style="display:flex;justify-content:space-between;gap:8px"><span>(${g.sb}) ${g.rb?'#'+g.rb+' ':''}${lk(g.b)}${g.tb?' <span class="small">('+g.tb+')</span>':''}</span><b>${g.bs!=null?g.bs:''}</b></div>${K?`<div class="wkclick" data-gm="${K}" style="cursor:pointer;margin-top:5px;display:inline-block;padding:5px 12px;border:1px solid currentColor;border-radius:8px;font-size:13px;font-weight:600">Box score ›</div>`:''}</div>`}).join('')+(BR.seeds?(Array.isArray(BR.seeds)?`<ul class="wk" style="margin-top:8px">`+BR.seeds.map(x=>{const m=String(x).match(/^([^:]{2,60}): ([\s\S]+)$/);return m?`<li><b>${e2(m[1])}:</b> ${e2(m[2])}</li>`:`<li>${e2(x)}</li>`}).join('')+'</ul>':`<div class="small" style="margin-top:8px">${e2(BR.seeds)}</div>`):'')+(BR.next?`<div class="small" style="margin-top:6px"><b>${e2(BR.next)}</b></div>`:'');
-    const bg=grp(BR.title||'Bracket',[d],true);if(bg)G.unshift(bg)}}catch(e){}
+    const bg=grp(BR.title||'Bracket',[d],true);if(bg)G.unshift(bg),G.push(null)}}catch(e){}
   const anchor=tail[0]||null;G.filter(Boolean).forEach(g=>card.insertBefore(g,anchor));
-  if(sch&&!sch.firstChild)sch.remove();if(G[1]&&!document.getElementById('sssched')){G[1].id='sssched';G[1].style.scrollMarginTop='178px'}}
+  if(sch&&!sch.firstChild)sch.remove();const __sg=G.find(g=>g&&/^Schedule and scores/.test((g.querySelector('summary')||{}).textContent||''));if(__sg&&!document.getElementById('sssched')){__sg.id='sssched';__sg.style.scrollMarginTop='178px'}}
 
 /* owner Nov 29 2026 12:19 AM: "organize the 2014, 2016, and 2012 tabs the same way we have the 11s, 13s, and 15s tabs... You can click on scores or live now. The drop-down menus."
    Ages with no event card: every card with a heading becomes a big triangle (same look as the event ages). Live now stays open on top; nothing is removed.
