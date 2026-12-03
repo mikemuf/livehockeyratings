@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Thu Dec 3, 5:27 AM CT",
+ "updated": "Thu Dec 3, 6:49 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,59 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "Michigan December Showcase",
+       12,
+       [
+        "Little Caesars",
+        "HB Detroit"
+       ]
+      ],
+      [
+       "Florida Premier Invite · Clearwater, Florida",
+       4,
+       [
+        "Mid-Fairfield"
+       ]
+      ],
+      [
+       "Hamilton Steel Classic · Hamilton, Ontario",
+       46,
+       []
+      ],
+      [
+       "USHL American Cup · Rochester, New York",
+       12,
+       []
+      ]
+     ],
+     "games": [
+      [
+       "Sat Dec 5",
+       "2:30 PM",
+       "Nashville Jr. Predators",
+       "Shattuck St Mary's",
+       ""
+      ],
+      [
+       "Fri Dec 4",
+       "6:40 PM",
+       "Vaughan Kings",
+       "Toronto Marlboros",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "10:00 AM",
+       "HB Detroit",
+       "Little Caesars",
+       "Michigan December Showcase"
+      ]
+     ]
+    }
    }
   },
   "2011": {
@@ -3251,7 +3303,90 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "OMHA 16U Showcase · Oakville, Ontario",
+       17,
+       [
+        "Halton Hurricanes",
+        "Hamilton Steel",
+        "York Simcoe Express",
+        "North Shore Whitecaps",
+        "Central Ontario Wolves",
+        "Peterborough Jr Petes"
+       ]
+      ],
+      [
+       "USHL American Cup · Rochester, New York",
+       32,
+       [
+        "Bishop Kearney Selects",
+        "Woodbridge Wolfpack",
+        "Masters Academy",
+        "Seacoast Performance Academy"
+       ]
+      ],
+      [
+       "Michigan December Showcase",
+       12,
+       [
+        "Little Caesars",
+        "Oakland Jr Grizzlies"
+       ]
+      ],
+      [
+       "OMHA AAA Showcase · Oakville",
+       12,
+       []
+      ]
+     ],
+     "games": [
+      [
+       "Sat Dec 5",
+       "1:15 PM",
+       "Toronto Nationals",
+       "Vaughan Kings",
+       ""
+      ],
+      [
+       "Fri Dec 4",
+       "5:00 PM",
+       "Little Caesars",
+       "Oakland Jr Grizzlies",
+       "Michigan December Showcase"
+      ],
+      [
+       "Sun Dec 6",
+       "11:30 AM",
+       "Central Ontario Wolves",
+       "Halton Hurricanes",
+       "OMHA 16U Showcase"
+      ],
+      [
+       "Sat Dec 5",
+       "1:30 PM",
+       "Hamilton Steel",
+       "Central Ontario Wolves",
+       "OMHA 16U Showcase"
+      ],
+      [
+       "Sat Dec 5",
+       "11:30 AM",
+       "Halton Hurricanes",
+       "Peterborough Jr Petes",
+       "OMHA 16U Showcase"
+      ],
+      [
+       "Fri Dec 4",
+       "6:10 PM",
+       "St Louis Blues",
+       "Chicago Reapers",
+       ""
+      ]
+     ]
+    }
    }
   },
   "2013": {
@@ -5414,7 +5549,72 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "Tier 1 Elite Youth Championships · Detroit, Michigan",
+       74,
+       [
+        "Anaheim Jr Ducks",
+        "Cleveland Barons",
+        "Dallas Stars",
+        "Colorado Thunderbirds",
+        "Milwaukee Jr Admirals",
+        "Ohio Jr Bluejackets"
+       ]
+      ],
+      [
+       "USHL American Cup · Rochester, New York",
+       12,
+       [
+        "Syracuse Nationals"
+       ]
+      ],
+      [
+       "Hamilton Steel Classic · Hamilton, Ontario",
+       26,
+       []
+      ]
+     ],
+     "games": [
+      [
+       "Sat Dec 5",
+       "10:30 AM",
+       "Toronto Nationals",
+       "Vaughan Kings",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "11:30 AM",
+       "Waterloo Wolves",
+       "Huron-Perth Lakers",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "1:00 PM ET",
+       "Anaheim Jr Ducks",
+       "Colorado Thunderbirds",
+       "Tier 1 Elite Youth Championships"
+      ],
+      [
+       "Sat Dec 5",
+       "1:00 PM ET",
+       "Cleveland Barons",
+       "Dallas Stars",
+       "Tier 1 Elite Youth Championships"
+      ],
+      [
+       "Fri Dec 4",
+       "5:00 PM ET",
+       "Anaheim Jr Ducks",
+       "Milwaukee Jr Admirals",
+       "Tier 1 Elite Youth Championships"
+      ]
+     ]
+    }
    }
   },
   "2014": {
@@ -6971,7 +7171,83 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "Tier 1 Elite Youth Championships · Detroit, Michigan",
+       60,
+       [
+        "Florida Alliance",
+        "Chicago Fury",
+        "Buffalo Jr Sabres",
+        "St Louis Blues",
+        "Victory Honda",
+        "North Jersey Avalanche"
+       ]
+      ],
+      [
+       "Hamilton Steel Classic · Hamilton, Ontario",
+       39,
+       [
+        "Kuper Academy M13 D1",
+        "Upper Canada Cyclones",
+        "Toronto Nationals"
+       ]
+      ],
+      [
+       "Florida Premier Invite · Clearwater, Florida",
+       6,
+       [
+        "Florida Alliance"
+       ]
+      ]
+     ],
+     "games": [
+      [
+       "Sat Dec 5",
+       "12:25 PM",
+       "Top Gun (Elite)",
+       "Boston Jr Eagles (Elite)",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "1:00 PM ET",
+       "Chicago Fury",
+       "Buffalo Jr Sabres",
+       "Tier 1 Elite Youth Championships"
+      ],
+      [
+       "Sun Dec 6",
+       "1:15 PM ET",
+       "Florida Alliance",
+       "St Louis Blues",
+       "Tier 1 Elite Youth Championships"
+      ],
+      [
+       "Sat Dec 5",
+       "5:30 PM ET",
+       "Florida Alliance",
+       "Victory Honda",
+       "Tier 1 Elite Youth Championships"
+      ],
+      [
+       "Sat Dec 5",
+       "1:15 PM",
+       "Toronto Marlboros",
+       "Vaughan Kings",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "12:55 PM",
+       "Vaughan Kings",
+       "Toronto Jr Canadiens",
+       ""
+      ]
+     ]
+    }
    }
   },
   "2015": {
@@ -8826,7 +9102,60 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "Hamilton Steel Classic · Hamilton, Ontario",
+       30,
+       []
+      ]
+     ],
+     "games": [
+      [
+       "Sat Dec 5",
+       "11:05 AM",
+       "Boston Jr Eagles (Elite)",
+       "South Shore Kings (Elite)",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "10:45 AM",
+       "Providence Capitals (Elite)",
+       "Top Gun (Elite)",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "1:20 PM",
+       "Providence Capitals (Elite)",
+       "Bay State Breakers (Elite)",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "5:30 PM",
+       "Chicago Mission",
+       "Chicago Reapers",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "11:15 AM",
+       "London Jr Knights",
+       "Elgin Middlesex Canucks",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "3:00 PM",
+       "Kitchener Jr Rangers",
+       "London Jr Knights",
+       ""
+      ]
+     ]
+    }
    }
   },
   "2016": {
@@ -10311,7 +10640,67 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "International Silver Stick · Sarnia, Ontario",
+       47,
+       [
+        "Little Caesars",
+        "Whitby Wildcats",
+        "Toronto Marlboros",
+        "Buffalo Jr Sabres",
+        "Toronto Jr Canadiens",
+        "Team Illinois"
+       ]
+      ],
+      [
+       "Hamilton Steel Classic · Hamilton, Ontario",
+       32,
+       [
+        "Windsor Jr Spitfires"
+       ]
+      ]
+     ],
+     "games": [
+      [
+       "Fri Dec 4",
+       "3:15 PM ET",
+       "Toronto Marlboros",
+       "Whitby Wildcats",
+       "International Silver Stick"
+      ],
+      [
+       "Fri Dec 4",
+       "3:00 PM ET",
+       "Toronto Jr Canadiens",
+       "Team Illinois",
+       "International Silver Stick"
+      ],
+      [
+       "Fri Dec 4",
+       "6:45 PM ET",
+       "Florida Surf",
+       "Little Caesars",
+       "International Silver Stick"
+      ],
+      [
+       "Sun Dec 6",
+       "12:00 PM",
+       "Top Gun (Elite)",
+       "Mid-Fairfield Hockey Club (Elite)",
+       ""
+      ],
+      [
+       "Sat Dec 5",
+       "11:00 AM",
+       "Top Gun (Elite)",
+       "Boston Jr Eagles (Elite)",
+       ""
+      ]
+     ]
+    }
    }
   },
   "2017": {
@@ -10754,7 +11143,46 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52"
+    "built": "2026-12-02 19:52",
+    "watch": {
+     "events": [
+      [
+       "Silver Stick Regional · St. Clair Shores, Michigan",
+       18,
+       []
+      ]
+     ],
+     "games": [
+      [
+       "Fri Dec 4",
+       "5:40 PM",
+       "Toronto Nationals",
+       "Toronto Red Wings",
+       ""
+      ],
+      [
+       "Mon Dec 7",
+       "5:55 PM",
+       "Toronto Jr Canadiens",
+       "Toronto Nationals",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "2:45 PM",
+       "Toronto Red Wings",
+       "Toronto Jr Canadiens",
+       ""
+      ],
+      [
+       "Sun Dec 6",
+       "9:40 AM",
+       "HB Detroit",
+       "Chicago Mission",
+       ""
+      ]
+     ]
+    }
    }
   }
  },
