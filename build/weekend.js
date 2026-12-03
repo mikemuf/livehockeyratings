@@ -510,6 +510,13 @@ function renderTeamWk(S,team){ssLocal();
     (FIN.length?`<p style="margin:8px 0 0">This weekend <b>${w}-${l}-${ti}</b></p>`:'')+`</div>`;
   // Silver Stick card (owner, Nov 24 2026): pool, four games, what it takes, players to watch. Data: WEEKEND.ss[div] from tools/silverstick_team.py.
   const SSD=ssCur(div),ssP=SSD?Object.keys(SSD.pools).find(p=>SSD.pools[p].includes(team)):null;
+  /* owner Dec 2 2026 11:20 PM: "shouldn't any team that's playing in the Silver Stick tournament have [it] on their team page?... make it easier for people... to get right to their team or the tournament that they're in".
+     A team in a tournament that has its own page gets a card on its team page BEFORE the event week too: the event, its pool, its pool games, one button to the tournament page. In the event week the full event card below takes over. */
+  {const FE=ssAll(div).find(e=>e.fmt&&e!==SSD&&Object.values(e.pools).some(p=>p.includes(team)));if(FE){const X=ssF(FE),fp=Object.keys(FE.pools).find(p=>FE.pools[p].includes(team)),gw=FE.fmt.gword?'':'Pool ';
+    const gs=(FE.games||[]).filter(g=>g.a===team||g.b===team).sort((x,y)=>x.date<y.date?-1:x.date>y.date?1:x.sort-y.sort);
+    h+=`<div class="card" style="border-left:4px solid #c8102e"><p class="small" style="margin:0">${esc(X.place)} · ${esc(X.dates)} · all times ${SS_TZN()} (local)</p><h3 style="margin:4px 0 8px">${esc(X.name)} · ${gw}${esc(fp)}</h3>`+
+      `<table style="width:100%;border-collapse:collapse">`+gs.map(g=>{const o=g.a===team?g.b:g.a;return `<tr><td style="padding:6px 8px 6px 0;border-bottom:1px solid rgba(128,128,128,.25);white-space:nowrap;width:1%;font-size:13px">${esc(g.day)} ${esc(g.ct)}</td><td style="padding:6px 0;text-align:left!important;border-bottom:1px solid rgba(128,128,128,.25)">v <a href="#wkteam=${div}|${encodeURIComponent(o)}">${esc(o)}</a></td></tr>`}).join('')+'</table>'+
+      `<a href="#ev=${div}" style="display:block;background:#c8102e;color:#fff!important;border-radius:10px;padding:11px 14px;margin:10px 0 0;font-weight:800;text-decoration:none!important;text-align:center">Tournament page: schedule, standings, playoffs ›</a></div>`}}
   const past=!!(W.to&&Date.now()>Date.parse(W.to+'T23:59:59-06:00'));
   if(past)h=h.replace('This weekend <b>','Last weekend <b>');
   const ssPG=ssP?ssPoolGames(div,SSD):[];
