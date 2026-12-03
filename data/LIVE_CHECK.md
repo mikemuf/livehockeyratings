@@ -214,3 +214,10 @@ TIME CORRECTION: the entries above stamped '8:40 AM', '8:44 AM' and '8:50 AM' we
 
 NOTE 6:16 PM Nov 25 (GameSheet rosters before an event starts). MISTAKE: told the owner the Whitby Silver Stick rosters were not posted. WHY: checked /seasons/16542/players with "All Divisions" (shows "No results") and a team's Roster tab ("No roster data available") and stopped there. THE FACT: with a division chosen the public Players page lists every rostered player with number, position and team before any game: /seasons/16542/players?filter[division]=90187 (2015; 90188 and 90189 are the other two Silver Stick birth years). The list holds 200 rows at a time (sort by PLAYER asc/desc reaches both ends; EXPORT downloads the whole list and needs the owner's yes). PREVENTION: before saying a GameSheet list is empty, pick a division. OWNER DECISION 6:16 PM Nov 25: no roster export; read live scores during the games and put them on the Scores tab from Thursday (tools/ss_score.py then tools/live_pub.sh).
 A friend's team-level GameSheet dashboard login is signed in on the owner's Chrome (gamesheet.app); it reaches one team only. NOT used for data; nothing was changed or pulled there.
+
+# 2017 IN THE LIVE CHECKS (set up Wed Dec 2 2026, 6:29 PM; owner: "why are you waiting till tomorrow")
+- tools/league_import.py now maps U10 to 2017, so the usual league reads (tools/league_list.js on GameSheet 15488 OMHA and 15447 Alliance) bring in U10 results with the other ages. Rows read "U10 East/West" (OMHA) and "U10" (Alliance).
+- Toronto league U10: same agilex form as the other ages, ddlDiv U10.
+- Chicago Mission 2017 home games: GameSheet 15464 (Sat Dec 5 10:10 AM v Chicago Phantoms, Sun Dec 6 9:40 AM v HB Detroit, Rosemont East).
+- First 2017 game of the weekend: Thu Dec 3 6:00 PM Central, Niagara North Stars v Southern Tier Admirals (OMHA U10W-118).
+- Box scores: read these games' sheets like any other (gs_games.js with the game ids from the U10 rows). NOT TESTED on a live 2017 game yet: watch the first one.
