@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Thu Dec 3, 7:44 AM CT",
+ "updated": "Thu Dec 3, 9:22 AM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -3303,7 +3303,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -5549,7 +5549,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -7171,7 +7171,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -9102,7 +9102,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -10035,7 +10035,7 @@
          ],
          [
           "1:10 PM",
-          "Vikings",
+          "Orland Park Vikings (CSDHL) 10U AA",
           "Chicago Jets (CSDHL) 10U AA",
           "Blackhawks Ice Center Rink 1"
          ],
@@ -10048,7 +10048,7 @@
          [
           "5:00 PM",
           "Northwest Chargers (CSDHL) 10U AA",
-          "Eagles",
+          "St. Louis Eagles (CSDHL) 10U AA",
           "Fenton Ice Forum"
          ],
          [
@@ -10071,7 +10071,7 @@
          [
           "8:30 AM",
           "Northwest Chargers (CSDHL) 10U AA",
-          "Eagles",
+          "St. Louis Eagles (CSDHL) 10U AA",
           "Fenton Ice Forum"
          ],
          [
@@ -10095,7 +10095,7 @@
          [
           "5:00 PM",
           "Chicago Jets (CSDHL) 10U AA",
-          "Vikings",
+          "Orland Park Vikings (CSDHL) 10U AA",
           "Arctic Ice Arena - Championship Rink"
          ],
          [
@@ -10640,7 +10640,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -11143,7 +11143,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:52",
+    "built": "2026-12-03 09:22",
     "watch": {
      "events": [
       [
@@ -15866,42 +15866,42 @@
      ],
      "Toronto Marlboros": [
       [
+       "Blake Charlton",
+       4,
+       4,
+       5
+      ],
+      [
        "Jackson Janoscik",
-       18,
+       19,
        15,
-       21
+       22
       ],
       [
        "Cohen Lougheed",
        14,
        18,
-       21
-      ],
-      [
-       "Ethan Wang",
-       12,
-       18,
-       21
+       22
       ]
      ],
      "Kitchener Jr Rangers": [
       [
        "Dalton Eagle",
-       13,
-       15,
-       21
+       14,
+       16,
+       22
       ],
       [
        "Cullen McMahon",
-       9,
+       10,
        15,
-       21
+       22
       ],
       [
        "Callum Massicotte",
-       12,
+       13,
        10,
-       21
+       22
       ]
      ],
      "Oakland Jr Grizzlies": [
@@ -15928,20 +15928,20 @@
       [
        "Tommy Macodrum",
        8,
-       16,
-       15
+       17,
+       16
       ],
       [
        "Keegan Hanna",
        12,
-       8,
-       15
+       9,
+       16
       ],
       [
        "Otis Alderson",
-       9,
+       10,
        11,
-       15
+       16
       ]
      ],
      "HB Detroit": [
@@ -16049,9 +16049,9 @@
       [
        "Jackson Janoscik",
        "Toronto Marlboros",
-       18,
+       19,
        15,
-       21
+       22
       ]
      ],
      "C": [
@@ -16059,22 +16059,22 @@
        "Tommy Macodrum",
        "Toronto Jr Canadiens",
        8,
-       16,
-       15
+       17,
+       16
       ],
       [
        "Dalton Eagle",
        "Kitchener Jr Rangers",
-       13,
-       15,
-       21
+       14,
+       16,
+       22
       ],
       [
-       "Keegan Hanna",
-       "Toronto Jr Canadiens",
+       "Levi Moore",
+       "Oakland Jr Grizzlies",
        12,
-       8,
-       15
+       21,
+       25
       ]
      ],
      "D": [
@@ -18713,19 +18713,19 @@
        "Cal Brogan",
        11,
        6,
-       14
+       15
       ],
       [
        "Jonathan Corto",
        4,
        6,
-       14
+       15
       ],
       [
        "Rowan Wallington",
        6,
        4,
-       14
+       15
       ]
      ],
      "LA Jr Kings": [
@@ -18751,21 +18751,21 @@
      "Pittsburgh Predators": [
       [
        "Bradley Mazza",
-       22,
        24,
-       32
+       24,
+       33
       ],
       [
        "Logan Chmiel",
        23,
-       19,
-       32
+       21,
+       33
       ],
       [
        "Camden Sanders",
        13,
        22,
-       32
+       33
       ]
      ],
      "Victory Honda": [
@@ -19092,20 +19092,20 @@
       [
        "Tate Berkowitz",
        9,
-       9,
-       23
+       10,
+       24
       ],
       [
        "Ryan Addeo",
-       5,
+       7,
        11,
-       24
+       25
       ],
       [
        "Peyton Ahrens",
        6,
-       8,
-       24
+       9,
+       25
       ]
      ],
      "Team Dallas": [
@@ -19190,9 +19190,9 @@
       [
        "Bradley Mazza",
        "Pittsburgh Predators",
-       22,
        24,
-       32
+       24,
+       33
       ]
      ],
      "Connor B": [
@@ -19283,8 +19283,8 @@
        "Tate Berkowitz",
        "North Jersey Avalanche",
        9,
-       9,
-       23
+       10,
+       24
       ]
      ]
     },
