@@ -1,1 +1,4 @@
+FAIL commercial2 Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
+FAIL team_page Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
+FAIL ratings_mean Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
 FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
