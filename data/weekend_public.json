@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 7:08 PM CT",
+ "updated": "Wed Dec 2, 7:52 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -1255,7 +1255,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2011": {
@@ -3251,7 +3251,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2013": {
@@ -5414,7 +5414,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2014": {
@@ -6971,7 +6971,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2015": {
@@ -8764,7 +8764,7 @@
       "kind": "Exhibition and home games",
       "name": "USA club games",
       "tz": "Central",
-      "n": 8,
+      "n": 7,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -8791,12 +8791,6 @@
           "Chicago Mission",
           "Chicago Reapers",
           "Mount Prospect Ice Arena"
-         ],
-         [
-          "5:30 PM",
-          "Chicago Mission",
-          "Reapers Hockey 11U",
-          "Mount Prospect Ice Arena  South"
          ]
         ]
        },
@@ -8832,7 +8826,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2016": {
@@ -10317,7 +10311,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   },
   "2017": {
@@ -10760,7 +10754,7 @@
       ]
      }
     ],
-    "built": "2026-12-02 19:08"
+    "built": "2026-12-02 19:52"
    }
   }
  },

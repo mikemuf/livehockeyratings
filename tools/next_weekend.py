@@ -55,11 +55,11 @@ for y, d, t, v, h, r, region in rd('clubs.txt'):   # club home games and exhibit
     CUR[0] = y
     # owner Dec 1 2026 2:40 PM: the same kind of game showed in two sections ("Exhibition and home games · Chicago" from a club's own page, "League games · USA: club games"
     # from the research slate). ONE section for all of them: CLUBSEC. A club's own page is added first, so it wins when the slate lists another game in the same home slot.
-    K[y][CLUBSEC][DAY[d]].append((key(t), t, nm(v), nm(h), r)); CLUBSLOT.add((y, DAY[d], key(t), nm(h)))
+    K[y][CLUBSEC][DAY[d]].append((key(t), t, nm(v), nm(h), r)); CLUBSLOT.add((y, DAY[d], key(t), nm(h))); CLUBSLOT.add((y, DAY[d], key(t), nm(v)))  # Dec 2 2026: BOTH teams hold the slot (owner's recording: Mission v Reapers showed twice, the slate's copy under 'Reapers Hockey 11U'); a team cannot play two games at one time
 for y, d, t, v, h, r, kind, name, tz in rd('research.txt'):   # research department's slate (parsed from its REPORT-SLATE by script); times as written for tz
     CUR[0] = y
     if name == 'USA: club games' or kind == 'Exhibition and home games':
-        if (y, DAY[d], key(t), nm(h)) in CLUBSLOT:
+        if (y, DAY[d], key(t), nm(h)) in CLUBSLOT or (y, DAY[d], key(t), nm(v)) in CLUBSLOT:
             if not any(x[2] == nm(v) and x[3] == nm(h) and x[0] == key(t) for x in K[y][CLUBSEC][DAY[d]]): CLUBDROP.append((y, DAY[d], t, nm(v), nm(h)))
             continue
         K[y][CLUBSEC][DAY[d]].append((key(t), t, nm(v), nm(h), r)); continue
@@ -108,4 +108,45 @@ for y in D['divs']:
     print(y, [(k['kind'], k['name'], k['n']) for k in kinds])
 json.dump(D, open(P, 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(UNM, open('data/nextwk_unmatched.json', 'w'), indent=1, ensure_ascii=False); print('UNMATCHED team names:', {y: len(v) for y, v in UNM.items()}, '-> data/nextwk_unmatched.json')
+# ONE GAME ONCE IN THE PREVIEW (Dec 2 2026, owner's recording: 2015 Mission v Reapers listed twice; the check below then found 35 such pairs, mostly one Ontario game
+# sitting under two or three group names with a different spelling of one team). Same year, day and start minute, one team in common: keep ONE.
+# Kept: the copy with more names that are on our ratings list, then the copy without a research marker in a name, then the first loaded.
+# A copy is only dropped when its OTHER team is not a rated name or is the same team as the kept copy's; two rated opponents at one time are left for the check below.
+_drop = []
+for _y in K:
+    _R = RATN.get(_y, {}); _all = []
+    for _sec in K[_y]:
+        for _day in K[_y][_sec]:
+            for _i, _g in enumerate(K[_y][_sec][_day]): _all.append((_sec, _day, _g))
+    _by = collections.defaultdict(list)
+    for _e in _all:
+        for _t in (_e[2][2], _e[2][3]):
+            if not re.search(r'(?i)place|seed|winner|loser|tbd', _t): _by[(_e[1], _e[2][1], _t)].append(_e)
+    _gone = set()
+    for (_day, _tm, _team), _L in _by.items():
+        _L = [e for e in _L if id(e[2]) not in _gone]
+        if len(_L) < 2: continue
+        _sc = lambda e: (sum(1 for t in (e[2][2], e[2][3]) if t in _R), 0 if re.search(r'\(', e[2][2] + e[2][3]) and not all(t in _R for t in (e[2][2], e[2][3])) else 1)
+        _keep = max(_L, key=_sc); _ko = _keep[2][3] if _keep[2][2] == _team else _keep[2][2]
+        for e in _L:
+            if e is _keep: continue
+            _o = e[2][3] if e[2][2] == _team else e[2][2]
+            if _o == _ko or _o not in _R or _ko not in _R:
+                _gone.add(id(e[2])); _drop.append((_y, _day, _tm, e[0][1], e[2][2], e[2][3]))
+    for _sec in K[_y]:
+        for _day in K[_y][_sec]: K[_y][_sec][_day] = [g for g in K[_y][_sec][_day] if id(g) not in _gone]
+print('same game listed twice, extra copy dropped:', len(_drop))
+# ENFORCED CHECK (Dec 2 2026): one team cannot start two games at the same minute. Any such pair is printed; tools/live_pub.sh reads data/nextwk_double.json and stops if it is not empty.
+_dbl = []
+for _y in K:
+    _seen = collections.defaultdict(list)
+    for _sec in K[_y]:
+        for _day in K[_y][_sec]:
+            for _g in K[_y][_sec][_day]:
+                for _t in (_g[2], _g[3]):
+                    if not re.search(r'(?i)place|seed|winner|loser|tbd|^[A-D]\d$', _t): _seen[(_day, _g[1], _t)].append((_sec[1], _g[2], _g[3]))
+    for _k, _v in _seen.items():
+        if len(_v) > 1 and len(set(_v)) > 1: _dbl.append([_y, _k[0], _k[1], _k[2], [list(x) for x in _v]])
+json.dump(_dbl, open('data/nextwk_double.json', 'w'), ensure_ascii=False, indent=1)
+print('one team, two games at the same time:', len(_dbl)); [print('  ', x) for x in _dbl[:12]]
 if CLUBDROP: print('club slot conflicts (slate game dropped, club page kept):', CLUBDROP)
