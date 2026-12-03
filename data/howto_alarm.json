@@ -1,5 +1,1 @@
-FAIL tournament Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
-FAIL live_scores Page.evaluate: TypeError: Failed to execute 'createTreeWalker' on 'Document': parameter 1 is not of type 'Node'.
-FAIL commercial2 Page.evaluate: TypeError: Cannot read properties of undefined (reading 'parentElement')
-FAIL commercial Page.evaluate: TypeError: Cannot read properties of undefined (reading 'parentElement')
 FAIL follow Page.evaluate: TypeError: Cannot read properties of undefined (reading 'getBoundingClientRect')
