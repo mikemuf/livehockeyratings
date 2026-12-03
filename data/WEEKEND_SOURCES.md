@@ -196,3 +196,11 @@ STANDING FIX TO BUILD: a club-schedule sweep for every top-30 team in each birth
 - Chicago Mission Exhibition GameSheet 15464 lists its 2017 team's home games (2 this weekend) -> clubs.txt. Windy City Storm 15759 had none.
 - NOT FOUND YET for 2017: Michigan, New England, Atlantic and other US 9U leagues; Ottawa area; tournaments. To do at the Thursday rollover.
 - LIVE SCORES AND BOX SCORES for these games come from the same three GameSheet seasons: the live check must include the U10 division rows.
+
+## Tournament pages (Dec 2 2026, owner 10:51 PM: "any tournament... its own tournament webpage with the templates that we have in place")
+- ONE template (the Whitby event card in build/weekend.js). What differs per tournament is DATA: `fmt` on the event (name, place, dates, rules rows, gp, wc, tb, qf, gword, pts3, nosim, chips, next, playoffs). Reader: ssF().
+- Events live in W.ssx[year], written by `python3 tools/event_ss.py` from the weekend planner's Tournament entry (run it AFTER tools/next_weekend.py, every time the planner is rerun). W.ss[year] is the older Whitby store; the page reads both (ssAll/ssCur).
+- An event shows (1) on its own page `#ev=YEAR` any time (public address: /live/?y=YEAR&h=ev%3DYEAR), linked by the red button on that year's Game Day; (2) as the top card of Game Day in the week it is played (dates inside W.from..W.to), by itself.
+- To add a tournament: add one entry to EVENTS in tools/event_ss.py. Full standings engine (chances, what each team needs, clinch/out) works for "pool winners + N best seconds" and "top two per pool" with 2-1 points (Sarnia). Events with other point systems or flights (Tier 1 Elite: 3-2-1, tie-break order not published) run with nosim: pools, schedule, standings, playoffs list, players to watch, no chances.
+- Sarnia 2016 rules were read from the event's own format page (points 2-1; level on points: head-to-head for two teams, then goal share, then penalty minutes). The page read was the 2023 edition: CHECK the 2026 page Thursday morning.
+- NOT DONE: one event per birth year at a time (W.ssx[year] is a single event). Hamilton Steel Classic, Florida Premier, Dayton etc. still show as lists in the preview.

@@ -1,7 +1,7 @@
 {
  "label": "Silver Stick week, Nov 26–29",
  "status": "",
- "updated": "Wed Dec 2, 11:04 PM CT",
+ "updated": "Wed Dec 2, 11:09 PM CT",
  "from": "2026-11-26",
  "to": "2026-11-29",
  "note": "All times are Central.",
@@ -14898,7 +14898,9 @@
      ]
     ]
    }
-  },
+  }
+ },
+ "ssx": {
   "2016": {
    "pools": {
     "A": [
@@ -15766,9 +15768,2461 @@
      [
       "Sun",
       "1:00 PM",
-      "Championship",
+      "Pool ?",
       "the two semifinal winners",
       "Progressive Auto Sales Arena"
+     ]
+    ]
+   }
+  },
+  "2014": {
+   "pools": {
+    "DeBrincat A": [
+     "Ohio Blue Jackets",
+     "Belle Tire",
+     "Indiana Elite",
+     "LA Jr Kings"
+    ],
+    "DeBrincat B": [
+     "Cleveland Barons",
+     "Fox Motors",
+     "Milwaukee Jr Admirals",
+     "Pittsburgh Predators"
+    ],
+    "Jones A": [
+     "Carolina Junior Canes",
+     "San Jose Jr Sharks",
+     "Philadelphia Jr Flyers",
+     "Southeast Blades"
+    ],
+    "Jones B": [
+     "Washington Little Capitals",
+     "Madison Capitols",
+     "Nashville Jr Predators",
+     "Phoenix Jr Coyotes"
+    ],
+    "Tkachuk A": [
+     "Victory Honda",
+     "Dallas Stars Elite",
+     "Florida Alliance",
+     "St Louis Blues"
+    ],
+    "Tkachuk B": [
+     "North Jersey Avalanche",
+     "Buffalo Jr Sabres",
+     "Chicago Fury",
+     "Anaheim Jr Ducks"
+    ]
+   },
+   "games": [
+    {
+     "p": "Jones A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 AM",
+     "sort": 360,
+     "rink": "DISC - Kilpatrick",
+     "a": "Carolina Junior Canes",
+     "b": "Philadelphia Jr Flyers"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 AM",
+     "sort": 360,
+     "rink": "Tittle Brothers Construction",
+     "a": "Nashville Jr Predators",
+     "b": "Madison Capitols"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 AM",
+     "sort": 360,
+     "rink": "Belle Tire",
+     "a": "Phoenix Jr Coyotes",
+     "b": "Washington Little Capitals"
+    },
+    {
+     "p": "Jones A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 AM",
+     "sort": 360,
+     "rink": "DISC - Adray",
+     "a": "Southeast Blades",
+     "b": "San Jose Jr Sharks"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:30 AM",
+     "sort": 450,
+     "rink": "Belle Tire",
+     "a": "Fox Motors",
+     "b": "Milwaukee Jr Admirals"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:30 AM",
+     "sort": 450,
+     "rink": "Tittle Brothers Construction",
+     "a": "Pittsburgh Predators",
+     "b": "Cleveland Barons"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:00 AM",
+     "sort": 540,
+     "rink": "Belle Tire",
+     "a": "Indiana Elite",
+     "b": "Belle Tire"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:00 AM",
+     "sort": 540,
+     "rink": "Tittle Brothers Construction",
+     "a": "LA Jr Kings",
+     "b": "Ohio Blue Jackets"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 630,
+     "rink": "Tittle Brothers Construction",
+     "a": "Dallas Stars Elite",
+     "b": "Florida Alliance"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 630,
+     "rink": "Belle Tire",
+     "a": "St Louis Blues",
+     "b": "Victory Honda"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 720,
+     "rink": "Tittle Brothers Construction",
+     "a": "Anaheim Jr Ducks",
+     "b": "Chicago Fury"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 720,
+     "rink": "Belle Tire",
+     "a": "Buffalo Jr Sabres",
+     "b": "North Jersey Avalanche"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "1:30 PM",
+     "sort": 810,
+     "rink": "Tittle Brothers Construction",
+     "a": "Cleveland Barons",
+     "b": "Milwaukee Jr Admirals"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "1:30 PM",
+     "sort": 810,
+     "rink": "Belle Tire",
+     "a": "Fox Motors",
+     "b": "Pittsburgh Predators"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "1:30 PM",
+     "sort": 810,
+     "rink": "DISC - Kilpatrick",
+     "a": "Madison Capitols",
+     "b": "Washington Little Capitals"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "1:30 PM",
+     "sort": 810,
+     "rink": "DISC - Adray",
+     "a": "Phoenix Jr Coyotes",
+     "b": "Nashville Jr Predators"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "3:00 PM",
+     "sort": 900,
+     "rink": "Belle Tire",
+     "a": "Indiana Elite",
+     "b": "LA Jr Kings"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "3:00 PM",
+     "sort": 900,
+     "rink": "Tittle Brothers Construction",
+     "a": "Ohio Blue Jackets",
+     "b": "Belle Tire"
+    },
+    {
+     "p": "Jones A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "3:00 PM",
+     "sort": 900,
+     "rink": "DISC - Kilpatrick",
+     "a": "Philadelphia Jr Flyers",
+     "b": "San Jose Jr Sharks"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "4:30 PM",
+     "sort": 990,
+     "rink": "Tittle Brothers Construction",
+     "a": "Florida Alliance",
+     "b": "Victory Honda"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "4:30 PM",
+     "sort": 990,
+     "rink": "Belle Tire",
+     "a": "St Louis Blues",
+     "b": "Dallas Stars Elite"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 PM",
+     "sort": 1080,
+     "rink": "Belle Tire",
+     "a": "Buffalo Jr Sabres",
+     "b": "Anaheim Jr Ducks"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 PM",
+     "sort": 1080,
+     "rink": "Tittle Brothers Construction",
+     "a": "Chicago Fury",
+     "b": "North Jersey Avalanche"
+    },
+    {
+     "p": "Jones A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:30 PM",
+     "sort": 1110,
+     "rink": "Garden City",
+     "a": "Southeast Blades",
+     "b": "Carolina Junior Canes"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "Belle Tire",
+     "a": "Milwaukee Jr Admirals",
+     "b": "Pittsburgh Predators"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "DISC - Kilpatrick",
+     "a": "Ohio Blue Jackets",
+     "b": "Indiana Elite"
+    },
+    {
+     "p": "DeBrincat A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "10:45 AM",
+     "sort": 10645,
+     "rink": "DISC - Adray",
+     "a": "Belle Tire",
+     "b": "LA Jr Kings"
+    },
+    {
+     "p": "DeBrincat B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "10:45 AM",
+     "sort": 10645,
+     "rink": "Tittle Brothers Construction",
+     "a": "Cleveland Barons",
+     "b": "Fox Motors"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "12:00 PM",
+     "sort": 10720,
+     "rink": "DISC - Kilpatrick",
+     "a": "Chicago Fury",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "12:00 PM",
+     "sort": 10720,
+     "rink": "Belle Tire",
+     "a": "Victory Honda",
+     "b": "Dallas Stars Elite"
+    },
+    {
+     "p": "Tkachuk A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "12:15 PM",
+     "sort": 10735,
+     "rink": "Tittle Brothers Construction",
+     "a": "Florida Alliance",
+     "b": "St Louis Blues"
+    },
+    {
+     "p": "Tkachuk B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "12:15 PM",
+     "sort": 10735,
+     "rink": "DISC - Adray",
+     "a": "North Jersey Avalanche",
+     "b": "Anaheim Jr Ducks"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "1:30 PM",
+     "sort": 10810,
+     "rink": "Belle Tire",
+     "a": "Madison Capitols",
+     "b": "Phoenix Jr Coyotes"
+    },
+    {
+     "p": "Jones A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "1:30 PM",
+     "sort": 10810,
+     "rink": "DISC - Kilpatrick",
+     "a": "San Jose Jr Sharks",
+     "b": "Carolina Junior Canes"
+    },
+    {
+     "p": "Jones A",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "1:45 PM",
+     "sort": 10825,
+     "rink": "Tittle Brothers Construction",
+     "a": "Philadelphia Jr Flyers",
+     "b": "Southeast Blades"
+    },
+    {
+     "p": "Jones B",
+     "day": "Sun",
+     "date": "2026-12-06",
+     "ct": "1:45 PM",
+     "sort": 10825,
+     "rink": "DISC - Adray",
+     "a": "Washington Little Capitals",
+     "b": "Nashville Jr Predators"
+    }
+   ],
+   "ptw": {
+    "Ohio Blue Jackets": [
+     [
+      "Luke Yuhas",
+      12,
+      4,
+      7
+     ],
+     [
+      "James Nash",
+      4,
+      5,
+      7
+     ],
+     [
+      "Charlie Priefer",
+      1,
+      6,
+      7
+     ]
+    ],
+    "Belle Tire": [
+     [
+      "Jase Haddix",
+      10,
+      5,
+      8
+     ],
+     [
+      "Easton Galloway",
+      7,
+      6,
+      8
+     ],
+     [
+      "James Blake",
+      4,
+      8,
+      8
+     ]
+    ],
+    "Indiana Elite": [
+     [
+      "Desmond Garrett",
+      10,
+      10,
+      10
+     ],
+     [
+      "Barrett Ravensberg",
+      8,
+      11,
+      10
+     ],
+     [
+      "Wes Dunkin",
+      5,
+      5,
+      7
+     ]
+    ],
+    "LA Jr Kings": [
+     [
+      "Henry Gathercole",
+      2,
+      8,
+      8
+     ],
+     [
+      "Benjamin Adoumie",
+      4,
+      6,
+      10
+     ],
+     [
+      "Nixon Tebo",
+      3,
+      3,
+      10
+     ]
+    ],
+    "Cleveland Barons": [
+     [
+      "Callaway Costin",
+      22,
+      18,
+      38
+     ],
+     [
+      "Connor Walicki",
+      8,
+      28,
+      38
+     ],
+     [
+      "Calvin Gornall",
+      23,
+      10,
+      38
+     ]
+    ],
+    "Fox Motors": [
+     [
+      "Austin Krochalk",
+      10,
+      7,
+      13
+     ],
+     [
+      "Levi Schmittling",
+      8,
+      6,
+      13
+     ],
+     [
+      "Michael Lowery",
+      4,
+      4,
+      8
+     ]
+    ],
+    "Milwaukee Jr Admirals": [
+     [
+      "James Pilachowski",
+      7,
+      5,
+      9
+     ],
+     [
+      "Oliver Quinn",
+      6,
+      5,
+      10
+     ],
+     [
+      "Bryce Rademann",
+      7,
+      4,
+      10
+     ]
+    ],
+    "Pittsburgh Predators": [
+     [
+      "J.R. Ladisic",
+      24,
+      20,
+      31
+     ],
+     [
+      "Michael Kosanovich",
+      15,
+      28,
+      31
+     ],
+     [
+      "Hudson Behrens",
+      17,
+      21,
+      31
+     ]
+    ],
+    "Madison Capitols": [
+     [
+      "Maverick Haubenschild",
+      13,
+      17,
+      27
+     ],
+     [
+      "Jase Bottcher",
+      18,
+      5,
+      27
+     ],
+     [
+      "Bill Nicholson",
+      1,
+      13,
+      23
+     ]
+    ],
+    "Phoenix Jr Coyotes": [
+     [
+      "Isaac Slepak",
+      13,
+      9,
+      24
+     ],
+     [
+      "Maximo Mancuso",
+      6,
+      11,
+      24
+     ],
+     [
+      "Daxton Demas",
+      9,
+      7,
+      23
+     ]
+    ],
+    "Victory Honda": [
+     [
+      "Treyson Pauley",
+      22,
+      24,
+      31
+     ],
+     [
+      "Ricky Brogan",
+      15,
+      28,
+      31
+     ],
+     [
+      "Jack Collins",
+      15,
+      25,
+      31
+     ]
+    ],
+    "Dallas Stars Elite": [
+     [
+      "Grant Hickey",
+      12,
+      17,
+      25
+     ],
+     [
+      "Beckett Lampman",
+      14,
+      15,
+      25
+     ],
+     [
+      "Jack Sneed",
+      15,
+      13,
+      25
+     ]
+    ],
+    "Florida Alliance": [
+     [
+      "Tyson Steckel",
+      15,
+      23,
+      17
+     ],
+     [
+      "Colton Steckel",
+      19,
+      15,
+      17
+     ],
+     [
+      "Benjamin Bianco",
+      14,
+      18,
+      17
+     ]
+    ],
+    "St Louis Blues": [
+     [
+      "Jacob Prest",
+      41,
+      24,
+      36
+     ],
+     [
+      "Jack Ormson",
+      15,
+      26,
+      35
+     ],
+     [
+      "Augustus Lake",
+      14,
+      24,
+      36
+     ]
+    ],
+    "North Jersey Avalanche": [
+     [
+      "Liam Heron",
+      6,
+      9,
+      7
+     ],
+     [
+      "Damien Rubinstein",
+      4,
+      9,
+      7
+     ],
+     [
+      "Jake Holmborg",
+      4,
+      5,
+      7
+     ]
+    ],
+    "Buffalo Jr Sabres": [
+     [
+      "Reece Janosz",
+      72,
+      44,
+      39
+     ],
+     [
+      "Robert MacKellar",
+      36,
+      23,
+      39
+     ],
+     [
+      "Cole Smith",
+      7,
+      40,
+      38
+     ]
+    ],
+    "Chicago Fury": [
+     [
+      "MJ Rubino",
+      24,
+      25,
+      32
+     ],
+     [
+      "Dominic Sopha",
+      19,
+      28,
+      32
+     ],
+     [
+      "Benson Procter",
+      21,
+      23,
+      32
+     ]
+    ],
+    "Anaheim Jr Ducks": [
+     [
+      "Hunter Smith",
+      16,
+      34,
+      23
+     ],
+     [
+      "Malcolm Glover",
+      17,
+      17,
+      16
+     ],
+     [
+      "Michael Aslanyan",
+      12,
+      30,
+      23
+     ]
+    ]
+   },
+   "circle": [
+    [
+     "Chicago Fury",
+     "Buffalo Jr Sabres"
+    ],
+    [
+     "Florida Alliance",
+     "St Louis Blues"
+    ],
+    [
+     "Florida Alliance",
+     "Victory Honda"
+    ],
+    [
+     "Chicago Fury",
+     "North Jersey Avalanche"
+    ],
+    [
+     "Buffalo Jr Sabres",
+     "North Jersey Avalanche"
+    ]
+   ],
+   "watch": {
+    "DeBrincat A": [
+     [
+      "Desmond Garrett",
+      "Indiana Elite",
+      10,
+      10,
+      10
+     ],
+     [
+      "Barrett Ravensberg",
+      "Indiana Elite",
+      8,
+      11,
+      10
+     ],
+     [
+      "Jase Haddix",
+      "Belle Tire",
+      10,
+      5,
+      8
+     ]
+    ],
+    "DeBrincat B": [
+     [
+      "J.R. Ladisic",
+      "Pittsburgh Predators",
+      24,
+      20,
+      31
+     ],
+     [
+      "Michael Kosanovich",
+      "Pittsburgh Predators",
+      15,
+      28,
+      31
+     ],
+     [
+      "James Pilachowski",
+      "Milwaukee Jr Admirals",
+      7,
+      5,
+      9
+     ]
+    ],
+    "Jones A": [],
+    "Jones B": [
+     [
+      "Maverick Haubenschild",
+      "Madison Capitols",
+      13,
+      17,
+      27
+     ],
+     [
+      "Isaac Slepak",
+      "Phoenix Jr Coyotes",
+      13,
+      9,
+      24
+     ],
+     [
+      "Jase Bottcher",
+      "Madison Capitols",
+      18,
+      5,
+      27
+     ]
+    ],
+    "Tkachuk A": [
+     [
+      "Tyson Steckel",
+      "Florida Alliance",
+      15,
+      23,
+      17
+     ],
+     [
+      "Colton Steckel",
+      "Florida Alliance",
+      19,
+      15,
+      17
+     ],
+     [
+      "Jacob Prest",
+      "St Louis Blues",
+      41,
+      24,
+      36
+     ]
+    ],
+    "Tkachuk B": [
+     [
+      "Reece Janosz",
+      "Buffalo Jr Sabres",
+      72,
+      44,
+      39
+     ],
+     [
+      "Hunter Smith",
+      "Anaheim Jr Ducks",
+      16,
+      34,
+      23
+     ],
+     [
+      "Malcolm Glover",
+      "Anaheim Jr Ducks",
+      17,
+      17,
+      16
+     ]
+    ]
+   },
+   "fmt": {
+    "name": "Tier 1 Elite Youth Championships",
+    "place": "Detroit, Michigan",
+    "dates": "Sat–Mon, Dec 5–7",
+    "url": "https://t1ehl.com/",
+    "gword": "Group",
+    "gp": 3,
+    "wc": 99,
+    "nosim": 1,
+    "pts3": 1,
+    "next": "flight semifinals",
+    "chips": [
+     "24 teams",
+     "3 flights",
+     "6 groups of 4",
+     "Top 2 in each group advance"
+    ],
+    "rules": [
+     [
+      "Format",
+      "Three flights of eight teams: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four."
+     ],
+     [
+      "Group games",
+      "3 each: every team in your group, Sat and Sun"
+     ],
+     [
+      "Points",
+      "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
+     ],
+     [
+      "Who advances",
+      "The top two in each group go to their flight's semifinals Sun evening: A1 v B2 and A2 v B1"
+     ],
+     [
+      "Everyone else",
+      "A3 v B4 and A4 v B3 start the consolation side"
+     ],
+     [
+      "Monday",
+      "Each flight plays a championship game, a 3rd place game and two consolation games"
+     ]
+    ],
+    "playoffs": [
+     [
+      "Sun",
+      "5:00 PM",
+      "DeBrincat semifinal",
+      "DeBrincat A1 v DeBrincat B2",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "5:00 PM",
+      "DeBrincat consolation semifinal",
+      "DeBrincat A3 v DeBrincat B4",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "5:15 PM",
+      "DeBrincat semifinal",
+      "DeBrincat B1 v DeBrincat A2",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "5:15 PM",
+      "DeBrincat consolation semifinal",
+      "DeBrincat B3 v DeBrincat A4",
+      "DISC - Adray"
+     ],
+     [
+      "Sun",
+      "6:30 PM",
+      "Tkachuk semifinal",
+      "Tkachuk A1 v Tkachuk B2",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "6:30 PM",
+      "Tkachuk consolation semifinal",
+      "Tkachuk A3 v Tkachuk B4",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "6:45 PM",
+      "Tkachuk semifinal",
+      "Tkachuk B1 v Tkachuk A2",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "6:45 PM",
+      "Tkachuk consolation semifinal",
+      "Tkachuk B3 v Tkachuk A4",
+      "DISC - Adray"
+     ],
+     [
+      "Sun",
+      "8:00 PM",
+      "Jones semifinal",
+      "Jones A1 v Jones B2",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "8:00 PM",
+      "Jones consolation semifinal",
+      "Jones A3 v Jones B4",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "8:15 PM",
+      "Jones semifinal",
+      "Jones B1 v Jones A2",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "8:15 PM",
+      "Jones consolation semifinal",
+      "Jones B3 v Jones A4",
+      "DISC - Adray"
+     ],
+     [
+      "Mon",
+      "8:00 AM",
+      "DeBrincat consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Mon",
+      "8:00 AM",
+      "DeBrincat 3rd place",
+      "the two semifinal losers",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Mon",
+      "8:15 AM",
+      "DeBrincat consolation",
+      "",
+      "DISC - Adray"
+     ],
+     [
+      "Mon",
+      "8:15 AM",
+      "DeBrincat championship",
+      "the two semifinal winners",
+      "Belle Tire"
+     ],
+     [
+      "Mon",
+      "9:30 AM",
+      "Tkachuk consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Mon",
+      "9:30 AM",
+      "Tkachuk 3rd place",
+      "the two semifinal losers",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Mon",
+      "9:45 AM",
+      "Tkachuk consolation",
+      "",
+      "DISC - Adray"
+     ],
+     [
+      "Mon",
+      "9:45 AM",
+      "Tkachuk championship",
+      "the two semifinal winners",
+      "Belle Tire"
+     ],
+     [
+      "Mon",
+      "11:00 AM",
+      "Jones consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Mon",
+      "11:00 AM",
+      "Jones 3rd place",
+      "the two semifinal losers",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Mon",
+      "11:15 AM",
+      "Jones consolation",
+      "",
+      "DISC - Adray"
+     ],
+     [
+      "Mon",
+      "11:15 AM",
+      "Jones championship",
+      "the two semifinal winners",
+      "Belle Tire"
+     ]
+    ]
+   }
+  },
+  "2013": {
+   "pools": {
+    "Connor A": [
+     "Buffalo Jr Sabres",
+     "LA Jr Kings",
+     "Pittsburgh Predators",
+     "Carolina Junior Canes",
+     "Victory Honda",
+     "San Jose Jr Sharks"
+    ],
+    "Connor B": [
+     "Phoenix Jr Coyotes",
+     "Fox Motors",
+     "Cleveland Barons (Eldred)",
+     "Chicago Fury",
+     "Southeast Blades",
+     "Vegas Jr Golden Knights"
+    ],
+    "Larkin A": [
+     "Anaheim Jr Ducks",
+     "St. Louis Blues",
+     "Milwaukee Jr Admirals",
+     "Colorado Thunderbirds"
+    ],
+    "Larkin B": [
+     "Cleveland Barons",
+     "Philadelphia Jr Flyers",
+     "Ohio Jr Bluejackets",
+     "Dallas Stars"
+    ],
+    "Slavin": [
+     "Indiana Elite",
+     "Nashville Jr. Predators",
+     "Colorado Rampage",
+     "Westchester Express (Elite)",
+     "North Jersey Avalanche",
+     "Washington Little Capitals",
+     "Team Dallas",
+     "Sioux Falls Power",
+     "Florida Alliance",
+     "Belle Tire"
+    ]
+   },
+   "games": [
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "8:30 AM",
+     "sort": 510,
+     "rink": "DISC - Kilpatrick",
+     "a": "Nashville Jr. Predators",
+     "b": "Indiana Elite"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "8:30 AM",
+     "sort": 510,
+     "rink": "Tittle Brothers Construction",
+     "a": "Philadelphia Jr Flyers",
+     "b": "Cleveland Barons"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "8:45 AM",
+     "sort": 525,
+     "rink": "Belle Tire",
+     "a": "Dallas Stars",
+     "b": "Ohio Jr Bluejackets"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "8:45 AM",
+     "sort": 525,
+     "rink": "DISC - Adray",
+     "a": "Westchester Express (Elite)",
+     "b": "Colorado Rampage"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:00 AM",
+     "sort": 600,
+     "rink": "Tittle Brothers Construction",
+     "a": "St. Louis Blues",
+     "b": "Anaheim Jr Ducks"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:00 AM",
+     "sort": 600,
+     "rink": "DISC - Kilpatrick",
+     "a": "Washington Little Capitals",
+     "b": "North Jersey Avalanche"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:15 AM",
+     "sort": 615,
+     "rink": "Belle Tire",
+     "a": "Colorado Thunderbirds",
+     "b": "Milwaukee Jr Admirals"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "10:15 AM",
+     "sort": 615,
+     "rink": "DISC - Adray",
+     "a": "Sioux Falls Power",
+     "b": "Team Dallas"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "11:30 AM",
+     "sort": 690,
+     "rink": "DISC - Kilpatrick",
+     "a": "Carolina Junior Canes",
+     "b": "Pittsburgh Predators"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "11:30 AM",
+     "sort": 690,
+     "rink": "Tittle Brothers Construction",
+     "a": "LA Jr Kings",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "11:45 AM",
+     "sort": 705,
+     "rink": "DISC - Adray",
+     "a": "Belle Tire",
+     "b": "Florida Alliance"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "11:45 AM",
+     "sort": 705,
+     "rink": "Belle Tire",
+     "a": "San Jose Jr Sharks",
+     "b": "Victory Honda"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "1:00 PM",
+     "sort": 780,
+     "rink": "DISC - Kilpatrick",
+     "a": "Chicago Fury",
+     "b": "Cleveland Barons (Eldred)"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "1:00 PM",
+     "sort": 780,
+     "rink": "Tittle Brothers Construction",
+     "a": "Fox Motors",
+     "b": "Phoenix Jr Coyotes"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "1:15 PM",
+     "sort": 795,
+     "rink": "Belle Tire",
+     "a": "Vegas Jr Golden Knights",
+     "b": "Southeast Blades"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:30 PM",
+     "sort": 870,
+     "rink": "Tittle Brothers Construction",
+     "a": "Cleveland Barons",
+     "b": "Ohio Jr Bluejackets"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:45 PM",
+     "sort": 885,
+     "rink": "Belle Tire",
+     "a": "Dallas Stars",
+     "b": "Philadelphia Jr Flyers"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "2:45 PM",
+     "sort": 885,
+     "rink": "DISC - Adray",
+     "a": "Westchester Express (Elite)",
+     "b": "Nashville Jr. Predators"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:00 PM",
+     "sort": 960,
+     "rink": "Tittle Brothers Construction",
+     "a": "Anaheim Jr Ducks",
+     "b": "Milwaukee Jr Admirals"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:00 PM",
+     "sort": 960,
+     "rink": "DISC - Kilpatrick",
+     "a": "Indiana Elite",
+     "b": "Colorado Rampage"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:15 PM",
+     "sort": 975,
+     "rink": "Belle Tire",
+     "a": "Colorado Thunderbirds",
+     "b": "St. Louis Blues"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "4:15 PM",
+     "sort": 975,
+     "rink": "DISC - Adray",
+     "a": "North Jersey Avalanche",
+     "b": "Sioux Falls Power"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:30 PM",
+     "sort": 1050,
+     "rink": "DISC - Kilpatrick",
+     "a": "Florida Alliance",
+     "b": "Washington Little Capitals"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:30 PM",
+     "sort": 1050,
+     "rink": "Tittle Brothers Construction",
+     "a": "San Jose Jr Sharks",
+     "b": "Buffalo Jr Sabres"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:45 PM",
+     "sort": 1065,
+     "rink": "Belle Tire",
+     "a": "LA Jr Kings",
+     "b": "Pittsburgh Predators"
+    },
+    {
+     "p": "Slavin",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "5:45 PM",
+     "sort": 1065,
+     "rink": "DISC - Adray",
+     "a": "Team Dallas",
+     "b": "Belle Tire"
+    },
+    {
+     "p": "Connor A",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "7:00 PM",
+     "sort": 1140,
+     "rink": "Tittle Brothers Construction",
+     "a": "Carolina Junior Canes",
+     "b": "Victory Honda"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "7:00 PM",
+     "sort": 1140,
+     "rink": "DISC - Kilpatrick",
+     "a": "Phoenix Jr Coyotes",
+     "b": "Chicago Fury"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "7:15 PM",
+     "sort": 1155,
+     "rink": "Belle Tire",
+     "a": "Fox Motors",
+     "b": "Vegas Jr Golden Knights"
+    },
+    {
+     "p": "Connor B",
+     "day": "Fri",
+     "date": "2026-12-04",
+     "ct": "7:15 PM",
+     "sort": 1155,
+     "rink": "DISC - Adray",
+     "a": "Southeast Blades",
+     "b": "Cleveland Barons (Eldred)"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:00 AM",
+     "sort": 10360,
+     "rink": "Garden City",
+     "a": "Westchester Express (Elite)",
+     "b": "North Jersey Avalanche"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "6:15 AM",
+     "sort": 10375,
+     "rink": "Victory Ice",
+     "a": "Washington Little Capitals",
+     "b": "Colorado Rampage"
+    },
+    {
+     "p": "Connor A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:30 AM",
+     "sort": 10450,
+     "rink": "DISC - Kilpatrick",
+     "a": "Buffalo Jr Sabres",
+     "b": "Carolina Junior Canes"
+    },
+    {
+     "p": "Connor B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:30 AM",
+     "sort": 10450,
+     "rink": "DISC - Adray",
+     "a": "Fox Motors",
+     "b": "Cleveland Barons (Eldred)"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:30 AM",
+     "sort": 10450,
+     "rink": "Garden City",
+     "a": "Sioux Falls Power",
+     "b": "Florida Alliance"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "7:45 AM",
+     "sort": 10465,
+     "rink": "Victory Ice",
+     "a": "Nashville Jr. Predators",
+     "b": "Belle Tire"
+    },
+    {
+     "p": "Connor A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:00 AM",
+     "sort": 10540,
+     "rink": "DISC - Kilpatrick",
+     "a": "LA Jr Kings",
+     "b": "Victory Honda"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:00 AM",
+     "sort": 10540,
+     "rink": "Garden City",
+     "a": "Ohio Jr Bluejackets",
+     "b": "Philadelphia Jr Flyers"
+    },
+    {
+     "p": "Connor A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:00 AM",
+     "sort": 10540,
+     "rink": "DISC - Adray",
+     "a": "San Jose Jr Sharks",
+     "b": "Pittsburgh Predators"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "9:15 AM",
+     "sort": 10555,
+     "rink": "Victory Ice",
+     "a": "Indiana Elite",
+     "b": "Team Dallas"
+    },
+    {
+     "p": "Connor B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "DISC - Adray",
+     "a": "Chicago Fury",
+     "b": "Vegas Jr Golden Knights"
+    },
+    {
+     "p": "Connor B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:30 AM",
+     "sort": 10630,
+     "rink": "DISC - Kilpatrick",
+     "a": "Phoenix Jr Coyotes",
+     "b": "Southeast Blades"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "10:45 AM",
+     "sort": 10645,
+     "rink": "Victory Ice",
+     "a": "Milwaukee Jr Admirals",
+     "b": "St. Louis Blues"
+    },
+    {
+     "p": "Larkin A",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 10720,
+     "rink": "DISC - Adray",
+     "a": "Anaheim Jr Ducks",
+     "b": "Colorado Thunderbirds"
+    },
+    {
+     "p": "Larkin B",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "12:00 PM",
+     "sort": 10720,
+     "rink": "DISC - Kilpatrick",
+     "a": "Cleveland Barons",
+     "b": "Dallas Stars"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "3:00 PM",
+     "sort": 10900,
+     "rink": "DISC - Adray",
+     "a": "North Jersey Avalanche",
+     "b": "Nashville Jr. Predators"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "4:30 PM",
+     "sort": 10990,
+     "rink": "DISC - Kilpatrick",
+     "a": "Belle Tire",
+     "b": "Westchester Express (Elite)"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "4:30 PM",
+     "sort": 10990,
+     "rink": "DISC - Adray",
+     "a": "Florida Alliance",
+     "b": "Indiana Elite"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "5:00 PM",
+     "sort": 11020,
+     "rink": "Garden City",
+     "a": "Colorado Rampage",
+     "b": "Sioux Falls Power"
+    },
+    {
+     "p": "Slavin",
+     "day": "Sat",
+     "date": "2026-12-05",
+     "ct": "5:00 PM",
+     "sort": 11020,
+     "rink": "Victory Ice",
+     "a": "Washington Little Capitals",
+     "b": "Team Dallas"
+    }
+   ],
+   "ptw": {
+    "Buffalo Jr Sabres": [
+     [
+      "Cal Brogan",
+      11,
+      6,
+      14
+     ],
+     [
+      "Jonathan Corto",
+      4,
+      6,
+      14
+     ],
+     [
+      "Rowan Wallington",
+      6,
+      4,
+      14
+     ]
+    ],
+    "LA Jr Kings": [
+     [
+      "Gunnar Stolfi",
+      21,
+      18,
+      37
+     ],
+     [
+      "Gunnar Skogstad",
+      18,
+      18,
+      36
+     ],
+     [
+      "Nolan Thompson",
+      17,
+      16,
+      35
+     ]
+    ],
+    "Pittsburgh Predators": [
+     [
+      "Bradley Mazza",
+      22,
+      24,
+      32
+     ],
+     [
+      "Logan Chmiel",
+      23,
+      19,
+      32
+     ],
+     [
+      "Camden Sanders",
+      13,
+      22,
+      32
+     ]
+    ],
+    "Victory Honda": [
+     [
+      "Donny Cronan",
+      3,
+      3,
+      12
+     ],
+     [
+      "Jagger Yancer",
+      2,
+      3,
+      11
+     ],
+     [
+      "Tyler Korndorfer",
+      3,
+      2,
+      12
+     ]
+    ],
+    "San Jose Jr Sharks": [
+     [
+      "River Thornton",
+      25,
+      33,
+      30
+     ],
+     [
+      "Lucas Laroche",
+      29,
+      18,
+      30
+     ],
+     [
+      "Jackson Bunker",
+      21,
+      18,
+      30
+     ]
+    ],
+    "Phoenix Jr Coyotes": [
+     [
+      "Hunter Haake",
+      16,
+      15,
+      20
+     ],
+     [
+      "Brooks Cameron",
+      12,
+      9,
+      21
+     ],
+     [
+      "Price Harrington",
+      12,
+      9,
+      21
+     ]
+    ],
+    "Fox Motors": [
+     [
+      "Louis Martin",
+      5,
+      8,
+      8
+     ],
+     [
+      "Everett Vance",
+      6,
+      1,
+      9
+     ],
+     [
+      "Graydon Tomlinson",
+      2,
+      4,
+      11
+     ]
+    ],
+    "Chicago Fury": [
+     [
+      "Jackson Donkin",
+      19,
+      7,
+      35
+     ],
+     [
+      "Lucas Acker",
+      21,
+      7,
+      38
+     ],
+     [
+      "Brayden Weaver",
+      9,
+      11,
+      38
+     ]
+    ],
+    "Southeast Blades": [
+     [
+      "Tristan Spencer",
+      3,
+      2,
+      5
+     ],
+     [
+      "Ronan Dickmann",
+      3,
+      4,
+      10
+     ],
+     [
+      "Breckan Connelly",
+      5,
+      2,
+      10
+     ]
+    ],
+    "Vegas Jr Golden Knights": [
+     [
+      "Dodge Huggins",
+      28,
+      12,
+      31
+     ],
+     [
+      "Thomas Sticha",
+      9,
+      25,
+      31
+     ],
+     [
+      "Kai Palluck",
+      18,
+      15,
+      32
+     ]
+    ],
+    "Anaheim Jr Ducks": [
+     [
+      "Zachary Rappleyea",
+      16,
+      35,
+      26
+     ],
+     [
+      "Jonathan Ma",
+      21,
+      28,
+      26
+     ],
+     [
+      "Kyan Tosczak",
+      16,
+      21,
+      26
+     ]
+    ],
+    "St. Louis Blues": [
+     [
+      "Beckam Rohr",
+      32,
+      35,
+      27
+     ],
+     [
+      "Cowan Collins",
+      22,
+      17,
+      26
+     ],
+     [
+      "Michael Rottler",
+      9,
+      24,
+      27
+     ]
+    ],
+    "Milwaukee Jr Admirals": [
+     [
+      "Tristan Hingtgen",
+      19,
+      25,
+      33
+     ],
+     [
+      "Mason Torbeck",
+      22,
+      18,
+      33
+     ],
+     [
+      "Patrick Lee",
+      9,
+      17,
+      33
+     ]
+    ],
+    "Colorado Thunderbirds": [
+     [
+      "Micah Brown",
+      11,
+      7,
+      16
+     ],
+     [
+      "Jackson Tejchma",
+      7,
+      5,
+      17
+     ],
+     [
+      "Liam Walters",
+      5,
+      6,
+      17
+     ]
+    ],
+    "Cleveland Barons": [
+     [
+      "Tate Dunn",
+      12,
+      8,
+      27
+     ],
+     [
+      "Chase Reinhard",
+      12,
+      7,
+      26
+     ],
+     [
+      "Thomas Goebel",
+      13,
+      6,
+      27
+     ]
+    ],
+    "Philadelphia Jr Flyers": [
+     [
+      "Anthony Noti",
+      12,
+      5,
+      14
+     ],
+     [
+      "Austin Davis",
+      6,
+      9,
+      14
+     ],
+     [
+      "Sean Loftus",
+      4,
+      9,
+      14
+     ]
+    ],
+    "Ohio Jr Bluejackets": [
+     [
+      "Cooper Hackett",
+      7,
+      5,
+      11
+     ],
+     [
+      "Hudson Lindstrom",
+      8,
+      3,
+      11
+     ],
+     [
+      "Vincent Machi",
+      5,
+      6,
+      11
+     ]
+    ],
+    "Dallas Stars": [
+     [
+      "Daniel Murphy",
+      24,
+      19,
+      25
+     ],
+     [
+      "Ryan Williams",
+      17,
+      21,
+      26
+     ],
+     [
+      "Carson Paule",
+      14,
+      16,
+      26
+     ]
+    ],
+    "Indiana Elite": [
+     [
+      "Nicholas Pedersen",
+      8,
+      0,
+      6
+     ],
+     [
+      "Niklas Hansen",
+      0,
+      5,
+      6
+     ],
+     [
+      "Jack Roach",
+      1,
+      3,
+      6
+     ]
+    ],
+    "North Jersey Avalanche": [
+     [
+      "Tate Berkowitz",
+      9,
+      9,
+      23
+     ],
+     [
+      "Ryan Addeo",
+      5,
+      11,
+      24
+     ],
+     [
+      "Peyton Ahrens",
+      6,
+      8,
+      24
+     ]
+    ],
+    "Team Dallas": [
+     [
+      "Logan Anstiss",
+      18,
+      13,
+      37
+     ],
+     [
+      "Kayden Brown",
+      17,
+      13,
+      37
+     ],
+     [
+      "Ryker Feragen",
+      12,
+      16,
+      36
+     ]
+    ],
+    "Florida Alliance": [
+     [
+      "Sava Baryshev",
+      3,
+      1,
+      5
+     ],
+     [
+      "Dominic Tracy",
+      1,
+      3,
+      5
+     ],
+     [
+      "Bauer Rahn",
+      2,
+      1,
+      5
+     ]
+    ]
+   },
+   "circle": [
+    [
+     "Cleveland Barons",
+     "Dallas Stars"
+    ],
+    [
+     "Anaheim Jr Ducks",
+     "Colorado Thunderbirds"
+    ],
+    [
+     "Anaheim Jr Ducks",
+     "Milwaukee Jr Admirals"
+    ],
+    [
+     "St. Louis Blues",
+     "Anaheim Jr Ducks"
+    ],
+    [
+     "Cleveland Barons",
+     "Ohio Jr Bluejackets"
+    ]
+   ],
+   "watch": {
+    "Connor A": [
+     [
+      "River Thornton",
+      "San Jose Jr Sharks",
+      25,
+      33,
+      30
+     ],
+     [
+      "Lucas Laroche",
+      "San Jose Jr Sharks",
+      29,
+      18,
+      30
+     ],
+     [
+      "Bradley Mazza",
+      "Pittsburgh Predators",
+      22,
+      24,
+      32
+     ]
+    ],
+    "Connor B": [
+     [
+      "Louis Martin",
+      "Fox Motors",
+      5,
+      8,
+      8
+     ],
+     [
+      "Hunter Haake",
+      "Phoenix Jr Coyotes",
+      16,
+      15,
+      20
+     ],
+     [
+      "Dodge Huggins",
+      "Vegas Jr Golden Knights",
+      28,
+      12,
+      31
+     ]
+    ],
+    "Larkin A": [
+     [
+      "Beckam Rohr",
+      "St. Louis Blues",
+      32,
+      35,
+      27
+     ],
+     [
+      "Zachary Rappleyea",
+      "Anaheim Jr Ducks",
+      16,
+      35,
+      26
+     ],
+     [
+      "Jonathan Ma",
+      "Anaheim Jr Ducks",
+      21,
+      28,
+      26
+     ]
+    ],
+    "Larkin B": [
+     [
+      "Daniel Murphy",
+      "Dallas Stars",
+      24,
+      19,
+      25
+     ],
+     [
+      "Ryan Williams",
+      "Dallas Stars",
+      17,
+      21,
+      26
+     ],
+     [
+      "Anthony Noti",
+      "Philadelphia Jr Flyers",
+      12,
+      5,
+      14
+     ]
+    ],
+    "Slavin": [
+     [
+      "Logan Anstiss",
+      "Team Dallas",
+      18,
+      13,
+      37
+     ],
+     [
+      "Kayden Brown",
+      "Team Dallas",
+      17,
+      13,
+      37
+     ],
+     [
+      "Tate Berkowitz",
+      "North Jersey Avalanche",
+      9,
+      9,
+      23
+     ]
+    ]
+   },
+   "fmt": {
+    "name": "Tier 1 Elite Youth Championships",
+    "place": "Detroit, Michigan",
+    "dates": "Fri–Sun, Dec 4–6",
+    "url": "https://t1ehl.com/",
+    "gword": "Group",
+    "wc": 99,
+    "nosim": 1,
+    "pts3": 1,
+    "chips": [
+     "3 flights",
+     "5 groups",
+     "Group games Fri and Sat"
+    ],
+    "rules": [
+     [
+      "Format",
+      "Three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten)."
+     ],
+     [
+      "Group games",
+      "Fri and Sat"
+     ],
+     [
+      "Points",
+      "3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss"
+     ],
+     [
+      "Connor and Larkin",
+      "Sat night: first in one group plays second in the other. Those are the semifinals. The rest play placement games."
+     ],
+     [
+      "Sunday",
+      "Each flight plays a championship game, a 3rd place game and consolation games"
+     ]
+    ],
+    "playoffs": [
+     [
+      "Sat",
+      "7:00 PM",
+      "Connor semifinal",
+      "Connor A, seed 1 v Connor B, seed 2",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sat",
+      "7:00 PM",
+      "Connor semifinal",
+      "Connor B, seed 1 v Connor A, seed 2",
+      "DISC - Adray"
+     ],
+     [
+      "Sat",
+      "7:30 PM",
+      "Connor placement game",
+      "Connor A, seed 3 v Connor B, seed 4",
+      "Victory Ice"
+     ],
+     [
+      "Sat",
+      "8:30 PM",
+      "Larkin semifinal",
+      "Larkin A1 v Larkin B2",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sat",
+      "8:30 PM",
+      "Larkin placement game",
+      "Larkin A3 v Larkin B4",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sat",
+      "8:30 PM",
+      "Larkin semifinal",
+      "Larkin B1 v Larkin A2",
+      "Belle Tire"
+     ],
+     [
+      "Sat",
+      "8:30 PM",
+      "Larkin placement game",
+      "Larkin B3 v Larkin A4",
+      "DISC - Adray"
+     ],
+     [
+      "Sat",
+      "9:00 PM",
+      "Connor placement game",
+      "Connor B, seed 3 v Connor A, seed 4",
+      "Victory Ice"
+     ],
+     [
+      "Sat",
+      "9:00 PM",
+      "Connor placement game",
+      "Connor B, seed 5 v Connor A, seed 5",
+      "Garden City"
+     ],
+     [
+      "Sun",
+      "7:00 AM",
+      "Slavin championship",
+      "",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "7:00 AM",
+      "Slavin consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "7:15 AM",
+      "Connor placement game",
+      "Connor B, seed 6 v Connor A, seed 6",
+      "DISC - Adray"
+     ],
+     [
+      "Sun",
+      "7:15 AM",
+      "Slavin 3rd place",
+      "",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "7:45 AM",
+      "Slavin consolation",
+      "",
+      "Garden City"
+     ],
+     [
+      "Sun",
+      "8:30 AM",
+      "Connor championship",
+      "",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "8:30 AM",
+      "Connor consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "8:45 AM",
+      "Connor consolation",
+      "",
+      "DISC - Adray"
+     ],
+     [
+      "Sun",
+      "8:45 AM",
+      "Connor placement",
+      "",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "9:15 AM",
+      "Slavin consolation",
+      "",
+      "Garden City"
+     ],
+     [
+      "Sun",
+      "10:00 AM",
+      "Larkin championship",
+      "",
+      "Belle Tire"
+     ],
+     [
+      "Sun",
+      "10:00 AM",
+      "Larkin consolation",
+      "",
+      "DISC - Kilpatrick"
+     ],
+     [
+      "Sun",
+      "10:15 AM",
+      "Larkin 3rd place",
+      "",
+      "Tittle Brothers Construction"
+     ],
+     [
+      "Sun",
+      "10:15 AM",
+      "Larkin consolation",
+      "",
+      "DISC - Adray"
+     ],
+     [
+      "Sun",
+      "10:45 AM",
+      "Connor consolation",
+      "",
+      "Garden City"
      ]
     ]
    }

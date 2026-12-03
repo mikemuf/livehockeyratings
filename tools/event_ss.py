@@ -11,41 +11,57 @@ key={(str(v['yr']),v['name']):k for k,v in T.items()}
 byteam=collections.defaultdict(list)
 for s in db['S']: byteam[s[0]].append(s)
 DATES={'Thu Dec 3':'2026-12-03','Fri Dec 4':'2026-12-04','Sat Dec 5':'2026-12-05','Sun Dec 6':'2026-12-06','Mon Dec 7':'2026-12-07'}
+T1='3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss'
 EVENTS=[{'year':'2016','match':'International Silver Stick · Sarnia','fmt':{
   'name':'International Silver Stick','place':'Sarnia, Ontario','dates':'Thu–Sun, Dec 3–6','url':'https://silverstick.org/','gp':4,'wc':4,'tb':'share',
   'qf':[['A1','C2'],['C1','A2'],['B1','D2'],['D1','B2']],'qfnote':'First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.',
   'rules':[['Pool play','4 games each, Thu to Sat'],['Points','Win 2 · Tie 1 · no overtime in pool play'],['Who advances','The top two teams in each pool: 8 of the 20'],
            ['Teams level on points','1 Head-to-head, when only two teams are level · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes'],
-           ['Quarterfinals','Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2'],['Semifinals','Sun morning · the A/C winners meet, the B/D winners meet'],['Final','Sun 1:00 PM']]}}]
+           ['Quarterfinals','Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2'],['Semifinals','Sun morning · the A/C winners meet, the B/D winners meet'],['Final','Sun 1:00 PM']]}},
+ {'year':'2014','match':'Tier 1 Elite Youth Championships','fmt':{
+  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Sat–Mon, Dec 5–7','url':'https://t1ehl.com/','gword':'Group','gp':3,'wc':99,'nosim':1,'pts3':1,'next':'flight semifinals',
+  'chips':['24 teams','3 flights','6 groups of 4','Top 2 in each group advance'],
+  'rules':[['Format','Three flights of eight teams: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four.'],['Group games','3 each: every team in your group, Sat and Sun'],['Points',T1],
+           ['Who advances','The top two in each group go to their flight\'s semifinals Sun evening: A1 v B2 and A2 v B1'],['Everyone else','A3 v B4 and A4 v B3 start the consolation side'],
+           ['Monday','Each flight plays a championship game, a 3rd place game and two consolation games']]}},
+ {'year':'2013','match':'Tier 1 Elite Youth Championships','fmt':{
+  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Fri–Sun, Dec 4–6','url':'https://t1ehl.com/','gword':'Group','wc':99,'nosim':1,'pts3':1,
+  'chips':['3 flights','5 groups','Group games Fri and Sat'],
+  'rules':[['Format','Three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten).'],['Group games','Fri and Sat'],['Points',T1],
+           ['Connor and Larkin','Sat night: first in one group plays second in the other. Those are the semifinals. The rest play placement games.'],
+           ['Sunday','Each flight plays a championship game, a 3rd place game and consolation games']]}}]
 def ct(t):   # Eastern clock text -> Central clock text + sort minutes (the page adds the event's hour back)
     m=re.match(r'(\d+):(\d+) (AM|PM)',t); h=(int(m.group(1))%12)+(12 if m.group(3)=='PM' else 0)-1
     return '%d:%s %s'%((h+11)%12+1,m.group(2),'PM' if h>=12 else 'AM'),h*60+int(m.group(2))
-W.setdefault('ss',{})
+W['ssx']={}   # W['ss'] stays as it is (this week's event from the older script); the page reads both (ssAll in build/weekend.js)
+if 'fmt' in W.get('ss',{}).get('2016',{}): del W['ss']['2016']
 for E in EVENTS:
     y=E['year']; k=[k for k in W['divs'][y]['nextwk']['kinds'] if E['match'] in k['name']]
     assert len(k)==1,('event not in the planner',E['match']); k=k[0]
-    pools=k['pools']; pof={t:p for p,ts in pools.items() for t in ts}; games=[]; play=[]
+    pools=k.get('pools') or k['groups']; pof={t:p for p,ts in pools.items() for t in ts}; games=[]; play=[]
     for di,d in enumerate(k['days']):
         for tm,a,b,lab in d['g']:
-            c,srt=ct(tm); rink=lab.split(' · ',1)[1] if ' · ' in lab else lab
+            c,srt=ct(tm); rink=lab.split(' · ',1)[1] if ' · ' in lab else lab; l0=lab.split(' · ',1)[0]
             if a in pof and b in pof and pof[a]==pof[b]: games.append({'p':pof[a],'day':d['d'][:3],'date':DATES[d['d']],'ct':c,'sort':di*10000+srt,'rink':rink,'a':a,'b':b})
             else:
                 sl=lambda x:re.sub(r'^(1st|2nd) Place Pool ([A-Z])$',lambda m:('First' if m.group(1)=='1st' else 'Second')+' in Pool '+m.group(2),x)
                 m2=re.search(r'([A-Z]/[A-Z]) QF winners',a)
                 if m2: a,b='Semifinal','the two '+m2.group(1)+' quarterfinal winners'
-                elif a=='Semifinal winner': a,b='Championship','the two semifinal winners'
-                else: a,b=sl(b),sl(a)   # first-place team named first
+                elif a=='Semifinal winner' and l0=='Playoff': a,b='Championship','the two semifinal winners'
+                elif 'Pool' in a+b: a,b=sl(b),sl(a)   # first-place team named first
+                else: a,b=l0[:1].upper()+l0[1:],('the two semifinal winners' if a=='Semifinal winner' else 'the two semifinal losers' if a=='Semifinal loser' else '' if a in ('To be decided','Consolation bracket') else a+' v '+b)
                 play.append([d['d'][:3],tm,a,b,rink])
-    n=len(pools[list(pools)[0]]); assert len(games)==len(pools)*n*(n-1)//2,('pool games',len(games))
-    assert all(t in R[y] for t in pof),[t for t in pof if t not in R[y]]
+    if not E['fmt'].get('nosim'):
+        n=len(pools[list(pools)[0]]); assert len(games)==len(pools)*n*(n-1)//2,('pool games',len(games))
+    print('  not in ratings:',[t for t in pof if t not in R[y]])
     ptw={}
     for t in pof:
         sk=sorted([s for s in byteam.get(key.get((y,t)),[]) if s[5]>=5 and s[3]!='G'],key=lambda s:-s[8]/s[5])[:3]
         if sk: ptw[t]=[[s[2],s[6],s[7],s[5]] for s in sk]
     watch={p:[[v[0],t,v[1],v[2],v[3]] for _,v,t in sorted([((v[1]+v[2])/v[3],v,t) for t in ts for v in [x for x in ptw.get(t,[]) if x[3]>=8][:2]],key=lambda x:-x[0])[:3]] for p,ts in pools.items()}
-    rk=lambda t:R[y][t].get('rank') or 999
+    rk=lambda t:R[y].get(t,{}).get('rank') or 999
     circ=sorted([g for g in games if rk(g['a'])<=30 and rk(g['b'])<=30],key=lambda g:rk(g['a'])+rk(g['b']))[:5]
     f=dict(E['fmt']); f['playoffs']=play
-    W['ss'][y]={'pools':pools,'games':games,'ptw':ptw,'circle':[[g['a'],g['b']] for g in circ],'watch':watch,'fmt':f}
+    W['ssx'][y]={'pools':pools,'games':games,'ptw':ptw,'circle':[[g['a'],g['b']] for g in circ],'watch':watch,'fmt':f}
     print(y,E['fmt']['name'],E['fmt']['place'],len(games),'pool games',len(play),'playoff games',len(ptw),'teams with players','circle',[(g['a'],g['b']) for g in circ])
 json.dump(W,open('data/weekend_public.json','w'),indent=1,ensure_ascii=False)
