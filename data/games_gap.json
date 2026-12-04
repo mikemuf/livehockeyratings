@@ -1,0 +1,491 @@
+{
+"through": "2026-12-01",
+"rows": [
+{
+"year": "2011",
+"rank": 5,
+"team": "Little Caesars",
+"held": 36,
+"played": 37,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 21,
+"team": "North Jersey Avalanche",
+"held": 28,
+"played": 29,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 1,
+"team": "Shattuck St Mary's",
+"held": 25,
+"played": 27,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 2,
+"team": "Mid-Fairfield Hockey Club (Elite)",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 10,
+"team": "Mount St Charles Hockey Academy",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 11,
+"team": "Nashville Jr Predators",
+"held": 0,
+"played": 38,
+"short": 38,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 17,
+"team": "New Jersey Rockets (Premier)",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 19,
+"team": "New Jersey Colonials",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 20,
+"team": "Biggby Coffee",
+"held": 29,
+"played": 30,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 29,
+"team": "Masters Academy",
+"held": 37,
+"played": 38,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 30,
+"team": "St Louis Blues",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 2,
+"team": "Chicago Reapers",
+"held": 45,
+"played": 46,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 4,
+"team": "Mid-Fairfield Hockey Club (Elite)",
+"held": 0,
+"played": 46,
+"short": 46,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 8,
+"team": "Cleveland Barons (Ryan)",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 10,
+"team": "Northern CT Nor'Easter (National)",
+"held": 0,
+"played": 48,
+"short": 48,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 11,
+"team": "Dallas Stars Elite",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 13,
+"team": "Middlesex Islanders East (Elite)",
+"held": 0,
+"played": 38,
+"short": 38,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 15,
+"team": "Boston Jr Eagles (Elite)",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 20,
+"team": "Ohio Blue Jackets",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 22,
+"team": "HB Detroit",
+"held": 30,
+"played": 33,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 25,
+"team": "St Louis Blues",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 26,
+"team": "Windy City Storm",
+"held": 39,
+"played": 41,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 28,
+"team": "Music City Marauders 13U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 30,
+"team": "Bay State Breakers (Elite)",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 11,
+"team": "St Louis Blues",
+"held": 35,
+"played": 36,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 30,
+"team": "Buffalo Bisons 12U AA",
+"held": 17,
+"played": 37,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 1,
+"team": "Little Caesars",
+"held": 27,
+"played": 34,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 2,
+"team": "Pittsburgh Penguins Elite (Mueller)",
+"held": 34,
+"played": 36,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 3,
+"team": "Worcester Shamrocks",
+"held": 33,
+"played": 41,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 5,
+"team": "Lovell Winter Club (Elite)",
+"held": 22,
+"played": 28,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 7,
+"team": "Dallas Stars Elite",
+"held": 21,
+"played": 36,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 8,
+"team": "Top Gun (Elite)",
+"held": 26,
+"played": 27,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 9,
+"team": "St Louis Blues",
+"held": 37,
+"played": 42,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 11,
+"team": "South Shore Kings (Elite)",
+"held": 28,
+"played": 34,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 12,
+"team": "Biggby Coffee",
+"held": 25,
+"played": 28,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 16,
+"team": "Chicago Fury",
+"held": 33,
+"played": 34,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 17,
+"team": "Bay State Breakers (Elite)",
+"held": 29,
+"played": 32,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 18,
+"team": "PAL Jr Islanders (Blue)",
+"held": 39,
+"played": 41,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 20,
+"team": "Chicago Reapers",
+"held": 29,
+"played": 30,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 22,
+"team": "North Jersey Avalanche",
+"held": 36,
+"played": 37,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 23,
+"team": "Philadelphia Hockey Club",
+"held": 22,
+"played": 23,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 24,
+"team": "Vegas Jr Golden Knights",
+"held": 17,
+"played": 35,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 27,
+"team": "Florida Alliance",
+"held": 22,
+"played": 24,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 28,
+"team": "Phoenix Jr Coyotes",
+"held": 15,
+"played": 27,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 29,
+"team": "Rochester Saints",
+"held": 30,
+"played": 32,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 30,
+"team": "Mid-Fairfield Hockey Club (T1)",
+"held": 35,
+"played": 38,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 1,
+"team": "Little Caesars",
+"held": 27,
+"played": 29,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 4,
+"team": "Team Illinois",
+"held": 25,
+"played": 27,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 7,
+"team": "Florida Surf",
+"held": 27,
+"played": 29,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 8,
+"team": "St Louis Blues",
+"held": 33,
+"played": 36,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 11,
+"team": "Chicago Fury",
+"held": 29,
+"played": 31,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 13,
+"team": "Boston Jr Eagles (Elite)",
+"held": 33,
+"played": 34,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 16,
+"team": "LA Jr Kings (Voulelikas) 10U A",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 27,
+"team": "Carshield",
+"held": 32,
+"played": 33,
+"short": 1,
+"kind": "GAMES"
+}
+]
+}
