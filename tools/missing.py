@@ -15,5 +15,5 @@ for y,d in W['divs'].items():
         have=sum(1 for p in P if p[0]==y and p[1]==dm[g['day']] and {p[2],p[4]}=={a,b})
         same=sum(1 for h in d['watch'] if h.get('day')==g['day'] and {h.get('a'),h.get('b')}=={a,b})
         if have<same:
-            n+=1; print(y,g['day'],g.get('time'),'#%s'%r[y].get(a,{}).get('na','?'),a,'v','#%s'%r[y].get(b,{}).get('na','?'),b,'|',g.get('rink','')[:26],'|',g.get('note','')[:20])
+            n+=1; print(y,g['day'],g.get('time'),'#%s'%r.get(y,{}).get(a,{}).get('na','?'),a,'v','#%s'%r.get(y,{}).get(b,{}).get('na','?'),b,'|',g.get('rink','')[:26],'|',g.get('note','')[:20])
 print('missing',n)

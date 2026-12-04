@@ -5,7 +5,7 @@
 import json,sys,re
 AGE={'U16':'2011','U15':'2012','U14':'2013','U13':'2014','U12':'2015','U11':'2016','U10':'2017'}
 KEY={'greater kingston':'kingston','u15 north shore':'north shore whitecaps','north shore w':'north shore whitecaps','york-simcoe':'york simcoe','grey-bruce':'grey bruce','ajax-pickering':'ajax','elgin-middlesex':'elgin','huron-perth':'huron','chatham-kent':'chatham','sarnia-lambton':'sarnia','soo jr':'soo','london jr':'london jr','kitchener jr':'kitchener','windsor jr':'windsor','peterborough':'peterborough','whitby wildcats aaa':'whitby'}
-R=json.load(open('/tmp/r_new.json')); P=json.load(open('data/pending_games.json')); YM='2026-11-'
+R=json.load(open('/tmp/r_new.json')); P=json.load(open('data/pending_games.json')); import datetime,os; YM=os.environ.get('YM') or datetime.date.today().strftime('%Y-%m-')   # was fixed at November (Dec 4 2026)
 def find(y,n):
     k=n.lower().strip()
     for a,b in KEY.items():
