@@ -4,6 +4,7 @@ set -e
 cd /home/claude/livehockeyratings
 python3 tools/design_check.py
 python3 /home/claude/player/build/version.py check
+python3 tools/week_check.py || exit 1   # Dec 3 2026: a stale week switched Live now off for a whole evening
 python3 tools/gs_fix.py
 python3 tools/dh_mark.py
 python3 - <<'P'
