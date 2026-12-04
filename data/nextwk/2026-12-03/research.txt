@@ -653,7 +653,6 @@
 2012|6|9:10 AM|St.Louis|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
 2013|3|8:10 PM|Windy City Storm|Chicago Mission|Elk Grove Ice Arena East Rink|League games|USA: club games|Central
 2013|5|9:40 AM|Music City Marauders|Chicago Mission|Elk Grove Ice Arena West Rink|League games|USA: club games|Central
-2014|4|7:30 PM|Little Caesars|Novi Fire Cats 14|Novi Ice Arena Red Rink|League games|USA: club games|Central
 2014|5|11:00 AM|New Jersey Colonials|South Westchester Blackhawks|Aviator Sports Center - Rink A|League games|USA: EJEPL|Central
 2014|5|12:00 PM|New Jersey Colonials|Prestige Stars - Jones|Skate Zone Atlantic City|League games|USA: EJEPL|Central
 2014|5|3:30 PM|Snider Hockey|New Jersey Colonials|Aviator Sports Center - Rink A|League games|USA: EJEPL|Central

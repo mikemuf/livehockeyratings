@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 10:26 AM CT",
+ "updated": "Fri Dec 4, 10:33 AM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -5311,19 +5311,8 @@
       "kind": "Exhibition and home games",
       "name": "USA club games",
       "tz": "Central",
-      "n": 4,
+      "n": 3,
       "days": [
-       {
-        "d": "Fri Dec 4",
-        "g": [
-         [
-          "7:30 PM",
-          "Little Caesars",
-          "Novi Fire Cats 14",
-          "Novi Ice Arena Red Rink"
-         ]
-        ]
-       },
        {
         "d": "Sat Dec 5",
         "g": [
