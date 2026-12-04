@@ -6,6 +6,7 @@ python3 tools/design_check.py
 python3 /home/claude/player/build/version.py check
 python3 tools/week_check.py || exit 1   # Dec 3 2026: a stale week switched Live now off for a whole evening
 python3 tools/box_final_pending.py   # Dec 4 2026: a club game followed live counts in ratings and game logs once it is final
+python3 tools/results_gap_check.py || exit 1   # Dec 4 2026: a game played on an earlier day with no result stops the publish until it is swept or acknowledged
 python3 tools/gs_fix.py
 python3 tools/dh_mark.py
 python3 - <<'P'
