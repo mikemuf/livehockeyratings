@@ -9,6 +9,7 @@ python3 tools/box_final_pending.py   # Dec 4 2026: a club game followed live cou
 python3 tools/results_gap_check.py || exit 1   # Dec 4 2026: a game played on an earlier day with no result stops the publish until it is swept or acknowledged
 python3 tools/top_audit.py 10 | head -30   # Dec 4 2026: start from the teams; the Thursday change-over runs it --strict
 python3 tools/gs_fix.py
+python3 tools/box_corrections_apply.py   # Dec 4 2026: corrections survive every re-read of a box
 python3 tools/dh_mark.py
 python3 - <<'P'
 import json,datetime,zoneinfo
