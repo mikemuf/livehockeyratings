@@ -711,3 +711,9 @@
 2017|5|1:45 PM|Carshield|Milwaukee Jr Admirals|Pettit National Ice Center, West Rink|Exhibition and home games|USA club games|Central
 2017|5|5:30 PM|Carshield|Milwaukee Jr Admirals|Pettit National Ice Center, East Rink|Exhibition and home games|USA club games|Central
 2017|6|4:45 PM|Madison Capitols|Milwaukee Jr Admirals|Pettit National Ice Center|Exhibition and home games|USA club games|Central
+2017|4|8:00 AM|Saints Hockey Club|Credit River Capitals|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|8:15 AM|Central Ontario Wolves|Toronto Titans|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|9:15 AM|Kitchener Jr Rangers|Hamilton Steel|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|9:30 AM|Amherst Knights|Cambridge Hawks|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|1:30 PM|Credit River Capitals|Huron Perth Lakers|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|1:45 PM|Toronto Titans|Saints Hockey Club|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern

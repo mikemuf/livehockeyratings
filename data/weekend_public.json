@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 2:49 PM CT",
+ "updated": "Fri Dec 4, 2:55 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -996,7 +996,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2011": {
@@ -2222,7 +2222,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2013": {
@@ -3589,7 +3589,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2014": {
@@ -5161,7 +5161,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2015": {
@@ -6193,7 +6193,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2016": {
@@ -7581,7 +7581,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    }
   },
   "2017": {
@@ -7633,6 +7633,55 @@
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
+     {
+      "kind": "Tournament",
+      "name": "Hamilton Steel Classic · Hamilton, Ontario",
+      "tz": "Eastern",
+      "n": 6,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "8:00 AM",
+          "Saints Hockey Club",
+          "Credit River Capitals",
+          "Hamilton, ON"
+         ],
+         [
+          "8:15 AM",
+          "Central Ontario Wolves",
+          "Toronto Titans",
+          "Hamilton, ON"
+         ],
+         [
+          "9:15 AM",
+          "Kitchener Jr Rangers",
+          "Hamilton Steel",
+          "Hamilton, ON"
+         ],
+         [
+          "9:30 AM",
+          "Amherst Knights",
+          "Cambridge Hawks",
+          "Hamilton, ON"
+         ],
+         [
+          "1:30 PM",
+          "Credit River Capitals",
+          "Huron-Perth Lakers",
+          "Hamilton, ON"
+         ],
+         [
+          "1:45 PM",
+          "Toronto Titans",
+          "Saints Hockey Club",
+          "Hamilton, ON"
+         ]
+        ]
+       }
+      ]
+     },
      {
       "kind": "Tournament",
       "name": "Silver Stick Regional · St. Clair Shores, Michigan",
@@ -8065,7 +8114,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 11:24"
+    "built": "2026-12-04 14:52"
    },
    "sections": []
   }
@@ -13100,8 +13149,8 @@
       "Waterloo Wolves",
       "Hamilton Steel",
       "Peterborough Jr Petes",
-      "Pittsburgh Penguins Elite (Laschon)",
       "Amherst Knights",
+      "Pittsburgh Penguins Elite (Laschon)",
       "Markham Waxers",
       "Soo Jr Greyhounds"
      ],
@@ -16051,8 +16100,8 @@
       "Ohio Jr Bluejackets"
      ],
      [
-      "St. Louis Blues",
-      "Anaheim Jr Ducks"
+      "Dallas Stars",
+      "Ohio Jr Bluejackets"
      ]
     ],
     "watch": {
