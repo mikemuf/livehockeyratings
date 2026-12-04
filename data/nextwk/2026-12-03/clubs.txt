@@ -14,3 +14,7 @@
 2015|5|5:30 PM|Chicago Mission|Chicago Reapers|Mount Prospect Ice Arena|Chicago
 2017|5|10:10 AM|Chicago Phantoms|Chicago Mission|Rosemont Ice Arena, East Rink|Chicago
 2017|6|9:40 AM|HB Detroit|Chicago Mission|Rosemont Ice Arena, East Rink|Chicago
+2014|4|5:30 PM|Middlesex Islanders East (Elite)|Little Caesars|Belfor Training Center|Detroit
+2014|5|7:30 AM|Middlesex Islanders East (Elite)|Little Caesars|Belfor Training Center|Detroit
+2014|5|1:30 PM|Middlesex Islanders East (Elite)|Little Caesars|Belfor Training Center|Detroit
+2014|6|7:30 AM|Middlesex Islanders East (Elite)|Little Caesars|Belfor Training Center|Detroit

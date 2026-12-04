@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 10:22 AM CT",
+ "updated": "Fri Dec 4, 10:26 AM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -3786,6 +3786,46 @@
    "events": [],
    "watch": [
     {
+     "day": "Sun",
+     "time": "7:30 AM",
+     "a": "Middlesex Islanders East (Elite)",
+     "b": "Little Caesars",
+     "rink": "Belfor Training Center",
+     "city": "Detroit, MI",
+     "note": "#1 v #2 series",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "1:30 PM",
+     "a": "Middlesex Islanders East (Elite)",
+     "b": "Little Caesars",
+     "rink": "Belfor Training Center",
+     "city": "Detroit, MI",
+     "note": "#1 v #2 series",
+     "tz": "CT"
+    },
+    {
+     "day": "Sat",
+     "time": "7:30 AM",
+     "a": "Middlesex Islanders East (Elite)",
+     "b": "Little Caesars",
+     "rink": "Belfor Training Center",
+     "city": "Detroit, MI",
+     "note": "#1 v #2 series",
+     "tz": "CT"
+    },
+    {
+     "day": "Fri",
+     "time": "5:30 PM",
+     "a": "Middlesex Islanders East (Elite)",
+     "b": "Little Caesars",
+     "rink": "Belfor Training Center",
+     "city": "Detroit, MI",
+     "note": "#1 v #2 series",
+     "tz": "CT"
+    },
+    {
      "day": "Sat",
      "time": "12:25 PM",
      "a": "Top Gun (Elite)",
@@ -3851,6 +3891,53 @@
     "title": "Dec 3–7 · preview",
     "note": "Games confirmed so far. More are added as schedules are posted. Live scores start Thursday.",
     "kinds": [
+     {
+      "kind": "Series",
+      "name": "#1 v #2 series · Detroit, Michigan",
+      "tz": "Central",
+      "n": 4,
+      "days": [
+       {
+        "d": "Fri Dec 4",
+        "g": [
+         [
+          "5:30 PM",
+          "Middlesex Islanders East (Elite)",
+          "Little Caesars",
+          "Belfor Training Center, Detroit"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "7:30 AM",
+          "Middlesex Islanders East (Elite)",
+          "Little Caesars",
+          "Belfor Training Center, Detroit"
+         ],
+         [
+          "1:30 PM",
+          "Middlesex Islanders East (Elite)",
+          "Little Caesars",
+          "Belfor Training Center, Detroit"
+         ]
+        ]
+       },
+       {
+        "d": "Sun Dec 6",
+        "g": [
+         [
+          "7:30 AM",
+          "Middlesex Islanders East (Elite)",
+          "Little Caesars",
+          "Belfor Training Center, Detroit"
+         ]
+        ]
+       }
+      ]
+     },
      {
       "kind": "Tournament",
       "name": "Florida Premier Invite · Clearwater, Florida",
@@ -5301,6 +5388,34 @@
       ]
      ],
      "games": [
+      [
+       "Sun Dec 6",
+       "7:30 AM",
+       "Middlesex Islanders East (Elite)",
+       "Little Caesars",
+       "#1 v #2 series"
+      ],
+      [
+       "Sat Dec 5",
+       "1:30 PM",
+       "Middlesex Islanders East (Elite)",
+       "Little Caesars",
+       "#1 v #2 series"
+      ],
+      [
+       "Sat Dec 5",
+       "7:30 AM",
+       "Middlesex Islanders East (Elite)",
+       "Little Caesars",
+       "#1 v #2 series"
+      ],
+      [
+       "Fri Dec 4",
+       "5:30 PM",
+       "Middlesex Islanders East (Elite)",
+       "Little Caesars",
+       "#1 v #2 series"
+      ],
       [
        "Sat Dec 5",
        "12:25 PM",
