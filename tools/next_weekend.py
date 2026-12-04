@@ -150,3 +150,27 @@ for _y in K:
 json.dump(_dbl, open('data/nextwk_double.json', 'w'), ensure_ascii=False, indent=1)
 print('one team, two games at the same time:', len(_dbl)); [print('  ', x) for x in _dbl[:12]]
 if CLUBDROP: print('club slot conflicts (slate game dropped, club page kept):', CLUBDROP)
+
+# FEATURED SERIES (Dec 4 2026): a hand-made heading such as "#1 v #2 series" was lost the next time this script ran
+# (the four games fell back under "USA club games"). Headings now live in <dir>/featured.txt: YEAR|team A|team B|Heading
+import os as _os
+_fp=_os.path.join(F,'featured.txt')
+if _os.path.exists(_fp):
+    _D=json.load(open(P))
+    for _ln in open(_fp):
+        _p=[x.strip() for x in _ln.strip().split('|')]
+        if len(_p)<4 or _ln.startswith('#'): continue
+        _y,_a,_b,_h=_p[:4]; _ks=_D['divs'][_y]['nextwk']['kinds']; _new={'name':_h,'days':[]}
+        for _k in _ks:
+            if _k['name']==_h: continue
+            for _d in _k['days']:
+                _mv=[g for g in _d['g'] if {g[1],g[2]}=={_a,_b}]
+                if _mv:
+                    _d['g']=[g for g in _d['g'] if g not in _mv]
+                    _nd=dict(_d); _nd['g']=_mv; _new['days'].append(_nd)
+            _k['days']=[d for d in _k['days'] if d['g']]
+        if _new['days']:
+            _new.update(kind='Series',tz='Central',n=sum(len(d['g']) for d in _new['days']))
+            _D['divs'][_y]['nextwk']['kinds']=[_new]+[k for k in _ks if k['days'] and k['name']!=_h]
+            print('featured heading kept:',_y,_h,sum(len(d['g']) for d in _new['days']),'games')
+    json.dump(_D,open(P,'w'),ensure_ascii=False,separators=(',',':'))
