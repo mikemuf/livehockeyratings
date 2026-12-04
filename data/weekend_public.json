@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 11:17 AM CT",
+ "updated": "Fri Dec 4, 11:20 AM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -16493,12 +16493,12 @@
       "Milwaukee Jr Admirals"
      ],
      [
-      "St. Louis Blues",
-      "Anaheim Jr Ducks"
-     ],
-     [
       "Cleveland Barons",
       "Ohio Jr Bluejackets"
+     ],
+     [
+      "St. Louis Blues",
+      "Anaheim Jr Ducks"
      ]
     ],
     "watch": {
@@ -17145,8 +17145,8 @@
      "All teams": [
       "Syracuse Nationals",
       "Philadelphia Hockey Club",
-      "Tampa Bay Jr Lightning",
       "PAL Islanders",
+      "Tampa Bay Jr Lightning",
       "Rochester Saints",
       "Seacoast Performance Academy",
       "Wilkes Barre Scranton Knights",
@@ -17842,8 +17842,8 @@
     "pools": {
      "All teams": [
       "PAL Jr Islanders",
-      "Philadelphia Hockey Club",
       "Seacoast Performance Academy",
+      "Philadelphia Hockey Club",
       "Atlantic Coast Academy",
       "Ohio Blue Jackets",
       "Buffalo Jr Sabres",
@@ -18407,8 +18407,8 @@
      ],
      "Group 3": [
       "Southern Tier Admirals",
-      "Soo Jr Greyhounds",
       "Connecticut Jr Rangers",
+      "Soo Jr Greyhounds",
       "Hamilton Steel",
       "Ajax Pickering Raiders"
      ]
