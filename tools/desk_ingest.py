@@ -9,9 +9,11 @@ t=open(sys.argv[1]).read().replace('\\','')
 games=[];cur=None
 for ln in t.split('\n'):
     p=[x.strip() for x in ln.strip().split('~')]
-    if len(p)>=8 and p[0].isdigit() and p[1].isdigit():
+    if len(p)>=8 and p[0].isdigit() and len(p[0])>=4 and p[1].isdigit():
         cur=dict(season=p[0],id=p[1],age=p[2],v=p[3],h=p[4],vs=p[5],hs=p[6],st=p[7].upper(),goals=[]); games.append(cur)
-    elif p[0]=='GOAL' and cur and len(p)>=5:
+    elif cur and len(p)>=5 and p[0].isdigit() and len(p[0])<3 and p[3].upper() in ('V','H'):
+        p=['GOAL']+p[1:]   # Dec 4 2026: one desk numbers its goal lines (1~period~time~side~...) instead of writing GOAL
+    if p[0]=='GOAL' and cur and len(p)>=5 and not (len(p)>=8 and p[1].isdigit() and len(p[1])>5):
         per={'OT':'4','SO':'5'}.get(p[1].upper(),p[1]); side=p[3].lower()
         nm=lambda s: re.sub(r'^#0*(\d)',r'\1',s).lstrip('#').strip()
         who='/'.join(nm(x) for x in p[4:7] if x)
