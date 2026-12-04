@@ -10,7 +10,7 @@ day=sys.argv[sys.argv.index('--date')+1] if '--date' in sys.argv else datetime.d
 W=json.load(open('data/weekend_public.json'))
 G=[g for e in (W.get('evs') or {}).get(div,[]) for g in e.get('games',[]) if g.get('date')==day]
 DROP={'jr','jr.','aaa','elite','hockey','club','the','junior'}
-def n(s): return ''.join(w for w in re.sub(r'[^a-z0-9 ]',' ',s.lower().replace('little caps','little capitals').replace('nj ','north jersey ').replace('st louis','st louis').replace('blue jackets','bluejackets').replace('young nationals','nationals').replace('guelph gryphons','guelph gryphons')).split() if w not in DROP)
+def n(s): return ''.join(w for w in re.sub(r'[^a-z0-9 ]',' ',s.lower().replace('little caps','little capitals').replace('nj ','north jersey ').replace('st louis','st louis').replace('blue jackets','bluejackets').replace('young nationals','nationals').replace('bk selects','bishop kearney selects').replace('philadelphia hc','philadelphia hockey club').replace('guelph gryphons','guelph gryphons')).split() if w not in DROP)
 def sim(a,b): return difflib.SequenceMatcher(None,n(a),n(b)).ratio()
 out=[];bad=[]
 MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; d=datetime.date.fromisoformat(day)
