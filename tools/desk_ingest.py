@@ -26,8 +26,10 @@ for g in games:
 for (yr,se),rows in by.items():
     r=subprocess.run(['python3','tools/ev_live.py',str(yr),se,' ## '.join(rows)],capture_output=True,text=True)
     print(yr,se,len(rows),'rows ->',(r.stdout.strip().split('\n') or [''])[-1][:160],r.stderr[-200:])
-box=[f"{g['id']} FINAL {g['vs']}-{g['hs']} G [] :: "+';'.join(g['goals']) for g in games if g['st'].startswith('FINAL') and g['goals'] and g['age'] in AGE and len(g['goals'])==int(g['vs'])+int(g['hs'])]
-skipped=[g['id'] for g in games if g['st'].startswith('FINAL') and g['age'] in AGE and len(g['goals'])!=int(g['vs'])+int(g['hs'])]
+def _ok(g):   # Dec 4 2026: a shootout final ('FINAL SO') has one goal line fewer than the score (the deciding goal has no line)
+    d=int(g['vs'])+int(g['hs'])-len(g['goals']); return d==0 or (d==1 and 'SO' in g['st'])
+box=[f"{g['id']} {'FINAL (OT/SO)' if ('SO' in g['st'] or 'OT' in g['st']) else 'FINAL'} {g['vs']}-{g['hs']} G [] :: "+';'.join(g['goals']) for g in games if g['st'].startswith('FINAL') and g['goals'] and g['age'] in AGE and _ok(g)]
+skipped=[g['id'] for g in games if g['st'].startswith('FINAL') and g['age'] in AGE and not _ok(g)]
 open('/tmp/gs/desk_box.txt','w').write('\n'.join(box)+'\n')
 if box:
     r=subprocess.run(['python3','tools/live_full.py','/tmp/gs/desk_box.txt'],capture_output=True,text=True)
