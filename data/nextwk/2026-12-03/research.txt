@@ -717,3 +717,7 @@
 2017|4|9:30 AM|Amherst Knights|Cambridge Hawks|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2017|4|1:30 PM|Credit River Capitals|Huron Perth Lakers|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2017|4|1:45 PM|Toronto Titans|Saints Hockey Club|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|2:45 PM|Hamilton Steel|Cumberland Jr. Grads|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|3:00 PM|Cambridge Hawks|Kitchener Jr Rangers|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|7:00 PM|Huron Perth Lakers|Central Ontario Wolves|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|4|7:15 PM|Cumberland Jr. Grads|Amherst Knights|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
