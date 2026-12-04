@@ -20,6 +20,186 @@
 "kind": "GAMES"
 },
 {
+"year": "2011",
+"rank": 46,
+"team": "San Jose Jr Sharks",
+"held": 23,
+"played": 24,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 60,
+"team": "Phoenix Jr Coyotes",
+"held": 21,
+"played": 22,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 63,
+"team": "New Jersey Devils",
+"held": 25,
+"played": 26,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 80,
+"team": "Bay State Breakers",
+"held": 19,
+"played": 20,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 88,
+"team": "Philadelphia Revolution",
+"held": 25,
+"played": 26,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 101,
+"team": "Tri-State Spartans",
+"held": 9,
+"played": 22,
+"short": 13,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 102,
+"team": "Vermont Jr Catamounts",
+"held": 4,
+"played": 24,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 103,
+"team": "Boston Hockey Academy",
+"held": 13,
+"played": 33,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 104,
+"team": "New York City Hockey Club",
+"held": 13,
+"played": 28,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 105,
+"team": "New Hampshire Avalanche (Gold)",
+"held": 3,
+"played": 17,
+"short": 14,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 106,
+"team": "Carolina Junior Canes",
+"held": 18,
+"played": 23,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 107,
+"team": "New England Bulldogs",
+"held": 4,
+"played": 22,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 108,
+"team": "Vegas Jr Golden Knights",
+"held": 8,
+"played": 23,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 109,
+"team": "New Jersey Jr Titans",
+"held": 17,
+"played": 29,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 110,
+"team": "Florida Alliance",
+"held": 14,
+"played": 18,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 111,
+"team": "Team Maryland",
+"held": 20,
+"played": 26,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 112,
+"team": "North Suburban Wings (National)",
+"held": 11,
+"played": 17,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 113,
+"team": "Mass Vikings (Militia)",
+"held": 1,
+"played": 15,
+"short": 14,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 114,
+"team": "Northern Cyclones Academy (National)",
+"held": 3,
+"played": 20,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2011",
+"rank": 115,
+"team": "Ohio Prospects",
+"held": 7,
+"played": 26,
+"short": 19,
+"kind": "GAMES"
+},
+{
 "year": "2012",
 "rank": 1,
 "team": "Shattuck St Mary's",
@@ -99,6 +279,780 @@
 "played": 34,
 "short": 34,
 "kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 32,
+"team": "Atlantic Coast Academy",
+"held": 36,
+"played": 38,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 33,
+"team": "Minuteman Flames (Elite)",
+"held": 33,
+"played": 35,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 35,
+"team": "Windy City Storm",
+"held": 44,
+"played": 47,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 36,
+"team": "Okanagan Hockey Colorado",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 37,
+"team": "North Jersey Avalanche",
+"held": 23,
+"played": 25,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 38,
+"team": "Victory Honda",
+"held": 28,
+"played": 33,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 39,
+"team": "Washington Little Capitals",
+"held": 22,
+"played": 26,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 41,
+"team": "Connecticut Jr Rangers (Elite)",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 43,
+"team": "South Shore Kings (Elite)",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 44,
+"team": "Pittsburgh Stars",
+"held": 23,
+"played": 32,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 45,
+"team": "Milwaukee Jr Admirals",
+"held": 25,
+"played": 31,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 46,
+"team": "Phoenix Jr Coyotes",
+"held": 11,
+"played": 16,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 48,
+"team": "CDA Hockey Academy U15 Prep",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 50,
+"team": "Buffalo Jr Sabres",
+"held": 27,
+"played": 31,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 51,
+"team": "Team Wisconsin",
+"held": 24,
+"played": 30,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 52,
+"team": "Florida Alliance",
+"held": 20,
+"played": 26,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 53,
+"team": "Sylvania North Stars",
+"held": 33,
+"played": 40,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 54,
+"team": "Jersey Hitmen",
+"held": 28,
+"played": 33,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 56,
+"team": "Indiana Elite",
+"held": 14,
+"played": 33,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 57,
+"team": "East Coast Militia (National)",
+"held": 20,
+"played": 31,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 58,
+"team": "Colorado Thunderbirds",
+"held": 13,
+"played": 29,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 60,
+"team": "Middlesex Islanders East (Elite)",
+"held": 24,
+"played": 35,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 61,
+"team": "Florida Surf",
+"held": 13,
+"played": 17,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 62,
+"team": "Team Maryland",
+"held": 22,
+"played": 32,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 63,
+"team": "Tampa Bay Jr Lightning",
+"held": 20,
+"played": 24,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 64,
+"team": "Syracuse Nationals",
+"held": 20,
+"played": 37,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 65,
+"team": "Tri-Valley Bulls (#1) 14U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 66,
+"team": "Oakland Jr Grizzlies",
+"held": 23,
+"played": 34,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 67,
+"team": "Yale Junior Bulldogs",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 68,
+"team": "Team Dallas",
+"held": 18,
+"played": 27,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 69,
+"team": "Boston Advantage (Elite #1)",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 70,
+"team": "Belle Tire",
+"held": 23,
+"played": 29,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 71,
+"team": "Compuware",
+"held": 15,
+"played": 25,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 72,
+"team": "Team Alaska",
+"held": 3,
+"played": 24,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 73,
+"team": "Fairmont Prep (Green) 14U",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 74,
+"team": "CarShield",
+"held": 24,
+"played": 39,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 75,
+"team": "Pittsburgh Predators",
+"held": 15,
+"played": 27,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 76,
+"team": "Cleveland Barons",
+"held": 32,
+"played": 39,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 77,
+"team": "Midwest Warriors",
+"held": 28,
+"played": 33,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 78,
+"team": "Buffalo Regals",
+"held": 17,
+"played": 36,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 79,
+"team": "Rochester Coalition",
+"held": 28,
+"played": 47,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 80,
+"team": "New York City Hockey Club",
+"held": 9,
+"played": 34,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 81,
+"team": "Palmyra Black Knights",
+"held": 18,
+"played": 36,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 82,
+"team": "Hartland Huskies (Black) 14U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 83,
+"team": "Madison Capitols",
+"held": 23,
+"played": 45,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 84,
+"team": "Cape Cod Whalers",
+"held": 13,
+"played": 25,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 85,
+"team": "Valley Jr Warriors (Elite)",
+"held": 6,
+"played": 25,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 86,
+"team": "Red Bank Generals",
+"held": 20,
+"played": 35,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 87,
+"team": "West Seneca Wings 14U AA",
+"held": 0,
+"played": 36,
+"short": 36,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 88,
+"team": "Southeast Blades",
+"held": 6,
+"played": 29,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 89,
+"team": "Sioux Falls Power",
+"held": 15,
+"played": 28,
+"short": 13,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 90,
+"team": "Vegas Jr Golden Knights",
+"held": 2,
+"played": 22,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 91,
+"team": "Mercer Chiefs",
+"held": 6,
+"played": 26,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 92,
+"team": "Anaheim Jr Ducks",
+"held": 7,
+"played": 25,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 93,
+"team": "Rocky Mountain RoughRiders",
+"held": 14,
+"played": 27,
+"short": 13,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 94,
+"team": "Seattle Jr Kraken",
+"held": 1,
+"played": 29,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 95,
+"team": "Providence Capitals (Elite)",
+"held": 23,
+"played": 39,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 96,
+"team": "Springfield Jr Thunderbirds (Elite #1)",
+"held": 2,
+"played": 27,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 97,
+"team": "Middlesex Islanders East (Half)",
+"held": 6,
+"played": 23,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 98,
+"team": "San Jose Jr Sharks",
+"held": 4,
+"played": 19,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 99,
+"team": "Plymouth Flyers (Black) 14U AA",
+"held": 0,
+"played": 36,
+"short": 36,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 100,
+"team": "Boston Jr Terriers (Elite)",
+"held": 7,
+"played": 27,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 101,
+"team": "Canton Steel 14U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 102,
+"team": "St Louis Knights 14U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 103,
+"team": "Great Lakes HC 14U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 104,
+"team": "Valley Forge Minutemen",
+"held": 7,
+"played": 25,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 105,
+"team": "Long Island Royals",
+"held": 6,
+"played": 29,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 106,
+"team": "New Hampshire Mountain Kings Academy",
+"held": 0,
+"played": 41,
+"short": 41,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 107,
+"team": "California Bears 14U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 108,
+"team": "NY Dynamo",
+"held": 6,
+"played": 28,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 109,
+"team": "New York Saints",
+"held": 3,
+"played": 31,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 110,
+"team": "Chicago Phantoms",
+"held": 17,
+"played": 37,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 111,
+"team": "Ohio Prospects",
+"held": 6,
+"played": 30,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 112,
+"team": "Carolina Junior Canes",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 113,
+"team": "Mid-Fairfield Hockey Club (T1)",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 114,
+"team": "Hartford Jr Wolfpack",
+"held": 2,
+"played": 30,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 115,
+"team": "Amherst Knights",
+"held": 6,
+"played": 33,
+"short": 27,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 116,
+"team": "California Jr Reign (#1) 14U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2012",
+"rank": 117,
+"team": "Westchester Express (South)",
+"held": 2,
+"played": 28,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 118,
+"team": "East Coast Wizards (Elite)",
+"held": 4,
+"played": 25,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 119,
+"team": "95 Giants (Elite)",
+"held": 1,
+"played": 32,
+"short": 31,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 120,
+"team": "Rochester Jr Americans",
+"held": 5,
+"played": 42,
+"short": 37,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 121,
+"team": "Boston Hockey Academy",
+"held": 1,
+"played": 26,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 122,
+"team": "East Coast Militia (Heap)",
+"held": 2,
+"played": 30,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 123,
+"team": "Philadelphia Jr Flyers",
+"held": 6,
+"played": 28,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2012",
+"rank": 124,
+"team": "Queen City Royals",
+"held": 3,
+"played": 23,
+"short": 20,
+"kind": "GAMES"
 },
 {
 "year": "2013",
@@ -218,6 +1172,780 @@
 "kind": "NAME?"
 },
 {
+"year": "2013",
+"rank": 31,
+"team": "Buffalo Jr Sabres",
+"held": 32,
+"played": 36,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 32,
+"team": "Long Island Royals",
+"held": 21,
+"played": 33,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 33,
+"team": "Compuware",
+"held": 21,
+"played": 28,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 34,
+"team": "Phoenix Jr Coyotes",
+"held": 15,
+"played": 26,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 35,
+"team": "New Jersey Rockets (Premier)",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 36,
+"team": "San Jose Jr Sharks",
+"held": 24,
+"played": 34,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 37,
+"team": "Team Maryland",
+"held": 26,
+"played": 34,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 38,
+"team": "New Jersey Colonials",
+"held": 24,
+"played": 27,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 39,
+"team": "LA Jr Kings",
+"held": 28,
+"played": 39,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 41,
+"team": "Tampa Bay Jr Lightning",
+"held": 21,
+"played": 27,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 42,
+"team": "PAL Jr Islanders",
+"held": 0,
+"played": 33,
+"short": 33,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 43,
+"team": "Team Alaska",
+"held": 4,
+"played": 26,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 44,
+"team": "Rochester Saints",
+"held": 27,
+"played": 33,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 46,
+"team": "Vegas Jr Golden Knights",
+"held": 21,
+"played": 30,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 47,
+"team": "Springfield Jr Thunderbirds (Elite #1)",
+"held": 22,
+"played": 29,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 48,
+"team": "Minuteman Flames (Elite)",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 49,
+"team": "Team Illinois",
+"held": 29,
+"played": 37,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 50,
+"team": "Providence Capitals (Elite)",
+"held": 0,
+"played": 40,
+"short": 40,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 51,
+"team": "Florida Surf",
+"held": 21,
+"played": 33,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 52,
+"team": "Pittsburgh Predators",
+"held": 27,
+"played": 33,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 53,
+"team": "Chicago Fury",
+"held": 34,
+"played": 39,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 54,
+"team": "Boston Jr Terriers (Elite)",
+"held": 12,
+"played": 26,
+"short": 14,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 55,
+"team": "Victory Honda",
+"held": 22,
+"played": 24,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 56,
+"team": "South Shore Kings (Elite)",
+"held": 13,
+"played": 32,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 57,
+"team": "Mercer Chiefs",
+"held": 14,
+"played": 32,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 58,
+"team": "CarShield",
+"held": 14,
+"played": 33,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 59,
+"team": "Seacoast Performance Academy",
+"held": 17,
+"played": 34,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 60,
+"team": "Southeast Blades",
+"held": 12,
+"played": 26,
+"short": 14,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 61,
+"team": "Mid-Fairfield Hockey Club (T1)",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 62,
+"team": "Oakland Jr Grizzlies",
+"held": 22,
+"played": 32,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 63,
+"team": "Team Wisconsin",
+"held": 22,
+"played": 24,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 64,
+"team": "Cleveland Barons (Eldred)",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 65,
+"team": "Carolina Junior Canes",
+"held": 7,
+"played": 29,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 66,
+"team": "Middlesex Icemen (Elite)",
+"held": 4,
+"played": 27,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 67,
+"team": "Florida Jr Panthers",
+"held": 15,
+"played": 32,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 68,
+"team": "New Jersey Jr Titans",
+"held": 12,
+"played": 29,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 69,
+"team": "Indiana Elite",
+"held": 18,
+"played": 27,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 70,
+"team": "Madison Capitols",
+"held": 22,
+"played": 41,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 71,
+"team": "MN Polars",
+"held": 18,
+"played": 21,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 72,
+"team": "Canton Steel 13U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 73,
+"team": "Rocky Mountain RoughRiders",
+"held": 10,
+"played": 30,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 74,
+"team": "Philadelphia Little Flyers",
+"held": 12,
+"played": 32,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 75,
+"team": "Wilkes-Barre/Scranton Jr Knights",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 76,
+"team": "North Jersey Avalanche",
+"held": 10,
+"played": 26,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 77,
+"team": "Boston Ice Dogs (Selects)",
+"held": 4,
+"played": 28,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 78,
+"team": "Omaha Mastery",
+"held": 10,
+"played": 27,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 79,
+"team": "Valley Forge Minutemen",
+"held": 16,
+"played": 37,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 80,
+"team": "Westchester Express (Elite)",
+"held": 10,
+"played": 44,
+"short": 34,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 81,
+"team": "Chicago Phantoms",
+"held": 25,
+"played": 46,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 82,
+"team": "Okanagan Hockey Colorado",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 83,
+"team": "North Pittsburgh Wildcats (#2) 13U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 84,
+"team": "Minuteman Flames (T1-Platinum)",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 85,
+"team": "Pittsburgh Stars",
+"held": 7,
+"played": 28,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 86,
+"team": "Cheektowaga Warriors (Red) 13U AA",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 87,
+"team": "Florida Alliance",
+"held": 6,
+"played": 27,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 88,
+"team": "Saginaw Jr Spirit 13U A",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 89,
+"team": "Allegheny Badgers (#2) 13U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 90,
+"team": "Top Gun (Elite)",
+"held": 15,
+"played": 31,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 91,
+"team": "Northern Express (CSDHL) 13U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 92,
+"team": "Buffalo Regals (Elliott)",
+"held": 8,
+"played": 25,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 93,
+"team": "Boston Americans",
+"held": 4,
+"played": 23,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 94,
+"team": "Boston Advantage (Elite)",
+"held": 3,
+"played": 29,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 95,
+"team": "Naperville Sabres (CSDHL) 13U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 96,
+"team": "Team Dallas",
+"held": 7,
+"played": 37,
+"short": 30,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 97,
+"team": "Team Philadelphia (Black) 13U AA",
+"held": 0,
+"played": 43,
+"short": 43,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 98,
+"team": "Detroit Bulldogs (Gold) 13U A",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 99,
+"team": "Toledo Cherokee 13U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 100,
+"team": "Washington Little Capitals",
+"held": 8,
+"played": 26,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 101,
+"team": "East Coast Militia (National)",
+"held": 6,
+"played": 35,
+"short": 29,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 102,
+"team": "St Clair Shores Saints (Red) 13U A",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 103,
+"team": "Vernon Hills Ice Dogs (CSDHL) 13U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 104,
+"team": "Northern CT Nor'Easter (Showcase)",
+"held": 3,
+"played": 32,
+"short": 29,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 105,
+"team": "Greater Boston Jr Bruins",
+"held": 1,
+"played": 18,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 106,
+"team": "Yale Junior Bulldogs",
+"held": 5,
+"played": 32,
+"short": 27,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 107,
+"team": "MN Voyageurs",
+"held": 17,
+"played": 20,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 108,
+"team": "Long Island Gulls",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 109,
+"team": "USA Eagles 13U A",
+"held": 0,
+"played": 36,
+"short": 36,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 110,
+"team": "Cape Cod TA Seahawks",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 111,
+"team": "Philadelphia Revolution",
+"held": 2,
+"played": 26,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2013",
+"rank": 112,
+"team": "Hartland Huskies (Black) 13U A",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 113,
+"team": "Northern Cyclones Academy (T1-Platinum)",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 114,
+"team": "Nashville Jr Predators",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 115,
+"team": "Long Island Arrows",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 116,
+"team": "St Louis Sting 13U AA",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 117,
+"team": "Ohio Prospects",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2013",
+"rank": 118,
+"team": "Orchard Lake 13U A",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
 "year": "2014",
 "rank": 11,
 "team": "St Louis Blues",
@@ -233,6 +1961,1563 @@
 "held": 17,
 "played": 37,
 "short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 34,
+"team": "Littleton Hawks 12U AA",
+"held": 11,
+"played": 43,
+"short": 32,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 37,
+"team": "Alaska Oilers 12U AA",
+"held": 5,
+"played": 21,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 38,
+"team": "Fox Motors",
+"held": 38,
+"played": 39,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 43,
+"team": "Colorado Extreme (Black) 12U AA",
+"held": 4,
+"played": 30,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 51,
+"team": "Milwaukee Jr Admirals",
+"held": 30,
+"played": 31,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 57,
+"team": "Tri-Valley Blue Devils (#1) 12U AA",
+"held": 9,
+"played": 29,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 63,
+"team": "Texas Tigers 12U AA",
+"held": 7,
+"played": 31,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 65,
+"team": "California Bears (#1) 12U AA",
+"held": 5,
+"played": 24,
+"short": 19,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 66,
+"team": "Windy City Storm",
+"held": 42,
+"played": 43,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 68,
+"team": "Anaheim Jr Ducks (#1) 12U AA",
+"held": 2,
+"played": 20,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 71,
+"team": "Belle Tire 12U AA",
+"held": 5,
+"played": 33,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 72,
+"team": "Ogden Jr Mustangs 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 74,
+"team": "Hartland Huskies (Black) 12U AA",
+"held": 3,
+"played": 30,
+"short": 27,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 75,
+"team": "Great Lakes HC 12U AA",
+"held": 14,
+"played": 19,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 76,
+"team": "Houston Jr Aeros 12U AA",
+"held": 3,
+"played": 19,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 78,
+"team": "USA Eagles 12U AA",
+"held": 6,
+"played": 31,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 79,
+"team": "Boulder HC 12U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 87,
+"team": "Northern Express (CSDHL) 12U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 89,
+"team": "Fremont Warbirds 12U A",
+"held": 0,
+"played": 23,
+"short": 23,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 92,
+"team": "Chicago Jets (CSDHL) 12U AA",
+"held": 0,
+"played": 33,
+"short": 33,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 94,
+"team": "Utica Jr Comets",
+"held": 34,
+"played": 35,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 96,
+"team": "Foothills Flyers 12U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 101,
+"team": "Orland Park Vikings (CSDHL) 12U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 102,
+"team": "Long Island Gulls",
+"held": 23,
+"played": 27,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 103,
+"team": "Geneva Cyclones (CSDHL) 12U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 104,
+"team": "Wilmette Jr Trevians (CSDHL) 12U AA",
+"held": 4,
+"played": 27,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 106,
+"team": "Detroit Bulldogs 12U AA",
+"held": 8,
+"played": 24,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 107,
+"team": "Gulf Coast Flames 12U AA",
+"held": 7,
+"played": 24,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 108,
+"team": "Pittsburgh Vengeance",
+"held": 27,
+"played": 35,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 109,
+"team": "Traverse City North Stars 12U AA",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 110,
+"team": "Eau Claire Mustangs 12U 1A",
+"held": 1,
+"played": 9,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 111,
+"team": "Clearwater Ice Storm 12U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 112,
+"team": "Loudoun Knights 12U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 114,
+"team": "Crimson HC (White)",
+"held": 20,
+"played": 28,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 115,
+"team": "Music City Marauders (French) 12U AA",
+"held": 9,
+"played": 21,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 116,
+"team": "Boston Jr Terriers (T1-Platinum-Red)",
+"held": 16,
+"played": 21,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 117,
+"team": "Des Moines Jr Bucs (Red) 12U A",
+"held": 0,
+"played": 16,
+"short": 16,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 118,
+"team": "Arapahoe Warriors (Navy) 12U AA",
+"held": 0,
+"played": 39,
+"short": 39,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 119,
+"team": "Sylvania North Stars",
+"held": 27,
+"played": 34,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 120,
+"team": "Allegheny Badgers (#1) 12U AA",
+"held": 3,
+"played": 40,
+"short": 37,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 121,
+"team": "Jacksonville Jr Icemen 12U AA",
+"held": 0,
+"played": 14,
+"short": 14,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 122,
+"team": "Valley Thunder 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 123,
+"team": "West Haven Blue Devil Rangers 12U AA",
+"held": 18,
+"played": 34,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 124,
+"team": "Grand Rapids Griffins 12U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 125,
+"team": "San Diego Jr Gulls 12U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 126,
+"team": "New England Stars (Conley)",
+"held": 26,
+"played": 33,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 127,
+"team": "Compuware 12U AA",
+"held": 2,
+"played": 29,
+"short": 27,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 128,
+"team": "Lake County Vipers (CSDHL) 12U AA",
+"held": 0,
+"played": 33,
+"short": 33,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 129,
+"team": "NoCo Jr Eagles 12U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 130,
+"team": "Nassau County Lions 12U AA",
+"held": 2,
+"played": 25,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 131,
+"team": "AY NorthStars (T1-Platinum)",
+"held": 15,
+"played": 20,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 132,
+"team": "Oakland Jr Grizzlies 12U AA",
+"held": 1,
+"played": 24,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 133,
+"team": "San Jose Jr Sharks (#1) 12U AA",
+"held": 0,
+"played": 17,
+"short": 17,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 134,
+"team": "Jersey Hitmen",
+"held": 30,
+"played": 35,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 135,
+"team": "Dallas Penguins 12U AA",
+"held": 5,
+"played": 27,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 136,
+"team": "Saginaw Jr Spirit 12U AA",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 137,
+"team": "Rochester Jr Americans",
+"held": 15,
+"played": 22,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 138,
+"team": "LA Jr Kings (#1) 12U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 139,
+"team": "Arizona Bobcats 12U AA",
+"held": 7,
+"played": 25,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 140,
+"team": "Naperville Sabres (CSDHL) 12U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 141,
+"team": "Carolina Junior Canes",
+"held": 28,
+"played": 30,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 142,
+"team": "St Louis Knights 12U AA",
+"held": 3,
+"played": 31,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 143,
+"team": "Washington Little Capitals",
+"held": 21,
+"played": 23,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 144,
+"team": "Bay State Breakers (T1-Platinum)",
+"held": 14,
+"played": 21,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 145,
+"team": "Minuteman Flames (T1-Platinum)",
+"held": 18,
+"played": 22,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 146,
+"team": "Team Philadelphia 12U AA",
+"held": 6,
+"played": 35,
+"short": 29,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 147,
+"team": "Fox Valley Blades 12U 1A",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 148,
+"team": "Mass Bay Chiefs (Indep)",
+"held": 20,
+"played": 26,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 149,
+"team": "St Louis Eagles 12U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 150,
+"team": "Fort Wayne Force (Blue) 12U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 151,
+"team": "West Dundee Leafs (CSDHL) 12U AA",
+"held": 4,
+"played": 29,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 152,
+"team": "St Louis Sting 12U AA",
+"held": 2,
+"played": 36,
+"short": 34,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 153,
+"team": "Aliso Viejo Avalanche 12U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 154,
+"team": "Top Gun (T1-Platinum)",
+"held": 24,
+"played": 29,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 155,
+"team": "McKinney North Stars 12U AA",
+"held": 1,
+"played": 25,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 156,
+"team": "NC Golden Bears 12U AA",
+"held": 0,
+"played": 23,
+"short": 23,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 157,
+"team": "Stevens Point Ice Hawks 12U 1A",
+"held": 0,
+"played": 11,
+"short": 11,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 158,
+"team": "Sioux City Jr Musketeers (Gold) 12U A",
+"held": 0,
+"played": 14,
+"short": 14,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 159,
+"team": "Queen City Royals",
+"held": 19,
+"played": 21,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 160,
+"team": "Fairbanks Hockey Club Freeze 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 161,
+"team": "Connecticut Jr Rangers (Elite)",
+"held": 22,
+"played": 29,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 162,
+"team": "Philadelphia Genesis Hockey Club (McGinty) 12U AA",
+"held": 1,
+"played": 35,
+"short": 34,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 163,
+"team": "Bay County Blizzard 12U AA",
+"held": 1,
+"played": 25,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 164,
+"team": "Sno-King Jr Thunderbirds 12U A1",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 165,
+"team": "Nashville Jr Predators",
+"held": 25,
+"played": 30,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 166,
+"team": "West Seneca Wings (TB) 12U AA",
+"held": 4,
+"played": 32,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 167,
+"team": "Buffalo Regals (Catanzaro) 12U AA",
+"held": 2,
+"played": 26,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 168,
+"team": "Appleton Avalanche 12U 1A",
+"held": 0,
+"played": 13,
+"short": 13,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 169,
+"team": "Tri-State Spartans",
+"held": 21,
+"played": 29,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 170,
+"team": "New England Bulldogs",
+"held": 15,
+"played": 20,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 171,
+"team": "Ashburn Xtreme 12U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 172,
+"team": "Florida Bulldogs 12U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 173,
+"team": "Waltham Hawks 12U AA",
+"held": 0,
+"played": 14,
+"short": 14,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 174,
+"team": "Cranford Hockey Club 12U AA",
+"held": 3,
+"played": 31,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 175,
+"team": "Highland Park Falcons (CSDHL) 12U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 176,
+"team": "Adirondack Thunder 12U AA",
+"held": 15,
+"played": 30,
+"short": 15,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 177,
+"team": "Troy Albany Titans",
+"held": 18,
+"played": 28,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 178,
+"team": "Boston Advantage (Select #1)",
+"held": 13,
+"played": 23,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 179,
+"team": "California Heat 12U AA",
+"held": 1,
+"played": 26,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 180,
+"team": "Las Vegas Storm 12U AA",
+"held": 3,
+"played": 27,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 181,
+"team": "Darien Youth 12U AA",
+"held": 2,
+"played": 32,
+"short": 30,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 182,
+"team": "Northern CT Nor'Easter",
+"held": 20,
+"played": 25,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 183,
+"team": "Cleveland Barons 12U AA",
+"held": 4,
+"played": 25,
+"short": 21,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 184,
+"team": "Chicago Blues (CSDHL) 12U AA",
+"held": 1,
+"played": 23,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 185,
+"team": "New Hampshire Avalanche",
+"held": 20,
+"played": 28,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 186,
+"team": "Florida Jr Everblades 12U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 187,
+"team": "Kensington Valley Rebels 12U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 188,
+"team": "Vermont Flames (Elite)",
+"held": 17,
+"played": 26,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 189,
+"team": "Long Island Rebels (Major) 12U AA",
+"held": 2,
+"played": 28,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 190,
+"team": "Providence Capitals North (Batista)",
+"held": 12,
+"played": 23,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 191,
+"team": "Mountain Select 12U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 192,
+"team": "Hollydell Hurricanes 12U AA",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 193,
+"team": "New York City Cyclones 12U AA",
+"held": 8,
+"played": 25,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 194,
+"team": "Assabet Valley Patriots (Select)",
+"held": 14,
+"played": 19,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 195,
+"team": "Winnetka Warriors (CSDHL) 12U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 196,
+"team": "Columbus Blue Jackets 12U AA",
+"held": 3,
+"played": 31,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 197,
+"team": "Buffalo Regals (Montalbo)",
+"held": 14,
+"played": 23,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 198,
+"team": "Boston Jr Eagles (T1)",
+"held": 9,
+"played": 16,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 199,
+"team": "Charleston Jr Stingrays 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 200,
+"team": "New York Saints",
+"held": 25,
+"played": 30,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 201,
+"team": "Texas Jr Brahmas 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 202,
+"team": "Hudson Raiders 12U 1A",
+"held": 1,
+"played": 12,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 203,
+"team": "Pittsburgh (PHA) Icemen 12U AA",
+"held": 3,
+"played": 34,
+"short": 31,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 204,
+"team": "Raleigh Raptors 12U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 205,
+"team": "Marquette Junior Wildcats (Superior) 12U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 206,
+"team": "Chicago Hawks (CSDHL) 12U AA",
+"held": 1,
+"played": 23,
+"short": 22,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 207,
+"team": "Wellesley Raiders 12U AA",
+"held": 0,
+"played": 11,
+"short": 11,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 208,
+"team": "Brandon Valley Jr Stampede 12U A",
+"held": 0,
+"played": 9,
+"short": 9,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 209,
+"team": "North Jersey Avalanche 12U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 210,
+"team": "Oklahoma City Blazers 12U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 211,
+"team": "Toledo Cherokee 12U AA",
+"held": 1,
+"played": 26,
+"short": 25,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 212,
+"team": "Vegas Jr Golden Knights 12U AA",
+"held": 2,
+"played": 26,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 213,
+"team": "CDA Hockey Academy 12U AA",
+"held": 0,
+"played": 18,
+"short": 18,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 214,
+"team": "Denver U Jr Pioneers 12U AA",
+"held": 0,
+"played": 18,
+"short": 18,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 215,
+"team": "South Shore Dynamos",
+"held": 13,
+"played": 20,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 216,
+"team": "Northwest Chargers 12U AA",
+"held": 5,
+"played": 23,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 217,
+"team": "California Jr Reign (#1) 12U AA",
+"held": 0,
+"played": 18,
+"short": 18,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 218,
+"team": "Tri-Cities Jr Americans 12U AA",
+"held": 0,
+"played": 33,
+"short": 33,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 220,
+"team": "California Wave 12U AA",
+"held": 2,
+"played": 28,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 221,
+"team": "PAL Blue Knights (TB) 12U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 222,
+"team": "Tampa Bay Hockey Club 12U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 223,
+"team": "Lansing Spartans 12U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 224,
+"team": "Boston Junior Rangers",
+"held": 11,
+"played": 20,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 225,
+"team": "Woburn Tanners 12U A",
+"held": 0,
+"played": 13,
+"short": 13,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 226,
+"team": "Clarence Mustangs (TB) 12U AA",
+"held": 2,
+"played": 22,
+"short": 20,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 227,
+"team": "Westchester Vipers 12U AA",
+"held": 0,
+"played": 23,
+"short": 23,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 228,
+"team": "Montgomery Ice Devils 12U AA",
+"held": 5,
+"played": 36,
+"short": 31,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 229,
+"team": "California Bears (#2) 12U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 230,
+"team": "Ann Arbor Bombers (Orange) 12U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 231,
+"team": "Boston Jr Terriers (Nones)",
+"held": 10,
+"played": 17,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 232,
+"team": "Omaha Jr Mavericks (Black) 12U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2014",
+"rank": 233,
+"team": "Yale Bulldogs",
+"held": 28,
+"played": 38,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 234,
+"team": "Greater Boston Jr Bruins",
+"held": 15,
+"played": 23,
+"short": 8,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 235,
+"team": "Boston Americans",
+"held": 18,
+"played": 23,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 236,
+"team": "Middlesex Icemen",
+"held": 8,
+"played": 14,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 237,
+"team": "Boston Jr Terriers (Barravecchio)",
+"held": 11,
+"played": 16,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 238,
+"team": "Walpole Express (Elite)",
+"held": 14,
+"played": 18,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 239,
+"team": "Philadelphia Flyers Elite",
+"held": 19,
+"played": 22,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 240,
+"team": "Vermont Jr Catamounts (Select)",
+"held": 20,
+"played": 26,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 241,
+"team": "Long Island Arrows",
+"held": 28,
+"played": 32,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 242,
+"team": "Hartford Jr Wolfpack",
+"held": 28,
+"played": 34,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 243,
+"team": "Northern Cyclones Academy (T1-Upper)",
+"held": 17,
+"played": 24,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 244,
+"team": "Boston Ice Dogs",
+"held": 13,
+"played": 20,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 245,
+"team": "95 Giants (Elite)",
+"held": 13,
+"played": 20,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 246,
+"team": "Westchester Express",
+"held": 20,
+"played": 25,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 247,
+"team": "Lovell Winter Club (Select #1)",
+"held": 16,
+"played": 21,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 248,
+"team": "Middlesex Islanders East (Brooks)",
+"held": 23,
+"played": 29,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 249,
+"team": "New England Knights (Elite)",
+"held": 11,
+"played": 14,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 250,
+"team": "Walpole Express (Select)",
+"held": 13,
+"played": 17,
+"short": 4,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 251,
+"team": "Minuteman Flames (Graham)",
+"held": 12,
+"played": 24,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 252,
+"team": "Ohio Prospects",
+"held": 17,
+"played": 23,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 253,
+"team": "Bay State Breakers (T1-Upper)",
+"held": 11,
+"played": 20,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2014",
+"rank": 254,
+"team": "Springfield Jr Thunderbirds (Select)",
+"held": 15,
+"played": 21,
+"short": 6,
 "kind": "GAMES"
 },
 {
@@ -416,6 +3701,213 @@
 "kind": "GAMES"
 },
 {
+"year": "2015",
+"rank": 34,
+"team": "Ohio Blue Jackets",
+"held": 31,
+"played": 32,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 36,
+"team": "Anaheim Jr Ducks (#2) 11U AA",
+"held": 16,
+"played": 33,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 37,
+"team": "Madison Capitols",
+"held": 26,
+"played": 27,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 40,
+"team": "Connecticut Jr Rangers",
+"held": 29,
+"played": 30,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 41,
+"team": "West Seneca Wings (Gold) 11U AA",
+"held": 16,
+"played": 32,
+"short": 16,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 42,
+"team": "Battle Creek Bombers 11U A",
+"held": 7,
+"played": 36,
+"short": 29,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 44,
+"team": "East Coast Wizards (Elite)",
+"held": 27,
+"played": 28,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 47,
+"team": "Toledo Cherokee 11U A",
+"held": 10,
+"played": 33,
+"short": 23,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 50,
+"team": "Utica Jr Comets",
+"held": 34,
+"played": 35,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 52,
+"team": "Crystal Lake Yellowjackets (CSDHL) 11U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2015",
+"rank": 53,
+"team": "Texas Tigers 11U AA",
+"held": 2,
+"played": 28,
+"short": 26,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 60,
+"team": "New England Bulldogs",
+"held": 21,
+"played": 22,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 64,
+"team": "CarShield",
+"held": 37,
+"played": 38,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 71,
+"team": "Boston Advantage (Elite)",
+"held": 19,
+"played": 24,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 73,
+"team": "Boston Junior Rangers",
+"held": 24,
+"played": 25,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 74,
+"team": "Casco Bay Mariners",
+"held": 25,
+"played": 26,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 89,
+"team": "Boston Jr Terriers (T1-Platinum-White)",
+"held": 19,
+"played": 21,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 91,
+"team": "Milwaukee Jr Admirals",
+"held": 29,
+"played": 36,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 93,
+"team": "Greater Boston Jr Bruins",
+"held": 22,
+"played": 27,
+"short": 5,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 94,
+"team": "Palmyra Black Knights",
+"held": 26,
+"played": 28,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 95,
+"team": "Top Gun (McGuirk)",
+"held": 20,
+"played": 23,
+"short": 3,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 96,
+"team": "Fox Motors",
+"held": 27,
+"played": 29,
+"short": 2,
+"kind": "GAMES"
+},
+{
+"year": "2015",
+"rank": 97,
+"team": "Northern CT Nor'Easter",
+"held": 23,
+"played": 28,
+"short": 5,
+"kind": "GAMES"
+},
+{
 "year": "2016",
 "rank": 1,
 "team": "Little Caesars",
@@ -486,6 +3978,834 @@
 "played": 33,
 "short": 1,
 "kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 33,
+"team": "Philadelphia Hockey Club",
+"held": 31,
+"played": 32,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 35,
+"team": "St Louis Knights 10U AA",
+"held": 0,
+"played": 36,
+"short": 36,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 36,
+"team": "Littleton Hawks (Black) 10U AA",
+"held": 1,
+"played": 35,
+"short": 34,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 37,
+"team": "Tampa Bay Crunch 10U AA",
+"held": 0,
+"played": 14,
+"short": 14,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 38,
+"team": "Vegas Jr Golden Knights",
+"held": 35,
+"played": 36,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 42,
+"team": "Victory Honda",
+"held": 29,
+"played": 30,
+"short": 1,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 46,
+"team": "Nashville Warriors 10U AA",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 48,
+"team": "Chicago Jets (CSDHL) 10U AA",
+"held": 3,
+"played": 34,
+"short": 31,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 51,
+"team": "Great Lakes HC 10U AA",
+"held": 0,
+"played": 18,
+"short": 18,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 53,
+"team": "Lake County Vipers (CSDHL) 10U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 58,
+"team": "Hartland Huskies (Black) 10U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 59,
+"team": "Crystal Lake Yellowjackets (CSDHL) 10U AA",
+"held": 3,
+"played": 31,
+"short": 28,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 62,
+"team": "Arizona Bobcats 10U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 63,
+"team": "San Jose Jr Sharks (#1) 10U A",
+"held": 0,
+"played": 23,
+"short": 23,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 65,
+"team": "Chicago Hawks (CSDHL) 10U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 70,
+"team": "Oakland Jr Grizzlies 10U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 71,
+"team": "West Dundee Leafs (CSDHL) 10U AA",
+"held": 0,
+"played": 33,
+"short": 33,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 73,
+"team": "St Clair Shores Saints (Red) 10U AA",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 74,
+"team": "San Diego Jr Gulls 10U A",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 75,
+"team": "Kansas City Scouts 10U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 77,
+"team": "Saginaw Jr Spirit 10U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 79,
+"team": "Palm Beach Hawks 10U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 82,
+"team": "Northwest Chargers (CSDHL) 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 83,
+"team": "NoCo Jr Eagles 10U AA",
+"held": 0,
+"played": 23,
+"short": 23,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 84,
+"team": "Allegheny Badgers (#1) 10U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 87,
+"team": "Midland Northstars 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 89,
+"team": "Peconic Wildcats (Major) 10U A",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 91,
+"team": "Omaha Jr Mavericks (Black) 10U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 93,
+"team": "Livonia Knights (Blue) 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 94,
+"team": "Arizona Jr Sun Devils 10U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 95,
+"team": "Anaheim Jr Ducks (#1) 10U A",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 96,
+"team": "Vernon Hills Ice Dogs (CSDHL) 10U AA",
+"held": 0,
+"played": 20,
+"short": 20,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 97,
+"team": "HB Detroit 10U AA",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 98,
+"team": "Sylvania North Stars (Red) 10U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 99,
+"team": "Carolina Junior Canes (Black) 10U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 100,
+"team": "Toledo Cherokee 10U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 101,
+"team": "Tampa Bay Hockey Club 10U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 102,
+"team": "Florida Jr Panthers 10U AA",
+"held": 0,
+"played": 18,
+"short": 18,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 103,
+"team": "Rochester Jr Americans",
+"held": 12,
+"played": 23,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 104,
+"team": "Lehigh Valley Phantoms",
+"held": 16,
+"played": 25,
+"short": 9,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 105,
+"team": "Lovell Winter Club (Elite)",
+"held": 1,
+"played": 18,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 106,
+"team": "St James HC 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 107,
+"team": "St Louis Sting 10U AA",
+"held": 2,
+"played": 26,
+"short": 24,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 108,
+"team": "Team Maryland",
+"held": 9,
+"played": 26,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 109,
+"team": "California Jr Reign 10U A",
+"held": 0,
+"played": 13,
+"short": 13,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 110,
+"team": "Boston Jr Terriers (T1-Platinum-Red)",
+"held": 5,
+"played": 16,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 111,
+"team": "Joliet Jaguars (CSDHL) 10U AA",
+"held": 0,
+"played": 27,
+"short": 27,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 112,
+"team": "Florida Jr Everblades 10U AA",
+"held": 0,
+"played": 19,
+"short": 19,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 113,
+"team": "Columbus Cannons (Olsgard) 10U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 114,
+"team": "Windy City Storm",
+"held": 27,
+"played": 33,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 115,
+"team": "New Jersey Jr Titans (Red) 10U AA",
+"held": 0,
+"played": 34,
+"short": 34,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 116,
+"team": "Wonderland Wizards 10U AA",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 117,
+"team": "Pittsburgh (PHA) Icemen 10U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 118,
+"team": "Sno-King Jr Thunderbirds 10U A1",
+"held": 0,
+"played": 10,
+"short": 10,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 119,
+"team": "Palmyra Black Knights",
+"held": 12,
+"played": 26,
+"short": 14,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 120,
+"team": "Denver U Jr Pioneers 10U AA",
+"held": 1,
+"played": 19,
+"short": 18,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 121,
+"team": "MassConn United (T1-Platinum)",
+"held": 9,
+"played": 21,
+"short": 12,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 122,
+"team": "Boston Jr Falcons",
+"held": 13,
+"played": 20,
+"short": 7,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 123,
+"team": "Wissahickon Warriors 10U AA",
+"held": 0,
+"played": 35,
+"short": 35,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 124,
+"team": "Fond du Lac Thunder 10U 1A",
+"held": 0,
+"played": 10,
+"short": 10,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 125,
+"team": "Marquette Junior Wildcats 10U AA",
+"held": 1,
+"played": 28,
+"short": 27,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 126,
+"team": "Sioux Falls Flyers (Blue#1) 10U A",
+"held": 0,
+"played": 5,
+"short": 5,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 127,
+"team": "North Country Cougars 10U AA",
+"held": 0,
+"played": 13,
+"short": 13,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 128,
+"team": "Hartland Huskies (Silver) 10U AA",
+"held": 0,
+"played": 37,
+"short": 37,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 129,
+"team": "Canton Steel 10U AA",
+"held": 0,
+"played": 17,
+"short": 17,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 130,
+"team": "Highland Park Falcons (CSDHL) 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 131,
+"team": "Bay State Breakers (T1-Platinum)",
+"held": 7,
+"played": 18,
+"short": 11,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 132,
+"team": "Ann Arbor Bombers (Orange) 10U AA",
+"held": 0,
+"played": 29,
+"short": 29,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 133,
+"team": "Vermont Jr Catamounts",
+"held": 14,
+"played": 20,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 134,
+"team": "Arapahoe Warriors (Navy) 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 135,
+"team": "Naperville Sabres (CSDHL) 10U AA",
+"held": 0,
+"played": 28,
+"short": 28,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 136,
+"team": "Raleigh Raptors 10U AA",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 137,
+"team": "Valley Thunder 10U AA",
+"held": 0,
+"played": 24,
+"short": 24,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 138,
+"team": "Long Beach Lightning 10U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 139,
+"team": "Canton Bulldogs 10U A",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 140,
+"team": "California Goldrush 10U A",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 141,
+"team": "Tri-Cities Jr Americans 10U AA",
+"held": 0,
+"played": 32,
+"short": 32,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 142,
+"team": "Boston Jr Terriers (T1-Platinum-White)",
+"held": 8,
+"played": 18,
+"short": 10,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 143,
+"team": "Ashburn Xtreme 10U AA",
+"held": 0,
+"played": 30,
+"short": 30,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 144,
+"team": "Nassau County Lions 10U AA",
+"held": 0,
+"played": 31,
+"short": 31,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 145,
+"team": "Hingham Harbormen (Herman) 10U A",
+"held": 0,
+"played": 13,
+"short": 13,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 146,
+"team": "Chicago Phantoms",
+"held": 22,
+"played": 28,
+"short": 6,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 147,
+"team": "Waunakee Wildcats 10U 1A",
+"held": 0,
+"played": 11,
+"short": 11,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 148,
+"team": "Orchard Lake 10U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 149,
+"team": "Colorado Extreme 10U AA",
+"held": 0,
+"played": 21,
+"short": 21,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 150,
+"team": "Greater Springfield Aces",
+"held": 13,
+"played": 30,
+"short": 17,
+"kind": "GAMES"
+},
+{
+"year": "2016",
+"rank": 151,
+"team": "Rochester Rattlers (Purple) 10U AA",
+"held": 0,
+"played": 26,
+"short": 26,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 152,
+"team": "Compuware 10U AA",
+"held": 0,
+"played": 22,
+"short": 22,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 153,
+"team": "Winnetka Warriors (CSDHL) 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 154,
+"team": "Alaska Oilers 10U AA",
+"held": 0,
+"played": 25,
+"short": 25,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 155,
+"team": "Orange County HC (#2) 10U A",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
+},
+{
+"year": "2016",
+"rank": 156,
+"team": "LA Jr Kings (Desjardins) 10U A",
+"held": 0,
+"played": 15,
+"short": 15,
+"kind": "NAME?"
 }
 ]
 }
