@@ -19,13 +19,13 @@ EVENTS=[{'year':'2016','match':'International Silver Stick · Sarnia','fmt':{
            ['Teams level on points','1 Head-to-head · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes · 4 Fastest goal in the first game'],
            ['Quarterfinals','Sat evening · A1 v C2 · C1 v A2 · B1 v D2 · D1 v B2'],['Semifinals','Sun morning · the A/C winners meet, the B/D winners meet'],['Playoff overtime','3 on 3, 15 minutes, next goal wins'],['Final','Sun 1:00 PM']]}},
  {'year':'2014','match':'Tier 1 Elite Youth Championships','fmt':{
-  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Sat–Mon, Dec 5–7','url':'https://t1ehl.com/','gword':'Group','gp':3,'wc':99,'nosim':1,'pts3':1,'next':'flight semifinals',
+  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Sat–Mon, Dec 5–7','url':'https://t1ehl.com/','gword':'Group','gp':3,'wc':99,'nosim':1,'pts3':1,'scen':{'pools':['DeBrincat A','DeBrincat B','Jones A','Jones B','Tkachuk A','Tkachuk B'],'gp':3,'ot':1},'next':'flight semifinals',
   'chips':['24 teams','3 flights','6 groups of 4','Top 2 in each group advance'],
   'rules':[['Format','Three flights of eight teams: DeBrincat, Jones and Tkachuk. Each flight has a Group A and a Group B of four.'],['Group games','3 each: every team in your group, Sat and Sun'],['Points',T1],
            ['Who advances','The top two in each group go to their flight\'s semifinals Sun evening: A1 v B2 and A2 v B1'],['Everyone else','A3 v B4 and A4 v B3 start the consolation side'],
            ['Monday','Each flight plays a championship game, a 3rd place game and two consolation games']]}},
  {'year':'2013','match':'Tier 1 Elite Youth Championships','fmt':{
-  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Fri–Sun, Dec 4–6','url':'https://t1ehl.com/','gword':'Group','wc':99,'nosim':1,'pts3':1,
+  'name':'Tier 1 Elite Youth Championships','place':'Detroit, Michigan','dates':'Fri–Sun, Dec 4–6','url':'https://t1ehl.com/','gword':'Group','wc':99,'nosim':1,'pts3':1,'scen':{'pools':['Connor A','Connor B','Larkin A','Larkin B'],'gp':3,'ot':1},
   'chips':['3 flights','5 groups','Group games Fri and Sat'],
   'rules':[['Format','Three flights: Connor (two groups of six), Larkin (two groups of four) and Slavin (one group of ten).'],['Group games','Fri and Sat'],['Points',T1],
            ['Connor and Larkin','Sat night: first in one group plays second in the other. Those are the semifinals. The rest play placement games.'],

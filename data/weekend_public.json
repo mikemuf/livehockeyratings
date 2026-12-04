@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 5:33 PM CT",
+ "updated": "Fri Dec 4, 5:42 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -14522,6 +14522,18 @@
      "wc": 99,
      "nosim": 1,
      "pts3": 1,
+     "scen": {
+      "pools": [
+       "DeBrincat A",
+       "DeBrincat B",
+       "Jones A",
+       "Jones B",
+       "Tkachuk A",
+       "Tkachuk B"
+      ],
+      "gp": 3,
+      "ot": 1
+     },
      "next": "flight semifinals",
      "chips": [
       "24 teams",
@@ -14738,18 +14750,18 @@
       "Buffalo Regals (Rainey)"
      ],
      "Group 2": [
-      "Upper Canada Cyclones",
-      "Brantford 99ers",
-      "Markham Majors",
-      "Credit River Capitals",
-      "Cambridge Hawks"
-     ],
-     "Group 3": [
       "Toronto Nationals",
       "London Jr Knights",
       "Ajax Pickering Raiders",
       "Halton Hurricanes",
       "North Bay Trappers"
+     ],
+     "Group 3": [
+      "Upper Canada Cyclones",
+      "Brantford 99ers",
+      "Markham Majors",
+      "Credit River Capitals",
+      "Cambridge Hawks"
      ],
      "Group 4": [
       "York Simcoe Express",
@@ -14771,7 +14783,7 @@
       "b": "York Simcoe Express"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:00 AM",
@@ -14801,7 +14813,7 @@
       "b": "Kitchener Jr Rangers"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:15 AM",
@@ -14821,7 +14833,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:30 AM",
@@ -14831,7 +14843,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "10:45 AM",
@@ -14851,7 +14863,7 @@
       "b": "Buffalo Regals (Rainey)"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "12:45 PM",
@@ -14881,7 +14893,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:00 PM",
@@ -14901,7 +14913,7 @@
       "b": "Waterloo Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:15 PM",
@@ -14911,7 +14923,7 @@
       "b": "Upper Canada Cyclones"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "4:30 PM",
@@ -14921,7 +14933,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "6:15 PM",
@@ -14941,7 +14953,7 @@
       "b": "Oakville Rangers"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:30 PM",
@@ -14971,7 +14983,7 @@
       "b": "Kuper Academy M13 D1"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:15 AM",
@@ -15011,7 +15023,7 @@
       "b": "Waterloo Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:30 AM",
@@ -15021,7 +15033,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:45 AM",
@@ -15031,7 +15043,7 @@
       "b": "Halton Hurricanes"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "11:00 AM",
@@ -15051,7 +15063,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "12:45 PM",
@@ -15091,7 +15103,7 @@
       "b": "Oakland Jr Grizzlies"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:15 PM",
@@ -15101,7 +15113,7 @@
       "b": "Ajax Pickering Raiders"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "4:30 PM",
@@ -15121,7 +15133,7 @@
       "b": "Buffalo Regals (Rainey)"
      },
      {
-      "p": "Group 2",
+      "p": "Group 3",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "6:15 PM",
@@ -15131,7 +15143,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 3",
+      "p": "Group 2",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:30 PM",
@@ -16319,6 +16331,16 @@
      "wc": 99,
      "nosim": 1,
      "pts3": 1,
+     "scen": {
+      "pools": [
+       "Connor A",
+       "Connor B",
+       "Larkin A",
+       "Larkin B"
+      ],
+      "gp": 3,
+      "ot": 1
+     },
      "chips": [
       "3 flights",
       "5 groups",
