@@ -721,3 +721,13 @@
 2017|4|3:00 PM|Cambridge Hawks|Kitchener Jr Rangers|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2017|4|7:00 PM|Huron Perth Lakers|Central Ontario Wolves|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
 2017|4|7:15 PM|Cumberland Jr. Grads|Amherst Knights|Hamilton, ON|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|8:00 AM|Toronto Titans|Credit River Capitals|Dofasco - FH Sherman Recreation - East Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|8:05 AM|Kitchener Jr Rangers|Amherst Knights|Dofasco - FH Sherman Recreation - West Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|9:15 AM|Hamilton Steel|Cambridge Hawks|Dofasco - FH Sherman Recreation - East Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|9:30 AM|Central Ontario Wolves|Saints Hockey Club|Dofasco - FH Sherman Recreation - West Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|1:30 PM|Huron Perth Lakers|Toronto Titans|Dofasco - FH Sherman Recreation - East Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|1:45 PM|Credit River Capitals|Central Ontario Wolves|Dofasco - FH Sherman Recreation - West Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|2:45 PM|Amherst Knights|Hamilton Steel|Dofasco - FH Sherman Recreation - East Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|3:00 PM|Cambridge Hawks|Cumberland Jr. Grads|Dofasco - FH Sherman Recreation - West Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|7:00 PM|Saints Hockey Club|Huron Perth Lakers|Dofasco - FH Sherman Recreation - East Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern
+2017|5|7:15 PM|Cumberland Jr. Grads|Kitchener Jr Rangers|Dofasco - FH Sherman Recreation - West Pad|Tournament|Hamilton Steel Classic · Hamilton, Ontario|Eastern

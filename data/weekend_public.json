@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 4:30 PM CT",
+ "updated": "Fri Dec 4, 4:34 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -996,7 +996,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2011": {
@@ -2222,7 +2222,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2013": {
@@ -3589,7 +3589,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2014": {
@@ -5161,7 +5161,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2015": {
@@ -6193,7 +6193,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2016": {
@@ -7581,7 +7581,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    }
   },
   "2017": {
@@ -7637,7 +7637,7 @@
       "kind": "Tournament",
       "name": "Hamilton Steel Classic · Hamilton, Ontario",
       "tz": "Eastern",
-      "n": 6,
+      "n": 20,
       "days": [
        {
         "d": "Fri Dec 4",
@@ -7677,6 +7677,95 @@
           "Toronto Titans",
           "Saints Hockey Club",
           "Hamilton, ON"
+         ],
+         [
+          "2:45 PM",
+          "Hamilton Steel",
+          "Cumberland Jr Grads",
+          "Hamilton, ON"
+         ],
+         [
+          "3:00 PM",
+          "Cambridge Hawks",
+          "Kitchener Jr Rangers",
+          "Hamilton, ON"
+         ],
+         [
+          "7:00 PM",
+          "Huron-Perth Lakers",
+          "Central Ontario Wolves",
+          "Hamilton, ON"
+         ],
+         [
+          "7:15 PM",
+          "Cumberland Jr Grads",
+          "Amherst Knights",
+          "Hamilton, ON"
+         ]
+        ]
+       },
+       {
+        "d": "Sat Dec 5",
+        "g": [
+         [
+          "8:00 AM",
+          "Toronto Titans",
+          "Credit River Capitals",
+          "Dofasco - FH Sherman Recreation - East Pad"
+         ],
+         [
+          "8:05 AM",
+          "Kitchener Jr Rangers",
+          "Amherst Knights",
+          "Dofasco - FH Sherman Recreation - West Pad"
+         ],
+         [
+          "9:15 AM",
+          "Hamilton Steel",
+          "Cambridge Hawks",
+          "Dofasco - FH Sherman Recreation - East Pad"
+         ],
+         [
+          "9:30 AM",
+          "Central Ontario Wolves",
+          "Saints Hockey Club",
+          "Dofasco - FH Sherman Recreation - West Pad"
+         ],
+         [
+          "1:30 PM",
+          "Huron-Perth Lakers",
+          "Toronto Titans",
+          "Dofasco - FH Sherman Recreation - East Pad"
+         ],
+         [
+          "1:45 PM",
+          "Credit River Capitals",
+          "Central Ontario Wolves",
+          "Dofasco - FH Sherman Recreation - West Pad"
+         ],
+         [
+          "2:45 PM",
+          "Amherst Knights",
+          "Hamilton Steel",
+          "Dofasco - FH Sherman Recreation - East Pad"
+         ],
+         [
+          "3:00 PM",
+          "Cambridge Hawks",
+          "Cumberland Jr Grads",
+          "Dofasco - FH Sherman Recreation - West Pad"
+         ],
+         [
+          "7:00 PM",
+          "Saints Hockey Club",
+          "Huron-Perth Lakers",
+          "Dofasco - FH Sherman Recreation - East Pad"
+         ],
+         [
+          "7:15 PM",
+          "Cumberland Jr Grads",
+          "Kitchener Jr Rangers",
+          "Dofasco - FH Sherman Recreation - West Pad"
          ]
         ]
        }
@@ -8114,7 +8203,7 @@
       ]
      }
     ],
-    "built": "2026-12-04 14:52"
+    "built": "2026-12-04 16:34"
    },
    "sections": []
   }
@@ -12928,12 +13017,12 @@
       "Vaughan Kings"
      ],
      [
-      "Elgin Middlesex Canucks",
-      "Little Caesars"
-     ],
-     [
       "Toronto Jr Canadiens",
       "Team Illinois"
+     ],
+     [
+      "Elgin Middlesex Canucks",
+      "Little Caesars"
      ],
      [
       "Florida Surf",
@@ -16748,8 +16837,8 @@
      "All teams": [
       "Syracuse Nationals",
       "Philadelphia Hockey Club",
-      "PAL Islanders",
       "Tampa Bay Jr Lightning",
+      "PAL Islanders",
       "Rochester Saints",
       "Seacoast Performance Academy",
       "Wilkes Barre Scranton Knights",
@@ -17626,8 +17715,8 @@
      ],
      "Group 2": [
       "Pittsburgh Predators",
-      "Philadelphia Hockey Club",
       "Ohio Blue Jackets",
+      "Philadelphia Hockey Club",
       "PAL Jr Islanders",
       "Tampa Bay Jr Lightning",
       "Team Illinois",
@@ -18351,6 +18440,256 @@
    }
   ],
   "2017": [
+   {
+    "pools": {
+     "Group 1": [
+      "Central Ontario Wolves",
+      "Toronto Titans",
+      "Credit River Capitals",
+      "Huron-Perth Lakers",
+      "Saints Hockey Club"
+     ],
+     "Group 2": [
+      "Hamilton Steel",
+      "Kitchener Jr Rangers",
+      "Cambridge Hawks",
+      "Amherst Knights",
+      "Cumberland Jr Grads"
+     ]
+    },
+    "games": [
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:00 AM",
+      "sort": 420,
+      "rink": "Hamilton, ON",
+      "a": "Saints Hockey Club",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "7:15 AM",
+      "sort": 435,
+      "rink": "Hamilton, ON",
+      "a": "Central Ontario Wolves",
+      "b": "Toronto Titans"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:15 AM",
+      "sort": 495,
+      "rink": "Hamilton, ON",
+      "a": "Kitchener Jr Rangers",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "8:30 AM",
+      "sort": 510,
+      "rink": "Hamilton, ON",
+      "a": "Amherst Knights",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:30 PM",
+      "sort": 750,
+      "rink": "Hamilton, ON",
+      "a": "Credit River Capitals",
+      "b": "Huron-Perth Lakers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "12:45 PM",
+      "sort": 765,
+      "rink": "Hamilton, ON",
+      "a": "Toronto Titans",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "1:45 PM",
+      "sort": 825,
+      "rink": "Hamilton, ON",
+      "a": "Hamilton Steel",
+      "b": "Cumberland Jr Grads"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "2:00 PM",
+      "sort": 840,
+      "rink": "Hamilton, ON",
+      "a": "Cambridge Hawks",
+      "b": "Kitchener Jr Rangers"
+     },
+     {
+      "p": "Group 1",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:00 PM",
+      "sort": 1080,
+      "rink": "Hamilton, ON",
+      "a": "Huron-Perth Lakers",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "ct": "6:15 PM",
+      "sort": 1095,
+      "rink": "Hamilton, ON",
+      "a": "Cumberland Jr Grads",
+      "b": "Amherst Knights"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:00 AM",
+      "sort": 10420,
+      "rink": "Dofasco - FH Sherman Recreation - East Pad",
+      "a": "Toronto Titans",
+      "b": "Credit River Capitals"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "7:05 AM",
+      "sort": 10425,
+      "rink": "Dofasco - FH Sherman Recreation - West Pad",
+      "a": "Kitchener Jr Rangers",
+      "b": "Amherst Knights"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:15 AM",
+      "sort": 10495,
+      "rink": "Dofasco - FH Sherman Recreation - East Pad",
+      "a": "Hamilton Steel",
+      "b": "Cambridge Hawks"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "8:30 AM",
+      "sort": 10510,
+      "rink": "Dofasco - FH Sherman Recreation - West Pad",
+      "a": "Central Ontario Wolves",
+      "b": "Saints Hockey Club"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:30 PM",
+      "sort": 10750,
+      "rink": "Dofasco - FH Sherman Recreation - East Pad",
+      "a": "Huron-Perth Lakers",
+      "b": "Toronto Titans"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "12:45 PM",
+      "sort": 10765,
+      "rink": "Dofasco - FH Sherman Recreation - West Pad",
+      "a": "Credit River Capitals",
+      "b": "Central Ontario Wolves"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "1:45 PM",
+      "sort": 10825,
+      "rink": "Dofasco - FH Sherman Recreation - East Pad",
+      "a": "Amherst Knights",
+      "b": "Hamilton Steel"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "2:00 PM",
+      "sort": 10840,
+      "rink": "Dofasco - FH Sherman Recreation - West Pad",
+      "a": "Cambridge Hawks",
+      "b": "Cumberland Jr Grads"
+     },
+     {
+      "p": "Group 1",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:00 PM",
+      "sort": 11080,
+      "rink": "Dofasco - FH Sherman Recreation - East Pad",
+      "a": "Saints Hockey Club",
+      "b": "Huron-Perth Lakers"
+     },
+     {
+      "p": "Group 2",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "ct": "6:15 PM",
+      "sort": 11095,
+      "rink": "Dofasco - FH Sherman Recreation - West Pad",
+      "a": "Cumberland Jr Grads",
+      "b": "Kitchener Jr Rangers"
+     }
+    ],
+    "ptw": {},
+    "circle": [],
+    "watch": {},
+    "fmt": {
+     "name": "Hamilton Steel Classic",
+     "place": "Hamilton, Ontario",
+     "dates": "Fri–Sat, Dec 4–5",
+     "gword": "Group",
+     "gp": 9,
+     "wc": 99,
+     "nosim": 1,
+     "minor": 1,
+     "playoffs": [],
+     "chips": [
+      "10 teams",
+      "20 games listed",
+      "2 groups"
+     ],
+     "rules": [
+      [
+       "Format",
+       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+      ],
+      [
+       "Standings",
+       "2 points for a win, 1 for a tie, until the event's rules are added"
+      ]
+     ],
+     "slug": "hamilton-steel-classic-hamilton"
+    }
+   },
    {
     "pools": {
      "All teams": [
