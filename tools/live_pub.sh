@@ -16,7 +16,7 @@ W=json.load(open('data/weekend_public.json'))
 W['updated']=datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).strftime('%a %b %-d, %-I:%M %p')+' CT'
 json.dump(W,open('data/weekend_public.json','w'),ensure_ascii=False,indent=1)
 P
-node --check build/weekend.js   # a broken page script stops the publish (enforced Dec 2 2026: a quote slip left the whole Game Day page blank on the test build)
+node --check build/scen.js && node tools/scenario/test_scen.js >/dev/null && node --check build/weekend.js   # a broken page script stops the publish (enforced Dec 2 2026: a quote slip left the whole Game Day page blank on the test build)
 python3 build/build.py >/dev/null
 python3 tools/video_box.py >/dev/null   # scorers for every game on the pages that we hold on video (Nov 30 2026)
 python3 tools/ev_page_check.py   # a tournament page shows only its own event (enforced Dec 3 2026)
