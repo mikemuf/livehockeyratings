@@ -44,7 +44,7 @@ for g in json.load(open('data/pending_games.json')): add(g,rep)
 assert os.path.exists('data/games_mhr_fill.json')
 if True:
     # Dec 2 2026: a member reported Team Alaska (2013) missing; it had no games on the pages, so its four held games are switched on ahead of the full 2013 fill
-    _mf=[g for g in json.load(open('data/games_mhr_fill.json')) if g[0] in ('2011','2014','2015','2016') or (g[0]=='2013' and 'Team Alaska' in (g[2],g[4]))];BASE.extend(_mf);print('season fill games',len(_mf))
+    _mf=[g for g in json.load(open('data/games_mhr_fill.json')) if g[0] in ('2011','2014','2015','2016') or (g[0]=='2013' and 'Team Alaska' in (g[2],g[4])) or g[:6]==['2013','2026-11-29','Windy City Storm',4,'Chicago Fury',2]];BASE.extend(_mf);print('season fill games',len(_mf))
     assert len(_mf)>=5000,'season fill games fell to %d (was 5390 on Dec 2 2026): do not publish'%len(_mf)  # enforced check added Dec 2 2026 after a comment placed mid-line cut the fill out of two publishes
     # 2017 SEASON GAMES (owner Dec 2 2026 5:25 PM: "finish the 2017s, whatever it takes"). The outside ranking site put up its human check, so these come from
     # games we hold ourselves (player/data/db.json GAMES for the 2017 teams; written by the snippet in data/README_2017_games.md): both teams in the 2017 ratings, one game once.
