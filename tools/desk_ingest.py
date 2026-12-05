@@ -4,7 +4,7 @@ Lines: SEASON~GAME~AGE~V~H~vs~hs~LIVE|FINAL then GOAL~period~mm:ss~V|H~#N NAME~#
 Scores go through ev_live.py (per age), boxes of FINAL games through live_full.py.
 Dec 4 2026: built so a helper desk's reading goes on the site without the lead re-reading it."""
 import sys,re,subprocess,collections
-AGE={'13O':2013,'13U':2013,'14U':2012,'15O':2011,'12U':2014}
+AGE={'13O':2013,'13U':2013,'14U':2012,'15O':2011,'12U':2014,'11U':2015,'10U':2016,'9U':2017}  # Dec 5 2026 3:45 PM: 10U was missing, so Sarnia 3204945's final was silently dropped for 90 minutes
 t=open(sys.argv[1]).read().replace('\\','')
 games=[];cur=None
 for ln in t.split('\n'):
