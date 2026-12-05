@@ -1510,6 +1510,17 @@
 "team directory"
 ]
 ],
+"https://gamesheetstats.com/seasons/15508/games": [
+[
+"8:15 PM",
+"2011",
+"Colorado Thunderbirds",
+"Colorado Rampage",
+"https://gamesheetstats.com/seasons/15508/games/3040944",
+"Colorado",
+"game page"
+]
+],
 "https://gamesheetstats.com/seasons/15447/games": [
 [
 "6:00 PM",
@@ -1927,15 +1938,26 @@
 "game page"
 ]
 ],
+"https://gamesheetstats.com/seasons/15387/games": [
+[
+"5:00 PM",
+"2014",
+"Long Island Royals",
+"PAL Jr Islanders",
+"https://gamesheetstats.com/seasons/15387/games/2989227",
+"New York",
+"game page"
+]
+],
 "https://gamesheetstats.com/seasons/15008/games": [
 [
 "6:30 PM",
 "2015",
 "Boston Jr Terriers (T1-Platinum-Red)",
 "Seacoast Spartans",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2948442",
 "New England",
-"league guess: confirm"
+"game page"
 ]
 ],
 "https://gamesheetstats.com/seasons/15650/games": [
@@ -2286,30 +2308,12 @@
 ""
 ],
 [
-"5:00 PM",
-"2014",
-"Long Island Royals",
-"PAL Jr Islanders",
-"",
-"New York",
-""
-],
-[
 "8:10 PM",
 "2011",
 "OHC",
 "San Jose Jr Sharks",
 "",
 "Colorado event · Denver area",
-""
-],
-[
-"8:15 PM",
-"2011",
-"Colorado Thunderbirds",
-"Colorado Rampage",
-"",
-"Colorado",
 ""
 ]
 ]
