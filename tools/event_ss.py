@@ -88,6 +88,23 @@ for y,D in W['divs'].items():
             seen|=c;comps.append(sorted(c,key=lambda t:(R[y].get(t,{}).get('na') or 999,t)))
         comps.sort(key=lambda c:(R[y].get(c[0],{}).get('na') or 999))
         pools={('Group %d'%(i+1) if len(comps)>1 else 'All teams'):c for i,c in enumerate(comps)};pof={t:p for p,ts in pools.items() for t in ts}
+        # HAMILTON STEEL CLASSIC, real division letters and who advances (RULES-A-1807, Muse, read from the event's rules PDF and division pages Dec 4 2026).
+        # Only the age groups where "top N of each division advance" is the whole rule: U10 (2017), U12 (2015), U13 (2014) top two; U14 (2013) top three.
+        # U11 (2016, cross-division play + wild cards) and U15 (2012, winners + three wild cards) are NOT simple and stay without a checker until that is coded.
+        HAM={'2017':(2,{'Saints Hockey Club':'A','Hamilton Steel':'B'},'Top two in each division go to the semifinals: 1A v 2B and 2A v 1B.'),
+             '2015':(2,{'Hamilton Steel':'A','Markham Majors':'B','Mississauga Senators':'C'},'The top two in each division go on. The three division winners are ranked 1 to 3 and the second-place teams 4 to 6; ranks 1 and 2 go straight to the semifinals, 3 to 6 play quarterfinals.'),
+             '2014':(2,{'London Jr Knights':'A','Brantford 99ers':'B','Central Ontario Wolves':'C','Hamilton Steel':'D'},'The top two in each division go to the quarterfinals. Division winners are ranked 1 to 4, second-place teams 5 to 8: 1 v 8, 4 v 5, 2 v 7, 3 v 6.'),
+             '2013':(3,{'Hamilton Steel':'A','Brantford 99ers':'B'},'The top three in each division go on. The two division winners go straight to the semifinals; second and third play quarterfinals.')}
+        hamX=None
+        if 'Hamilton Steel' in k['name'] and y in HAM:
+            n_,key_,adv_=HAM[y]; ren={}
+            for pn,ts in pools.items():
+                L=[key_[t] for t in ts if t in key_]
+                if len(L)==1: ren[pn]='Division '+L[0]
+            if len(ren)==len(pools)==len(key_):
+                pools={ren[pn]:ts for pn,ts in sorted(pools.items(),key=lambda x:ren[x[0]])};pof={t:pp for pp,ts in pools.items() for t in ts}
+                hamX={'gword':'Division','scen':{'pools':list(pools),'gp':4,'n':n_},'rules':[['Format',str(len(pools))+' divisions. Each team plays four division games.'],['Who advances',adv_],['Division games','No overtime. A tie stands.'],['Standings','2 points for a win, 1 for a tie.'],['Ties in the standings','Head-to-head (two teams only), then most wins, then goal share, then fewest goals against.']]}
+            else: print('HAMILTON DIVISIONS NOT APPLIED',y,ren)
         games=[]
         for di,dd,tm,a,b,lab in rows:
             c,srt=ct(tm);games.append({'p':pof[a],'day':dd[:3],'date':DATES[dd],'ct':c,'sort':di*10000+srt,'rink':lab,'a':a,'b':b})
@@ -101,6 +118,7 @@ for y,D in W['divs'].items():
         # top four go to Sunday's semifinals (4th at 1st, 3rd at 2nd). Point values are not printed by the event: 2 for a win, 1 for a tie is used and said on the page.
         SCEN_AUTO={'silver-stick-regional-st-clair-shores':{'scen':{'pools':['All teams'],'gp':4,'n':4},'rules':[['Format','One pool of nine teams. Each team plays four pool games.'],['Who advances','The top four go to the semifinals Sunday morning: 4th at 1st, 3rd at 2nd. The winners play for the championship Sunday afternoon.'],['Pool games','No overtime in pool games. A tie stands.'],['Standings','2 points for a win, 1 for a tie. The event does not print its point values; this is the usual Silver Stick count.'],['Ties in the standings','Head-to-head first (only when every tied team has played each other), then goal differential (5 a game at most), then goal share.']]}}
         if f['slug'] in SCEN_AUTO and y=='2017': f.update(SCEN_AUTO[f['slug']])
+        if hamX: f.update(hamX)
         W['evs'].setdefault(y,[]).append({'pools':pools,'games':games,'ptw':{},'circle':[],'watch':{},'fmt':f})
         print(y,'AUTO',name,'|',place,len(pof),'teams',len(games),'games',[len(c) for c in comps],f['slug'])
 json.dump(W,open('data/weekend_public.json','w'),indent=1,ensure_ascii=False)

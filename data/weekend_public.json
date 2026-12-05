@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 6:20 PM CT",
+ "updated": "Fri Dec 4, 6:24 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -14742,28 +14742,28 @@
    },
    {
     "pools": {
-     "Group 1": [
-      "Kuper Academy M13 D1",
-      "Central Ontario Wolves",
-      "Oakville Rangers",
-      "Waterloo Wolves",
-      "Buffalo Regals (Rainey)"
-     ],
-     "Group 2": [
+     "Division A": [
       "Toronto Nationals",
       "London Jr Knights",
       "Ajax Pickering Raiders",
       "Halton Hurricanes",
       "North Bay Trappers"
      ],
-     "Group 3": [
+     "Division B": [
       "Upper Canada Cyclones",
       "Brantford 99ers",
       "Markham Majors",
       "Credit River Capitals",
       "Cambridge Hawks"
      ],
-     "Group 4": [
+     "Division C": [
+      "Kuper Academy M13 D1",
+      "Central Ontario Wolves",
+      "Oakville Rangers",
+      "Waterloo Wolves",
+      "Buffalo Regals (Rainey)"
+     ],
+     "Division D": [
       "York Simcoe Express",
       "Hamilton Steel",
       "Oakland Jr Grizzlies",
@@ -14773,7 +14773,7 @@
     },
     "games": [
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:00 AM",
@@ -14783,7 +14783,7 @@
       "b": "York Simcoe Express"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:00 AM",
@@ -14793,7 +14793,7 @@
       "b": "Halton Hurricanes"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:00 AM",
@@ -14803,7 +14803,7 @@
       "b": "Kuper Academy M13 D1"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:15 AM",
@@ -14813,7 +14813,7 @@
       "b": "Kitchener Jr Rangers"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:15 AM",
@@ -14823,7 +14823,7 @@
       "b": "Toronto Nationals"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:15 AM",
@@ -14833,7 +14833,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:30 AM",
@@ -14843,7 +14843,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "10:45 AM",
@@ -14853,7 +14853,7 @@
       "b": "Markham Majors"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "12:30 PM",
@@ -14863,7 +14863,7 @@
       "b": "Buffalo Regals (Rainey)"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "12:45 PM",
@@ -14873,7 +14873,7 @@
       "b": "North Bay Trappers"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "1:00 PM",
@@ -14883,7 +14883,7 @@
       "b": "Chatham-Kent Cyclones"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "1:15 PM",
@@ -14893,7 +14893,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:00 PM",
@@ -14903,7 +14903,7 @@
       "b": "London Jr Knights"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:00 PM",
@@ -14913,7 +14913,7 @@
       "b": "Waterloo Wolves"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:15 PM",
@@ -14923,7 +14923,7 @@
       "b": "Upper Canada Cyclones"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "4:30 PM",
@@ -14933,7 +14933,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "6:15 PM",
@@ -14943,7 +14943,7 @@
       "b": "Ajax Pickering Raiders"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:15 PM",
@@ -14953,7 +14953,7 @@
       "b": "Oakville Rangers"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:30 PM",
@@ -14963,7 +14963,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:45 PM",
@@ -14973,7 +14973,7 @@
       "b": "Oakland Jr Grizzlies"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:00 AM",
@@ -14983,7 +14983,7 @@
       "b": "Kuper Academy M13 D1"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:15 AM",
@@ -14993,7 +14993,7 @@
       "b": "Markham Majors"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:30 AM",
@@ -15003,7 +15003,7 @@
       "b": "York Simcoe Express"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:45 AM",
@@ -15013,7 +15013,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:15 AM",
@@ -15023,7 +15023,7 @@
       "b": "Waterloo Wolves"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:30 AM",
@@ -15033,7 +15033,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:45 AM",
@@ -15043,7 +15043,7 @@
       "b": "Halton Hurricanes"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "11:00 AM",
@@ -15053,7 +15053,7 @@
       "b": "London Jr Knights"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "12:30 PM",
@@ -15063,7 +15063,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "12:45 PM",
@@ -15073,7 +15073,7 @@
       "b": "Upper Canada Cyclones"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "1:45 PM",
@@ -15083,7 +15083,7 @@
       "b": "Kitchener Jr Rangers"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "1:45 PM",
@@ -15093,7 +15093,7 @@
       "b": "Oakville Rangers"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "2:00 PM",
@@ -15103,7 +15103,7 @@
       "b": "Oakland Jr Grizzlies"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:15 PM",
@@ -15113,7 +15113,7 @@
       "b": "Ajax Pickering Raiders"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "4:30 PM",
@@ -15123,7 +15123,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "6:00 PM",
@@ -15133,7 +15133,7 @@
       "b": "Buffalo Regals (Rainey)"
      },
      {
-      "p": "Group 3",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "6:15 PM",
@@ -15143,7 +15143,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 2",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:30 PM",
@@ -15153,7 +15153,7 @@
       "b": "North Bay Trappers"
      },
      {
-      "p": "Group 4",
+      "p": "Division D",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:45 PM",
@@ -15170,7 +15170,7 @@
      "name": "Hamilton Steel Classic",
      "place": "Hamilton, Ontario",
      "dates": "Fri–Sat, Dec 4–5",
-     "gword": "Group",
+     "gword": "Division",
      "gp": 9,
      "wc": 99,
      "nosim": 1,
@@ -15184,14 +15184,36 @@
      "rules": [
       [
        "Format",
-       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+       "4 divisions. Each team plays four division games."
+      ],
+      [
+       "Who advances",
+       "The top two in each division go to the quarterfinals. Division winners are ranked 1 to 4, second-place teams 5 to 8: 1 v 8, 4 v 5, 2 v 7, 3 v 6."
+      ],
+      [
+       "Division games",
+       "No overtime. A tie stands."
       ],
       [
        "Standings",
-       "2 points for a win, 1 for a tie, until the event's rules are added"
+       "2 points for a win, 1 for a tie."
+      ],
+      [
+       "Ties in the standings",
+       "Head-to-head (two teams only), then most wins, then goal share, then fewest goals against."
       ]
      ],
-     "slug": "hamilton-steel-classic-hamilton"
+     "slug": "hamilton-steel-classic-hamilton",
+     "scen": {
+      "pools": [
+       "Division A",
+       "Division B",
+       "Division C",
+       "Division D"
+      ],
+      "gp": 4,
+      "n": 2
+     }
     }
    }
   ],
@@ -16543,7 +16565,7 @@
    },
    {
     "pools": {
-     "Group 1": [
+     "Division A": [
       "Halton Hurricanes",
       "Hamilton Steel",
       "North Bay Trappers",
@@ -16551,7 +16573,7 @@
       "Buffalo Regals (Elliott)",
       "Cambridge Hawks"
      ],
-     "Group 2": [
+     "Division B": [
       "Oakville Rangers",
       "Kingston Jr Gaels",
       "Guelph Gryphons",
@@ -16563,7 +16585,7 @@
     },
     "games": [
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:15 AM",
@@ -16573,7 +16595,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:30 AM",
@@ -16583,7 +16605,7 @@
       "b": "North Central Predators"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:45 AM",
@@ -16593,7 +16615,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:00 AM",
@@ -16603,7 +16625,7 @@
       "b": "North Bay Trappers"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:30 AM",
@@ -16613,7 +16635,7 @@
       "b": "Kingston Jr Gaels"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:45 AM",
@@ -16623,7 +16645,7 @@
       "b": "Oakville Rangers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:15 PM",
@@ -16633,7 +16655,7 @@
       "b": "Buffalo Regals (Elliott)"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:30 PM",
@@ -16643,7 +16665,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:00 PM",
@@ -16653,7 +16675,7 @@
       "b": "Halton Hurricanes"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:15 PM",
@@ -16663,7 +16685,7 @@
       "b": "Guelph Gryphons"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:30 PM",
@@ -16673,7 +16695,7 @@
       "b": "Kuper Academy (Releve) (M15 D1)"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:45 PM",
@@ -16683,7 +16705,7 @@
       "b": "Southern Tier Admirals"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:00 PM",
@@ -16693,7 +16715,7 @@
       "b": "North York Rangers"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:15 AM",
@@ -16703,7 +16725,7 @@
       "b": "Kuper Academy (Releve) (M15 D1)"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:15 AM",
@@ -16713,7 +16735,7 @@
       "b": "North Bay Trappers"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:45 AM",
@@ -16723,7 +16745,7 @@
       "b": "North York Rangers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:00 AM",
@@ -16733,7 +16755,7 @@
       "b": "North Central Predators"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:30 AM",
@@ -16743,7 +16765,7 @@
       "b": "Kingston Jr Gaels"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:45 AM",
@@ -16753,7 +16775,7 @@
       "b": "Buffalo Regals (Elliott)"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "2:15 PM",
@@ -16763,7 +16785,7 @@
       "b": "Kingston Jr Gaels"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "2:30 PM",
@@ -16773,7 +16795,7 @@
       "b": "Southern Tier Admirals"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:00 PM",
@@ -16783,7 +16805,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:15 PM",
@@ -16793,7 +16815,7 @@
       "b": "North Bay Trappers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:30 PM",
@@ -16803,7 +16825,7 @@
       "b": "Halton Hurricanes"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:45 PM",
@@ -16813,7 +16835,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:00 PM",
@@ -16830,7 +16852,7 @@
      "name": "Hamilton Steel Classic",
      "place": "Hamilton, Ontario",
      "dates": "Fri–Sat, Dec 4–5",
-     "gword": "Group",
+     "gword": "Division",
      "gp": 9,
      "wc": 99,
      "nosim": 1,
@@ -16844,14 +16866,34 @@
      "rules": [
       [
        "Format",
-       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+       "2 divisions. Each team plays four division games."
+      ],
+      [
+       "Who advances",
+       "The top three in each division go on. The two division winners go straight to the semifinals; second and third play quarterfinals."
+      ],
+      [
+       "Division games",
+       "No overtime. A tie stands."
       ],
       [
        "Standings",
-       "2 points for a win, 1 for a tie, until the event's rules are added"
+       "2 points for a win, 1 for a tie."
+      ],
+      [
+       "Ties in the standings",
+       "Head-to-head (two teams only), then most wins, then goal share, then fewest goals against."
       ]
      ],
-     "slug": "hamilton-steel-classic-hamilton"
+     "slug": "hamilton-steel-classic-hamilton",
+     "scen": {
+      "pools": [
+       "Division A",
+       "Division B"
+      ],
+      "gp": 4,
+      "n": 3
+     }
     }
    },
    {
@@ -17032,8 +17074,8 @@
      ],
      "Group 2": [
       "Ottawa Jr 67's",
-      "Sarnia-Lambton Jr Sting",
       "North Bay Trappers",
+      "Sarnia-Lambton Jr Sting",
       "Grey Bruce Highlanders",
       "Buffalo Regals"
      ],
@@ -18105,31 +18147,31 @@
   "2015": [
    {
     "pools": {
-     "Group 1": [
-      "Guelph Gryphons",
-      "Mississauga Senators",
-      "Kingston Jr Gaels",
-      "West Seneca Wings (Gold) 11U AA",
-      "Sarnia-Lambton Jr Sting"
+     "Division A": [
+      "Southern Tier Admirals",
+      "Connecticut Jr Rangers",
+      "Soo Jr Greyhounds",
+      "Hamilton Steel",
+      "Ajax Pickering Raiders"
      ],
-     "Group 2": [
+     "Division B": [
       "Niagara North Stars",
       "Markham Majors",
       "Credit River Capitals",
       "Brantford 99ers",
       "Saints Hockey Club"
      ],
-     "Group 3": [
-      "Southern Tier Admirals",
-      "Connecticut Jr Rangers",
-      "Soo Jr Greyhounds",
-      "Hamilton Steel",
-      "Ajax Pickering Raiders"
+     "Division C": [
+      "Guelph Gryphons",
+      "Mississauga Senators",
+      "Kingston Jr Gaels",
+      "West Seneca Wings (Gold) 11U AA",
+      "Sarnia-Lambton Jr Sting"
      ]
     },
     "games": [
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:30 AM",
@@ -18139,7 +18181,7 @@
       "b": "Southern Tier Admirals"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:45 AM",
@@ -18149,7 +18191,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:30 AM",
@@ -18159,7 +18201,7 @@
       "b": "Niagara North Stars"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "9:45 AM",
@@ -18169,7 +18211,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "10:45 AM",
@@ -18179,7 +18221,7 @@
       "b": "Guelph Gryphons"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "11:00 AM",
@@ -18189,7 +18231,7 @@
       "b": "Sarnia-Lambton Jr Sting"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "1:45 PM",
@@ -18199,7 +18241,7 @@
       "b": "Connecticut Jr Rangers"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:00 PM",
@@ -18209,7 +18251,7 @@
       "b": "Soo Jr Greyhounds"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:00 PM",
@@ -18219,7 +18261,7 @@
       "b": "Saints Hockey Club"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "3:15 PM",
@@ -18229,7 +18271,7 @@
       "b": "Kingston Jr Gaels"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "4:15 PM",
@@ -18239,7 +18281,7 @@
       "b": "Markham Majors"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "4:30 PM",
@@ -18249,7 +18291,7 @@
       "b": "Mississauga Senators"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:15 PM",
@@ -18259,7 +18301,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:30 PM",
@@ -18269,7 +18311,7 @@
       "b": "Ajax Pickering Raiders"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:30 PM",
@@ -18279,7 +18321,7 @@
       "b": "West Seneca Wings (Gold) 11U AA"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:00 AM",
@@ -18289,7 +18331,7 @@
       "b": "Connecticut Jr Rangers"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:20 AM",
@@ -18299,7 +18341,7 @@
       "b": "Ajax Pickering Raiders"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:30 AM",
@@ -18309,7 +18351,7 @@
       "b": "Brantford 99ers"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "9:45 AM",
@@ -18319,7 +18361,7 @@
       "b": "Saints Hockey Club"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "10:45 AM",
@@ -18329,7 +18371,7 @@
       "b": "Kingston Jr Gaels"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "11:00 AM",
@@ -18339,7 +18381,7 @@
       "b": "West Seneca Wings (Gold) 11U AA"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "1:00 PM",
@@ -18349,7 +18391,7 @@
       "b": "Southern Tier Admirals"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "1:15 PM",
@@ -18359,7 +18401,7 @@
       "b": "Soo Jr Greyhounds"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:00 PM",
@@ -18369,7 +18411,7 @@
       "b": "Niagara North Stars"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "3:15 PM",
@@ -18379,7 +18421,7 @@
       "b": "Sarnia-Lambton Jr Sting"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "4:15 PM",
@@ -18389,7 +18431,7 @@
       "b": "Markham Majors"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "4:30 PM",
@@ -18399,7 +18441,7 @@
       "b": "Mississauga Senators"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:15 PM",
@@ -18409,7 +18451,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 1",
+      "p": "Division C",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:30 PM",
@@ -18419,7 +18461,7 @@
       "b": "Guelph Gryphons"
      },
      {
-      "p": "Group 3",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:30 PM",
@@ -18436,7 +18478,7 @@
      "name": "Hamilton Steel Classic",
      "place": "Hamilton, Ontario",
      "dates": "Fri–Sat, Dec 4–5",
-     "gword": "Group",
+     "gword": "Division",
      "gp": 9,
      "wc": 99,
      "nosim": 1,
@@ -18450,28 +18492,49 @@
      "rules": [
       [
        "Format",
-       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+       "3 divisions. Each team plays four division games."
+      ],
+      [
+       "Who advances",
+       "The top two in each division go on. The three division winners are ranked 1 to 3 and the second-place teams 4 to 6; ranks 1 and 2 go straight to the semifinals, 3 to 6 play quarterfinals."
+      ],
+      [
+       "Division games",
+       "No overtime. A tie stands."
       ],
       [
        "Standings",
-       "2 points for a win, 1 for a tie, until the event's rules are added"
+       "2 points for a win, 1 for a tie."
+      ],
+      [
+       "Ties in the standings",
+       "Head-to-head (two teams only), then most wins, then goal share, then fewest goals against."
       ]
      ],
-     "slug": "hamilton-steel-classic-hamilton"
+     "slug": "hamilton-steel-classic-hamilton",
+     "scen": {
+      "pools": [
+       "Division A",
+       "Division B",
+       "Division C"
+      ],
+      "gp": 4,
+      "n": 2
+     }
     }
    }
   ],
   "2017": [
    {
     "pools": {
-     "Group 1": [
+     "Division A": [
       "Central Ontario Wolves",
       "Toronto Titans",
       "Credit River Capitals",
       "Huron-Perth Lakers",
       "Saints Hockey Club"
      ],
-     "Group 2": [
+     "Division B": [
       "Hamilton Steel",
       "Kitchener Jr Rangers",
       "Cambridge Hawks",
@@ -18481,7 +18544,7 @@
     },
     "games": [
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:00 AM",
@@ -18491,7 +18554,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "7:15 AM",
@@ -18501,7 +18564,7 @@
       "b": "Toronto Titans"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:15 AM",
@@ -18511,7 +18574,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "8:30 AM",
@@ -18521,7 +18584,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "12:30 PM",
@@ -18531,7 +18594,7 @@
       "b": "Huron-Perth Lakers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "12:45 PM",
@@ -18541,7 +18604,7 @@
       "b": "Saints Hockey Club"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "1:45 PM",
@@ -18551,7 +18614,7 @@
       "b": "Cumberland Jr Grads"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "2:00 PM",
@@ -18561,7 +18624,7 @@
       "b": "Kitchener Jr Rangers"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "6:00 PM",
@@ -18571,7 +18634,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Fri",
       "date": "2026-12-04",
       "ct": "6:15 PM",
@@ -18581,7 +18644,7 @@
       "b": "Amherst Knights"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:00 AM",
@@ -18591,7 +18654,7 @@
       "b": "Credit River Capitals"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "7:05 AM",
@@ -18601,7 +18664,7 @@
       "b": "Amherst Knights"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:15 AM",
@@ -18611,7 +18674,7 @@
       "b": "Cambridge Hawks"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "8:30 AM",
@@ -18621,7 +18684,7 @@
       "b": "Saints Hockey Club"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "12:30 PM",
@@ -18631,7 +18694,7 @@
       "b": "Toronto Titans"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "12:45 PM",
@@ -18641,7 +18704,7 @@
       "b": "Central Ontario Wolves"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "1:45 PM",
@@ -18651,7 +18714,7 @@
       "b": "Hamilton Steel"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "2:00 PM",
@@ -18661,7 +18724,7 @@
       "b": "Cumberland Jr Grads"
      },
      {
-      "p": "Group 1",
+      "p": "Division A",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "6:00 PM",
@@ -18671,7 +18734,7 @@
       "b": "Huron-Perth Lakers"
      },
      {
-      "p": "Group 2",
+      "p": "Division B",
       "day": "Sat",
       "date": "2026-12-05",
       "ct": "6:15 PM",
@@ -18688,7 +18751,7 @@
      "name": "Hamilton Steel Classic",
      "place": "Hamilton, Ontario",
      "dates": "Fri–Sat, Dec 4–5",
-     "gword": "Group",
+     "gword": "Division",
      "gp": 9,
      "wc": 99,
      "nosim": 1,
@@ -18702,14 +18765,34 @@
      "rules": [
       [
        "Format",
-       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+       "2 divisions. Each team plays four division games."
+      ],
+      [
+       "Who advances",
+       "Top two in each division go to the semifinals: 1A v 2B and 2A v 1B."
+      ],
+      [
+       "Division games",
+       "No overtime. A tie stands."
       ],
       [
        "Standings",
-       "2 points for a win, 1 for a tie, until the event's rules are added"
+       "2 points for a win, 1 for a tie."
+      ],
+      [
+       "Ties in the standings",
+       "Head-to-head (two teams only), then most wins, then goal share, then fewest goals against."
       ]
      ],
-     "slug": "hamilton-steel-classic-hamilton"
+     "slug": "hamilton-steel-classic-hamilton",
+     "scen": {
+      "pools": [
+       "Division A",
+       "Division B"
+      ],
+      "gp": 4,
+      "n": 2
+     }
     }
    },
    {
