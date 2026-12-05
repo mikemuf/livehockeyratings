@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 11:44 PM CT",
+ "updated": "Sat Dec 5, 12:38 AM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -7788,7 +7788,7 @@
          ],
          [
           "6:30 PM",
-          "Belle Tire 9U T2",
+          "Belle Tire (Lesko) 9U A",
           "St Clair Shores Saints 9U A",
           "St Clair Shores Civic, Gardens"
          ]
@@ -7805,7 +7805,7 @@
          ],
          [
           "9:15 AM",
-          "Belle Tire 9U T2",
+          "Belle Tire (Lesko) 9U A",
           "Ann Arbor Bombers 9U A",
           "St Clair Shores Civic, Mark Wells"
          ],
@@ -7836,7 +7836,7 @@
          [
           "3:30 PM",
           "Hartland Hockey Club Black",
-          "Belle Tire 9U T2",
+          "Belle Tire (Lesko) 9U A",
           "St Clair Shores Civic, Mark Wells"
          ],
          [
@@ -7895,7 +7895,7 @@
          [
           "5:00 PM",
           "Orchard Lake 9U A",
-          "Belle Tire 9U T2",
+          "Belle Tire (Lesko) 9U A",
           "St Clair Shores Civic, Mark Wells"
          ]
         ]
@@ -18804,7 +18804,7 @@
       "Naperville Sabres (CSDHL) 9U AA",
       "Ann Arbor Bombers 9U A",
       "St Clair Shores Saints 9U A",
-      "Belle Tire 9U T2",
+      "Belle Tire (Lesko) 9U A",
       "Hartland Hockey Club Black",
       "USA Eagles Blue"
      ]
@@ -18827,7 +18827,7 @@
       "ct": "5:30 PM",
       "sort": 1050,
       "rink": "St Clair Shores Civic, Gardens",
-      "a": "Belle Tire 9U T2",
+      "a": "Belle Tire (Lesko) 9U A",
       "b": "St Clair Shores Saints 9U A"
      },
      {
@@ -18847,7 +18847,7 @@
       "ct": "8:15 AM",
       "sort": 10495,
       "rink": "St Clair Shores Civic, Mark Wells",
-      "a": "Belle Tire 9U T2",
+      "a": "Belle Tire (Lesko) 9U A",
       "b": "Ann Arbor Bombers 9U A"
      },
      {
@@ -18898,7 +18898,7 @@
       "sort": 10870,
       "rink": "St Clair Shores Civic, Mark Wells",
       "a": "Hartland Hockey Club Black",
-      "b": "Belle Tire 9U T2"
+      "b": "Belle Tire (Lesko) 9U A"
      },
      {
       "p": "All teams",
@@ -18988,7 +18988,7 @@
       "sort": 20960,
       "rink": "St Clair Shores Civic, Mark Wells",
       "a": "Orchard Lake 9U A",
-      "b": "Belle Tire 9U T2"
+      "b": "Belle Tire (Lesko) 9U A"
      }
     ],
     "ptw": {},

@@ -691,14 +691,14 @@
 2017|6|5:40 PM|Mississauga Rebels|Don Mills Flyers|Victoria Village|League games|Ontario: Toronto|Central
 2017|7|5:55 PM|Toronto Jr Canadiens|Toronto Nationals|Westwood 2|League games|Ontario: Toronto|Central
 2017|3|6:00 PM|Orchard Lake 9U A|Macomb Mavericks 9U A|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
-2017|3|6:30 PM|Belle Tire 9U T2|St Clair Shores Saints 9U A|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
+2017|3|6:30 PM|Belle Tire (Lesko) 9U A|St Clair Shores Saints 9U A|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|8:15 AM|St Clair Shores Saints 9U A|Compuware 9U A|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|9:15 AM|Orchard Lake 9U A|Naperville Sabres (CSDHL) 9U AA|Big Boy Rink 3|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
-2017|4|9:15 AM|Belle Tire 9U T2|Ann Arbor Biggby Bombers|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
+2017|4|9:15 AM|Belle Tire (Lesko) 9U A|Ann Arbor Biggby Bombers|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|9:30 AM|Hartland Hockey Club Black|USA Eagles Blue|Big Boy Rink 1|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|2:45 PM|St Clair Shores Saints 9U A|Macomb Mavericks 9U A|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|3:30 PM|Ann Arbor Biggby Bombers|Naperville Sabres (CSDHL) 9U AA|Big Boy Rink 3|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
-2017|4|3:30 PM|Hartland Hockey Club Black|Belle Tire 9U T2|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
+2017|4|3:30 PM|Hartland Hockey Club Black|Belle Tire (Lesko) 9U A|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|4|4:00 PM|USA Eagles Blue|Compuware 9U A|Big Boy Rink 1|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|5|8:30 AM|Hartland Hockey Club Black|Naperville Sabres (CSDHL) 9U AA|Big Boy Rink 3|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|5|8:30 AM|Compuware 9U A|Macomb Mavericks 9U A|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
@@ -707,7 +707,7 @@
 2017|5|4:15 PM|USA Eagles Blue|Ann Arbor Biggby Bombers|Big Boy Rink 3|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|5|4:15 PM|Compuware 9U A|Naperville Sabres (CSDHL) 9U AA|St Clair Shores Civic, Gardens|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|5|4:45 PM|Macomb Mavericks 9U A|Hartland Hockey Club Black|Big Boy Rink 5|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
-2017|5|5:00 PM|Orchard Lake 9U A|Belle Tire 9U T2|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
+2017|5|5:00 PM|Orchard Lake 9U A|Belle Tire (Lesko) 9U A|St Clair Shores Civic, Mark Wells|Tournament|Silver Stick Regional · St. Clair Shores, Michigan|Eastern
 2017|5|1:45 PM|Carshield|Milwaukee Jr Admirals|Pettit National Ice Center, West Rink|Exhibition and home games|USA club games|Central
 2017|5|5:30 PM|Carshield|Milwaukee Jr Admirals|Pettit National Ice Center, East Rink|Exhibition and home games|USA club games|Central
 2017|6|4:45 PM|Madison Capitols|Milwaukee Jr Admirals|Pettit National Ice Center|Exhibition and home games|USA club games|Central
