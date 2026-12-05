@@ -289,6 +289,16 @@
    "url": "https://haltonhurricanes.ca/ | https://ysehockey.com/ | https://quintedevils.com/ | https://peterboroughminorpetes.ca/ | https://guelphminorhockey.com/ | https://suncountypanthers.com/ | https://huronperthlakers.ca/ | https://elgin-middlesexcanucks.ca/ | https://hamiltonsteelhockeyclub.com/",
    "clubs": [],
    "found": "Grok Nov 29: Halton 5-1 and York Simcoe 11-0 were on the club tickers and matched the scoreboard"
+  },
+  {
+   "id": "15215",
+   "name": "Carshield AAA Hockey - 2026-2027 (the club's own HOME games, every age)",
+   "url": "https://gamesheetstats.com/seasons/15215/games?filter%5Bstatus%5D=all",
+   "clubs": [
+    "carshield"
+   ],
+   "home_only": true,
+   "found": "Dec 5 2026 12:40 AM, scoring-site search 'Carshield'"
   }
  ],
  "not_found": {

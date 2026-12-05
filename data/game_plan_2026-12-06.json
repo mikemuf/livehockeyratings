@@ -1109,17 +1109,6 @@
 "game page"
 ]
 ],
-"https://heoaaaleague.ca/Groups/1068": [
-[
-"1:00 PM",
-"2011",
-"Ottawa Myers Automotive",
-"Ottawa Valley Titans",
-"https://heoaaaleague.ca/Groups/1068/Games/2388493/",
-"Ontario: Ottawa area",
-"game page"
-]
-],
 "https://gamesheetstats.com/seasons/15650/games": [
 [
 "9:00 AM",
@@ -1140,6 +1129,15 @@
 "game page"
 ],
 [
+"10:10 AM",
+"2012",
+"Chicago Phantoms",
+"Madison Capitols",
+"https://gamesheetstats.com/seasons/15650/games/2991986",
+"USA club games",
+"game page"
+],
+[
 "11:00 AM",
 "2015",
 "CarShield",
@@ -1147,9 +1145,27 @@
 "https://gamesheetstats.com/seasons/15650/games/2968706",
 "USA club games",
 "game page"
+],
+[
+"2:10 PM",
+"2012",
+"Chicago Phantoms",
+"Madison Capitols",
+"https://gamesheetstats.com/seasons/15650/games/2991987",
+"USA club games",
+"game page"
 ]
 ],
 "https://gamesheetstats.com/seasons/15065/games": [
+[
+"10:10 AM",
+"2012",
+"Upper Canada Cyclones",
+"Pittsburgh Penguins Elite",
+"https://gamesheetstats.com/seasons/15065/games/2988892",
+"USA club games",
+"game page"
+],
 [
 "10:40 AM",
 "2011",
@@ -1157,6 +1173,17 @@
 "Pittsburgh Penguins Elite",
 "https://gamesheetstats.com/seasons/15065/games/2988231",
 "USA club games",
+"game page"
+]
+],
+"https://heoaaaleague.ca/Groups/1068": [
+[
+"1:00 PM",
+"2011",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1068/Games/2388493/",
+"Ontario: Ottawa area",
 "game page"
 ]
 ],
@@ -1530,9 +1557,9 @@
 "2015",
 "IHC 15 - Dilly",
 "Boston Jr Terriers (T1-Platinum-Red)",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946311",
 "New England",
-"league guess: confirm"
+"game page"
 ],
 [
 "8:20 AM",
@@ -1602,9 +1629,9 @@
 "2014",
 "Middlesex Islanders West (T1-Platinum)",
 "CT Blue Devil Rangers",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946326",
 "New England",
-"league guess: confirm"
+"game page"
 ],
 [
 "10:45 AM",
@@ -1629,9 +1656,9 @@
 "2015",
 "Bay State Breakers (T1-Platinum)",
 "Middlesex Islanders West (T1-Platinum)",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946327",
 "New England",
-"team directory"
+"game page"
 ],
 [
 "11:40 AM",
@@ -1710,18 +1737,18 @@
 "2014",
 "Middlesex Islanders West (T1-Platinum)",
 "CT Blue Devil Rangers",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946337",
 "New England",
-"league guess: confirm"
+"game page"
 ],
 [
 "2:10 PM",
 "2016",
 "South Shore Kings (T1-Platinum)",
 "IHC West 2016",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946339",
 "New England",
-"league guess: confirm"
+"game page"
 ],
 [
 "2:20 PM",
@@ -1791,9 +1818,9 @@
 "2015",
 "South Shore Kings 2015 Robson",
 "Minuteman Flames (T1-Platinum)",
-"",
+"https://gamesheetstats.com/seasons/15008/games/2946344",
 "New England",
-"team directory"
+"game page"
 ],
 [
 "3:50 PM",
@@ -1836,9 +1863,9 @@
 "2015",
 "Boston Jr Terriers (T1-Platinum-White)",
 "Bulldogs Hockey Club",
-"",
+"https://gamesheetstats.com/seasons/15008/games/3207622",
 "New England",
-"league guess: confirm"
+"game page"
 ],
 [
 "5:10 PM",
@@ -1892,6 +1919,15 @@
 "game page"
 ],
 [
+"3:45 PM",
+"2016",
+"Arapahoe Warriors (Navy) 10U AA",
+"Littleton Hawks (Black) 10U AA",
+"https://gamesheetstats.com/seasons/15250/games/2977839",
+"Colorado",
+"game page"
+],
+[
 "5:45 PM",
 "2014",
 "Arapahoe Warriors 12U AA Navy",
@@ -1921,6 +1957,44 @@
 "https://heoaaaleague.ca/Groups/1065/Games/2383727/",
 "Ontario: Ottawa area",
 "game page"
+]
+],
+"https://gamesheetstats.com/seasons/15109/games": [
+[
+"9:00 AM",
+"2014",
+"Metro Militia NY",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+"section"
+],
+[
+"10:00 AM",
+"2014",
+"Aviator Hockey Club",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+"section"
+],
+[
+"3:00 PM",
+"2014",
+"Snider Hockey",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+"section"
+],
+[
+"3:45 PM",
+"2014",
+"New Jersey Colonials",
+"Long Island Kings - Napoli",
+"",
+"USA: EJEPL",
+"section"
 ]
 ],
 "https://gamesheetstats.com/seasons/15279/games": [
@@ -2120,84 +2194,12 @@
 },
 "no_source": [
 [
-"9:00 AM",
-"2014",
-"Metro Militia NY",
-"New Jersey Colonials",
-"",
-"USA: EJEPL",
-""
-],
-[
-"10:00 AM",
-"2014",
-"Aviator Hockey Club",
-"New Jersey Colonials",
-"",
-"USA: EJEPL",
-""
-],
-[
-"10:10 AM",
-"2012",
-"Chicago Phantoms",
-"Madison Capitols",
-"",
-"USA club games",
-""
-],
-[
-"10:10 AM",
-"2012",
-"Upper Canada Cyclones",
-"Pittsburgh Penguins Elite",
-"",
-"USA club games",
-""
-],
-[
 "12:10 PM",
 "2011",
 "San Jose Jr Sharks",
 "OHA Penticton",
 "",
 "Colorado event · Denver area",
-""
-],
-[
-"2:10 PM",
-"2012",
-"Chicago Phantoms",
-"Madison Capitols",
-"",
-"USA club games",
-""
-],
-[
-"3:00 PM",
-"2014",
-"Snider Hockey",
-"New Jersey Colonials",
-"",
-"USA: EJEPL",
-""
-],
-[
-"3:45 PM",
-"2014",
-"New Jersey Colonials",
-"Long Island Kings - Napoli",
-"",
-"USA: EJEPL",
-""
-],
-[
-"3:45 PM",
-"2016",
-"Arapahoe Warriors (Navy) 10U AA",
-"Littleton Hawks (Black) 10U AA",
-"",
-"Colorado",
 ""
 ],
 [

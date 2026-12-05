@@ -16,9 +16,9 @@ KIND=[(r'Hamilton Steel','https://hamiltonsteelhockeyclub.com/Tournaments/1235/S
  (r'International Silver Stick · Sarnia',G%'16776'),(r'Michigan December Showcase|^Michigan$',G%'15477'),(r'Silver Stick Regional · St\. Clair','https://silverstick.org/Tournaments/31979/Divisions/31980/'),
  (r'Florida Premier',G%'16750'),(r'#1 v #2 series',G%'15346'),(r'Dayton Silver Stick',G%'16996'),(r'Ontario: OMHA|OMHA 16U Showcase|OMHA AAA Showcase',G%'15488'),
  (r'Ontario: Alliance',G%'15447'),(r'Ontario: Toronto|Ontario: GTHL','https://gthlcanada.com/schedule/'),(r'Ontario: Ottawa area AA','https://heominoraa.ca/Groups/1045'),
- (r'Ontario: Ottawa area','https://heoaaaleague.ca'),(r'Eastern Hockey Federation',G%'15008'),(r'Atlantic league','https://atlantichockey.org')]
+ (r'Ontario: Ottawa area','https://heoaaaleague.ca'),(r'Eastern Hockey Federation',G%'15008'),(r'Atlantic league','https://atlantichockey.org'),(r'USA: EJEPL',G%'15109')]
 STOPW={'jr','jr.','the','hockey','club','aaa','aa','elite','team','st','st.','u10','u11','u12','u13','u14','u15','u16','10u','11u','12u','13u','14u','15u','15o','16u','major','minor','academy'}
-def words(s): return {w for w in re.sub(r'[^a-z0-9 ]',' ',s.lower()).split() if w not in STOPW and len(w)>2}
+def words(s): return {('penguins' if w=='pens' else w) for w in re.sub(r'[^a-z0-9 ]',' ',s.lower()).split() if w not in STOPW and w!='ppe' and len(w)>2}
 def same(x,y): return bool(x) and bool(y) and (x<=y or y<=x)   # one name's words inside the other's: 'Chicago Reapers' is NOT 'Chicago Mission' (a shared city word matched them, Dec 4)
 SL=[]
 try: TS=json.load(open(L+'data/team_sources.json'))['seasons']
@@ -37,6 +37,10 @@ for div,D in W.get('divs',{}).items():
             for g in d.get('g',[]):
                 total+=1; t,a,b=g[0],g[1],g[2]; wa,wb=words(a),words(b); page='';src=''
                 c=[r for r in SL if r.get('y')==div and str(r.get('d'))==str(dom) and r.get('page') and ((same(wa,words(r['v'])) and same(wb,words(r['h']))) or (same(wa,words(r['h'])) and same(wb,words(r['v']))))]
+                tm=lambda x: re.sub(r'\s','',str(x))[:7].upper()
+                if len({r['page'] for r in c})>1: c=[r for r in c if tm(r.get('t'))==tm(t)]   # the same pair twice in a day: the start time picks the page
+                if not c:   # names written differently (Pens/Penguins, a colour word): same start time, and each side shares a word
+                    c=[r for r in SL if r.get('y')==div and str(r.get('d'))==str(dom) and r.get('page') and tm(r.get('t'))==tm(t) and ((wa&words(r['v']) and wb&words(r['h'])) or (wa&words(r['h']) and wb&words(r['v'])))]
                 if len(c)>=1 and len({r['page'] for r in c})==1:
                     page=c[0]['page']; src=c[0].get('season') or re.sub(r'/Games/\d+/?$','',page)
                     src=re.sub(r'\?.*$','',src); src=re.sub(r'(seasons/\d+)$',r'\1/games',src)
