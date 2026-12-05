@@ -96,6 +96,11 @@ for y,D in W['divs'].items():
            'chips':[str(len(pof))+' teams',str(len(games))+' games listed']+([str(len(comps))+' groups'] if len(comps)>1 else []),
            'rules':[['Format','Groups here are the teams that play each other in the first round. The event\'s own pool names and tie-break rules are not on this page yet.'],['Standings','2 points for a win, 1 for a tie, until the event\'s rules are added']],
            'slug':re.sub(r'[^a-z0-9]+','-',(name+' '+place.split(',')[0]).lower()).strip('-')}
+        # Dec 4 2026 (owner 5:39 PM: a scenario checker for every tournament). Advancement rules the helpers bring back go here, keyed by the event's slug.
+        # St. Clair Shores regional 2017 (RULES-D-1800, MPD2, read from the event's own pages): one pool of nine, four games each, no overtime in pool games (ties stand),
+        # top four go to Sunday's semifinals (4th at 1st, 3rd at 2nd). Point values are not printed by the event: 2 for a win, 1 for a tie is used and said on the page.
+        SCEN_AUTO={'silver-stick-regional-st-clair-shores':{'scen':{'pools':['All teams'],'gp':4,'n':4},'rules':[['Format','One pool of nine teams. Each team plays four pool games.'],['Who advances','The top four go to the semifinals Sunday morning: 4th at 1st, 3rd at 2nd. The winners play for the championship Sunday afternoon.'],['Pool games','No overtime in pool games. A tie stands.'],['Standings','2 points for a win, 1 for a tie. The event does not print its point values; this is the usual Silver Stick count.'],['Ties in the standings','Head-to-head first (only when every tied team has played each other), then goal differential (5 a game at most), then goal share.']]}}
+        if f['slug'] in SCEN_AUTO and y=='2017': f.update(SCEN_AUTO[f['slug']])
         W['evs'].setdefault(y,[]).append({'pools':pools,'games':games,'ptw':{},'circle':[],'watch':{},'fmt':f})
         print(y,'AUTO',name,'|',place,len(pof),'teams',len(games),'games',[len(c) for c in comps],f['slug'])
 json.dump(W,open('data/weekend_public.json','w'),indent=1,ensure_ascii=False)

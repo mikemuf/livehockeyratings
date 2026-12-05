@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Fri Dec 4, 5:59 PM CT",
+ "updated": "Fri Dec 4, 6:05 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -16185,12 +16185,12 @@
     },
     "circle": [
      [
-      "Cleveland Barons",
-      "Dallas Stars"
-     ],
-     [
       "Anaheim Jr Ducks",
       "Colorado Thunderbirds"
+     ],
+     [
+      "Cleveland Barons",
+      "Dallas Stars"
      ],
      [
       "Anaheim Jr Ducks",
@@ -16201,8 +16201,8 @@
       "Ohio Jr Bluejackets"
      ],
      [
-      "Dallas Stars",
-      "Ohio Jr Bluejackets"
+      "St. Louis Blues",
+      "Anaheim Jr Ducks"
      ]
     ],
     "watch": {
@@ -18928,14 +18928,33 @@
      "rules": [
       [
        "Format",
-       "Groups here are the teams that play each other in the first round. The event's own pool names and tie-break rules are not on this page yet."
+       "One pool of nine teams. Each team plays four pool games."
+      ],
+      [
+       "Who advances",
+       "The top four go to the semifinals Sunday morning: 4th at 1st, 3rd at 2nd. The winners play for the championship Sunday afternoon."
+      ],
+      [
+       "Pool games",
+       "No overtime in pool games. A tie stands."
       ],
       [
        "Standings",
-       "2 points for a win, 1 for a tie, until the event's rules are added"
+       "2 points for a win, 1 for a tie. The event does not print its point values; this is the usual Silver Stick count."
+      ],
+      [
+       "Ties in the standings",
+       "Head-to-head first (only when every tied team has played each other), then goal differential (5 a game at most), then goal share."
       ]
      ],
-     "slug": "silver-stick-regional-st-clair-shores"
+     "slug": "silver-stick-regional-st-clair-shores",
+     "scen": {
+      "pools": [
+       "All teams"
+      ],
+      "gp": 4,
+      "n": 4
+     }
     }
    }
   ]
