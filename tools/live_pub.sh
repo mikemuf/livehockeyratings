@@ -10,6 +10,13 @@ python3 tools/game_plan.py | grep -E '^GAME PLAN|^NO SOURCE|^    ' | head -30   
 python3 tools/game_plan.py $(TZ=America/Chicago date -d tomorrow +%-d) | grep -E '^GAME PLAN' || true
 python3 tools/results_gap_check.py || exit 1   # Dec 4 2026: a game played on an earlier day with no result stops the publish until it is swept or acknowledged
 python3 tools/top_audit.py 10 | head -30   # Dec 4 2026: start from the teams; the Thursday change-over runs it --strict
+python3 tools/what_to_watch.py >/dev/null   # Dec 5 2026: What to watch had gone missing for every birth year (the list is rebuilt whenever the week list is rewritten); now rebuilt at every publish
+python3 - <<'P' || exit 1
+import json
+W=json.load(open('data/weekend_public.json'))
+bad=[d for d,v in W['divs'].items() if (v.get('nextwk') or {}).get('kinds') and not (v['nextwk'].get('watch'))]
+assert not bad, '*** NOT PUBLISHED: What to watch is missing for '+','.join(bad)
+P
 python3 tools/gs_fix.py
 python3 tools/box_corrections_apply.py   # Dec 4 2026: corrections survive every re-read of a box
 python3 tools/dh_mark.py
