@@ -1,5 +1,5 @@
 {
- "why": "2012/2013 season-fill games switched on ONE AT A TIME because a helper matched the team page against the outside list and found them missing (MATCH-M docs), or the owner reported them. The whole 2012/2013 fill stays off. Each row must exist in data/games_mhr_fill.json.",
+ "why": "2012/2013 season-fill games switched on ONE AT A TIME because a helper matched the team page against the outside list and found them missing (MATCH-M docs), or the owner reported them. The whole 2012/2013 fill stays off. Each row must exist in data/games_mhr_fill.json. Dec 4 2026 9:40 PM: seven more from MATCH-M-03 (Music City Marauders 4, Bay State Breakers 3); measured first in /tmp/iso: no ranked team moved more than 0.01, no rank changed.",
  "games": [
   [
    "2013",
@@ -72,6 +72,62 @@
    4,
    "CarShield",
    3
+  ],
+  [
+   "2013",
+   "2026-11-08",
+   "Bay State Breakers",
+   5,
+   "Seacoast Performance Academy",
+   1
+  ],
+  [
+   "2013",
+   "2026-11-13",
+   "Music City Marauders",
+   11,
+   "Tri-State Spartans",
+   1
+  ],
+  [
+   "2013",
+   "2026-11-14",
+   "Bay State Breakers",
+   2,
+   "South Shore Kings (Elite)",
+   0
+  ],
+  [
+   "2013",
+   "2026-11-14",
+   "CarShield",
+   3,
+   "Music City Marauders",
+   1
+  ],
+  [
+   "2013",
+   "2026-11-14",
+   "Music City Marauders",
+   9,
+   "Tri-State Spartans",
+   0
+  ],
+  [
+   "2013",
+   "2026-11-15",
+   "Minuteman Flames",
+   3,
+   "Bay State Breakers",
+   2
+  ],
+  [
+   "2013",
+   "2026-11-15",
+   "CarShield",
+   3,
+   "Music City Marauders",
+   2
   ]
  ]
 }
