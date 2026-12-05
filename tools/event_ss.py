@@ -13,7 +13,7 @@ for s in db['S']: byteam[s[0]].append(s)
 DATES={'Thu Dec 3':'2026-12-03','Fri Dec 4':'2026-12-04','Sat Dec 5':'2026-12-05','Sun Dec 6':'2026-12-06','Mon Dec 7':'2026-12-07'}
 T1='3 regulation win · 2 overtime or shootout win · 1 overtime or shootout loss'
 EVENTS=[{'year':'2016','match':'International Silver Stick · Sarnia','fmt':{
-  'name':'International Silver Stick','place':'Sarnia, Ontario','dates':'Thu–Sun, Dec 3–6','url':'https://silverstick.org/Tournaments/31385/Divisions/31386/','gp':4,'wc':4,'tb':'share',
+  'name':'International Silver Stick','place':'Sarnia, Ontario','dates':'Thu–Sun, Dec 3–6','url':'https://silverstick.org/Tournaments/31385/Divisions/31386/','gp':4,'wc':4,'tb':'share','tbs':['h2h','gpct'],
   'qf':[['A1','C2'],['C1','A2'],['B1','D2'],['D1','B2']],'qfnote':'First in Pool A plays second in Pool C, first in C plays second in A. Same for Pools B and D.',
   'rules':[['Pool play','4 games each, Thu to Sat'],['Points','Win 2 · Tie 1 · no overtime in pool play'],['Who advances','The top two teams in each pool: 8 of the 20'],
            ['Teams level on points','1 Head-to-head · 2 Goal share: goals for ÷ all goals in your games · 3 Fewest penalty minutes · 4 Fastest goal in the first game'],

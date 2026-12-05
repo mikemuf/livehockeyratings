@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Sat Dec 5, 8:11 AM CT",
+ "updated": "Sat Dec 5, 8:23 AM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -13124,6 +13124,10 @@
      "gp": 4,
      "wc": 4,
      "tb": "share",
+     "tbs": [
+      "h2h",
+      "gpct"
+     ],
      "qf": [
       [
        "A1",
@@ -17600,8 +17604,8 @@
       "PAL Jr Islanders",
       "Seacoast Performance Academy",
       "Philadelphia Hockey Club",
-      "Atlantic Coast Academy",
       "Ohio Blue Jackets",
+      "Atlantic Coast Academy",
       "Buffalo Jr Sabres",
       "Tampa Bay Jr Lightning",
       "Yale Jr Bulldogs"
@@ -18803,8 +18807,8 @@
       "Compuware 9U A",
       "Naperville Sabres (CSDHL) 9U AA",
       "Ann Arbor Bombers 9U A",
-      "St Clair Shores Saints 9U A",
       "Belle Tire (Lesko) 9U A",
+      "St Clair Shores Saints 9U A",
       "Hartland Hockey Club Black",
       "USA Eagles Blue"
      ]
