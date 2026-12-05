@@ -18,6 +18,15 @@ _r=subprocess.run(['python3','build/gs_import.py',div,f],capture_output=True,tex
 # ENFORCED Dec 4 2026 6:10 PM: eight showcase games were reported "on the site" after this import had crashed without a word (a 'when' with no ", time" part).
 # The importer must say it imported every row, or this stops with the error shown.
 if ('imported %d '%len(out)) not in _r.stdout: sys.exit('*** NOT IMPORTED: '+str(len(out))+' rows sent, importer said: '+(_r.stdout.strip() or '(nothing)')+' | '+_r.stderr.strip()[-300:]+' | every row needs when = "Mon D, YYYY, TIME" (the ", " after the year is required; TIME may be empty)')
+# KEEP THE GOALS (Dec 5 2026 9:50 AM): a score-only re-import of a game that already had its goal list wiped the list (3199925, 3199926: re-sent as FINAL
+# by the 9:30 scan after their goals were filed at 8:05). The header said "keeps goals already stored"; it did not. Now enforced: stored goals go back
+# whenever they do not exceed the new score.
+_B2=json.load(open('data/gs_box.json')); _ch=0
+for o in out:
+    k=f"{div}|{o['s']}|{o['id']}"; old=B.get(k,{}); new=_B2.get(k)
+    if new is not None and old.get('goals') and not new.get('goals') and len(old['goals'])<=o['vs']+o['hs']:
+        new['goals']=old['goals']; new['pens']=old.get('pens',[]) or new.get('pens',[]); _ch+=1
+if _ch: json.dump(_B2,open('data/gs_box.json','w')); print('kept goal lists:',_ch)
 json.dump(M,open('data/gs_meta.json','w'))   # Dec 4 2026: written only after the import succeeded (it used to be written first, so a stopped run left meta rows behind)
 print(_r.stdout.strip(), [ (o['v'],o['vs'],o['h'],o['hs'],o['st']) for o in out])
 
