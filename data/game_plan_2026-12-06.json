@@ -1,0 +1,2213 @@
+{
+"date": "2026-12-06",
+"total": 239,
+"sources": {
+"https://gamesheetstats.com/seasons/15477/games": [
+[
+"8:00 AM",
+"2011",
+"Compuware",
+"Oakland Jr Grizzlies",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"9:00 AM",
+"2015",
+"HB Detroit",
+"Little Caesars",
+"",
+"Michigan",
+"section"
+],
+[
+"9:00 AM",
+"2016",
+"Compuware",
+"Fox Motors",
+"",
+"Michigan",
+"section"
+],
+[
+"9:30 AM",
+"2012",
+"Fox Motors",
+"Belle Tire",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"10:00 AM",
+"2011",
+"Fox Motors",
+"HB Detroit",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"11:15 AM",
+"2012",
+"Compuware",
+"Biggby Coffee",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"12:00 PM",
+"2011",
+"Victory Honda",
+"Little Caesars",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"12:00 PM",
+"2015",
+"Oakland Jr Grizzlies",
+"Belle Tire",
+"",
+"Michigan",
+"section"
+],
+[
+"12:30 PM",
+"2015",
+"Compuware",
+"Fox Motors",
+"",
+"Michigan",
+"section"
+],
+[
+"1:00 PM",
+"2012",
+"Little Caesars",
+"Victory Honda",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"2:00 PM",
+"2011",
+"Belle Tire",
+"Biggby Coffee",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"2:45 PM",
+"2012",
+"Oakland Jr Grizzlies",
+"HB Detroit",
+"",
+"Michigan December Showcase",
+"section"
+],
+[
+"3:30 PM",
+"2016",
+"Fox Motors",
+"Compuware",
+"",
+"Michigan",
+"section"
+]
+],
+"https://atlantichockey.org": [
+[
+"8:30 AM",
+"2016",
+"New Jersey Devils Youth",
+"North Jersey Avalanche",
+"https://atlantichockey.org/games/46027/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"9:00 AM",
+"2016",
+"Philadelphia Hockey Club",
+"New Jersey Colonials",
+"",
+"Atlantic league",
+"section"
+],
+[
+"9:15 AM",
+"2016",
+"Long Island Royals",
+"Long Island Gulls",
+"https://atlantichockey.org/games/46722/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"10:00 AM",
+"2015",
+"New Jersey Jr Titans",
+"Long Island Royals",
+"https://atlantichockey.org/games/46236/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"10:00 AM",
+"2015",
+"Valley Forge Minutemen",
+"Lehigh Valley Phantoms",
+"https://atlantichockey.org/games/46288/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"10:30 AM",
+"2014",
+"Philadelphia Hockey Club",
+"Danbury Jr Hat Tricks",
+"https://atlantichockey.org/games/46642/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"11:00 AM",
+"2014",
+"New Jersey Colonials",
+"Long Island Gulls",
+"https://atlantichockey.org/games/46723/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"11:45 AM",
+"2012",
+"Washington Little Capitals",
+"New Jersey Colonials Premier",
+"https://atlantichockey.org/games/45892/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"11:45 AM",
+"2014",
+"Valley Forge Minutemen",
+"Lehigh Valley Phantoms",
+"https://atlantichockey.org/games/46540/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"12:15 PM",
+"2015",
+"New Jersey Devils",
+"North Jersey Avalanche",
+"https://atlantichockey.org/games/46040/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"12:45 PM",
+"2013",
+"New Jersey Colonials",
+"Long Island Gulls",
+"https://atlantichockey.org/games/46724/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"1:10 PM",
+"2013",
+"New Jersey Jr Titans",
+"Long Island Royals",
+"https://atlantichockey.org/games/46258/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"1:45 PM",
+"2011",
+"Philadelphia Jr Flyers",
+"New Jersey Devils",
+"https://atlantichockey.org/games/46175/preview/",
+"Atlantic league",
+"game page"
+],
+[
+"2:00 PM",
+"2016",
+"Philadelphia Hockey Club",
+"New Jersey Colonials",
+"",
+"Atlantic league",
+"section"
+],
+[
+"2:40 PM",
+"2012",
+"North Jersey Avalanche",
+"Long Island Royals",
+"https://atlantichockey.org/games/46265/preview/",
+"Atlantic league",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15447/games": [
+[
+"9:00 AM",
+"2015",
+"Waterloo Wolves",
+"Windsor Jr Spitfires",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"10:30 AM",
+"2014",
+"Elgin Middlesex Canucks",
+"Windsor Jr Spitfires",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"11:00 AM",
+"2017",
+"Sarnia-Lambton Jr Sting",
+"Chatham-Kent Cyclones",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"11:15 AM",
+"2015",
+"London Jr Knights",
+"Elgin Middlesex Canucks",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"11:45 AM",
+"2017",
+"London Jr Knights",
+"Brantford 99ers",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"12:00 PM",
+"2011",
+"Brantford 99ers",
+"Windsor Jr Spitfires",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"12:30 PM",
+"2012",
+"Elgin Middlesex Canucks",
+"Chatham-Kent Cyclones",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"12:30 PM",
+"2011",
+"Elgin Middlesex Canucks",
+"Cambridge Jr RedHawks",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"2:00 PM",
+"2013",
+"Sarnia-Lambton Jr Sting",
+"Chatham-Kent Cyclones",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"2:15 PM",
+"2011",
+"Sarnia-Lambton Jr Sting",
+"Huron-Perth Lakers",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"2:30 PM",
+"2015",
+"Huron-Perth Lakers",
+"Sun County Panthers",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"3:30 PM",
+"2013",
+"Elgin Middlesex Canucks",
+"Huron-Perth Lakers",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"4:00 PM",
+"2014",
+"Elgin Middlesex Canucks",
+"Sun County Panthers",
+"",
+"Ontario: Alliance",
+"section"
+],
+[
+"5:00 PM",
+"2014",
+"Sarnia-Lambton Jr Sting",
+"Huron-Perth Lakers",
+"",
+"USA club games",
+"team directory"
+],
+[
+"5:15 PM",
+"2013",
+"Sun County Panthers",
+"London Jr Knights",
+"",
+"Ontario: Alliance",
+"section"
+]
+],
+"https://gthlcanada.com/schedule/": [
+[
+"9:15 AM",
+"2017",
+"Vaughan Kings",
+"Markham Majors",
+"",
+"Ontario: Toronto",
+"section"
+],
+[
+"10:25 AM",
+"2016",
+"Mississauga Rebels",
+"Markham Majors",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"11:55 AM",
+"2015",
+"Toronto Red Wings",
+"Toronto Young Nationals",
+"https://gthlcanada.com/schedule/",
+"Ontario: GTHL",
+"game page"
+],
+[
+"11:55 AM",
+"2015",
+"Toronto Red Wings",
+"Toronto Nationals",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"12:55 PM",
+"2014",
+"Vaughan Kings",
+"Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: GTHL",
+"game page"
+],
+[
+"12:55 PM",
+"2014",
+"Vaughan Kings",
+"Toronto Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"1:40 PM",
+"2016",
+"North York Rangers",
+"Don Mills Flyers",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"1:45 PM",
+"2011",
+"Toronto Marlboros",
+"Markham Majors",
+"https://gthlcanada.com/schedule/",
+"Ontario: OMHA",
+"game page"
+],
+[
+"1:45 PM",
+"2011",
+"Toronto Marlboros",
+"Markham Majors",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"2:15 PM",
+"2012",
+"Reps Hockey Club",
+"Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: GTHL",
+"game page"
+],
+[
+"2:15 PM",
+"2012",
+"Toronto Reps",
+"Toronto Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"2:45 PM",
+"2017",
+"Toronto Red Wings",
+"Toronto Jr Canadiens",
+"",
+"Ontario: Toronto",
+"section"
+],
+[
+"3:15 PM",
+"2013",
+"Toronto Red Wings",
+"Markham Majors",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"3:45 PM",
+"2011",
+"Don Mills Flyers",
+"Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: GTHL",
+"game page"
+],
+[
+"3:45 PM",
+"2011",
+"Don Mills Flyers",
+"Jr Canadiens (second-listed)",
+"https://gthlcanada.com/schedule/",
+"Ontario: OMHA",
+"game page"
+],
+[
+"3:45 PM",
+"2011",
+"Don Mills Flyers",
+"Toronto Jr Canadiens",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"4:30 PM",
+"2012",
+"Toronto Marlboros",
+"Markham Majors",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"4:45 PM",
+"2013",
+"Toronto Marlboros",
+"Mississauga Senators",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"5:40 PM",
+"2017",
+"Mississauga Rebels",
+"Don Mills Flyers",
+"",
+"Ontario: Toronto",
+"section"
+],
+[
+"6:45 PM",
+"2013",
+"Mississauga Rebels",
+"Don Mills Flyers",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+],
+[
+"8:00 PM",
+"2012",
+"Toronto Red Wings",
+"Don Mills Flyers",
+"https://gthlcanada.com/schedule/",
+"Ontario: Toronto",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15488/games": [
+[
+"7:00 AM",
+"2011",
+"Kingston Jr Gaels",
+"Niagara North Stars",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"7:00 AM",
+"2011",
+"Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+"Niagara North Stars",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"7:30 AM",
+"2011",
+"Markham Waxers",
+"NOHA Red",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"7:30 AM",
+"2011",
+"Markham Waxers",
+"NOHA Red (not on LIST150 for this birth year)",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"9:00 AM",
+"2011",
+"Ajax Pickering Raiders",
+"Burlington Eagles",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"9:30 AM",
+"2011",
+"Whitby Wildcats",
+"NOHA Black",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"9:30 AM",
+"2011",
+"Whitby Wildcats",
+"NOHA Black (not on LIST150 for this birth year)",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"11:00 AM",
+"2011",
+"North Central Predators",
+"Grey Bruce Highlanders",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"11:00 AM",
+"2016",
+"Barrie Colts",
+"North Shore Whitecaps",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"11:00 AM",
+"2016",
+"Barrie Colts",
+"North Shore Whitecaps",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"11:30 AM",
+"2011",
+"Central Ontario Wolves",
+"Halton Hurricanes",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"12:00 PM",
+"2014",
+"North Central Predators",
+"Quinte Red Devils",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"12:00 PM",
+"2015",
+"Halton Hurricanes",
+"Grey Bruce Highlanders",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"12:00 PM",
+"2016",
+"Ajax Pickering Raiders",
+"North Central Predators",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"12:15 PM",
+"2014",
+"Whitby Wildcats",
+"North Shore Whitecaps",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"12:30 PM",
+"2013",
+"Markham Waxers",
+"Quinte Red Devils",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"12:30 PM",
+"2017",
+"Grey Bruce Highlanders",
+"Oakville Rangers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"1:00 PM",
+"2011",
+"York Simcoe Express",
+"Southern Tier Admirals",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"1:00 PM",
+"2017",
+"North Central Predators",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"1:30 PM",
+"2012",
+"Guelph Gryphons",
+"Southern Tier Admirals",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"1:30 PM",
+"2011",
+"Peterborough Jr Petes",
+"Hamilton Steel",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"1:30 PM",
+"2013",
+"Barrie Colts",
+"Central Ontario Wolves",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"1:30 PM",
+"2013",
+"Barrie Colts",
+"Central Ontario Wolves",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"1:30 PM",
+"2015",
+"Quinte Red Devils",
+"North Central Predators",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"2:00 PM",
+"2013",
+"Ajax Pickering Raiders",
+"North Shore Whitecaps",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"2:30 PM",
+"2017",
+"Southern Tier Admirals",
+"Burlington Eagles",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2012",
+"Central Ontario Wolves",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2012",
+"Central Ontario Wolves",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2011",
+"Quinte Red Devils",
+"Credit River Capitals",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"3:00 PM",
+"2011",
+"Quinte Red Devils",
+"Credit River Capitals",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"3:00 PM",
+"2015",
+"York Simcoe Express",
+"Barrie Colts",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2015",
+"York Simcoe Express",
+"Barrie Colts",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2016",
+"Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+"York Simcoe Express",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2016",
+"Kingston Jr Gaels",
+"York Simcoe Express",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:00 PM",
+"2017",
+"Niagara North Stars",
+"Halton Hurricanes",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:15 PM",
+"2016",
+"Grey Bruce Highlanders",
+"Credit River Capitals",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"3:30 PM",
+"2011",
+"North Shore Whitecaps",
+"Oakville Rangers",
+"",
+"OMHA 16U Showcase · Oakville, Ontario",
+"section"
+],
+[
+"4:00 PM",
+"2014",
+"Greater Kingston Jr Gaels (not on LIST150 for this birth year)",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:00 PM",
+"2014",
+"Kingston Jr Gaels",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:00 PM",
+"2015",
+"Peterborough Jr Petes",
+"Markham Waxers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:00 PM",
+"2017",
+"Grey Bruce Highlanders",
+"Oakville Rangers",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:00 PM",
+"2017",
+"North Shore Whitecaps",
+"Quinte Red Devils",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:15 PM",
+"2013",
+"Peterborough Jr Petes",
+"York Simcoe Express",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:15 PM",
+"2014",
+"Barrie Colts",
+"Peterborough Jr Petes",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:25 PM",
+"2013",
+"Grey Bruce Highlanders",
+"Credit River Capitals",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"4:45 PM",
+"2015",
+"North Shore Whitecaps",
+"Central Ontario Wolves",
+"",
+"Ontario: OMHA",
+"section"
+],
+[
+"5:00 PM",
+"2011",
+"Barrie Colts",
+"Guelph Gryphons",
+"",
+"OMHA AAA Showcase · Oakville",
+"section"
+],
+[
+"5:00 PM",
+"2014",
+"Grey Bruce Highlanders",
+"Guelph Gryphons",
+"",
+"Ontario: OMHA",
+"section"
+]
+],
+"https://heoaaaleague.ca/Groups/1067": [
+[
+"11:00 AM",
+"2012",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1067/Games/2383891/",
+"Ontario: Ottawa area",
+"game page"
+],
+[
+"12:15 PM",
+"2012",
+"Eastern Ontario Wild",
+"Upper Canada Cyclones",
+"https://heoaaaleague.ca/Groups/1067/Games/2383910/",
+"Ontario: Ottawa area",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15659/games": [
+[
+"8:00 AM",
+"2012",
+"Nashville Jr. Predators",
+"Shattuck St Mary's",
+"",
+"USA club games",
+"team directory"
+]
+],
+"https://gamesheetstats.com/seasons/15296/games": [
+[
+"8:00 AM",
+"2012",
+"Windy City Storm",
+"Team Illinois",
+"https://gamesheetstats.com/seasons/15296/games/2972227",
+"USA club games",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15464/games": [
+[
+"8:00 AM",
+"2015",
+"Indiana Elite",
+"Chicago Mission",
+"https://gamesheetstats.com/seasons/15464/games/2968659",
+"USA club games",
+"game page"
+],
+[
+"9:10 AM",
+"2012",
+"St. Louis Blues",
+"Chicago Mission",
+"https://gamesheetstats.com/seasons/15464/games/2968644",
+"USA club games",
+"game page"
+],
+[
+"9:40 AM",
+"2011",
+"St Louis Blues",
+"Chicago Mission",
+"https://gamesheetstats.com/seasons/15464/games/2968683",
+"USA club games",
+"game page"
+],
+[
+"9:40 AM",
+"2017",
+"HB Detroit",
+"Chicago Mission",
+"",
+"USA club games",
+"team directory"
+],
+[
+"2:40 PM",
+"2014",
+"Chicago Phantoms",
+"Chicago Mission",
+"https://gamesheetstats.com/seasons/15464/games/2968655",
+"USA club games",
+"game page"
+]
+],
+"https://heoaaaleague.ca/Groups/1068": [
+[
+"1:00 PM",
+"2011",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1068/Games/2388493/",
+"Ontario: Ottawa area",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15650/games": [
+[
+"9:00 AM",
+"2011",
+"Chicago Fury",
+"Madison Capitols",
+"https://gamesheetstats.com/seasons/15650/games/2972596",
+"USA club games",
+"game page"
+],
+[
+"9:00 AM",
+"2011",
+"Chicago Fury",
+"Madison Capitols",
+"https://gamesheetstats.com/seasons/15650/games/2972596",
+"USA club games",
+"game page"
+],
+[
+"11:00 AM",
+"2015",
+"CarShield",
+"Madison Capitols",
+"https://gamesheetstats.com/seasons/15650/games/2968706",
+"USA club games",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15065/games": [
+[
+"10:40 AM",
+"2011",
+"15O Upper Canada College",
+"Pittsburgh Penguins Elite",
+"https://gamesheetstats.com/seasons/15065/games/2988231",
+"USA club games",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15215/games": [
+[
+"12:30 PM",
+"2011",
+"Midwest Warriors",
+"CarShield",
+"https://gamesheetstats.com/seasons/15215/games/2972990",
+"USA club games",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/16077/games": [
+[
+"7:00 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"7:00 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"7:15 AM",
+"2013",
+"Connor B, seed 6",
+"Connor A, seed 6",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"7:15 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"7:45 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:30 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:30 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:45 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:45 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"9:15 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"10:00 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"10:00 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"10:15 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"10:15 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"10:45 AM",
+"2013",
+"To be decided",
+"To be decided",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"11:30 AM",
+"2014",
+"Milwaukee Jr Admirals",
+"Pittsburgh Predators",
+"https://gamesheetstats.com/seasons/16077/games/3206771",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"11:30 AM",
+"2014",
+"Ohio Blue Jackets",
+"Indiana Elite",
+"https://gamesheetstats.com/seasons/16077/games/3206772",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"11:45 AM",
+"2014",
+"Belle Tire",
+"LA Jr Kings",
+"https://gamesheetstats.com/seasons/16077/games/3206774",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"11:45 AM",
+"2014",
+"Cleveland Barons",
+"Fox Motors",
+"https://gamesheetstats.com/seasons/16077/games/3206773",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"1:00 PM",
+"2014",
+"Chicago Fury",
+"Buffalo Jr Sabres",
+"https://gamesheetstats.com/seasons/16077/games/3206776",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"1:00 PM",
+"2014",
+"Victory Honda",
+"Dallas Stars Elite",
+"https://gamesheetstats.com/seasons/16077/games/3206775",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"1:15 PM",
+"2014",
+"Florida Alliance",
+"St Louis Blues",
+"https://gamesheetstats.com/seasons/16077/games/3206777",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"1:15 PM",
+"2014",
+"North Jersey Avalanche",
+"Anaheim Jr Ducks",
+"https://gamesheetstats.com/seasons/16077/games/3206778",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"2:30 PM",
+"2014",
+"Madison Capitols",
+"Phoenix Jr Coyotes",
+"https://gamesheetstats.com/seasons/16077/games/3206779",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"2:30 PM",
+"2014",
+"San Jose Jr Sharks",
+"Carolina Junior Canes",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"2:45 PM",
+"2014",
+"Philadelphia Jr Flyers",
+"Southeast Blades",
+"https://gamesheetstats.com/seasons/16077/games/3206781",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"game page"
+],
+[
+"2:45 PM",
+"2014",
+"Washington Little Capitals",
+"Nashville Jr Predators",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"5:00 PM",
+"2014",
+"DeBrincat A1",
+"DeBrincat B2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"5:00 PM",
+"2014",
+"DeBrincat A3",
+"DeBrincat B4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"5:15 PM",
+"2014",
+"DeBrincat B1",
+"DeBrincat A2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"5:15 PM",
+"2014",
+"DeBrincat B3",
+"DeBrincat A4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"6:30 PM",
+"2014",
+"Tkachuk A1",
+"Tkachuk B2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"6:30 PM",
+"2014",
+"Tkachuk A3",
+"Tkachuk B4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"6:45 PM",
+"2014",
+"Tkachuk B1",
+"Tkachuk A2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"6:45 PM",
+"2014",
+"Tkachuk B3",
+"Tkachuk A4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:00 PM",
+"2014",
+"Jones A1",
+"Jones B2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:00 PM",
+"2014",
+"Jones A3",
+"Jones B4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:15 PM",
+"2014",
+"Jones B1",
+"Jones A2",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+],
+[
+"8:15 PM",
+"2014",
+"Jones B3",
+"Jones A4",
+"",
+"Tier 1 Elite Youth Championships · Detroit, Michigan",
+"section"
+]
+],
+"https://gamesheetstats.com/seasons/15008/games": [
+[
+"7:00 AM",
+"2015",
+"IHC 15 - Dilly",
+"Boston Jr Terriers (T1-Platinum-Red)",
+"",
+"New England",
+"league guess: confirm"
+],
+[
+"8:20 AM",
+"2015",
+"South Shore Kings (Elite)",
+"Boston Jr Terriers (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942781",
+"New England",
+"game page"
+],
+[
+"8:20 AM",
+"2015",
+"South Shore Kings 2015 Elite Ciarletta",
+"Boston Jr Terriers Elite - Pee Wee Minor 2015",
+"https://gamesheetstats.com/seasons/15008/games/2942781",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"9:00 AM",
+"2015",
+"Middlesex Islanders East (Elite)",
+"Bay State Breakers (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"9:00 AM",
+"2015",
+"Middlesex Islanders East (Elite)",
+"Bay State Breakers 2015 Elite",
+"",
+"USA: Eastern Hockey Federation",
+"section"
+],
+[
+"9:00 AM",
+"2016",
+"Top Gun (Elite)",
+"Mid-Fairfield Hockey Club (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"10:20 AM",
+"2016",
+"Boston Jr Eagles (Elite)",
+"South Shore Kings (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942786",
+"New England",
+"game page"
+],
+[
+"10:20 AM",
+"2016",
+"Boston Jr Eagles - Spina",
+"South Shore Kings 2016 Elite Morrell",
+"https://gamesheetstats.com/seasons/15008/games/2942786",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"10:45 AM",
+"2014",
+"Middlesex Islanders West (T1-Platinum)",
+"CT Blue Devil Rangers",
+"",
+"New England",
+"league guess: confirm"
+],
+[
+"10:45 AM",
+"2015",
+"Providence Capitals (Elite)",
+"Top Gun (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"10:45 AM",
+"2015",
+"Providence Capitals 2015 Elite - Vanacore",
+"TopGun 2015 Elite",
+"https://gamesheetstats.com/seasons/15008/games/2942787",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"11:10 AM",
+"2015",
+"Bay State Breakers (T1-Platinum)",
+"Middlesex Islanders West (T1-Platinum)",
+"",
+"New England",
+"team directory"
+],
+[
+"11:40 AM",
+"2013",
+"Providence Capitals",
+"South Shore Kings (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942788",
+"New England",
+"game page"
+],
+[
+"11:40 AM",
+"2013",
+"Providence Capitals 13o Elite NB - Noble",
+"South Shore Kings 2013 Elite Jonasson",
+"https://gamesheetstats.com/seasons/15008/games/2942788",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"12:00 PM",
+"2016",
+"Top Gun (Elite)",
+"Mid-Fairfield Hockey Club (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"12:10 PM",
+"2014",
+"Bay State Breakers (Elite)",
+"Top Gun (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"12:10 PM",
+"2014",
+"Bay State Breakers 2014 Elite",
+"TopGun 2014 Elite",
+"https://gamesheetstats.com/seasons/15008/games/2942791",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"12:20 PM",
+"2014",
+"South Shore Kings (Elite)",
+"Boston Jr Terriers (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942792",
+"New England",
+"game page"
+],
+[
+"12:20 PM",
+"2014",
+"South Shore Kings 2014 Elite Dwyer",
+"Boston Jr Terriers Elite - Pee Wee Major 2014",
+"https://gamesheetstats.com/seasons/15008/games/2942792",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"1:00 PM",
+"2014",
+"Seacoast Spartans (T1-Platinum)",
+"South Shore Kings (T1-Platinum)",
+"https://gamesheetstats.com/seasons/15008/games/2946333",
+"New England",
+"game page"
+],
+[
+"1:45 PM",
+"2014",
+"Middlesex Islanders West (T1-Platinum)",
+"CT Blue Devil Rangers",
+"",
+"New England",
+"league guess: confirm"
+],
+[
+"2:10 PM",
+"2016",
+"South Shore Kings (T1-Platinum)",
+"IHC West 2016",
+"",
+"New England",
+"league guess: confirm"
+],
+[
+"2:20 PM",
+"2016",
+"Providence Capitals (Elite)",
+"Minuteman Flames (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942794",
+"New England",
+"game page"
+],
+[
+"2:20 PM",
+"2016",
+"Providence Capitals 2016 Elite - Boulis",
+"Minuteman Flames Bellefeuille",
+"https://gamesheetstats.com/seasons/15008/games/2942794",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"2:25 PM",
+"2013",
+"Minuteman Flames",
+"Boston Jr Eagles",
+"https://gamesheetstats.com/seasons/15008/games/2942796",
+"New England",
+"game page"
+],
+[
+"2:25 PM",
+"2013",
+"Minuteman Flames Duquette",
+"Boston Jr Eagles-Harney",
+"https://gamesheetstats.com/seasons/15008/games/2942796",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"2:50 PM",
+"2013",
+"Bay State Breakers",
+"Top Gun (Elite)",
+"",
+"New England",
+"team directory"
+],
+[
+"2:50 PM",
+"2013",
+"Bay State Breakers",
+"TopGun 2013 Elite",
+"https://gamesheetstats.com/seasons/15008/games/2942797",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"2:50 PM",
+"2013",
+"Spartans - Laganas",
+"Minuteman Flames",
+"",
+"USA: Eastern Hockey Federation",
+"section"
+],
+[
+"3:30 PM",
+"2015",
+"South Shore Kings 2015 Robson",
+"Minuteman Flames (T1-Platinum)",
+"",
+"New England",
+"team directory"
+],
+[
+"3:50 PM",
+"2014",
+"Boston Jr Eagles (Elite)",
+"Minuteman Flames (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942800",
+"New England",
+"game page"
+],
+[
+"3:50 PM",
+"2014",
+"Boston Jr Eagles - Vineburgh",
+"Minuteman Flames Boyer",
+"https://gamesheetstats.com/seasons/15008/games/2942800",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"3:50 PM",
+"2015",
+"Minuteman Flames (Elite)",
+"Boston Jr Eagles (Elite)",
+"https://gamesheetstats.com/seasons/15008/games/2942799",
+"New England",
+"game page"
+],
+[
+"3:50 PM",
+"2015",
+"Minuteman Flames Kelly",
+"Boston Jr Eagles - Sabo",
+"https://gamesheetstats.com/seasons/15008/games/2942799",
+"USA: Eastern Hockey Federation",
+"game page"
+],
+[
+"4:50 PM",
+"2015",
+"Boston Jr Terriers (T1-Platinum-White)",
+"Bulldogs Hockey Club",
+"",
+"New England",
+"league guess: confirm"
+],
+[
+"5:10 PM",
+"2013",
+"Boston Jr Terriers (Elite)",
+"Middlesex Islanders",
+"",
+"New England",
+"team directory"
+]
+],
+"https://heoaaaleague.ca/Groups/1066": [
+[
+"12:00 PM",
+"2013",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1066/Games/2383831/",
+"Ontario: Ottawa area",
+"game page"
+],
+[
+"1:15 PM",
+"2013",
+"Eastern Ontario Wild",
+"Ottawa Jr 67's",
+"https://heoaaaleague.ca/Groups/1066/Games/2383800/",
+"Ontario: Ottawa area",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15346/games": [
+[
+"7:30 AM",
+"2014",
+"Middlesex Islanders East (Elite)",
+"Little Caesars",
+"",
+"#1 v #2 series · Detroit, Michigan",
+"section"
+]
+],
+"https://gamesheetstats.com/seasons/15250/games": [
+[
+"1:45 PM",
+"2014",
+"Littleton Hawks 12U AA",
+"NCYH 12U AA",
+"https://gamesheetstats.com/seasons/15250/games/2977499",
+"Colorado",
+"game page"
+],
+[
+"5:45 PM",
+"2014",
+"Arapahoe Warriors 12U AA Navy",
+"Littleton Hawks 12U AA",
+"https://gamesheetstats.com/seasons/15250/games/2976532",
+"Colorado",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15387/games": [
+[
+"3:30 PM",
+"2014",
+"TB NYH0053-005 NYC Hockey Club 12U Rayner",
+"PAL Jr Islanders",
+"https://gamesheetstats.com/seasons/15387/games/2989229",
+"New York",
+"game page"
+]
+],
+"https://heoaaaleague.ca/Groups/1065": [
+[
+"10:30 AM",
+"2014",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1065/Games/2383727/",
+"Ontario: Ottawa area",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15279/games": [
+[
+"7:50 AM",
+"2015",
+"Central Mass Outlaws 2015 Elite Outlaws 2015 Elite",
+"Connecticut Chiefs",
+"https://gamesheetstats.com/seasons/15279/games/3012112",
+"New England",
+"game page"
+]
+],
+"https://heoaaaleague.ca/Groups/1064": [
+[
+"9:00 AM",
+"2015",
+"Ottawa Myers Automotive",
+"Ottawa Valley Titans",
+"https://heoaaaleague.ca/Groups/1064/Games/2383684/",
+"Ontario: Ottawa area",
+"game page"
+],
+[
+"2:00 PM",
+"2015",
+"Ottawa Jr 67's",
+"Eastern Ontario Wild",
+"https://heoaaaleague.ca/Groups/1064/Games/2383675/",
+"Ontario: Ottawa area",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15647/games": [
+[
+"9:30 AM",
+"2015",
+"Pens Elite Black",
+"Ohio Blue Jackets",
+"",
+"USA club games",
+"team directory"
+],
+[
+"2:00 PM",
+"2015",
+"Pens Elite Black",
+"Ohio Blue Jackets",
+"",
+"USA club games",
+"team directory"
+]
+],
+"https://gamesheetstats.com/seasons/16776/games": [
+[
+"7:45 AM",
+"2016",
+"Lower Seed B/D QF winners",
+"Highest Ranked Seed B/D QF winners",
+"",
+"International Silver Stick · Sarnia, Ontario",
+"section"
+],
+[
+"8:00 AM",
+"2016",
+"Lower Seed A/C QF winners",
+"Highest Ranked Seed A/C QF winners",
+"",
+"International Silver Stick · Sarnia, Ontario",
+"section"
+],
+[
+"1:00 PM",
+"2016",
+"Semifinal winner",
+"Semifinal winner",
+"",
+"International Silver Stick · Sarnia, Ontario",
+"section"
+]
+],
+"https://gamesheetstats.com/seasons/15220/games": [
+[
+"8:30 AM",
+"2016",
+"Chicago Hawks (CSDHL) 10U AA",
+"St Louis Knights 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952462",
+"Chicago area league",
+"game page"
+],
+[
+"8:30 AM",
+"2016",
+"Northwest Chargers (CSDHL) 10U AA",
+"St. Louis Eagles (CSDHL) 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952463",
+"Chicago area league",
+"game page"
+],
+[
+"10:10 AM",
+"2016",
+"Lake County Vipers (CSDHL) 10U AA",
+"Crystal Lake Yellowjackets (CSDHL) 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952471",
+"Chicago area league",
+"game page"
+],
+[
+"2:00 PM",
+"2016",
+"Chicago Hawks (CSDHL) 10U AA",
+"St Louis Sting 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952490",
+"Chicago area league",
+"game page"
+],
+[
+"2:20 PM",
+"2016",
+"Lake County Vipers (CSDHL) 10U AA",
+"West Dundee Leafs (CSDHL) 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952493",
+"Chicago area league",
+"game page"
+],
+[
+"5:00 PM",
+"2016",
+"Chicago Jets (CSDHL) 10U AA",
+"Orland Park Vikings (CSDHL) 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952499",
+"Chicago area league",
+"game page"
+],
+[
+"5:15 PM",
+"2016",
+"Vernon Hills Ice Dogs (CSDHL) 10U AA",
+"Joliet Jaguars (CSDHL) 10U AA",
+"https://gamesheetstats.com/seasons/15220/games/2952501",
+"Chicago area league",
+"game page"
+]
+],
+"https://heominoraa.ca/Groups/1045": [
+[
+"9:15 AM",
+"2016",
+"Eastern Ontario Cobras AA",
+"St. Lawrence Steel",
+"https://heominoraa.ca/Groups/1045/Games/2437460/",
+"Ontario: Ottawa area AA",
+"game page"
+],
+[
+"11:00 AM",
+"2016",
+"Cumberland Jr Grads AA",
+"Kanata Blazers AA",
+"https://heominoraa.ca/Groups/1045/Games/2437481/",
+"Ontario: Ottawa area AA",
+"game page"
+],
+[
+"1:30 PM",
+"2016",
+"Seaway Valley Rapids AA",
+"Rideau St Lawrence Kings AA",
+"https://heominoraa.ca/Groups/1045/Games/2437391/",
+"Ontario: Ottawa area AA",
+"game page"
+],
+[
+"2:00 PM",
+"2016",
+"Upper Ottawa Valley Aces AA",
+"Gloucester Rangers AA",
+"https://heominoraa.ca/Groups/1045/Games/2437459/",
+"Ontario: Ottawa area AA",
+"game page"
+]
+],
+"https://gamesheetstats.com/seasons/15301/games": [
+[
+"8:50 AM",
+"2016",
+"Indiana Elite",
+"St Louis Blues",
+"https://gamesheetstats.com/seasons/15301/games/2935414",
+"USA club games",
+"game page"
+]
+]
+},
+"no_source": [
+[
+"9:00 AM",
+"2014",
+"Metro Militia NY",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+""
+],
+[
+"10:00 AM",
+"2014",
+"Aviator Hockey Club",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+""
+],
+[
+"10:10 AM",
+"2012",
+"Chicago Phantoms",
+"Madison Capitols",
+"",
+"USA club games",
+""
+],
+[
+"10:10 AM",
+"2012",
+"Upper Canada Cyclones",
+"Pittsburgh Penguins Elite",
+"",
+"USA club games",
+""
+],
+[
+"12:10 PM",
+"2011",
+"San Jose Jr Sharks",
+"OHA Penticton",
+"",
+"Colorado event · Denver area",
+""
+],
+[
+"2:10 PM",
+"2012",
+"Chicago Phantoms",
+"Madison Capitols",
+"",
+"USA club games",
+""
+],
+[
+"3:00 PM",
+"2014",
+"Snider Hockey",
+"New Jersey Colonials",
+"",
+"USA: EJEPL",
+""
+],
+[
+"3:45 PM",
+"2014",
+"New Jersey Colonials",
+"Long Island Kings - Napoli",
+"",
+"USA: EJEPL",
+""
+],
+[
+"3:45 PM",
+"2016",
+"Arapahoe Warriors (Navy) 10U AA",
+"Littleton Hawks (Black) 10U AA",
+"",
+"Colorado",
+""
+],
+[
+"4:45 PM",
+"2017",
+"Madison Capitols",
+"Milwaukee Jr Admirals",
+"",
+"USA club games",
+""
+]
+]
+}

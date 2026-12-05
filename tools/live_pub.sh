@@ -6,6 +6,8 @@ python3 tools/design_check.py
 python3 /home/claude/player/build/version.py check
 python3 tools/week_check.py || exit 1   # Dec 3 2026: a stale week switched Live now off for a whole evening
 python3 tools/box_final_pending.py   # Dec 4 2026: a club game followed live counts in ratings and game logs once it is final
+python3 tools/game_plan.py | grep -E '^GAME PLAN|^NO SOURCE|^    ' | head -30   # Dec 4 2026: the score-source plan for today; every game needs a source BEFORE it is played
+python3 tools/game_plan.py $(TZ=America/Chicago date -d tomorrow +%-d) | grep -E '^GAME PLAN' || true
 python3 tools/results_gap_check.py || exit 1   # Dec 4 2026: a game played on an earlier day with no result stops the publish until it is swept or acknowledged
 python3 tools/top_audit.py 10 | head -30   # Dec 4 2026: start from the teams; the Thursday change-over runs it --strict
 python3 tools/gs_fix.py
