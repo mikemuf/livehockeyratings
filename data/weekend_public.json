@@ -1,7 +1,7 @@
 {
  "label": "Dec 3–7",
  "status": "",
- "updated": "Sat Dec 5, 4:11 PM CT",
+ "updated": "Sat Dec 5, 4:20 PM CT",
  "from": "2026-12-03",
  "to": "2026-12-06",
  "note": "All times are Central.",
@@ -7171,27 +7171,27 @@
          ],
          [
           "5:30 PM",
-          "2nd Place Pool A",
-          "1st Place Pool C",
-          "Playoff · Clearwater Blue"
+          "Florida Surf",
+          "Toronto Jr Canadiens",
+          "Quarterfinal · Clearwater Blue"
          ],
          [
           "5:30 PM",
-          "2nd Place Pool C",
-          "1st Place Pool A",
-          "Playoff · Progressive Auto Sales Arena"
+          "Team Illinois",
+          "Little Caesars",
+          "Quarterfinal · Progressive Auto Sales Arena"
          ],
          [
           "5:45 PM",
-          "2nd Place Pool B",
-          "1st Place Pool D",
-          "Playoff · Clearwater Red"
+          "Toronto Marlboros",
+          "Buffalo Jr Sabres",
+          "Quarterfinal · Clearwater Red"
          ],
          [
           "5:45 PM",
-          "2nd Place Pool D",
-          "1st Place Pool B",
-          "Playoff · Progressive Auto Sales Arena 2"
+          "Toronto Nationals",
+          "Whitby Wildcats",
+          "Quarterfinal · Progressive Auto Sales Arena 2"
          ]
         ]
        },
@@ -7958,23 +7958,9 @@
      "games": [
       [
        "Fri Dec 4",
-       "3:00 PM ET",
-       "Toronto Jr Canadiens",
-       "Team Illinois",
-       "International Silver Stick"
-      ],
-      [
-       "Fri Dec 4",
        "3:15 PM ET",
        "Toronto Marlboros",
        "Whitby Wildcats",
-       "International Silver Stick"
-      ],
-      [
-       "Fri Dec 4",
-       "6:45 PM ET",
-       "Florida Surf",
-       "Little Caesars",
        "International Silver Stick"
       ],
       [
@@ -7983,6 +7969,20 @@
        "Top Gun (Elite)",
        "Boston Jr Eagles (Elite)",
        ""
+      ],
+      [
+       "Sat Dec 5",
+       "5:30 PM ET",
+       "Team Illinois",
+       "Little Caesars",
+       "International Silver Stick"
+      ],
+      [
+       "Sat Dec 5",
+       "5:45 PM ET",
+       "Toronto Marlboros",
+       "Buffalo Jr Sabres",
+       "International Silver Stick"
       ],
       [
        "Sun Dec 6",
@@ -13649,29 +13649,29 @@
       [
        "Sat",
        "5:30 PM",
-       "First in Pool C",
-       "Second in Pool A",
+       "Quarterfinal",
+       "Florida Surf v Toronto Jr Canadiens",
        "Clearwater Blue"
       ],
       [
        "Sat",
        "5:30 PM",
-       "First in Pool A",
-       "Second in Pool C",
+       "Quarterfinal",
+       "Team Illinois v Little Caesars",
        "Progressive Auto Sales Arena"
       ],
       [
        "Sat",
        "5:45 PM",
-       "First in Pool D",
-       "Second in Pool B",
+       "Quarterfinal",
+       "Toronto Marlboros v Buffalo Jr Sabres",
        "Clearwater Red"
       ],
       [
        "Sat",
        "5:45 PM",
-       "First in Pool B",
-       "Second in Pool D",
+       "Quarterfinal",
+       "Toronto Nationals v Whitby Wildcats",
        "Progressive Auto Sales Arena 2"
       ],
       [
@@ -13714,8 +13714,8 @@
      "Group 2": [
       "Huron-Perth Lakers",
       "Quinte Red Devils",
-      "Central Ontario Wolves",
       "Halton Hurricanes",
+      "Central Ontario Wolves",
       "Cambridge Hawks",
       "Nepean Raiders AA",
       "Buffalo Regals (Lines)",
@@ -15227,8 +15227,8 @@
      "Division C": [
       "Kuper Academy M13 D1",
       "Central Ontario Wolves",
-      "Oakville Rangers",
       "Waterloo Wolves",
+      "Oakville Rangers",
       "Buffalo Regals (Rainey)"
      ],
      "Division D": [
@@ -18247,13 +18247,13 @@
      ],
      "Group 2": [
       "Pittsburgh Predators",
-      "Ohio Blue Jackets",
       "Philadelphia Hockey Club",
       "PAL Jr Islanders",
       "Tampa Bay Jr Lightning",
+      "Ohio Blue Jackets",
       "Team Illinois",
-      "Yale Junior Bulldogs (National)",
       "Washington Little Capitals",
+      "Yale Junior Bulldogs (National)",
       "Black Bear Academy",
       "TB NYH3053-003 RYH ROCO 15O GARVER"
      ]
@@ -18617,8 +18617,8 @@
     "pools": {
      "Division A": [
       "Southern Tier Admirals",
-      "Connecticut Jr Rangers",
       "Soo Jr Greyhounds",
+      "Connecticut Jr Rangers",
       "Hamilton Steel",
       "Ajax Pickering Raiders"
      ],
