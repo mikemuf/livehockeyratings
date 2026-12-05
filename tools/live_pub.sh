@@ -28,6 +28,7 @@ python3 -c "import json,sys;d=json.load(open('data/nextwk_double.json'));sys.exi
 git checkout build/__pycache__ 2>/dev/null || true
 # current ratings -> player/data/ratings.json, refresh rank/rating mentions in the Weekend text, then check (Nov 20, 2026: the check had been reading a stale ratings.json)
 (cd /home/claude/player/data && node ../build/ratings_from_site.js /home/claude/livehockeyratings/index.html ratings.json >/dev/null)
+cp /home/claude/player/data/ratings.json /tmp/r_new.json   # Dec 4 2026 10 PM: /tmp/r_new.json was a stale copy with no 2017, so league_import crashed on U10 rows and the results-gap check could not see 2017 games
 (cd /home/claude/player && python3 build/weekend_refresh.py && python3 build/weekend_check.py | tail -1 | grep -q '^OK')
 python3 build/build.py >/dev/null
 git checkout build/__pycache__ 2>/dev/null || true
