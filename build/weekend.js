@@ -4,7 +4,8 @@
    Each row gets r.tb = the step that separated it from the team below ('' when points did). The two wildcards use the same steps
    without head-to-head (second-place teams from different pools never met). */
 function ssStand(teams,games,F){const __shr=!!(F&&F.tb==='share'),__wp=(F&&F.pts3)?3:2;const T={};teams.forEach(t=>T[t]={t,gp:0,w:0,l:0,d:0,gf:0,ga:0,pts:0,tb:''});const G=(games||[]).filter(g=>T[g[2]]&&T[g[4]]);
-  G.forEach(g=>{const a=T[g[2]],b=T[g[4]];const x=+g[3],y=+g[5];a.gp++;b.gp++;a.gf+=x;a.ga+=y;b.gf+=y;b.ga+=x;if(x>y){a.w++;b.l++;a.pts+=__wp}else if(y>x){b.w++;a.l++;b.pts+=__wp}else{a.d++;b.d++;a.pts++;b.pts++}});
+  /* Dec 4 2026: in a three-point event a win in overtime or a shootout is worth 2 and the loss 1 (the standings gave 3 and 0, so the table disagreed with the scenario checker) */const __OT={};if(__wp===3)try{(typeof BXW!=='undefined'?BXW:[]).forEach(x=>{if(/OT|SO/.test(x.st||''))__OT[x.div+'|'+[x.v,x.h].sort().join('|')]=1})}catch(_){}
+  G.forEach(g=>{const a=T[g[2]],b=T[g[4]];const x=+g[3],y=+g[5];const ot=__wp===3&&__OT[g[0]+'|'+[g[2],g[4]].sort().join('|')],wv=ot?2:__wp,lv=ot?1:0;a.gp++;b.gp++;a.gf+=x;a.ga+=y;b.gf+=y;b.ga+=x;if(x>y){a.w++;b.l++;a.pts+=wv;b.pts+=lv}else if(y>x){b.w++;a.l++;b.pts+=wv;a.pts+=lv}else{a.d++;b.d++;a.pts++;b.pts++}});
   const sh=r=>r.gf+r.ga?r.gf/(r.gf+r.ga):0;const rest=(a,b)=>(__shr?0:b.w-a.w)||sh(b)-sh(a)||a.ga-b.ga||b.gf-a.gf;
   const why=(a,b)=>(!__shr&&b.w-a.w)?'wins':sh(b)-sh(a)?'goal share':a.ga-b.ga?'goals against':b.gf-a.gf?'goals for':'still tied';
   const rows=Object.values(T).sort((a,b)=>b.pts-a.pts||rest(a,b));const out=[];
