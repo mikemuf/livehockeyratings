@@ -15,7 +15,11 @@ for r in rows:
 json.dump(M,open('data/gs_meta.json','w'))
 f=f'/tmp/gs/ls_{div}_{os.getpid()}.jsonl'; os.makedirs('/tmp/gs',exist_ok=True)
 open(f,'w').write(''.join(json.dumps(o)+'\n' for o in out))
-print(subprocess.run(['python3','build/gs_import.py',div,f],capture_output=True,text=True).stdout.strip(), [ (o['v'],o['vs'],o['h'],o['hs'],o['st']) for o in out])
+_r=subprocess.run(['python3','build/gs_import.py',div,f],capture_output=True,text=True)
+# ENFORCED Dec 4 2026 6:10 PM: eight showcase games were reported "on the site" after this import had crashed without a word (a 'when' with no ", time" part).
+# The importer must say it imported every row, or this stops with the error shown.
+if ('imported %d '%len(out)) not in _r.stdout: sys.exit('*** NOT IMPORTED: '+str(len(out))+' rows sent, importer said: '+(_r.stdout.strip() or '(nothing)')+' | '+_r.stderr.strip()[-300:]+' | every row needs when = "Mon D, YYYY, TIME" (the ", " after the year is required; TIME may be empty)')
+print(_r.stdout.strip(), [ (o['v'],o['vs'],o['h'],o['hs'],o['st']) for o in out])
 
 # EXACT names: gs_import title-cases names it does not know ("Hb Detroit", "St Mary'S"); put back the names exactly as passed when they are app names.
 B=json.load(open('data/gs_box.json')); R=json.load(open('/tmp/r_new.json')).get(div,{})
