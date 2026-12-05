@@ -4,4 +4,4 @@
 cd /home/claude/livehockeyratings; b=$(git rev-parse HEAD)
 timeout 520 tools/live_pub.sh "$1" > /tmp/pub.log 2>&1; rc=$?
 a=$(git rev-parse HEAD)
-if [ "$a" != "$b" ] && [ -z "$(git status --short data/gs_box.json index.html)" ]; then echo "PUBLISHED $(git log -1 --pretty=%ad --date=format:%H:%M) $(git log -1 --pretty=%s | cut -c1-60)"; else echo "*** NOT PUBLISHED (rc=$rc):"; grep -n "STOPPED\|NOT PUBLISHED\|FAILED\|Traceback\|Error" /tmp/pub.log | tail -4 | cut -c1-240; tail -2 /tmp/pub.log | cut -c1-240; exit 1; fi
+if [ "$a" != "$b" ] && [ -z "$(git status --short data/gs_box.json index.html)" ]; then echo "PUBLISHED $(git log -1 --pretty=%ad --date=format:%H:%M) $(git log -1 --pretty=%s | cut -c1-60)"; python3 -c "import json;d=json.load(open('data/same_day_gaps.json'))['late'];o=[x for x in d if x.startswith('OVERDUE')];print('TODAY NO RESULT YET:',len(d),'| OVERDUE 5h+:',len(o));[print('  ',x[:110]) for x in o[:8]]"; else echo "*** NOT PUBLISHED (rc=$rc):"; grep -n "STOPPED\|NOT PUBLISHED\|FAILED\|Traceback\|Error" /tmp/pub.log | tail -4 | cut -c1-240; tail -2 /tmp/pub.log | cut -c1-240; exit 1; fi

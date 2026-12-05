@@ -33,7 +33,9 @@ for div,D in W.get('divs',{}).items():
                     if hrs<3: continue
                     if R and (a not in R.get(div,{}) or b not in R.get(div,{})): continue
                     if (div,dt.isoformat(),frozenset([a,b])) in have: continue
-                    (gaps if hrs>=5 else late).append(f"{div}|{dt.isoformat()}|{a}|{b}|{k.get('name','')}"); continue
+                    # Dec 5 2026 1:58 PM: a same-day gap NO LONGER STOPS the publish (it froze the whole site twice on a tournament day, 12:06-1:39 PM and 1:52 PM);
+                    # it is listed as OVERDUE and tools/pub.sh prints the count on every publish. Earlier-day gaps still stop.
+                    late.append(('OVERDUE ' if hrs>=5 else '')+f"{div}|{dt.isoformat()}|{a}|{b}|{k.get('name','')}"); continue
                 if R and (a not in R.get(div,{}) or b not in R.get(div,{})): continue
                 if (div,dt.isoformat(),frozenset([a,b])) in have: continue
                 gaps.append(f"{div}|{dt.isoformat()}|{a}|{b}|{k.get('name','')}")
